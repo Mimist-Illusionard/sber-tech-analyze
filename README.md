@@ -1,3 +1,9 @@
+# Продолжение TASK-008 — актуальный результат
+
+408/430 PRD имеют соответствие; 22 отложены/в реестре. Модель: 759 элементов, 722 отношений, 148 видов. Статус PARTIAL, новые проверки не проводились. См. TASK-008-continuation-01-report.md и exports/task-008/index.html.
+
+## Предыдущие записи
+
 # TASK-008 — продуктовая архитектура
 
 [Отчёт](TASK-008-report.md) · [Модель](models/sbertech.archimate) · [58 новых диаграмм PNG/SVG](exports/task-008/index.html) · [Crosswalk 430 PRD](reports/task-008/product-model-crosswalk.csv).

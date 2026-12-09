@@ -1,0 +1,22 @@
+{
+  "status": "PARTIAL",
+  "model_sha256": "eccb0f3edf2250c694fca04dfbeec5f96faed90afe160b3f78578918fdaa4b6d",
+  "counts": {
+    "elements": 559,
+    "relationships": 584,
+    "views": 97
+  },
+  "backup": {
+    "source": "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\models\\sbertech.archimate",
+    "sha256": "e46740207db2273e986d5f5aa5f23d758198cbf9268e5663b00b8c04b83193c4",
+    "bytes": 1308265,
+    "backup": "backups\\e46740207db2273e986d5f5aa5f23d758198cbf9268e5663b00b8c04b83193c4.archimate"
+  },
+  "claims_count": 3283,
+  "unit_tests": "NOT RUN — пользователь разрешил не проводить",
+  "full_visual_review": "NOT RUN — дальнейшие проверки отменены пользователем",
+  "previously_completed_structure": "PASS",
+  "previously_completed_metamodel": "PASS",
+  "idempotent": true,
+  "publication_basis": "publication-decision.json"
+}

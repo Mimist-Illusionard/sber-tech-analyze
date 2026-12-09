@@ -1,0 +1,3354 @@
+{
+  "status": "PASS",
+  "mapping": [
+    {
+      "id": "PA-PRD-071",
+      "xml_id": "id-200e5c5c0ff1429883a4fc27c571d766",
+      "type": "ApplicationComponent",
+      "name": "Works::Autotest",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-072",
+      "xml_id": "id-1d2b5cac24d040b8a72d46404ea128a4",
+      "type": "ApplicationComponent",
+      "name": "Works::Developer Portal",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-076",
+      "xml_id": "id-34cf7bc7937e4f03af9b7e6e4cdccc96",
+      "type": "ApplicationComponent",
+      "name": "Test Monitor",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-079",
+      "xml_id": "id-d13a0dba75784e94b4871d86ee5d35b3",
+      "type": "ApplicationComponent",
+      "name": "GigaStudio",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-080",
+      "xml_id": "id-25bab2eb935b4315914adffca4195413",
+      "type": "ApplicationComponent",
+      "name": "One Env",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-115",
+      "xml_id": "id-107321c1663f43069c98046c07edce12",
+      "type": "ApplicationService",
+      "name": "GitVerse AI Cup",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-128",
+      "xml_id": "id-f749007c870e42e0ad184546efc67acd",
+      "type": "ApplicationComponent",
+      "name": "Dialog Enterprise Plus",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-129",
+      "xml_id": "id-d5b9585a70c347d29566ba27177bf803",
+      "type": "ApplicationComponent",
+      "name": "SaluteJazz",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-132",
+      "xml_id": "id-ff17189785a440a2b8b3f84ab8103607",
+      "type": "Grouping",
+      "name": "Platform V Synapse EDA [историческое свидетельство]",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-133",
+      "xml_id": "id-e0ab8a3d5af549b5bbb548d3b2b67b8a",
+      "type": "ApplicationComponent",
+      "name": "Reactive Stream Adapter",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-134",
+      "xml_id": "id-4ec6f36c0f554afb9777be7807b5a8e1",
+      "type": "ApplicationComponent",
+      "name": "Synapse Event Monitoring System (Mayak)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-135",
+      "xml_id": "id-59fc6b8656ca4a6180236c24adc6eb9f",
+      "type": "ApplicationComponent",
+      "name": "Шедулер Event Mesh",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-136",
+      "xml_id": "id-06a2fa86f221466995567779ec552386",
+      "type": "ApplicationComponent",
+      "name": "Synapse Cloud Event Streaming Processing",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-137",
+      "xml_id": "id-e8137610f86d469da6aecf6a85471d82",
+      "type": "Artifact",
+      "name": "Интерсепторы Event Mesh",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-138",
+      "xml_id": "id-e9e1b5b842c9440b89ddd7a38a96133f",
+      "type": "ApplicationComponent",
+      "name": "Event Mesh Integration Portal",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-139",
+      "xml_id": "id-89d23b9fa8494ba29f3b9df6fe8d2f51",
+      "type": "ApplicationService",
+      "name": "GigaChat",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-140",
+      "xml_id": "id-48de34fdda6541de9f1f3531614632ed",
+      "type": "Grouping",
+      "name": "GitVerse Education Pack",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-141",
+      "xml_id": "id-3b4e7d749a924b7db6b4568c46befc51",
+      "type": "ApplicationComponent",
+      "name": "SmartClass",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-144",
+      "xml_id": "id-80af37ba608d4a91a6f68ca6d13ec6c7",
+      "type": "Grouping",
+      "name": "GitVerse локальная версия",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-145",
+      "xml_id": "id-247b222a4ac846019418fef0db659b10",
+      "type": "Grouping",
+      "name": "GitVerse SaaS / Free",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-146",
+      "xml_id": "id-5b0d841310a94c03a530063c1f73b4f0",
+      "type": "ApplicationComponent",
+      "name": "АТаблица",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-147",
+      "xml_id": "id-7e7ef46226a54816a715b33b47bef739",
+      "type": "ApplicationComponent",
+      "name": "СОДА",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-148",
+      "xml_id": "id-6e1b23501ade42ff924bb799e0d1d640",
+      "type": "ApplicationComponent",
+      "name": "DB Advisor",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-149",
+      "xml_id": "id-fc99016d7cd8422599565a140dadb915",
+      "type": "ApplicationComponent",
+      "name": "AI-agent Database",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-150",
+      "xml_id": "id-87daa4d9120c4507bfabbea041132dee",
+      "type": "ApplicationFunction",
+      "name": "GitVerse каталог навыков",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-151",
+      "xml_id": "id-04d6ca5d33c549f0b8d67ff70607255a",
+      "type": "ApplicationFunction",
+      "name": "DataSpace ИИ-навыки",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-152",
+      "xml_id": "id-46fbe345ae5e4fd2b38ae8610349033b",
+      "type": "ApplicationFunction",
+      "name": "GitVerse агентный конвейер",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-153",
+      "xml_id": "id-908c028fd17b422ea305887c89bb04ea",
+      "type": "ApplicationComponent",
+      "name": "GigaCode CLI",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-154",
+      "xml_id": "id-e02114fc368a482cbaec8cf5cd7ddc2f",
+      "type": "Artifact",
+      "name": "ИИ-агент технических писателей",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-156",
+      "xml_id": "id-e2ac85dcd78647638fefb289b76e76f1",
+      "type": "SystemSoftware",
+      "name": "OceanBase",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-157",
+      "xml_id": "id-c5b18a0bffdb440391381d24732133ff",
+      "type": "SystemSoftware",
+      "name": "ClickHouse",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-158",
+      "xml_id": "id-5b9ead7507af479eb554000cecb863d4",
+      "type": "Grouping",
+      "name": "Platform V Service Layer [историческое свидетельство]",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-169",
+      "xml_id": "id-45a2b84e999e461ba51d32c77ca17d80",
+      "type": "ApplicationComponent",
+      "name": "Confluence [историческое свидетельство]",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-177",
+      "xml_id": "id-1abd2e541e414b93af34b8425058bb94",
+      "type": "SystemSoftware",
+      "name": "Qdrant (QDNT)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-178",
+      "xml_id": "id-9321ea19a2d44290bc131ccc03999969",
+      "type": "ApplicationComponent",
+      "name": "Deploy Tools (CDJE)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-179",
+      "xml_id": "id-c1684dec7fc94130a6d1492d298e29b8",
+      "type": "ApplicationService",
+      "name": "GigaID",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-187",
+      "xml_id": "id-22a87e9ce09b425299ce24a5dffb5d44",
+      "type": "Artifact",
+      "name": "Интеграционные плагины Hibernate",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-191",
+      "xml_id": "id-d5026703bc374ddca798163d1bbabb02",
+      "type": "ApplicationComponent",
+      "name": "GitTech (GITT)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-192",
+      "xml_id": "id-7a7f88abee8849ab8839bf3b845d3515",
+      "type": "ApplicationComponent",
+      "name": "CodeWork (VCSE)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-193",
+      "xml_id": "id-a2e37f209a304c349a2ec03f9cdadfc1",
+      "type": "ApplicationComponent",
+      "name": "CIWork / CDWork (JSSE)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-197",
+      "xml_id": "id-8bb0e9e8aaaf41e8ae4b2530e47dabcd",
+      "type": "ApplicationComponent",
+      "name": "Delivery Tools (DTDS)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-198",
+      "xml_id": "id-3b27f1c8801746f8872570d31945a28a",
+      "type": "ApplicationComponent",
+      "name": "GigaCode Desktop",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-202",
+      "xml_id": "id-35849255926f4a44bbd1ddcefcf63c72",
+      "type": "ApplicationFunction",
+      "name": "GigaCode-ассистент на GitVerse",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-203",
+      "xml_id": "id-827fdfee9c6a41d680320d0e0a964f3d",
+      "type": "ApplicationFunction",
+      "name": "GigaCode-агент / AI PR agent",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-204",
+      "xml_id": "id-ba6e7a63f25f4d8d9d63db90789e0c60",
+      "type": "ApplicationFunction",
+      "name": "GigaCode-разработчик (Task2PR)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-205",
+      "xml_id": "id-7a961cc87f0749bca6bf4b4016ec3096",
+      "type": "ApplicationService",
+      "name": "Агентные сессии GitVerse",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-206",
+      "xml_id": "id-858378e00cf74e0b8067e590ad49a71c",
+      "type": "ApplicationFunction",
+      "name": "AI workflow-сценарии GitVerse",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-208",
+      "xml_id": "id-013ed10d2787402b82d790f09c11b703",
+      "type": "ApplicationFunction",
+      "name": "Каталог MCP-серверов GitVerse",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-209",
+      "xml_id": "id-5e79bb9609ac4ec481530aa65dcc0530",
+      "type": "ApplicationFunction",
+      "name": "GigaCode: разбор ошибок CI/CD",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-210",
+      "xml_id": "id-8d4c6c41ef6e4261b7b7f021851c0d4b",
+      "type": "ApplicationFunction",
+      "name": "GigaCode: генерация сообщения коммита",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-211",
+      "xml_id": "id-0eb1817e79794d94a15f5614ad3d308c",
+      "type": "SystemSoftware",
+      "name": "gitverse-llm-proxy (Bifrost)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-212",
+      "xml_id": "id-132ac0ff0bd544fd80bd0899b2501ae6",
+      "type": "ApplicationFunction",
+      "name": "SOWA AI Agent",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-214",
+      "xml_id": "id-4157a65e4258415298257052561ccfd4",
+      "type": "ApplicationComponent",
+      "name": "Pangolin Tuner",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-215",
+      "xml_id": "id-98d351dba6214153815724d9ce3e61d1",
+      "type": "ApplicationComponent",
+      "name": "Pangolin Installer",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-216",
+      "xml_id": "id-a9bd6580cbea4cfaaa45ad99ffeb062c",
+      "type": "Artifact",
+      "name": "grid-center-plugin",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-221",
+      "xml_id": "id-64441218026645029380bf67ab6b3549",
+      "type": "ApplicationComponent",
+      "name": "copywala-vdb",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-222",
+      "xml_id": "id-20e8451811524d6fa2c15c1b7b7454ac",
+      "type": "SystemSoftware",
+      "name": "Поисковый движок (SRHX)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-223",
+      "xml_id": "id-46bec297dd88402387b0b55914a62d37",
+      "type": "SystemSoftware",
+      "name": "OpenSearch Dashboards (SRHD)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-224",
+      "xml_id": "id-dd4b8987b51d4956a58f888b59f6b6b8",
+      "type": "SystemSoftware",
+      "name": "DataPrepper (SRHP)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-225",
+      "xml_id": "id-912c333c11534b4da4e72c4483c0139e",
+      "type": "ApplicationComponent",
+      "name": "Сервис межкластерной индексации (CCIX)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-226",
+      "xml_id": "id-58011ee890fa4a86a78793ca9005aa0f",
+      "type": "ApplicationComponent",
+      "name": "Прикладной роутер (APPR)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-227",
+      "xml_id": "id-f3bc3b3770e846b795e6a6a616c68608",
+      "type": "ApplicationComponent",
+      "name": "Маршрутизация (RTEF)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-228",
+      "xml_id": "id-a1b28f6b2c854f1eb6761257336ad71a",
+      "type": "ApplicationComponent",
+      "name": "Data Transfer Orchestrator (ASDT)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-229",
+      "xml_id": "id-e4acfef7eb8a4b9f910ee29d3c9a29a3",
+      "type": "ApplicationComponent",
+      "name": "Platform V Data Tools",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-230",
+      "xml_id": "id-173f710e324a40789eee54d9fa324552",
+      "type": "SystemSoftware",
+      "name": "Прикладной журнал (APLJ)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-231",
+      "xml_id": "id-216a958b7fb94191ad572a6b5f1be146",
+      "type": "SystemSoftware",
+      "name": "Radish (RDSH)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-232",
+      "xml_id": "id-20bb70ec13dd452ab9c123fa7715f798",
+      "type": "ApplicationComponent",
+      "name": "Index Search ETL / IDXS",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-233",
+      "xml_id": "id-eb34f50365c544f9b66a99d71cf431b9",
+      "type": "SystemSoftware",
+      "name": "Архивирование (ARCH)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-234",
+      "xml_id": "id-f14fa66b01e54b86897f128eb7705f6b",
+      "type": "SystemSoftware",
+      "name": "datamarts-audit",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-258",
+      "xml_id": "id-6f000f00c4264ea6ae39a1f92ee632c5",
+      "type": "SystemSoftware",
+      "name": "APIO",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-259",
+      "xml_id": "id-a7128583357a47618755fc8dc4c97b3c",
+      "type": "ApplicationFunction",
+      "name": "MCP Gateway API Mesh",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-260",
+      "xml_id": "id-26b3e85f235b4904b6adeb467cec2a29",
+      "type": "ApplicationComponent",
+      "name": "Сервис управления событийными доменами (EDMS)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-261",
+      "xml_id": "id-ea2ef8991ba04a87903dec6f10c1e721",
+      "type": "SystemSoftware",
+      "name": "Сервис передачи событий (EVTD)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-262",
+      "xml_id": "id-0dba1eba5218484bae6358edc49cfe73",
+      "type": "SystemSoftware",
+      "name": "Сервис междоменной репликации (SEDR)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-263",
+      "xml_id": "id-15a687116637476ca441163bec3f09cc",
+      "type": "SystemSoftware",
+      "name": "Сервис потоковой обработки (EVTP)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-264",
+      "xml_id": "id-ac19c101c5cf4be8bb01ff97bb17d1b9",
+      "type": "SystemSoftware",
+      "name": "EVPT",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-265",
+      "xml_id": "id-4d5ea9b281ef49d0824758480d9ff290",
+      "type": "SystemSoftware",
+      "name": "Cordon (CRDN)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-266",
+      "xml_id": "id-d2ba6fce62554c85acaf8ac46450abc4",
+      "type": "ApplicationComponent",
+      "name": "File storage gateway (FSGW)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-267",
+      "xml_id": "id-2385b49d66f049db98f7de8004e6f89f",
+      "type": "SystemSoftware",
+      "name": "File transfer (FTRF)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-268",
+      "xml_id": "id-8d44894593ad4fc98c005038064afd2e",
+      "type": "ApplicationComponent",
+      "name": "Micro File Exchange (MFEX)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-269",
+      "xml_id": "id-1c9e4861d0e949dca2142ff13f0b83f3",
+      "type": "SystemSoftware",
+      "name": "Micro File Project Manager (MFPM)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-270",
+      "xml_id": "id-c3bf7d402ee54776ad1f8fdbe88f26ff",
+      "type": "SystemSoftware",
+      "name": "Транспортная файловая система (TFSX)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-271",
+      "xml_id": "id-0cd9ea026614491a89d7a24243b5324d",
+      "type": "SystemSoftware",
+      "name": "Extended FTP Server (XFTP)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-272",
+      "xml_id": "id-f43938a36f1140ffa1673a03e9061050",
+      "type": "SystemSoftware",
+      "name": "Adapter Exchange (MAIL)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-273",
+      "xml_id": "id-5363a88fca734f8a840e9fd35a25404c",
+      "type": "SystemSoftware",
+      "name": "Adapter Exchange (ADEX)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-274",
+      "xml_id": "id-ff5079ec6e504706bfda9446d069dfe8",
+      "type": "SystemSoftware",
+      "name": "Unimapper (UNIM)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-275",
+      "xml_id": "id-4a50cb3271774009bcb7c39a25128841",
+      "type": "SystemSoftware",
+      "name": "Synapse Management Console (SMCX)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-276",
+      "xml_id": "id-56e4060a19c14440b4f96c6b45e32abb",
+      "type": "SystemSoftware",
+      "name": "Synapse Rate Limiter",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-278",
+      "xml_id": "id-e45e0c8124bb4b119ae09eb90ed8081c",
+      "type": "Artifact",
+      "name": "SynGX (SNGX)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-282",
+      "xml_id": "id-4e128c2107b24d5f993e4b8ec4b883c7",
+      "type": "SystemSoftware",
+      "name": "SynAI Tools (SYTL)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-283",
+      "xml_id": "id-cb580ce5c4e348c192fcab1c1c35c8ca",
+      "type": "SystemSoftware",
+      "name": "Colocator (CLCT) [историческое свидетельство]",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-284",
+      "xml_id": "id-166d4e84eb1445aa8f363603b6ad1fa6",
+      "type": "SystemSoftware",
+      "name": "Ai Anomaly Detection (ANOM) [историческое свидетельство]",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-285",
+      "xml_id": "id-673d6e67df5c42f598754af1efa6693c",
+      "type": "Artifact",
+      "name": "Инструмент нагрузочного тестирования Service Mesh (LTST)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-286",
+      "xml_id": "id-d86dfea3e3164836a953b624324c7304",
+      "type": "ApplicationComponent",
+      "name": "Сервис трассировки (TRAS) [историческое свидетельство]",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-287",
+      "xml_id": "id-a9e6918581a34976b3abd729f0d1c8ac",
+      "type": "SystemSoftware",
+      "name": "KeyCloak.SE (KCSE)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-288",
+      "xml_id": "id-201b46e0376145d3acb731264bebfea3",
+      "type": "SystemSoftware",
+      "name": "IAM Proxy (AUTH)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-289",
+      "xml_id": "id-3b271e8f451e4ab9829651adea6b1db2",
+      "type": "SystemSoftware",
+      "name": "IDM Engine (IDMX)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-290",
+      "xml_id": "id-1453945c902942579a5e88c5e2717837",
+      "type": "SystemSoftware",
+      "name": "IDMC",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-291",
+      "xml_id": "id-1e94b060fb5643f8859ef6fae31146b2",
+      "type": "SystemSoftware",
+      "name": "idmx-datapipe",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-292",
+      "xml_id": "id-250f2f63fa884951854d1d3352d6709d",
+      "type": "SystemSoftware",
+      "name": "OTTS",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-293",
+      "xml_id": "id-0aea5dd96daf4666af4b09a555c78541",
+      "type": "SystemSoftware",
+      "name": "OTT Sidecar (OTSI)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-294",
+      "xml_id": "id-2ee9e38de8db473499b1c5e402239639",
+      "type": "Artifact",
+      "name": "OTKM",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-295",
+      "xml_id": "id-30379d9ead344ceca7827b8a4c2ad92e",
+      "type": "SystemSoftware",
+      "name": "OTCL",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-296",
+      "xml_id": "id-749892428bb640f3aac7be5fd9cd624c",
+      "type": "SystemSoftware",
+      "name": "AUDT",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-297",
+      "xml_id": "id-03fc901636c54e0891083a8bc8dbb310",
+      "type": "SystemSoftware",
+      "name": "AUDC",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-298",
+      "xml_id": "id-68746a3ffa6c40e789cfb1c0323ec895",
+      "type": "SystemSoftware",
+      "name": "audit2-proxy (AUDP)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-299",
+      "xml_id": "id-a498be968c2a4f398d2a846811d9ff76",
+      "type": "SystemSoftware",
+      "name": "SASTMASTER",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-300",
+      "xml_id": "id-2a08da1cf84041e2b31bc26ae188575f",
+      "type": "SystemSoftware",
+      "name": "SCAMASTER",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-301",
+      "xml_id": "id-798343a2a8ad414ea92e0322c6343b70",
+      "type": "SystemSoftware",
+      "name": "ASOC-DASTMASTER [историческое свидетельство]",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-302",
+      "xml_id": "id-faaa424358b2436da7ad15d41293d9d7",
+      "type": "SystemSoftware",
+      "name": "ASOC-fuzz [историческое свидетельство]",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-303",
+      "xml_id": "id-793846b1b4524be8a292baa0e10d5e5f",
+      "type": "SystemSoftware",
+      "name": "ASOC CLI",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-304",
+      "xml_id": "id-35a9d3b6ddd041f992b8fb00438e51bd",
+      "type": "SystemSoftware",
+      "name": "ASOC microfrontend",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-305",
+      "xml_id": "id-a6eb2592f41149cabac6daf95f9708c4",
+      "type": "SystemSoftware",
+      "name": "ORCH",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-306",
+      "xml_id": "id-b0db5090fda049ac95d246b9398879eb",
+      "type": "SystemSoftware",
+      "name": "sandcore",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-307",
+      "xml_id": "id-efd5c6479bfc4e21a7e16136b25f9386",
+      "type": "SystemSoftware",
+      "name": "Fuzzing Hashing Tool (GENS)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-308",
+      "xml_id": "id-fc5abb324e5449c78e053f92f7b9977a",
+      "type": "SystemSoftware",
+      "name": "STAS",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-309",
+      "xml_id": "id-43774477d4994a5096c5a851a30c69e9",
+      "type": "SystemSoftware",
+      "name": "SCAD",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-313",
+      "xml_id": "id-f8324adc78634d86afa22e5fc12adb8e",
+      "type": "ApplicationComponent",
+      "name": "Request Validator (REQV) [историческое свидетельство]",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-320",
+      "xml_id": "id-09c5c582655b4885baa339197809d278",
+      "type": "SystemSoftware",
+      "name": "Dapp-operator",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-321",
+      "xml_id": "id-6974d199534c40b2845dba1003b834ee",
+      "type": "SystemSoftware",
+      "name": "dactl",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-322",
+      "xml_id": "id-618bcf6e30554d5aac35009066be6278",
+      "type": "SystemSoftware",
+      "name": "SberLinux UBI",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-323",
+      "xml_id": "id-8dbb8ac3bca8457f9671e393df0b26cc",
+      "type": "SystemSoftware",
+      "name": "convert2sl",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-324",
+      "xml_id": "id-e1a09a4ce2e64be99d0ba9ef425148c5",
+      "type": "SystemSoftware",
+      "name": "SberLinux OS Server Certified (SLOF)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-325",
+      "xml_id": "id-b82c54ea53d64586b24f43470bef1736",
+      "type": "SystemSoftware",
+      "name": "Базовая ОС (CORE)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-326",
+      "xml_id": "id-d1608996e3404b2e8af1e3b6c5f24d01",
+      "type": "SystemSoftware",
+      "name": "STAK (Virtualization)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-327",
+      "xml_id": "id-57d019e73b0b449898dbfa5589ede2d3",
+      "type": "SystemSoftware",
+      "name": "LCMP (Lifecycle Manager)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-328",
+      "xml_id": "id-557143d02e6143dc95d648fb48ac4aa1",
+      "type": "SystemSoftware",
+      "name": "KLAS (Kolla-ansible)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-329",
+      "xml_id": "id-6966a46103c449abab764164e1428acc",
+      "type": "SystemSoftware",
+      "name": "HYRV (Virtualization)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-330",
+      "xml_id": "id-f36d0e7eacab46f4b97a76ca35630baa",
+      "type": "SystemSoftware",
+      "name": "Stack PowerOps",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-331",
+      "xml_id": "id-e1535c4a0ab7458585709336a4b9594e",
+      "type": "SystemSoftware",
+      "name": "PS3-Server",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-332",
+      "xml_id": "id-0f3b9e480d8c4ced97ebd4de3b7a849a",
+      "type": "SystemSoftware",
+      "name": "SDS (S-UP)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-333",
+      "xml_id": "id-a285042cb5644d809b3a4c61a1181e42",
+      "type": "SystemSoftware",
+      "name": "ps3-deployer",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-334",
+      "xml_id": "id-0211731f08cc4153aef534d62671108a",
+      "type": "SystemSoftware",
+      "name": "Unimon (MONA)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-335",
+      "xml_id": "id-499c5a5dc9354dce9a498cf0eabb25e1",
+      "type": "SystemSoftware",
+      "name": "Indicator (INDA)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-336",
+      "xml_id": "id-ae1056c7ba0e4f9e87bb63adc43c1a6e",
+      "type": "SystemSoftware",
+      "name": "Abyss (LGDB)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-337",
+      "xml_id": "id-143737e73d7a4cc180908b2f00aba536",
+      "type": "SystemSoftware",
+      "name": "Журналирование (LOGA)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-338",
+      "xml_id": "id-f968a27742da4edfbe18be91c341958c",
+      "type": "SystemSoftware",
+      "name": "Alert Manager (ALRT)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-339",
+      "xml_id": "id-7de9449fc1b54102afe6a34e65a5d454",
+      "type": "SystemSoftware",
+      "name": "Business activity monitoring (BAMN)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-340",
+      "xml_id": "id-eeca4630f5fa4a9cae74b7faed86a332",
+      "type": "SystemSoftware",
+      "name": "Единый коллектор телеметрии (COTE)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-341",
+      "xml_id": "id-afcb057b40c14117b1516a329c16da73",
+      "type": "SystemSoftware",
+      "name": "AIOM",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-342",
+      "xml_id": "id-27f561f1b8a74226964034c7f9b5282d",
+      "type": "ApplicationComponent",
+      "name": "Business services (BUSE)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-343",
+      "xml_id": "id-9cc705d75c7b4e2994d84f9b1b46de08",
+      "type": "SystemSoftware",
+      "name": "Агент LOGA (ALOG)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-344",
+      "xml_id": "id-885f7d8f560e47479561b7659ed08559",
+      "type": "Artifact",
+      "name": "Единый клиент Monitor (MSDK)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-345",
+      "xml_id": "id-bbbfc897f115418ca035254c88e2af54",
+      "type": "SystemSoftware",
+      "name": "Агент сбора телеметрии (EVVA)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-346",
+      "xml_id": "id-b1ce50db338540f580c5f4a64184cf7b",
+      "type": "ApplicationComponent",
+      "name": "Micro Frontend (MIND)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-347",
+      "xml_id": "id-6bf5f7d14b614e70b39c5ace90370722",
+      "type": "SystemSoftware",
+      "name": "Основной модуль визуализации (GRAF)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-348",
+      "xml_id": "id-b70f76bf88cd4b02919cb4c98371ac58",
+      "type": "Artifact",
+      "name": "Библиотека плагинов View (PLUG)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-349",
+      "xml_id": "id-a69d81ce02424a228aaa2e358a9f0c7c",
+      "type": "SystemSoftware",
+      "name": "Grafana Image Renderer (GRIR)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-350",
+      "xml_id": "id-c32d0e7ed41949a0865a2d5a6daeb095",
+      "type": "ApplicationComponent",
+      "name": "Cost Calculator (SZUX)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-351",
+      "xml_id": "id-b79e93e637a04206a8a6a9dc98eea5f7",
+      "type": "SystemSoftware",
+      "name": "szux-vmagent",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-352",
+      "xml_id": "id-9acfe85cde28435591338bf354b24544",
+      "type": "ApplicationComponent",
+      "name": "Устранение сбойных ситуаций (USSX)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-353",
+      "xml_id": "id-8b2161cf16464a2585bd110948aec312",
+      "type": "ApplicationComponent",
+      "name": "Обработка ошибок (ERRM)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-354",
+      "xml_id": "id-2e8a5c322f514bd0b76f2416b083b9f9",
+      "type": "ApplicationComponent",
+      "name": "PACMAN (CFGA)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-355",
+      "xml_id": "id-626d900ade664b958d2c9c244ace3bd9",
+      "type": "ApplicationComponent",
+      "name": "Управление параметрами (CFGE) [историческое свидетельство]",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-356",
+      "xml_id": "id-ae60829039704ab59b7296b532f7fa70",
+      "type": "ApplicationComponent",
+      "name": "svc-ui-backend (CPA)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-357",
+      "xml_id": "id-b58b7536196a4daa87fa181a50e60f4e",
+      "type": "ApplicationComponent",
+      "name": "svc-billing (CPA)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-358",
+      "xml_id": "id-21630c780f2e4d73bf69761c884e22cb",
+      "type": "ApplicationComponent",
+      "name": "Platform V Functions [историческое свидетельство]",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-359",
+      "xml_id": "id-9b12cf30d3964fb18d6fbe326fa59643",
+      "type": "ApplicationComponent",
+      "name": "Веб-калькулятор бюджета ИИ-сервисов",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-360",
+      "xml_id": "id-aaeff6b7fc9d4cc083607f2070ff1052",
+      "type": "ApplicationComponent",
+      "name": "DSPC — DataSpace Core",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-361",
+      "xml_id": "id-1d03fe74008148908938177189f7c5bf",
+      "type": "ApplicationComponent",
+      "name": "DSMC — DataSpace MultiCore",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-362",
+      "xml_id": "id-e08a79ead4cd4043b7b4661e812eb392",
+      "type": "ApplicationComponent",
+      "name": "DSAI — помощник DataSpace",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-363",
+      "xml_id": "id-5c27cf3e160243249603b896f4634c24",
+      "type": "ApplicationComponent",
+      "name": "DSLB — DS Lab",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-364",
+      "xml_id": "id-11763a95796f474a8cde23569ed53d2d",
+      "type": "Artifact",
+      "name": "DataSpace SDK",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-365",
+      "xml_id": "id-ef30bc2140bf4f7880168d3e7416be74",
+      "type": "ApplicationComponent",
+      "name": "model-api-generator-maven-plugin",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-366",
+      "xml_id": "id-f6a8c0e9feff44ac8dcdc2c163496f28",
+      "type": "ApplicationComponent",
+      "name": "PD36 — Product360",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-368",
+      "xml_id": "id-f5e165c720a0429d96455f38c193f3b0",
+      "type": "ApplicationComponent",
+      "name": "DYPX — Динамический прайсинг",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-369",
+      "xml_id": "id-cbca4e1aabcd4cfc95224b4ac17bf8a7",
+      "type": "ApplicationComponent",
+      "name": "TASK — Batch Tasks",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-370",
+      "xml_id": "id-4e25d7220d73406db2f7d68f556ab250",
+      "type": "ApplicationComponent",
+      "name": "SCHD — Batch Scheduler",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-371",
+      "xml_id": "id-7edfffa3ba954936ba0df82b226329f8",
+      "type": "ApplicationComponent",
+      "name": "BATU — Batch UI",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-372",
+      "xml_id": "id-19edff9aebad4687a55574e2d103fa00",
+      "type": "ApplicationComponent",
+      "name": "ASYT — Asynchronous Tasks",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-373",
+      "xml_id": "id-6a972bde5231435cad399032f0b0494c",
+      "type": "ApplicationComponent",
+      "name": "DCGN — сервис генерации документов",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-374",
+      "xml_id": "id-e86b97414a8f4457a71fb2377f0f8f31",
+      "type": "ApplicationComponent",
+      "name": "Template provider",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-375",
+      "xml_id": "id-729dfd3fe20b49b58bfb1fc4ba651f82",
+      "type": "ApplicationComponent",
+      "name": "Template registry",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-376",
+      "xml_id": "id-d61c2a492cc74597841d34fb32a43bb4",
+      "type": "ApplicationComponent",
+      "name": "Docgen service",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-378",
+      "xml_id": "id-e5cfef1e223543549adeb8c2f2d769e0",
+      "type": "Artifact",
+      "name": "GCKN — дизайнер шаблонов",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-379",
+      "xml_id": "id-9dfa0a10146d4b81977f99d5fb56a976",
+      "type": "ApplicationComponent",
+      "name": "GCKS",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-380",
+      "xml_id": "id-6173abf2f39a479097b4347c21f1835d",
+      "type": "ApplicationComponent",
+      "name": "GCAI — агент верстки",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-381",
+      "xml_id": "id-342299149711422baa60877a212f99a0",
+      "type": "ApplicationFunction",
+      "name": "OCR (GCAI)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-382",
+      "xml_id": "id-7e8f2636ea2644f3a6bd2797a0379435",
+      "type": "ApplicationFunction",
+      "name": "Template Generator (GCAI)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-383",
+      "xml_id": "id-968ee4eb5da74b4e90de659a6659e3ef",
+      "type": "ApplicationService",
+      "name": "SDCT",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-386",
+      "xml_id": "id-9c43d212f0c44c7bbd02198dca8ec127",
+      "type": "ApplicationComponent",
+      "name": "LNSE — справочные данные",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-387",
+      "xml_id": "id-af81645fd38242bea587018a48efbe3e",
+      "type": "ApplicationComponent",
+      "name": "CRTX — Курсы валют",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-388",
+      "xml_id": "id-93889d88d28f4618b0074ab1d9400b4b",
+      "type": "ApplicationComponent",
+      "name": "UFTM — динамический контент",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-389",
+      "xml_id": "id-03e4987335e44044a4f82fdf3865af94",
+      "type": "ApplicationComponent",
+      "name": "SUSD — сессионные данные",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-390",
+      "xml_id": "id-0681264d841a48ab8c965e3fa7dd5daa",
+      "type": "ApplicationComponent",
+      "name": "SMGX — Стартовый менеджер",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-391",
+      "xml_id": "id-fe20ac2e71874fd8bbbc9c327088b5e5",
+      "type": "ApplicationComponent",
+      "name": "UIWF — Workflow",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-395",
+      "xml_id": "id-8fee708e77b24ce88375773f92da5eab",
+      "type": "ApplicationComponent",
+      "name": "IAGW — Внутренний шлюз ЕФС [историческое свидетельство]",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-396",
+      "xml_id": "id-f470be554c5b4899a01aeabaa5b78b38",
+      "type": "ApplicationComponent",
+      "name": "MONE — Прикладной мониторинг [историческое свидетельство]",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-397",
+      "xml_id": "id-5d236ed34f604fdca0d7ecc06a86e1bc",
+      "type": "ApplicationComponent",
+      "name": "AUTZ — Объединенный сервис авторизации [историческое свидетельство]",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-400",
+      "xml_id": "id-0003e20ec8ae480f85b367db91961fe2",
+      "type": "Artifact",
+      "name": "ossreport",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-401",
+      "xml_id": "id-ea8dda505565432087b55c817d7b53c5",
+      "type": "Artifact",
+      "name": "One Nio",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-413",
+      "xml_id": "id-311681e51c9a453385a4df1afa76fa1b",
+      "type": "Artifact",
+      "name": "ZAPP upstream Домклик [историческое свидетельство]",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-416",
+      "xml_id": "id-e53be0e29d664ae6909748cec670586a",
+      "type": "ApplicationComponent",
+      "name": "Панель администрирования Агента логирования",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-421",
+      "xml_id": "id-cdbd5d0631444107afec0b66a72abb8e",
+      "type": "ApplicationComponent",
+      "name": "1С (инсталляция СберТеха)",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-423",
+      "xml_id": "id-1d8cf78154de4161bfb82dab7c0103e8",
+      "type": "ApplicationComponent",
+      "name": "Jira [историческое свидетельство]",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-424",
+      "xml_id": "id-30e362f0444f43fba149ba7d1082e83d",
+      "type": "ApplicationComponent",
+      "name": "Bitbucket [историческое свидетельство]",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-425",
+      "xml_id": "id-cd18af0dd4634277952e261cdb15c26f",
+      "type": "ApplicationComponent",
+      "name": "Автоматизация quality gates Pangolin [историческое свидетельство]",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-426",
+      "xml_id": "id-5a2d6d9cc0d249beba802110bd09d027",
+      "type": "ApplicationComponent",
+      "name": "Маяк — внутренний мониторинг [историческое свидетельство]",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-428",
+      "xml_id": "id-e976a98576fc4043bdaad428407d6356",
+      "type": "ApplicationComponent",
+      "name": "ИИ-анализ журналов приёмочного тестирования [историческое свидетельство]",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "PA-PRD-430",
+      "xml_id": "id-64637e2711074044a6bd0e90af1eb911",
+      "type": "ApplicationComponent",
+      "name": "Портал отчётов лаборатории проверки ПО",
+      "status": "I",
+      "created": true
+    },
+    {
+      "id": "R8C1-PRREL-004",
+      "xml_id": "id-c4927f1a7e6f4d3094ea9ef1fe903ed4",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-020",
+      "target": "PA-PRD-177",
+      "created": true
+    },
+    {
+      "id": "R8C1-PRREL-005",
+      "xml_id": "id-109ea514f2124b69bf277a65350a9585",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-016",
+      "target": "PA-PRD-170",
+      "created": true
+    },
+    {
+      "id": "R8C1-PRREL-006",
+      "xml_id": "id-71ec7280a717466eb00e54a8c105cddd",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-016",
+      "target": "PA-PRD-171",
+      "created": true
+    },
+    {
+      "id": "R8C1-PRREL-008",
+      "xml_id": "id-b2e3592954a54adbb95ba48594cc3158",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-011",
+      "target": "PA-PRD-173",
+      "created": true
+    },
+    {
+      "id": "R8C1-PRREL-012",
+      "xml_id": "id-157f498df8674016af31e0191957be1b",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-073",
+      "target": "PA-PRD-178",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7B-L-006",
+      "xml_id": "id-740e8ad4ad7d453d8a91088558e79c50",
+      "type": "AssociationRelationship",
+      "name": "Документированный структурный сценарий интеграции",
+      "status": "I",
+      "source": "PA-PRD-066",
+      "target": "PA-PRD-074",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7B-L-016",
+      "xml_id": "id-3972fc2ad8f44aeeb30189410a2f492e",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-056",
+      "target": "PA-PRD-191",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7B-L-017",
+      "xml_id": "id-b38bdbf56786410faf0ac8a85c0f3ed5",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-056",
+      "target": "PA-PRD-192",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7B-L-018",
+      "xml_id": "id-216b24831da2498e9c5b02ad3f6790e7",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-066",
+      "target": "PA-PRD-193",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7B-L-019",
+      "xml_id": "id-cde4af9b0524458e96f302fdf0f9f23c",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-074",
+      "target": "PA-PRD-194",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7B-L-022",
+      "xml_id": "id-64e7790788b54f3fba3d452a7d1c5def",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-073",
+      "target": "PA-PRD-197",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7D-L-008",
+      "xml_id": "id-1984acd75f2549ce87ad81d9d82131aa",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-016",
+      "target": "PA-PRD-221",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7D-L-009",
+      "xml_id": "id-970be9b3092b477abcf566896c9106dd",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-023",
+      "target": "PA-PRD-222",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7D-L-010",
+      "xml_id": "id-41a7af2591c5487595fec9b68d5bd8e4",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-023",
+      "target": "PA-PRD-223",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7D-L-011",
+      "xml_id": "id-1e8501dbacd9484abc7b9c9249e5b073",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-023",
+      "target": "PA-PRD-224",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7D-L-012",
+      "xml_id": "id-3b38cb9646b34b548cfffa51a0baec07",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-026",
+      "target": "PA-PRD-225",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7D-L-013",
+      "xml_id": "id-a88729de2add4a118dd88c59036bff8d",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-026",
+      "target": "PA-PRD-226",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7D-L-014",
+      "xml_id": "id-405a0a91a56c4de59b73d85fbe169d8c",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-026",
+      "target": "PA-PRD-227",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7D-L-015",
+      "xml_id": "id-cd02cb2edd54459d8f4dfb7dfde27c11",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-026",
+      "target": "PA-PRD-228",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7D-L-018",
+      "xml_id": "id-640fc96ab9f741dd98d5d533400b3dd9",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-024",
+      "target": "PA-PRD-233",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7D-L-019",
+      "xml_id": "id-5456a9cdb28b4a17bfb15d07fc4115df",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-021",
+      "target": "PA-PRD-234",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7D-L-021",
+      "xml_id": "id-fcbaaa19cc104782958baa872dbcb61b",
+      "type": "ServingRelationship",
+      "name": "Документированная техническая зависимость/предоставление возможностей",
+      "status": "I",
+      "source": "PA-PRD-149",
+      "target": "PA-PRD-148",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7D-L-032",
+      "xml_id": "id-1ec696e6369f4b35863dea6fc52f7703",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-027",
+      "target": "PA-PRD-187",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7S-L-011",
+      "xml_id": "id-2c91b3efef054ea0bebdb975454cc54a",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-030",
+      "target": "PA-PRD-231",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7S-L-049",
+      "xml_id": "id-6faff6fa3d03492394ccd5e64f7fda28",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-031",
+      "target": "PA-PRD-258",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7S-L-053",
+      "xml_id": "id-fc1786c3387a43b68a561ec396144364",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-036",
+      "target": "PA-PRD-261",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7S-L-054",
+      "xml_id": "id-5a0b24310cea42f9830e3f5610a30675",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-033",
+      "target": "PA-PRD-261",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7S-L-055",
+      "xml_id": "id-8da1a7911c5d49acb91d5544ffe294bb",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-040",
+      "target": "PA-PRD-262",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7S-L-056",
+      "xml_id": "id-474ca5f6a383470db7fe26e223139234",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-036",
+      "target": "PA-PRD-262",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7S-L-057",
+      "xml_id": "id-c6acbc6e79a048b49b0f9532d6aacf5f",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-037",
+      "target": "PA-PRD-263",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7S-L-058",
+      "xml_id": "id-e03bce00497044d89249ba9974bb7ebc",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-033",
+      "target": "PA-PRD-263",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7S-L-059",
+      "xml_id": "id-1732c4b84a9040d49c3b52a3dd5b262a",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-037",
+      "target": "PA-PRD-264",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7S-L-060",
+      "xml_id": "id-43adb04c1722469e8b564845a229e64e",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-038",
+      "target": "PA-PRD-265",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7S-L-062",
+      "xml_id": "id-2b1711b6f7d0428580189df4c95bf34b",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-038",
+      "target": "PA-PRD-267",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7S-L-064",
+      "xml_id": "id-aa27bd3c598f4e1f8430fac3625a3b23",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-038",
+      "target": "PA-PRD-269",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7S-L-065",
+      "xml_id": "id-caa6e5980c3c420e8e978c9b66c695a4",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-038",
+      "target": "PA-PRD-270",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7S-L-066",
+      "xml_id": "id-8b230df204e84dc4a40f3de7335a9ae0",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-038",
+      "target": "PA-PRD-271",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7S-L-067",
+      "xml_id": "id-9c1f86ace83347abb27c7cdaa887edd0",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-039",
+      "target": "PA-PRD-272",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7S-L-068",
+      "xml_id": "id-98350afe8f4344d98bc0fa3d1609d871",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-041",
+      "target": "PA-PRD-273",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7S-L-069",
+      "xml_id": "id-7d13fce2bd754cfda57414f293566608",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-039",
+      "target": "PA-PRD-274",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7S-L-070",
+      "xml_id": "id-e9e1c8d218834e3f82718f75b7343bd5",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-039",
+      "target": "PA-PRD-275",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7S-L-071",
+      "xml_id": "id-3a7c7ee8d09c4540bbb1f3f5cc15884c",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-039",
+      "target": "PA-PRD-276",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7S-L-077",
+      "xml_id": "id-c30051a2e9f14ac5951ee360952a4310",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-044",
+      "target": "PA-PRD-282",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7S-L-078",
+      "xml_id": "id-d78c33e9883840b29120aabb765e98a8",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-044",
+      "target": "PA-PRD-283",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7S-L-079",
+      "xml_id": "id-5c860d631b6c48b38b114a58ee087115",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-044",
+      "target": "PA-PRD-284",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7S-L-084",
+      "xml_id": "id-60b93f194b794442b16db13cb531134f",
+      "type": "ServingRelationship",
+      "name": "Документированная техническая зависимость/предоставление возможностей",
+      "status": "I",
+      "source": "PA-PRD-036",
+      "target": "PA-PRD-033",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7S-L-085",
+      "xml_id": "id-23d23ca147bb4e56873cfbbd741c63ad",
+      "type": "ServingRelationship",
+      "name": "Документированная техническая зависимость/предоставление возможностей",
+      "status": "I",
+      "source": "PA-PRD-035",
+      "target": "PA-PRD-033",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7S-L-086",
+      "xml_id": "id-75574f14c78b4085bacd5e1c478ff4be",
+      "type": "ServingRelationship",
+      "name": "Документированная техническая зависимость/предоставление возможностей",
+      "status": "I",
+      "source": "PA-PRD-037",
+      "target": "PA-PRD-033",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7S-L-088",
+      "xml_id": "id-c36cc0244c944d2096df0780943d3e1a",
+      "type": "ServingRelationship",
+      "name": "Документированная техническая зависимость/предоставление возможностей",
+      "status": "I",
+      "source": "PA-PRD-032",
+      "target": "PA-PRD-033",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7SEC-L-001",
+      "xml_id": "id-a8b1788bb13e4475a1a32c0b9726e268",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-045",
+      "target": "PA-PRD-287",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7SEC-L-002",
+      "xml_id": "id-e57125a620f84905bdf0e544be0b0ce6",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-045",
+      "target": "PA-PRD-288",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7SEC-L-003",
+      "xml_id": "id-5e056bb25b3041da989bc68bf40596c1",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-046",
+      "target": "PA-PRD-289",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7SEC-L-004",
+      "xml_id": "id-5a2b75badcbe465e85021758612d2071",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-046",
+      "target": "PA-PRD-290",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7SEC-L-005",
+      "xml_id": "id-7cb07879096142999162a72a61c33417",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-046",
+      "target": "PA-PRD-291",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7SEC-L-006",
+      "xml_id": "id-d4db8a3a747a4eaba071c91b44396e89",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-052",
+      "target": "PA-PRD-292",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7SEC-L-007",
+      "xml_id": "id-0c67d7564cfe439dbee364858d50ab19",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-052",
+      "target": "PA-PRD-293",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7SEC-L-009",
+      "xml_id": "id-89969b9d07144263b993faa6f3492212",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-052",
+      "target": "PA-PRD-295",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7SEC-L-010",
+      "xml_id": "id-4391846b0e724b5c8d1b239db25274ca",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-049",
+      "target": "PA-PRD-296",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7SEC-L-011",
+      "xml_id": "id-9cae5482eca049ccb298b6bf2b5286bb",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-049",
+      "target": "PA-PRD-297",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7SEC-L-012",
+      "xml_id": "id-bb14e5545af04110ac0fb5581331d534",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-049",
+      "target": "PA-PRD-298",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7SEC-L-013",
+      "xml_id": "id-3c5e9cc78d844295bffe031b415ce221",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-050",
+      "target": "PA-PRD-299",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7SEC-L-014",
+      "xml_id": "id-a9ab89c8600143ccb36142c924dff338",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-050",
+      "target": "PA-PRD-300",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7SEC-L-015",
+      "xml_id": "id-90b8994385a14b898cf328d0d2b3b7b1",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-050",
+      "target": "PA-PRD-301",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7SEC-L-016",
+      "xml_id": "id-93a6fb97cd4d456696cc3fed51d142d2",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-050",
+      "target": "PA-PRD-302",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7SEC-L-017",
+      "xml_id": "id-8e82e70894bd461987687d6971ef746b",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-050",
+      "target": "PA-PRD-303",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7SEC-L-018",
+      "xml_id": "id-5c86cfb9893d46a7aa6ab096ebf61da2",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-050",
+      "target": "PA-PRD-304",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7SEC-L-019",
+      "xml_id": "id-5304a0dad681498c8c844a677c7b5cb7",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-051",
+      "target": "PA-PRD-305",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7SEC-L-020",
+      "xml_id": "id-51f8c3afa05b41d5a480a79c0b550694",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-051",
+      "target": "PA-PRD-307",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7SEC-L-021",
+      "xml_id": "id-513cb8338302433da6f5a113089ccf9c",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-051",
+      "target": "PA-PRD-308",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7SEC-L-022",
+      "xml_id": "id-951920301029477681f409336972a00c",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-051",
+      "target": "PA-PRD-309",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7SEC-L-024",
+      "xml_id": "id-c2a9feba50f940c3b0e32461dd0b03eb",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-305",
+      "target": "PA-PRD-306",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7SEC-L-025",
+      "xml_id": "id-4084c4b0074540559519d00a50e31d2c",
+      "type": "AssociationRelationship",
+      "name": "Документированный структурный сценарий интеграции",
+      "status": "I",
+      "source": "PA-PRD-045",
+      "target": "PA-PRD-049",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7SEC-L-027",
+      "xml_id": "id-f6d3c5dc87b44607aaee7d87a8184edd",
+      "type": "AssociationRelationship",
+      "name": "Документированный структурный сценарий интеграции",
+      "status": "I",
+      "source": "PA-PRD-046",
+      "target": "PA-PRD-049",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7SEC-L-028",
+      "xml_id": "id-82fb28539e284672883a25a6109ad253",
+      "type": "AssociationRelationship",
+      "name": "Документированный структурный сценарий интеграции",
+      "status": "I",
+      "source": "PA-PRD-046",
+      "target": "PA-PRD-107",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7SEC-L-030",
+      "xml_id": "id-226894a3c9e54d9aa73d418ca8ab8bdd",
+      "type": "AssociationRelationship",
+      "name": "Документированный структурный сценарий интеграции",
+      "status": "I",
+      "source": "PA-PRD-049",
+      "target": "PA-PRD-042",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7SEC-L-031",
+      "xml_id": "id-6bd2af68140e4a7685c57a3456225658",
+      "type": "AssociationRelationship",
+      "name": "Документированный структурный сценарий интеграции",
+      "status": "I",
+      "source": "PA-PRD-049",
+      "target": "PA-PRD-045",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7SEC-L-032",
+      "xml_id": "id-b6399a5bd2b44ea9a51fa316f361c113",
+      "type": "AssociationRelationship",
+      "name": "Документированный структурный сценарий интеграции",
+      "status": "I",
+      "source": "PA-PRD-050",
+      "target": "PA-PRD-063",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7SEC-L-033",
+      "xml_id": "id-d15b1916efc94c168416ea93a120ad14",
+      "type": "AssociationRelationship",
+      "name": "Документированный структурный сценарий интеграции",
+      "status": "I",
+      "source": "PA-PRD-052",
+      "target": "PA-PRD-032",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7INF-L-005",
+      "xml_id": "id-f5e28d4bd3974460a02e6fb00b175722",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-001",
+      "target": "PA-PRD-318",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7INF-L-006",
+      "xml_id": "id-ff6bea4aff964e87957608fde6a3a67b",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-001",
+      "target": "PA-PRD-319",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7INF-L-007",
+      "xml_id": "id-8fd13aaa838c465480a01a39eb44c3d8",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-001",
+      "target": "PA-PRD-320",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7INF-L-008",
+      "xml_id": "id-fd01118e809846af9fab9d4aa2362d4a",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-001",
+      "target": "PA-PRD-321",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7INF-L-009",
+      "xml_id": "id-89589bc4f5e7493eb9dbb0c040f09ea1",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-003",
+      "target": "PA-PRD-322",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7INF-L-010",
+      "xml_id": "id-3542cb5b8129409fb5763cf9b9bb33be",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-003",
+      "target": "PA-PRD-323",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7INF-L-011",
+      "xml_id": "id-f7053503d6f440aeb2a30006e5e134e1",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-003",
+      "target": "PA-PRD-324",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7INF-L-012",
+      "xml_id": "id-1ccabe8bcc78474d948d35764e6a8a06",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-004",
+      "target": "PA-PRD-325",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7INF-L-013",
+      "xml_id": "id-2eb60081e52f457cbddcaba4faef215a",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-005",
+      "target": "PA-PRD-326",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7INF-L-014",
+      "xml_id": "id-04e2e93f64174198b1f4a5610a7a9d11",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-005",
+      "target": "PA-PRD-327",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7INF-L-015",
+      "xml_id": "id-65ed4ab6120f4512b4e9065537e9c484",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-005",
+      "target": "PA-PRD-328",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7INF-L-016",
+      "xml_id": "id-f899cbc2609e4e4f9f7cdb2242c0102b",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-005",
+      "target": "PA-PRD-329",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7INF-L-017",
+      "xml_id": "id-27e311663cf341dcb21b7eed2b013ae2",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-005",
+      "target": "PA-PRD-330",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7INF-L-018",
+      "xml_id": "id-75f015ed64794dd7beeb90d6ca6826c0",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-006",
+      "target": "PA-PRD-331",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7INF-L-019",
+      "xml_id": "id-fa1012d15474458a9b4c043a1b611721",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-006",
+      "target": "PA-PRD-332",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7INF-L-020",
+      "xml_id": "id-83b69606f50d42d098ff4785bb5792bc",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-006",
+      "target": "PA-PRD-333",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7INF-L-029",
+      "xml_id": "id-33b61f774ce249a6af36a53b02a980c1",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-107",
+      "target": "PA-PRD-342",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7INF-L-033",
+      "xml_id": "id-785ff7744cab4f569fccb59f1042aeec",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-107",
+      "target": "PA-PRD-346",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7INF-L-037",
+      "xml_id": "id-c43b3f49258d482a8a65bc3126fb972f",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-109",
+      "target": "PA-PRD-350",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7INF-L-039",
+      "xml_id": "id-b1273770af2347f6a332b094fe1a28cd",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-110",
+      "target": "PA-PRD-352",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7INF-L-040",
+      "xml_id": "id-74327d8ea7f449deb6e41822edd480db",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-110",
+      "target": "PA-PRD-353",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7INF-L-041",
+      "xml_id": "id-c0a4ef1fbc01459fb0c8379ff44aa114",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-112",
+      "target": "PA-PRD-354",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7INF-L-043",
+      "xml_id": "id-fae024e1d94c451d9438548a9449817d",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-113",
+      "target": "PA-PRD-356",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7INF-L-044",
+      "xml_id": "id-7ff1c6ca618147cab142685c9922dba2",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-113",
+      "target": "PA-PRD-357",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7INF-L-053",
+      "xml_id": "id-3a1d4263f1b641e29a49c6ca5c0f6e43",
+      "type": "ServingRelationship",
+      "name": "Документированная техническая зависимость/предоставление возможностей",
+      "status": "I",
+      "source": "PA-PRD-010",
+      "target": "PA-PRD-113",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7INF-L-056",
+      "xml_id": "id-ff2f00eb46d24b3ba808102e3d5864f4",
+      "type": "AssociationRelationship",
+      "name": "Документированный структурный сценарий интеграции",
+      "status": "I",
+      "source": "PA-PRD-107",
+      "target": "PA-PRD-089",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7INF-L-057",
+      "xml_id": "id-4f4621bddc8241c2800834182d16377a",
+      "type": "ServingRelationship",
+      "name": "Документированная техническая зависимость/предоставление возможностей",
+      "status": "I",
+      "source": "PA-PRD-336",
+      "target": "PA-PRD-337",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7INF-L-058",
+      "xml_id": "id-6fb821c294034b18b00ff6611bcfd678",
+      "type": "ServingRelationship",
+      "name": "Документированная техническая зависимость/предоставление возможностей",
+      "status": "I",
+      "source": "PA-PRD-335",
+      "target": "PA-PRD-337",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7INF-L-062",
+      "xml_id": "id-ebd23d825c7e4836a4458c7dd3dd35f5",
+      "type": "AssociationRelationship",
+      "name": "Документированный структурный сценарий интеграции",
+      "status": "I",
+      "source": "PA-PRD-110",
+      "target": "PA-PRD-049",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7INF-L-063",
+      "xml_id": "id-a679a3efb20b4085a058cb8dda2fbfaf",
+      "type": "ServingRelationship",
+      "name": "Документированная техническая зависимость/предоставление возможностей",
+      "status": "I",
+      "source": "PA-PRD-010",
+      "target": "PA-PRD-110",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7INF-L-065",
+      "xml_id": "id-c0ec70acd9e740038c0b89bf70a2ab3c",
+      "type": "AssociationRelationship",
+      "name": "Документированный структурный сценарий интеграции",
+      "status": "I",
+      "source": "PA-PRD-093",
+      "target": "PA-PRD-354",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7INF-L-066",
+      "xml_id": "id-f6d0434d692f4f598e7e23c36bcc4c2b",
+      "type": "AssociationRelationship",
+      "name": "Документированный структурный сценарий интеграции",
+      "status": "I",
+      "source": "PA-PRD-045",
+      "target": "PA-PRD-354",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7INF-L-070",
+      "xml_id": "id-5af27322f1ba4baa84781e96eff5c5af",
+      "type": "AssociationRelationship",
+      "name": "Документированный структурный сценарий интеграции",
+      "status": "I",
+      "source": "PA-PRD-358",
+      "target": "PA-PRD-090",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7LOW-L-001",
+      "xml_id": "id-fdfcf643c1f245138fbb4113563561d6",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-090",
+      "target": "PA-PRD-360",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7LOW-L-002",
+      "xml_id": "id-ece892657a7f406bbaf97e64f7cd6a61",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-090",
+      "target": "PA-PRD-361",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7LOW-L-003",
+      "xml_id": "id-e3440fd1a8814c468169bd147ddf78e1",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-090",
+      "target": "PA-PRD-362",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7LOW-L-004",
+      "xml_id": "id-5280c24796af4533978a00dac24c3aa6",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-090",
+      "target": "PA-PRD-363",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7LOW-L-006",
+      "xml_id": "id-0c482ee232a44d8eb8e77ea096b0b390",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-090",
+      "target": "PA-PRD-365",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7LOW-L-007",
+      "xml_id": "id-df510ff78ede4c28a430606afca1bd83",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-091",
+      "target": "PA-PRD-366",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7LOW-L-009",
+      "xml_id": "id-45b928a1a4064bc6b137f6ec5f9bd856",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-092",
+      "target": "PA-PRD-368",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7LOW-L-010",
+      "xml_id": "id-8c6d61a32aa647fa8541339e92110025",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-093",
+      "target": "PA-PRD-369",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7LOW-L-011",
+      "xml_id": "id-9894519a252646049bf2421bb07f99eb",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-093",
+      "target": "PA-PRD-370",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7LOW-L-012",
+      "xml_id": "id-f50abe6e39ca45e699cbdc8bb8c67d5e",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-093",
+      "target": "PA-PRD-371",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7LOW-L-013",
+      "xml_id": "id-51589dc1aa49473b8e6700aecf0f9f86",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-103",
+      "target": "PA-PRD-372",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7LOW-L-014",
+      "xml_id": "id-966dd83df73c4388acff602c9d9e82d7",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-094",
+      "target": "PA-PRD-373",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7LOW-L-015",
+      "xml_id": "id-0a4b8ceaf54046ccbccbe5ed500e8f07",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-373",
+      "target": "PA-PRD-374",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7LOW-L-016",
+      "xml_id": "id-5702b6636a7b4f5da8c8b4ed2fed1fa6",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-373",
+      "target": "PA-PRD-375",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7LOW-L-017",
+      "xml_id": "id-3f754495e5aa4565b243b2bdfe144534",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-373",
+      "target": "PA-PRD-376",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7LOW-L-020",
+      "xml_id": "id-3ce63bd0d2ce49a2b38920fa94e26dcd",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-096",
+      "target": "PA-PRD-379",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7LOW-L-021",
+      "xml_id": "id-7360b936854d4451948869fde1b1792c",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-096",
+      "target": "PA-PRD-380",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7LOW-L-024",
+      "xml_id": "id-5d3d4bb3d95e48e79401e5f0b791f627",
+      "type": "ServingRelationship",
+      "name": "Документированная техническая зависимость/предоставление возможностей",
+      "status": "I",
+      "source": "PA-PRD-383",
+      "target": "PA-PRD-380",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7LOW-L-027",
+      "xml_id": "id-a72ad082158648c4955109f1610a1ec8",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-100",
+      "target": "PA-PRD-386",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7LOW-L-028",
+      "xml_id": "id-98ac7e2473e94c64996b95690761c7d9",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-098",
+      "target": "PA-PRD-387",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7LOW-L-029",
+      "xml_id": "id-71f6329e381d433e980fbb6f64b0a136",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-101",
+      "target": "PA-PRD-388",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7LOW-L-030",
+      "xml_id": "id-b386a74e80334873b337089bc60d0772",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-102",
+      "target": "PA-PRD-389",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7LOW-L-031",
+      "xml_id": "id-092a45264c6e4bbbbc5566302a0256c7",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-105",
+      "target": "PA-PRD-390",
+      "created": true
+    },
+    {
+      "id": "R8C1-T7LOW-L-032",
+      "xml_id": "id-23c7471ee80f40e8b29da56a54a799e9",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав/опция указанной версии",
+      "status": "I",
+      "source": "PA-PRD-086",
+      "target": "PA-PRD-391",
+      "created": true
+    },
+    {
+      "id": "R8C1-LINK-OSS-018",
+      "xml_id": "id-80f7f651f153482e9d9fba9638733d61",
+      "type": "AssignmentRelationship",
+      "name": "Реализующая система выполняет документированную функцию",
+      "status": "I",
+      "source": "PA-PRD-124",
+      "target": "PA-PRD-408",
+      "created": true
+    },
+    {
+      "id": "R8C1-LINK-INT-005",
+      "xml_id": "id-a1d80bf7e194461a9f73a40474425ac6",
+      "type": "AssociationRelationship",
+      "name": "Документированный структурный сценарий интеграции",
+      "status": "I",
+      "source": "PA-PRD-417",
+      "target": "PA-PRD-421",
+      "created": true
+    },
+    {
+      "id": "R8C1-LINK-INT-010",
+      "xml_id": "id-722a39b0906d4037b658031d8088eecf",
+      "type": "ServingRelationship",
+      "name": "Документированная техническая зависимость/предоставление возможностей",
+      "status": "I",
+      "source": "PA-PRD-169",
+      "target": "PA-PRD-425",
+      "created": true
+    }
+  ],
+  "rejected": [],
+  "missing": [],
+  "views": [
+    {
+      "id": "EA-05.20-01-01",
+      "xml_id": "id-5f765b4c00414cbbbeee3467a2b4c780",
+      "name": "EA-05.20-01-01. Works, инструменты разработки и утилиты — дополнение 1/1"
+    },
+    {
+      "id": "EA-05.20-02-01",
+      "xml_id": "id-7d8d1304af1e408ca27faaa1586bbb63",
+      "name": "EA-05.20-02-01. Дополнительные прикладные и программные аспекты — дополнение 1/1"
+    },
+    {
+      "id": "EA-05.20-03-01",
+      "xml_id": "id-3767bb47c8df468f8eeb613a35c53a55",
+      "name": "EA-05.20-03-01. Внешние технологии, решения группы и заказчиков — дополнение 1/2"
+    },
+    {
+      "id": "EA-05.20-03-02",
+      "xml_id": "id-75c0b18c605444568d44861a838396bf",
+      "name": "EA-05.20-03-02. Внешние технологии, решения группы и заказчиков — дополнение 2/2"
+    },
+    {
+      "id": "EA-05.20-04-01",
+      "xml_id": "id-a588025693d64a9eb9fd087d93c40965",
+      "name": "EA-05.20-04-01. Исторические решения и инженерное наследие — дополнение 1/2"
+    },
+    {
+      "id": "EA-05.20-04-02",
+      "xml_id": "id-136361d44c234c3f825f369fbee9f91f",
+      "name": "EA-05.20-04-02. Исторические решения и инженерное наследие — дополнение 2/2"
+    },
+    {
+      "id": "EA-05.20-05-01",
+      "xml_id": "id-56c3571c5dbe438da702ae2a226bbe23",
+      "name": "EA-05.20-05-01. Synapse — runtime и модули интеграции — дополнение 1/3"
+    },
+    {
+      "id": "EA-05.20-05-02",
+      "xml_id": "id-4e77ee6cf59644fba76bf3bb32e306c0",
+      "name": "EA-05.20-05-02. Synapse — runtime и модули интеграции — дополнение 2/3"
+    },
+    {
+      "id": "EA-05.20-05-03",
+      "xml_id": "id-81c54e9a64f44e8aac16979711929925",
+      "name": "EA-05.20-05-03. Synapse — runtime и модули интеграции — дополнение 3/3"
+    },
+    {
+      "id": "EA-05.20-06-01",
+      "xml_id": "id-85adfc5a01e74608bc138f4cd93157f7",
+      "name": "EA-05.20-06-01. AI и функциональные аспекты GitVerse — дополнение 1/2"
+    },
+    {
+      "id": "EA-05.20-06-02",
+      "xml_id": "id-1243df5130354f64b835671176a3a489",
+      "name": "EA-05.20-06-02. AI и функциональные аспекты GitVerse — дополнение 2/2"
+    },
+    {
+      "id": "EA-05.20-07-01",
+      "xml_id": "id-4b4cf9caec084a048c2eb0d497906adf",
+      "name": "EA-05.20-07-01. Внутренние и командные кейсы — датированные свидетельства — дополнение 1/1"
+    },
+    {
+      "id": "EA-05.20-08-01",
+      "xml_id": "id-764fc2d221dc48389d65e18136c2325d",
+      "name": "EA-05.20-08-01. Данные — утилиты, библиотеки и компоненты — дополнение 1/2"
+    },
+    {
+      "id": "EA-05.20-08-02",
+      "xml_id": "id-b1728ccf4670417d9c4d6d143f84d528",
+      "name": "EA-05.20-08-02. Данные — утилиты, библиотеки и компоненты — дополнение 2/2"
+    },
+    {
+      "id": "EA-05.20-09-01",
+      "xml_id": "id-5c9e53ffbeb1447aae67f39edfef3391",
+      "name": "EA-05.20-09-01. Компоненты информационной безопасности — дополнение 1/2"
+    },
+    {
+      "id": "EA-05.20-09-02",
+      "xml_id": "id-b4f79f5683b049279facebc3cf333e7f",
+      "name": "EA-05.20-09-02. Компоненты информационной безопасности — дополнение 2/2"
+    },
+    {
+      "id": "EA-05.20-10-01",
+      "xml_id": "id-86e63ad219e8440990e69bc5b884a9d0",
+      "name": "EA-05.20-10-01. Инфраструктурные компоненты и поставки — дополнение 1/2"
+    },
+    {
+      "id": "EA-05.20-10-02",
+      "xml_id": "id-7f4d9a5226c3478a95b45ed1fdedbd37",
+      "name": "EA-05.20-10-02. Инфраструктурные компоненты и поставки — дополнение 2/2"
+    },
+    {
+      "id": "EA-05.20-11-01",
+      "xml_id": "id-c8abc55ce0184dea841145494b377773",
+      "name": "EA-05.20-11-01. Мониторинг, конфигурация и эксплуатация — дополнение 1/2"
+    },
+    {
+      "id": "EA-05.20-11-02",
+      "xml_id": "id-3c1094b2cb6f497ba861faddbe49a8b9",
+      "name": "EA-05.20-11-02. Мониторинг, конфигурация и эксплуатация — дополнение 2/2"
+    },
+    {
+      "id": "EA-05.20-12-01",
+      "xml_id": "id-a2491e0bdd2d41fbb390ffd96e24409b",
+      "name": "EA-05.20-12-01. Low-code, прикладные модули и библиотеки — дополнение 1/3"
+    },
+    {
+      "id": "EA-05.20-12-02",
+      "xml_id": "id-cb22559233ad45149dec1d6045eeed39",
+      "name": "EA-05.20-12-02. Low-code, прикладные модули и библиотеки — дополнение 2/3"
+    },
+    {
+      "id": "EA-05.20-12-03",
+      "xml_id": "id-7ff84f1ce7804987a421f4f879f20b8e",
+      "name": "EA-05.20-12-03. Low-code, прикладные модули и библиотеки — дополнение 3/3"
+    },
+    {
+      "id": "EA-05.21-01",
+      "xml_id": "id-9cc7fb6c25404dfba5695b674141909c",
+      "name": "EA-05.21-01. Подтверждённые в исследовании составы и зависимости — интерпретация I"
+    },
+    {
+      "id": "EA-05.21-02",
+      "xml_id": "id-c29d2b2e50c64bfaacba32ad886ffb8c",
+      "name": "EA-05.21-02. Подтверждённые в исследовании составы и зависимости — интерпретация I"
+    },
+    {
+      "id": "EA-05.21-03",
+      "xml_id": "id-277ee09d6a834e5692615b1c58431bf6",
+      "name": "EA-05.21-03. Подтверждённые в исследовании составы и зависимости — интерпретация I"
+    },
+    {
+      "id": "EA-05.21-04",
+      "xml_id": "id-2e3e41a097b5465087f0c783e1f035a1",
+      "name": "EA-05.21-04. Подтверждённые в исследовании составы и зависимости — интерпретация I"
+    },
+    {
+      "id": "EA-05.21-05",
+      "xml_id": "id-50c9ff47a29b4731bd2de4cff1ff4984",
+      "name": "EA-05.21-05. Подтверждённые в исследовании составы и зависимости — интерпретация I"
+    },
+    {
+      "id": "EA-05.21-06",
+      "xml_id": "id-ff64f32fc3d6481b9ae68289c2869423",
+      "name": "EA-05.21-06. Подтверждённые в исследовании составы и зависимости — интерпретация I"
+    },
+    {
+      "id": "EA-05.21-07",
+      "xml_id": "id-994772b1ef194922aecca6bda410e4a0",
+      "name": "EA-05.21-07. Подтверждённые в исследовании составы и зависимости — интерпретация I"
+    },
+    {
+      "id": "EA-05.21-08",
+      "xml_id": "id-8b3424a6268341c8bc4bc62063f60170",
+      "name": "EA-05.21-08. Подтверждённые в исследовании составы и зависимости — интерпретация I"
+    },
+    {
+      "id": "EA-05.21-09",
+      "xml_id": "id-36a9e3a5400d44d6b5d189af6d21d84c",
+      "name": "EA-05.21-09. Подтверждённые в исследовании составы и зависимости — интерпретация I"
+    },
+    {
+      "id": "EA-05.21-10",
+      "xml_id": "id-ea916a3d475b426aa186cf5a9c9dbfa6",
+      "name": "EA-05.21-10. Подтверждённые в исследовании составы и зависимости — интерпретация I"
+    },
+    {
+      "id": "EA-05.21-11",
+      "xml_id": "id-f77ba9a255a74227bf92581fb0a3252d",
+      "name": "EA-05.21-11. Подтверждённые в исследовании составы и зависимости — интерпретация I"
+    },
+    {
+      "id": "EA-05.21-12",
+      "xml_id": "id-15fd946ed708417f847594d2473a6810",
+      "name": "EA-05.21-12. Подтверждённые в исследовании составы и зависимости — интерпретация I"
+    },
+    {
+      "id": "EA-05.21-13",
+      "xml_id": "id-4b81260c5fbf45a281c2947f74d7ec6d",
+      "name": "EA-05.21-13. Подтверждённые в исследовании составы и зависимости — интерпретация I"
+    },
+    {
+      "id": "EA-05.21-14",
+      "xml_id": "id-8c43e20e98f0409ba329e08d0546aabb",
+      "name": "EA-05.21-14. Подтверждённые в исследовании составы и зависимости — интерпретация I"
+    },
+    {
+      "id": "EA-05.21-15",
+      "xml_id": "id-68a9f05c5b0449fcac6c7fb47d695b07",
+      "name": "EA-05.21-15. Подтверждённые в исследовании составы и зависимости — интерпретация I"
+    },
+    {
+      "id": "EA-05.21-16",
+      "xml_id": "id-6f7eff34c4644fde9dd5b17462376315",
+      "name": "EA-05.21-16. Подтверждённые в исследовании составы и зависимости — интерпретация I"
+    },
+    {
+      "id": "EA-05.21-17",
+      "xml_id": "id-87bace434e454dfa96dc70873926d654",
+      "name": "EA-05.21-17. Подтверждённые в исследовании составы и зависимости — интерпретация I"
+    },
+    {
+      "id": "EA-05.21-18",
+      "xml_id": "id-1e5ee68baf5545fea6f994cb99253f0c",
+      "name": "EA-05.21-18. Подтверждённые в исследовании составы и зависимости — интерпретация I"
+    },
+    {
+      "id": "EA-05.21-19",
+      "xml_id": "id-1c004e0edb074763aff3547bed1a50ea",
+      "name": "EA-05.21-19. Подтверждённые в исследовании составы и зависимости — интерпретация I"
+    },
+    {
+      "id": "EA-05.21-20",
+      "xml_id": "id-c349f5c3390440fdbf85e3a73e1f5e7e",
+      "name": "EA-05.21-20. Подтверждённые в исследовании составы и зависимости — интерпретация I"
+    },
+    {
+      "id": "EA-05.21-21",
+      "xml_id": "id-0a262aeb336d422a9eeb8516f7364d7f",
+      "name": "EA-05.21-21. Подтверждённые в исследовании составы и зависимости — интерпретация I"
+    },
+    {
+      "id": "EA-05.21-22",
+      "xml_id": "id-f8a09e19764c4ae8814a0548ea8dc227",
+      "name": "EA-05.21-22. Подтверждённые в исследовании составы и зависимости — интерпретация I"
+    },
+    {
+      "id": "EA-05.21-23",
+      "xml_id": "id-5afc853ccfaa48088c7d6acc81d6f9d1",
+      "name": "EA-05.21-23. Подтверждённые в исследовании составы и зависимости — интерпретация I"
+    },
+    {
+      "id": "EA-05.21-24",
+      "xml_id": "id-7cc62d6ee1b64ed78b729ed735ba479b",
+      "name": "EA-05.21-24. Подтверждённые в исследовании составы и зависимости — интерпретация I"
+    },
+    {
+      "id": "EA-05.21-25",
+      "xml_id": "id-fade1c5821bb4ad38acc0703198f1e3c",
+      "name": "EA-05.21-25. Подтверждённые в исследовании составы и зависимости — интерпретация I"
+    },
+    {
+      "id": "EA-05.21-26",
+      "xml_id": "id-2f77b8adb3824b67bb7708627ab0b7d9",
+      "name": "EA-05.21-26. Подтверждённые в исследовании составы и зависимости — интерпретация I"
+    },
+    {
+      "id": "EA-05.21-27",
+      "xml_id": "id-545f0928347646fc9ff2b374acb5a121",
+      "name": "EA-05.21-27. Подтверждённые в исследовании составы и зависимости — интерпретация I"
+    },
+    {
+      "id": "EA-05.21-28",
+      "xml_id": "id-9b827124e5014da6b2f69902301a7dcc",
+      "name": "EA-05.21-28. Подтверждённые в исследовании составы и зависимости — интерпретация I"
+    }
+  ],
+  "relationships": [],
+  "exports": [
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.20-01-01.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.20-01-01.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.20-02-01.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.20-02-01.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.20-03-01.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.20-03-01.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.20-03-02.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.20-03-02.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.20-04-01.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.20-04-01.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.20-04-02.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.20-04-02.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.20-05-01.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.20-05-01.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.20-05-02.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.20-05-02.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.20-05-03.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.20-05-03.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.20-06-01.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.20-06-01.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.20-06-02.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.20-06-02.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.20-07-01.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.20-07-01.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.20-08-01.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.20-08-01.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.20-08-02.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.20-08-02.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.20-09-01.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.20-09-01.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.20-09-02.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.20-09-02.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.20-10-01.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.20-10-01.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.20-10-02.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.20-10-02.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.20-11-01.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.20-11-01.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.20-11-02.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.20-11-02.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.20-12-01.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.20-12-01.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.20-12-02.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.20-12-02.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.20-12-03.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.20-12-03.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.21-01.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.21-01.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.21-02.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.21-02.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.21-03.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.21-03.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.21-04.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.21-04.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.21-05.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.21-05.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.21-06.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.21-06.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.21-07.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.21-07.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.21-08.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.21-08.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.21-09.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.21-09.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.21-10.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.21-10.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.21-11.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.21-11.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.21-12.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.21-12.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.21-13.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.21-13.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.21-14.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.21-14.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.21-15.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.21-15.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.21-16.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.21-16.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.21-17.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.21-17.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.21-18.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.21-18.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.21-19.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.21-19.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.21-20.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.21-20.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.21-21.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.21-21.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.21-22.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.21-22.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.21-23.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.21-23.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.21-24.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.21-24.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.21-25.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.21-25.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.21-26.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.21-26.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.21-27.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.21-27.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.21-28.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.21-28.svg"
+  ],
+  "loaded": true,
+  "saved": true,
+  "reloaded": false,
+  "archiVersion": "5.10.0.202608252016",
+  "jArchiVersion": "1.12.0.local"
+}

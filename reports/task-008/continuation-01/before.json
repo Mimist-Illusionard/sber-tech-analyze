@@ -1,0 +1,17 @@
+{
+  "model_sha256": "eccb0f3edf2250c694fca04dfbeec5f96faed90afe160b3f78578918fdaa4b6d",
+  "backup": {
+    "source": "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\models\\sbertech.archimate",
+    "sha256": "eccb0f3edf2250c694fca04dfbeec5f96faed90afe160b3f78578918fdaa4b6d",
+    "bytes": 2433284,
+    "backup": "backups\\eccb0f3edf2250c694fca04dfbeec5f96faed90afe160b3f78578918fdaa4b6d.archimate"
+  },
+  "checkpoint": "models/checkpoints/task-008-continuation-01-before.archimate",
+  "counts": {
+    "elements": 559,
+    "relationships": 584,
+    "views": 97
+  },
+  "authority": "Пользователь: «Продолжай перенос»; ранее — не проводить дальнейшие проверки.",
+  "checks": "NOT RUN — по указанию пользователя"
+}
