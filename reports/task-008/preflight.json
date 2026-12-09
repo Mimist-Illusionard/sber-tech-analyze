@@ -1,0 +1,906 @@
+{
+  "state": "waiting_for_required_task_specification",
+  "requested_task_file": "tasks/TASK-008-product-architecture.md",
+  "task_file_exists": false,
+  "model_sha256": "e46740207db2273e986d5f5aa5f23d758198cbf9268e5663b00b8c04b83193c4",
+  "model_counts": {
+    "elements": 329,
+    "relationships": 477,
+    "views": 39
+  },
+  "model_modified": false,
+  "preexisting_validation": {
+    "structural_status": "PASS",
+    "validation_status": "FAIL",
+    "errors": 21,
+    "warnings": 284,
+    "codes": {
+      "MISSING_EVIDENCE_PROPERTIES": 284,
+      "INVALID_EVIDENCE_STATUS": 21
+    }
+  },
+  "reuse_candidates": [
+    {
+      "id": "id-fc3218b3fa0457698e9e075d989809b3",
+      "type": "ApplicationComponent",
+      "name": "Platform V (90+ продуктов)",
+      "category": "elements",
+      "source": null,
+      "target": null,
+      "properties": [
+        {
+          "key": "Охват",
+          "value": "вне охвата"
+        },
+        {
+          "key": "Класс",
+          "value": "внешняя платформа"
+        },
+        {
+          "key": "Источник",
+          "value": "sbertech.ru/about"
+        }
+      ],
+      "documentation": "",
+      "folder": "Application"
+    },
+    {
+      "id": "id-7c0805a703845a069db4caf7292633fe",
+      "type": "ApplicationComponent",
+      "name": "GitVerse",
+      "category": "elements",
+      "source": null,
+      "target": null,
+      "properties": [
+        {
+          "key": "Охват",
+          "value": "вне охвата"
+        },
+        {
+          "key": "Класс",
+          "value": "внешняя платформа"
+        },
+        {
+          "key": "Источник",
+          "value": "sbertech.ru/about"
+        }
+      ],
+      "documentation": "",
+      "folder": "Application"
+    },
+    {
+      "id": "id-5504f59bee565df382f2fec0b4f5d14b",
+      "type": "ApplicationComponent",
+      "name": "ИТ-ландшафт заказчика (унаследованные системы)",
+      "category": "elements",
+      "source": null,
+      "target": null,
+      "properties": [
+        {
+          "key": "Охват",
+          "value": "вне охвата"
+        },
+        {
+          "key": "Класс",
+          "value": "внешние системы заказчика"
+        }
+      ],
+      "documentation": "",
+      "folder": "Application"
+    },
+    {
+      "id": "id-064fb2742e7851c39e344cfcee110016",
+      "type": "ApplicationComponent",
+      "name": "A1. CRM: заказчики и пресейл",
+      "category": "elements",
+      "source": null,
+      "target": null,
+      "properties": [
+        {
+          "key": "Класс",
+          "value": "CRM"
+        },
+        {
+          "key": "Подтверждение",
+          "value": "требуется уточнение"
+        },
+        {
+          "key": "Система (как есть)",
+          "value": "не раскрыта публично"
+        }
+      ],
+      "documentation": "",
+      "folder": "Application"
+    },
+    {
+      "id": "id-8137ef90e47e573a99041ee7c089c6c4",
+      "type": "ApplicationComponent",
+      "name": "A2. Управление проектами и задачами",
+      "category": "elements",
+      "source": null,
+      "target": null,
+      "properties": [
+        {
+          "key": "Класс",
+          "value": "PPM / таск-трекер"
+        },
+        {
+          "key": "Подтверждение",
+          "value": "требуется уточнение"
+        },
+        {
+          "key": "Система (как есть)",
+          "value": "не раскрыта публично"
+        }
+      ],
+      "documentation": "",
+      "folder": "Application"
+    },
+    {
+      "id": "id-e211c3c4a1835cfcb32567e4be836306",
+      "type": "ApplicationComponent",
+      "name": "A3. Репозиторий кода и CI/CD",
+      "category": "elements",
+      "source": null,
+      "target": null,
+      "properties": [
+        {
+          "key": "Класс",
+          "value": "VCS + CI/CD"
+        },
+        {
+          "key": "Подтверждение",
+          "value": "косвенно: вакансии (Jenkins, CI/CD)"
+        },
+        {
+          "key": "Система (как есть)",
+          "value": "Jenkins (CI/CD)"
+        }
+      ],
+      "documentation": "",
+      "folder": "Application"
+    },
+    {
+      "id": "id-80ad2e700c5053988a71d8534b4c3649",
+      "type": "ApplicationComponent",
+      "name": "A4. Контейнерная платформа",
+      "category": "elements",
+      "source": null,
+      "target": null,
+      "properties": [
+        {
+          "key": "Класс",
+          "value": "Оркестрация контейнеров"
+        },
+        {
+          "key": "Подтверждение",
+          "value": "косвенно: вакансии (Kubernetes, Docker, Ansible)"
+        },
+        {
+          "key": "Система (как есть)",
+          "value": "Kubernetes, Docker"
+        }
+      ],
+      "documentation": "",
+      "folder": "Application"
+    },
+    {
+      "id": "id-49a03609c7f557958804af44949f3e81",
+      "type": "ApplicationComponent",
+      "name": "A5. Интеграционная шина и API",
+      "category": "elements",
+      "source": null,
+      "target": null,
+      "properties": [
+        {
+          "key": "Класс",
+          "value": "Интеграция / брокер сообщений"
+        },
+        {
+          "key": "Подтверждение",
+          "value": "косвенно: вакансии (Kafka, REST, GraphQL)"
+        },
+        {
+          "key": "Система (как есть)",
+          "value": "Apache Kafka, REST/GraphQL"
+        }
+      ],
+      "documentation": "",
+      "folder": "Application"
+    },
+    {
+      "id": "id-e67ff06b94665c56abca30747cbdbdb3",
+      "type": "ApplicationComponent",
+      "name": "A6. Анализ безопасности кода",
+      "category": "elements",
+      "source": null,
+      "target": null,
+      "properties": [
+        {
+          "key": "Класс",
+          "value": "AppSec (SAST / DAST)"
+        },
+        {
+          "key": "Подтверждение",
+          "value": "процесс подтверждён (globalcio.ru), инструмент не раскрыт"
+        },
+        {
+          "key": "Система (как есть)",
+          "value": "инструмент не раскрыт"
+        }
+      ],
+      "documentation": "",
+      "folder": "Application"
+    },
+    {
+      "id": "id-468643198cb65b2dac2bc1ce7bab63f4",
+      "type": "ApplicationComponent",
+      "name": "A7. Сервис-деск сопровождения",
+      "category": "elements",
+      "source": null,
+      "target": null,
+      "properties": [
+        {
+          "key": "Класс",
+          "value": "ITSM"
+        },
+        {
+          "key": "Подтверждение",
+          "value": "требуется уточнение"
+        },
+        {
+          "key": "Система (как есть)",
+          "value": "не раскрыта публично"
+        }
+      ],
+      "documentation": "",
+      "folder": "Application"
+    },
+    {
+      "id": "id-ce5bb0d607f85814831d0b691cd9c8cd",
+      "type": "ApplicationComponent",
+      "name": "A8. База знаний и документация",
+      "category": "elements",
+      "source": null,
+      "target": null,
+      "properties": [
+        {
+          "key": "Класс",
+          "value": "ECM / Wiki"
+        },
+        {
+          "key": "Подтверждение",
+          "value": "требуется уточнение"
+        },
+        {
+          "key": "Система (как есть)",
+          "value": "не раскрыта публично"
+        }
+      ],
+      "documentation": "",
+      "folder": "Application"
+    },
+    {
+      "id": "id-4c0741d01a0b5310884049e4622cbec7",
+      "type": "ApplicationComponent",
+      "name": "A9. Учёт финансов и персонала",
+      "category": "elements",
+      "source": null,
+      "target": null,
+      "properties": [
+        {
+          "key": "Класс",
+          "value": "ERP / HRM"
+        },
+        {
+          "key": "Подтверждение",
+          "value": "требуется уточнение"
+        },
+        {
+          "key": "Система (как есть)",
+          "value": "не раскрыта публично"
+        }
+      ],
+      "documentation": "",
+      "folder": "Application"
+    },
+    {
+      "id": "id-f948aae0916f50a4b75b51e7b1c5865d",
+      "type": "ApplicationComponent",
+      "name": "A10. Мониторинг и наблюдаемость",
+      "category": "elements",
+      "source": null,
+      "target": null,
+      "properties": [
+        {
+          "key": "Класс",
+          "value": "Мониторинг"
+        },
+        {
+          "key": "Подтверждение",
+          "value": "предложение команды"
+        },
+        {
+          "key": "Система (как есть)",
+          "value": "не раскрыта публично"
+        }
+      ],
+      "documentation": "",
+      "folder": "Application"
+    },
+    {
+      "id": "id-ae86b0024898524ebd4cf3139b3a53a1",
+      "type": "ApplicationService",
+      "name": "Ведение заказчиков и сделок",
+      "category": "elements",
+      "source": null,
+      "target": null,
+      "properties": [],
+      "documentation": "",
+      "folder": "Application"
+    },
+    {
+      "id": "id-69607d9df9225f9d92700cc810d3dccb",
+      "type": "ApplicationService",
+      "name": "Планирование и контроль проектов",
+      "category": "elements",
+      "source": null,
+      "target": null,
+      "properties": [],
+      "documentation": "",
+      "folder": "Application"
+    },
+    {
+      "id": "id-4c9f8de155e355a4afdcbf56dd3f71c5",
+      "type": "ApplicationService",
+      "name": "Сборка, тестирование и доставка",
+      "category": "elements",
+      "source": null,
+      "target": null,
+      "properties": [],
+      "documentation": "",
+      "folder": "Application"
+    },
+    {
+      "id": "id-3effa747e0dc5d619d3daef182c06e19",
+      "type": "ApplicationService",
+      "name": "Развёртывание сред",
+      "category": "elements",
+      "source": null,
+      "target": null,
+      "properties": [],
+      "documentation": "",
+      "folder": "Application"
+    },
+    {
+      "id": "id-1a5616305bd650569c86c2d3834033a7",
+      "type": "ApplicationService",
+      "name": "Обмен данными с системами заказчика",
+      "category": "elements",
+      "source": null,
+      "target": null,
+      "properties": [],
+      "documentation": "",
+      "folder": "Application"
+    },
+    {
+      "id": "id-4e61a5d1a58e5772a0893346033d0930",
+      "type": "ApplicationService",
+      "name": "Проверка кода на уязвимости",
+      "category": "elements",
+      "source": null,
+      "target": null,
+      "properties": [],
+      "documentation": "",
+      "folder": "Application"
+    },
+    {
+      "id": "id-13ed38bff32359e199951618c10868e6",
+      "type": "ApplicationService",
+      "name": "Обработка обращений и инцидентов",
+      "category": "elements",
+      "source": null,
+      "target": null,
+      "properties": [],
+      "documentation": "",
+      "folder": "Application"
+    },
+    {
+      "id": "id-b7537e7b017853f4b1345a323ff00efc",
+      "type": "ApplicationService",
+      "name": "Хранение знаний и документации",
+      "category": "elements",
+      "source": null,
+      "target": null,
+      "properties": [],
+      "documentation": "",
+      "folder": "Application"
+    },
+    {
+      "id": "id-1799ee6cf75a5573b423efe95fa54407",
+      "type": "ApplicationService",
+      "name": "Учёт трудозатрат и бюджета",
+      "category": "elements",
+      "source": null,
+      "target": null,
+      "properties": [],
+      "documentation": "",
+      "folder": "Application"
+    },
+    {
+      "id": "id-002df3afd07d597fb992e2cb3b08f47a",
+      "type": "ApplicationService",
+      "name": "Мониторинг решений",
+      "category": "elements",
+      "source": null,
+      "target": null,
+      "properties": [],
+      "documentation": "",
+      "folder": "Application"
+    },
+    {
+      "id": "id-6cef181b84eb4abaab21de81846b62cf",
+      "type": "ApplicationComponent",
+      "name": "АС «Личный кабинет клиента»",
+      "category": "elements",
+      "source": null,
+      "target": null,
+      "properties": [
+        {
+          "key": "ID",
+          "value": "APP-001"
+        },
+        {
+          "key": "Статус",
+          "value": "F"
+        },
+        {
+          "key": "Источник",
+          "value": "S-006"
+        },
+        {
+          "key": "Дата проверки",
+          "value": "2026-12-09"
+        },
+        {
+          "key": "Основание",
+          "value": "п. 1.12; внешняя функция, внутренние компоненты неизвестны; утверждения: F-016"
+        },
+        {
+          "key": "Состояние архитектуры",
+          "value": "AS-IS"
+        },
+        {
+          "key": "Охват",
+          "value": "Партнёрская программа"
+        },
+        {
+          "key": "Утверждения",
+          "value": "F-016"
+        },
+        {
+          "key": "Проверка источников",
+          "value": "Аналитик: 2026-12-09; Codex: research/source-verification.csv"
+        }
+      ],
+      "documentation": "",
+      "folder": "Application"
+    },
+    {
+      "id": "id-3759c45c80125610b52f7b8fc114c626",
+      "type": "SystemSoftware",
+      "name": "Jenkins",
+      "category": "elements",
+      "source": null,
+      "target": null,
+      "properties": [
+        {
+          "key": "Подтверждение",
+          "value": "косвенно: требования вакансий"
+        },
+        {
+          "key": "Источник",
+          "value": "career.habr.com/companies/sbertech"
+        }
+      ],
+      "documentation": "",
+      "folder": "Technology & Physical"
+    },
+    {
+      "id": "id-6e80179bebc655aba74b75840e7e07d0",
+      "type": "SystemSoftware",
+      "name": "Ansible",
+      "category": "elements",
+      "source": null,
+      "target": null,
+      "properties": [
+        {
+          "key": "Подтверждение",
+          "value": "косвенно: требования вакансий"
+        },
+        {
+          "key": "Источник",
+          "value": "career.habr.com/companies/sbertech"
+        }
+      ],
+      "documentation": "",
+      "folder": "Technology & Physical"
+    },
+    {
+      "id": "id-cdfe3b5bcc3058ef9d217c5071adc4f1",
+      "type": "SystemSoftware",
+      "name": "Linux",
+      "category": "elements",
+      "source": null,
+      "target": null,
+      "properties": [
+        {
+          "key": "Подтверждение",
+          "value": "косвенно: требования вакансий"
+        },
+        {
+          "key": "Источник",
+          "value": "career.habr.com/companies/sbertech"
+        }
+      ],
+      "documentation": "",
+      "folder": "Technology & Physical"
+    },
+    {
+      "id": "id-f84aba9e28aa543ba7bde0b0b56c2cd0",
+      "type": "SystemSoftware",
+      "name": "Docker",
+      "category": "elements",
+      "source": null,
+      "target": null,
+      "properties": [
+        {
+          "key": "Подтверждение",
+          "value": "косвенно: требования вакансий"
+        },
+        {
+          "key": "Источник",
+          "value": "career.habr.com/companies/sbertech"
+        }
+      ],
+      "documentation": "",
+      "folder": "Technology & Physical"
+    },
+    {
+      "id": "id-94e9f7f5dfd5582b9f3e053a405d5475",
+      "type": "SystemSoftware",
+      "name": "Kubernetes",
+      "category": "elements",
+      "source": null,
+      "target": null,
+      "properties": [
+        {
+          "key": "Подтверждение",
+          "value": "косвенно: требования вакансий"
+        },
+        {
+          "key": "Источник",
+          "value": "career.habr.com/companies/sbertech"
+        }
+      ],
+      "documentation": "",
+      "folder": "Technology & Physical"
+    },
+    {
+      "id": "id-b038a737f4845c14b581e819b863f31a",
+      "type": "SystemSoftware",
+      "name": "PostgreSQL",
+      "category": "elements",
+      "source": null,
+      "target": null,
+      "properties": [
+        {
+          "key": "Подтверждение",
+          "value": "косвенно: требования вакансий"
+        },
+        {
+          "key": "Источник",
+          "value": "career.habr.com/companies/sbertech"
+        }
+      ],
+      "documentation": "",
+      "folder": "Technology & Physical"
+    },
+    {
+      "id": "id-a9f6bee0a79b5012a07566fe3c9fe0d5",
+      "type": "SystemSoftware",
+      "name": "Redis",
+      "category": "elements",
+      "source": null,
+      "target": null,
+      "properties": [
+        {
+          "key": "Подтверждение",
+          "value": "косвенно: требования вакансий"
+        },
+        {
+          "key": "Источник",
+          "value": "career.habr.com/companies/sbertech"
+        }
+      ],
+      "documentation": "",
+      "folder": "Technology & Physical"
+    },
+    {
+      "id": "id-e16b582e50b75a25891db735c7b79f8c",
+      "type": "SystemSoftware",
+      "name": "Apache Kafka",
+      "category": "elements",
+      "source": null,
+      "target": null,
+      "properties": [
+        {
+          "key": "Подтверждение",
+          "value": "косвенно: требования вакансий"
+        },
+        {
+          "key": "Источник",
+          "value": "career.habr.com/companies/sbertech"
+        }
+      ],
+      "documentation": "",
+      "folder": "Technology & Physical"
+    },
+    {
+      "id": "id-b2cb70081091579e8095676029e56074",
+      "type": "TechnologyService",
+      "name": "CI/CD-конвейер",
+      "category": "elements",
+      "source": null,
+      "target": null,
+      "properties": [],
+      "documentation": "",
+      "folder": "Technology & Physical"
+    },
+    {
+      "id": "id-2b681483b4be5f3c9990d5733c98bfce",
+      "type": "TechnologyService",
+      "name": "Управление конфигурацией",
+      "category": "elements",
+      "source": null,
+      "target": null,
+      "properties": [],
+      "documentation": "",
+      "folder": "Technology & Physical"
+    },
+    {
+      "id": "id-95cbadcb1ee156caa1e401d7158537c2",
+      "type": "TechnologyService",
+      "name": "Оркестрация контейнеров",
+      "category": "elements",
+      "source": null,
+      "target": null,
+      "properties": [],
+      "documentation": "",
+      "folder": "Technology & Physical"
+    },
+    {
+      "id": "id-70b4cc7a695b55a799cc68e94cf18708",
+      "type": "TechnologyService",
+      "name": "Хранение данных",
+      "category": "elements",
+      "source": null,
+      "target": null,
+      "properties": [],
+      "documentation": "",
+      "folder": "Technology & Physical"
+    },
+    {
+      "id": "id-67b5e3c91172535d9214484ca9c4def9",
+      "type": "TechnologyService",
+      "name": "Обмен сообщениями",
+      "category": "elements",
+      "source": null,
+      "target": null,
+      "properties": [],
+      "documentation": "",
+      "folder": "Technology & Physical"
+    },
+    {
+      "id": "id-5fd4100975405762a83740d55318b105",
+      "type": "TechnologyService",
+      "name": "Мониторинг (предложение)",
+      "category": "elements",
+      "source": null,
+      "target": null,
+      "properties": [],
+      "documentation": "",
+      "folder": "Technology & Physical"
+    },
+    {
+      "id": "id-f918f013ea4f5633b669ddb01c417e47",
+      "type": "Grouping",
+      "name": "Работа с заказчиками: CRM",
+      "category": "elements",
+      "source": null,
+      "target": null,
+      "properties": [
+        {
+          "key": "Класс",
+          "value": "CRM"
+        }
+      ],
+      "documentation": "",
+      "folder": "Other"
+    },
+    {
+      "id": "id-25a73cda46865ba38826a8733d422dec",
+      "type": "Grouping",
+      "name": "Управление проектами: PPM",
+      "category": "elements",
+      "source": null,
+      "target": null,
+      "properties": [
+        {
+          "key": "Класс",
+          "value": "PPM"
+        }
+      ],
+      "documentation": "",
+      "folder": "Other"
+    },
+    {
+      "id": "id-b0720eeac59653118d9386a370ff098e",
+      "type": "Grouping",
+      "name": "Разработка и поставка: VCS, CI/CD, контейнеры",
+      "category": "elements",
+      "source": null,
+      "target": null,
+      "properties": [
+        {
+          "key": "Класс",
+          "value": "VCS, CI/CD, контейнеры"
+        }
+      ],
+      "documentation": "",
+      "folder": "Other"
+    },
+    {
+      "id": "id-1d3fbf56854b589394f6a1bba5f8292b",
+      "type": "Grouping",
+      "name": "Интеграция: ESB / брокер сообщений, API",
+      "category": "elements",
+      "source": null,
+      "target": null,
+      "properties": [
+        {
+          "key": "Класс",
+          "value": "ESB / брокер сообщений, API"
+        }
+      ],
+      "documentation": "",
+      "folder": "Other"
+    },
+    {
+      "id": "id-0bb76d05224b55a29688a2941746bbae",
+      "type": "Grouping",
+      "name": "Безопасность: AppSec",
+      "category": "elements",
+      "source": null,
+      "target": null,
+      "properties": [
+        {
+          "key": "Класс",
+          "value": "AppSec"
+        }
+      ],
+      "documentation": "",
+      "folder": "Other"
+    },
+    {
+      "id": "id-5c60ebcfd7315ebc9d0631e2ed65e521",
+      "type": "Grouping",
+      "name": "Эксплуатация: ITSM, мониторинг",
+      "category": "elements",
+      "source": null,
+      "target": null,
+      "properties": [
+        {
+          "key": "Класс",
+          "value": "ITSM, мониторинг"
+        }
+      ],
+      "documentation": "",
+      "folder": "Other"
+    },
+    {
+      "id": "id-fd0524b8b2345b7ebfab1bdbbc9c2b44",
+      "type": "Grouping",
+      "name": "Знания: ECM / Wiki",
+      "category": "elements",
+      "source": null,
+      "target": null,
+      "properties": [
+        {
+          "key": "Класс",
+          "value": "ECM / Wiki"
+        }
+      ],
+      "documentation": "",
+      "folder": "Other"
+    },
+    {
+      "id": "id-95241277bc055907abd218976c1e5d60",
+      "type": "Grouping",
+      "name": "Ресурсы: ERP / HRM",
+      "category": "elements",
+      "source": null,
+      "target": null,
+      "properties": [
+        {
+          "key": "Класс",
+          "value": "ERP / HRM"
+        }
+      ],
+      "documentation": "",
+      "folder": "Other"
+    },
+    {
+      "id": "id-571f7743fd7f44f0b2a91bad9daacb1d",
+      "type": "Grouping",
+      "name": "Границы АО «СберТех»",
+      "category": "elements",
+      "source": null,
+      "target": null,
+      "properties": [
+        {
+          "key": "ID",
+          "value": "GRP-001"
+        },
+        {
+          "key": "Статус",
+          "value": "P"
+        },
+        {
+          "key": "Источник",
+          "value": "ADR-003"
+        },
+        {
+          "key": "Дата проверки",
+          "value": "2026-12-09"
+        },
+        {
+          "key": "Основание",
+          "value": "Граница исследования, не юридическая единица; утверждения: P-001"
+        },
+        {
+          "key": "Состояние архитектуры",
+          "value": "AS-IS"
+        },
+        {
+          "key": "Охват",
+          "value": "Предприятие"
+        },
+        {
+          "key": "Утверждения",
+          "value": "P-001"
+        },
+        {
+          "key": "Проверка источников",
+          "value": "Аналитик: 2026-12-09; Codex: research/source-verification.csv"
+        }
+      ],
+      "documentation": "",
+      "folder": "Other"
+    }
+  ],
+  "archi_available": true,
+  "jarchi_jars": [
+    {
+      "path": "C:\\Users\\Illusion\\AppData\\Roaming\\Archi\\dropins\\com.archimatetool.script.commandline_1.12.0.local.jar",
+      "sha256": "6bbf1f8451995f6c75193a75b65ca91f443257a9035f7175642b6099e26e5637"
+    },
+    {
+      "path": "C:\\Users\\Illusion\\AppData\\Roaming\\Archi\\dropins\\com.archimatetool.script_1.12.0.local.jar",
+      "sha256": "9c87ca910c998eb27331d8356e9d50136a58bda81d1ca8587d94fcb1a168cb73"
+    }
+  ],
+  "cli_wrapper_available": true,
+  "runtime_and_metamodel_check": "NOT RUN; waiting for task specification; existing runtime receipts retained",
+  "gui_model_closed": "NOT VERIFIED; no model write attempted"
+}

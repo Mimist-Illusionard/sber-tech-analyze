@@ -1,0 +1,22 @@
+﻿product_id,name,kind,description,source_ids,as_of,operational_status
+PRD-417,Заявочный комплекс СберТеха,внутренняя ИС,В 2024 г. описана внутренняя система услуг на Flow; внедрение с 2021 г.,S-643;S-644,2026-12-09,publication evidence only; current estate U
+PRD-418,Тезис (СЭД СберТеха),сторонняя ИС / инсталляция,QSOFT назвал Тезис системой хранения корпоративных документов в кейсе 2024 г.,S-645,2026-12-09,publication evidence only; current estate U
+PRD-419,UserManager,внутренняя ИС-кандидат,QSOFT описал хранение ролей пользователей и администраторов портала.,S-645,2026-12-09,publication evidence only; current estate U
+PRD-420,Внутренняя система сбора кадровых данных,внутренняя ИС (название неизвестно),В кейсе 2024 г. указана интеграция с заявочным комплексом.,S-643;S-644,2026-12-09,publication evidence only; current estate U
+PRD-421,1С (инсталляция СберТеха),сторонняя ИС,Кейс 2024 г. подтверждает интеграцию заявочного комплекса с 1С.,S-643;S-644,2026-12-09,publication evidence only; current estate U
+PRD-422,SharePoint — прежний интранет,историческая сторонняя ИС,QSOFT описывает прежний портал на SharePoint как устаревший.,S-645,2026-12-09,publication evidence only; current estate U
+PRD-423,Jira,историческая сторонняя технология,Интервью 2016 г. называет Jira трекером задач команды.,S-647,2026-12-09,publication evidence only; current estate U
+PRD-424,Bitbucket,историческая сторонняя технология,Интервью 2016 г. называет Bitbucket средством хранения Git-репозиториев.,S-647,2026-12-09,publication evidence only; current estate U
+PRD-425,Автоматизация quality gates Pangolin,внутренний инженерный инструмент,QA lead описывает разработку автоматизации релизных проверок и интерфейса.,S-648,2026-12-09,publication evidence only; current estate U
+PRD-426,Маяк — внутренний мониторинг,внутренний инженерный сервис,В статье 2024 г. назван внутренний сервис мониторинга на Prometheus.,S-649,2026-12-09,publication evidence only; current estate U
+PRD-427,Корпоративная платформа обучения Сбера,групповая ИС (название неизвестно),Карьерный сайт СберТеха указывает доступ к корпоративной платформе обучения.,S-660,2026-12-09,publication evidence only; current estate U
+PRD-428,ИИ-анализ журналов приёмочного тестирования,внутренняя разработка-кандидат,Команда приемочного тестирования описывает применение ИИ к журналам.,S-661,2026-12-09,publication evidence only; current estate U
+PRD-430,Портал отчётов лаборатории проверки ПО,клиентский сервис / ИС-кандидат,Официальная карточка описывает портал опубликованных отчетов об исследованиях.,S-652,2026-12-09,publication evidence only; current estate U
+PRD-163,Корпоративный портал СберТеха,existing record,Интранет 2024 г. модернизирован QSOFT; содержит персонализированную навигацию и интеграции.,S-645;S-646,2026-12-09,publication evidence only; current estate U
+PRD-164,Трайбы и подразделения,existing record,Мини-сайты трайбов и подразделений в интранете.,S-645,2026-12-09,publication evidence only; current estate U
+PRD-165,Сообщества,existing record,Сообщества сотрудников с постами и обсуждениями.,S-645,2026-12-09,publication evidence only; current estate U
+PRD-168,Jenkins,existing record,Jenkins упомянут в интервью 2016 и кейсе релизных проверок Pangolin.,S-647;S-648,2026-12-09,publication evidence only; current estate U
+PRD-169,Confluence,existing record,Confluence упомянут как wiki и хранилище списка quality gates.,S-647;S-648,2026-12-09,publication evidence only; current estate U
+PRD-154,ИИ-агент технических писателей,existing record,Команда документирования описывает агент проверки терминов.,S-650,2026-12-09,publication evidence only; current estate U
+PRD-166,Песочница глубокого анализа ПО,existing record,Песочница лаборатории предназначена для анализа ПО.,S-651;S-652,2026-12-09,publication evidence only; current estate U
+PRD-167,Защищённый портал-репозиторий проверки ПО,existing record,Защищенный портал передачи ПО для анализа назван в интервью.,S-651,2026-12-09,publication evidence only; current estate U

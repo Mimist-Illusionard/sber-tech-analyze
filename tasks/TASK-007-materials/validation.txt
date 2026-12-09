@@ -1,0 +1,4 @@
+PASS: 189 unique product IDs; 179 existing, 10 new; 189 comparison files; no new source ID collision; all referenced source IDs exist in supplied/prior registers.
+New unique URLs: 40. Evidence claims: 28.
+Coverage: {'targeted_source_first_pass': 67, 'hypothesis_first_pass': 103, 'prior_comparison_reused': 12, 'identity_or_function_unresolved': 7}.
+NOT RUN: live Codex repo, full independent per-product verification, technical and economic benchmarking.

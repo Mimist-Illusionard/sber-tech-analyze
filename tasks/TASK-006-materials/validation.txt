@@ -1,0 +1,1 @@
+PASS: 179 unique product IDs; 35 new source IDs; 66 previous discovery rows preserved; 66 crosswalk rows; 12 product links; one passport per row. PASS: source references exist in TASK-002–006; no source or claim ID collision with supplied archives. NOT RUN: full source verification, exhaustive discovery, Archi runtime validation, visual validation.

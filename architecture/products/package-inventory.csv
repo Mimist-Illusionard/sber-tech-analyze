@@ -1,0 +1,8 @@
+﻿origin_file,origin_row,parent_id,package_name,source_ids,status,note,original_source_ids
+tasks/TASK-007-deep-oss-distribution/package-inventory.csv,2,PRD-398,@v-uik/tag,S-594,F,"Именованный пакет, не считать коммерческим продуктом.",S-594
+tasks/TASK-007-deep-oss-distribution/package-inventory.csv,3,PRD-398,@v-uik/combo-box,S-594,F,"Именованный пакет, не считать коммерческим продуктом.",S-594
+tasks/TASK-007-deep-oss-distribution/package-inventory.csv,4,PRD-398,@v-uik/masked-input,S-594,F,"Именованный пакет, не считать коммерческим продуктом.",S-594
+tasks/TASK-007-deep-oss-distribution/package-inventory.csv,5,PRD-121,com.sbt.ignite-ignite-h2,S-593,F,"Именованный пакет, не считать коммерческим продуктом.",S-593
+tasks/TASK-007-deep-oss-distribution/package-inventory.csv,6,PRD-117,dataspace-builder,S-587,F,"Именованный пакет, не считать коммерческим продуктом.",S-587
+tasks/TASK-007-deep-oss-distribution/package-inventory.csv,7,PRD-117,dataspace-app,S-587,F,"Именованный пакет, не считать коммерческим продуктом.",S-587
+tasks/TASK-007-deep-oss-distribution/package-inventory.csv,8,PRD-117,ru.sbertech.dataspace.sdk:pprb-client-bom,S-587,F,"Именованный пакет, не считать коммерческим продуктом.",S-587

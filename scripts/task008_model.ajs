@@ -1,0 +1,92 @@
+// Exact TASK-008 product architecture. No arbitrary replacement of forbidden relationship types.
+var File=Java.type('java.io.File'),root=new File(__DIR__,'..').getCanonicalFile();
+function read(p){return String(java.nio.file.Files.readString(new File(p).toPath(),java.nio.charset.StandardCharsets.UTF_8));}
+var cfg=JSON.parse(read(new File(root,'.runtime/task008-build.json').getAbsolutePath()));
+var m=$.model.load(cfg.input),objects={},mapping=[],rejected=[],missing=[];
+function kebab(s){return s.replace(/([a-z0-9])([A-Z])/g,'$1-$2').toLowerCase();}
+function findKey(key){var a=[];m.find('*').forEach(function(o){if(String(o.prop('ID'))===key)a.push(o);});if(a.length>1)throw new Error('Duplicate research ID '+key);return a.length?a[0]:null;}
+function metadata(o,r){
+    var props={'ID':r.id,'Статус':r.status,'Источник':r.source_ids,'Дата проверки':r.as_of,
+      'Основание':r.rationale+'; claim_ids: '+r.claim_ids,'Состояние архитектуры':r.architecture_state,
+      'Охват':r.scope,'claim_ids':r.claim_ids,'Утверждения':r.claim_ids};
+    Object.keys(props).forEach(function(k){var previous=o.prop(k);if(previous&&String(previous)!==props[k])throw new Error('Metadata collision '+r.id+':'+k);o.prop(k,props[k]);});
+
+}
+cfg.dependencies.forEach(function(d){var o=m.find('#'+d.xml_id).first();if(o)objects[d.id]=o;else missing.push(d.id);});
+cfg.elements.forEach(function(r){
+    if(r.action!=='create_or_reuse')return;
+    var o=findKey(r.id),created=!o;
+    if(o&&(String(o.type)!==kebab(r.type)||String(o.name)!==r.name))throw new Error('Semantic ID collision '+r.id);
+    if(!o)o=m.createElement(kebab(r.type),r.name);
+    metadata(o,r);Object.keys(cfg.extra_properties[r.id]||{}).forEach(function(k){o.prop(k,cfg.extra_properties[r.id][k]);});if(cfg.documentation[r.id]){var doc=String(o.documentation||'');if(doc&&doc!==cfg.documentation[r.id])throw new Error('Documentation collision '+r.id);o.documentation=cfg.documentation[r.id];}objects[r.id]=o;
+    mapping.push({id:r.id,xml_id:String(o.id),type:r.type,name:r.name,status:r.status,created:created});
+});
+cfg.relationships.forEach(function(r){
+    if(r.action!=='create_or_reuse')return;
+    var s=objects[r.source_id],t=objects[r.target_id],type=kebab(r.type);
+    if(!s||!t){missing.push(r.id);return;}
+    if(!$.model.isAllowedRelationship(type,s.type,t.type)){
+        rejected.push({id:r.id,source:r.source_id,target:r.target_id,type:r.type,reason:'Rejected by installed Archi metamodel; no substitution'});return;
+    }
+    var o=findKey(r.id),created=!o;
+    if(o&&(String(o.type)!==type||String(o.source.id)!==String(s.id)||String(o.target.id)!==String(t.id)||String(o.name)!==r.name))throw new Error('Relation collision '+r.id);
+    if(!o)o=m.createRelationship(type,r.name,s,t);
+    metadata(o,r);objects[r.id]=o;
+    mapping.push({id:r.id,xml_id:String(o.id),type:r.type,name:r.name,status:r.status,source:r.source_id,target:r.target_id,created:created});
+});
+var enterprise=null;m.find('folder').forEach(function(f){if(String(f.prop('ID'))==='TASK002-VIEWS-ENTERPRISE')enterprise=f;});
+if(!enterprise)throw new Error('Enterprise Views folder missing');
+var folder=findKey('TASK008-VIEWS-PRODUCTS');
+if(!folder){folder=enterprise.createFolder('Продуктовая архитектура');folder.prop('ID','TASK008-VIEWS-PRODUCTS');}
+if(String(folder.name)!=='Продуктовая архитектура')throw new Error('Views folder collision');
+function style(o,size){o.fontName='Segoe UI';o.fontSize=size||12;return o;}
+function layout(v){return JSON.parse(v.prop('TASK008-layout')||'{}');}
+function record(v,slot,o){var x=layout(v);x[slot]=String(o.id);v.prop('TASK008-layout',JSON.stringify(x));}
+function existing(v,slot){var x=layout(v);return x[slot]?m.find('#'+x[slot]).first():null;}
+function note(v,n){var o=existing(v,n.slot);if(!o)o=v.createObject('diagram-model-note',n.rect[0],n.rect[1],n.rect[2],n.rect[3]);
+    o.bounds={x:n.rect[0],y:n.rect[1],width:n.rect[2],height:n.rect[3]};style(o,n.size||12);o.text=n.text;record(v,n.slot,o);}
+function figure(v,c){
+    if(!objects[c.key]){missing.push(v.prop('ID')+':'+c.key);return null;}
+    var o=existing(v,c.slot);if(!o)o=v.add(objects[c.key],c.rect[0],c.rect[1],c.rect[2],c.rect[3]);
+    o.bounds={x:c.rect[0],y:c.rect[1],width:c.rect[2],height:c.rect[3]};style(o,12);
+    var label=cfg.labels[c.key],prefix=c.key+' ['+label.status+']';
+    if(label.holder)prefix+=' · '+label.holder;
+    o.labelExpression=prefix+'\n'+label.name+'\n'+String(objects[c.key].type);record(v,c.slot,o);return o;
+}
+function connection(v,c,figs){
+    if(!objects[c.id]||!figs[c.source_slot]||!figs[c.target_slot])return;
+    var slot='rel:'+c.id,o=existing(v,slot),s=figs[c.source_slot],t=figs[c.target_slot];
+    if(!o)o=v.add(objects[c.id],s,t);
+    style(o,10);o.labelExpression=String(v.prop('ID')).indexOf('EA-05.13')===0?' ':c.id+' [I]';o.textPosition=String(v.prop('ID'))==='EA-04'?2:1;o.deleteAllBendpoints();
+    if(c.route){var sb=s.bounds,tb=t.bounds,sx=Number(sb.x)+Number(sb.width)/2,sy=Number(sb.y)+Number(sb.height)/2,
+        tx=Number(tb.x)+Number(tb.width)/2,ty=Number(tb.y)+Number(tb.height)/2;
+        c.route.forEach(function(p,i){o.addRelativeBendpoint({startX:p[0]-sx,startY:p[1]-sy,endX:p[0]-tx,endY:p[1]-ty},i);});}
+    record(v,slot,o);
+}
+var views=[];
+cfg.views.forEach(function(p){
+    var v=findKey(p.id);if(!v)v=m.createArchimateView(p.id+'. '+p.title,folder);
+    if(String(v.type)!=='archimate-diagram-model'||String(v.name)!==p.id+'. '+p.title)throw new Error('View collision '+p.id);
+    metadata(v,{id:p.id,status:'P',source_ids:'S-005;S-084',as_of:cfg.checked_at,rationale:'TASK-008: решение представления AS-IS, не TO-BE',claim_ids:'T8-GRP8-PORTFOLIO',architecture_state:'AS-IS',scope:'Продуктовый портфель; внутренние кейсы отдельно'});
+    v.connectionRouter=0;
+    var wanted={'title':true,'legend':true},old=layout(v);
+    p.notes.forEach(function(n){wanted[n.slot]=true;});p.cards.forEach(function(c){wanted[c.slot]=true;});p.links.forEach(function(c){wanted['rel:'+c.id]=true;});
+    Object.keys(old).forEach(function(slot){if(!wanted[slot]){var o=m.find('#'+old[slot]).first();if(o)o.delete();delete old[slot];}});v.prop('TASK008-layout',JSON.stringify(old));
+    note(v,{slot:'title',rect:[30,20,p.width,100],size:18,text:p.id+'. '+p.title+'\nAS-IS 09.12.2026 · портфель и архитектурные аспекты; внутреннее использование не следует из типа'});
+    p.notes.forEach(function(n){note(v,n);});
+    var figs={};p.cards.forEach(function(c){figs[c.slot]=figure(v,c);});p.links.forEach(function(c){connection(v,c,figs);});
+    note(v,{slot:'legend',rect:[30,p.footer,p.width,135],size:11,
+        text:'I — интерпретация документированных свидетельств; F — факт публикации; P — оформление представления, не будущий продукт.\n'+
+        'Повторные карточки с одним ID — один объект. Стандартные обозначения ArchiMate. '+p.warning});
+    views.push({id:p.id,xml_id:String(v.id),name:String(v.name)});
+});
+var checked=[];m.find('relationship').forEach(function(r){checked.push({id:String(r.prop('ID')||''),xml_id:String(r.id),allowed:$.model.isAllowedRelationship(r.type,r.source.type,r.target.type)});});
+if(checked.some(function(r){return !r.allowed;}))throw new Error('Forbidden relationship in final model');
+m.save(cfg.output);var reloaded=$.model.load(cfg.output);if(String(m.id)!==String(reloaded.id))throw new Error('Reload failed');
+var exported=[];
+cfg.views.forEach(function(p){var v=findKey(p.id),base=new File(cfg.export_dir,p.id).getAbsolutePath();
+    $.model.renderViewToFile(v,base+'.png','PNG',{scale:1,margin:30});
+    $.model.renderViewToSVG(v,base+'.svg',{setViewBox:true,textAsShapes:false});exported.push(base+'.png',base+'.svg');});
+$.fs.writeFile(cfg.receipt,JSON.stringify({status:'PASS',mapping:mapping,rejected:rejected,missing:missing,views:views,relationships:checked,exports:exported,
+    loaded:true,saved:true,reloaded:true,archiVersion:String($.process.release.archiVersion),jArchiVersion:String($.process.release.jArchiVersion)},null,2));
+console.log('TASK008_BUILD_OK: '+mapping.length+' objects; '+views.length+' views; rejected='+rejected.length);

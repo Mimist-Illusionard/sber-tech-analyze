@@ -1,0 +1,5 @@
+PASS previous product IDs: 416 unique
+PASS new IDs: 14; total 430
+PASS source/claim IDs unique; links endpoints and citations
+PASS crosswalk: 94 unique numbers, 93 active, 1 excluded; all mapped to existing IDs
+NOT RUN primary registry verification, deployment testing, Archi model, exhaustive procurement search

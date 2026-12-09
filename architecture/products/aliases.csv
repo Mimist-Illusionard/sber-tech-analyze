@@ -1,0 +1,12 @@
+﻿product_id,provided_aliases,name,status,source_ids,resolution,related_product_id,claim_ids
+PRD-001,DropApp Plus (указано в перечне),DropApp,as_supplied,S-005;S-084,retain_record_no_auto_merge,,
+PRD-015,Analytics (название в каталоге; идентичность уточнить),OLAP Analytics,as_supplied,S-005;S-084;S-096,retain_record_no_auto_merge,,
+PRD-061,Works::Test Data Management,Test Data Management,as_supplied,S-005;S-084,retain_record_no_auto_merge,,
+PRD-062,Works::Overload,Overload,as_supplied,S-005;S-084,retain_record_no_auto_merge,,
+PRD-069,GIGA IDE Cloud,Works::GigaIDE Cloud,as_supplied,S-005;S-087,retain_record_no_auto_merge,,
+PRD-074,Works::Orchestra R (перечень),DevOps Pipeline Management,as_supplied,S-005;S-084;S-087,retain_record_no_auto_merge,,
+PRD-082,UI Kit (перечень),UI Kits,as_supplied,S-005;S-084,retain_record_no_auto_merge,,
+PRD-092,Dynamic Decisions,Product Pricing,as_supplied,S-005;S-084,retain_record_no_auto_merge,,
+PRD-114,GitVerse,Works::GitVerse,as_supplied,S-005;S-084;S-011,retain_record_no_auto_merge,,
+PRD-074,Works::Orchestra R,DevOps Pipeline Management,F_documented_name_scope_only,S-190,retain_both_ids_verify_version_and_distribution,PRD-180,T7V-006
+PRD-018,О.К.Е.А.Н.,Ocean DB,F_documented_name_scope_only,S-690,retain_both_ids_verify_version_and_distribution,PRD-019,T7V-014

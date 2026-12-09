@@ -1,0 +1,31 @@
+﻿link_id,source_product_id,target_product_id,relation_kind,status,source_ids,note
+LINK-OSS-001,PRD-116,PRD-043,edition_or_family_relation,F,S-586;S-583,Семейство/редакция по названию; паритет не доказан.
+LINK-OSS-002,PRD-117,PRD-090,edition_or_family_relation,F,S-587;S-589,Семейство/редакция по названию; паритет не доказан.
+LINK-OSS-003,PRD-398,PRD-082,edition_or_family_relation,I,S-594;S-583,Семейство/редакция по названию; паритет не доказан.
+LINK-OSS-004,PRD-122,PRD-082,edition_or_family_relation,I,S-595;S-583,Семейство/редакция по названию; паритет не доказан.
+LINK-OSS-005,PRD-118,PRD-242,related_component,I,S-590,KBLT и CE близки по названию; общий код не доказан.
+LINK-OSS-006,PRD-119,PRD-253,related_component,I,S-591,SYTE и CE; паритет не доказан.
+LINK-OSS-007,PRD-120,PRD-013,client_for,F,S-592,Тонкий клиент для DataGrid.
+LINK-OSS-008,PRD-121,PRD-013,upstream_engine_candidate,I,S-583;S-593,H2 для Ignite; фактическое использование в конкретной версии DataGrid не доказано.
+LINK-OSS-009,PRD-123,PRD-413,fork_of,F,S-596;S-597,Форк указан обеими сторонами.
+LINK-OSS-010,PRD-146,PRD-015,compatibility_identity_candidate,H,S-632;S-633,Подтверждена совместимость с Platform V Analytics; связь именно с OLAP Analytics не доказана.
+LINK-OSS-011,PRD-402,PRD-117,published_package_of,F,S-587,Пакет перечислен в репозитории.
+LINK-OSS-012,PRD-403,PRD-117,published_package_of,F,S-587,Пакет перечислен в репозитории.
+LINK-OSS-013,PRD-404,PRD-117,published_package_of,F,S-587,Пакет перечислен в репозитории.
+LINK-OSS-014,PRD-404,PRD-364,sdk_identity_candidate,H,S-587,Тождество с DataSpace SDK требует проверки.
+LINK-OSS-015,PRD-405,PRD-124,integrates_with,F,S-608;S-610,Отдельный агент и интеграция с процессной аналитикой.
+LINK-OSS-016,PRD-406,PRD-124,service_using,F,S-608,Отдельное предложение на сайте платформы.
+LINK-OSS-017,PRD-407,PRD-124,service_using,F,S-608,Отдельное предложение на сайте платформы.
+LINK-OSS-018,PRD-408,PRD-124,embedded_feature,F,S-609,Релиз SPM 2.10.21.
+LINK-OSS-019,PRD-409,PRD-126,announced_feature,F,S-618,Анонс в официальном индексированном сообщении.
+LINK-OSS-020,PRD-409,PRD-139,uses_model,F,S-618,Заявлена модель GigaChat; не вывод о владельце.
+LINK-OSS-021,PRD-410,PRD-129,feature_or_sdk,F,S-627;S-628,Название/SDK подтверждено; лицензия отдельно.
+LINK-OSS-022,PRD-414,PRD-129,feature_or_sdk,F,S-627;S-628,Название/SDK подтверждено; лицензия отдельно.
+LINK-OSS-023,PRD-415,PRD-129,feature_or_sdk,F,S-627;S-628,Название/SDK подтверждено; лицензия отдельно.
+LINK-OSS-024,PRD-411,PRD-114,integration_asset,F,S-629;S-630,Публичный SDK/спецификация GitVerse.
+LINK-OSS-025,PRD-412,PRD-114,integration_asset,F,S-631,Публичный SDK/спецификация GitVerse.
+LINK-OSS-026,PRD-416,PRD-405,component_of,F,S-610,Панель управления.
+LINK-OSS-027,PRD-124,PRD-089,functional_distinction,I,S-607,Process mining анализирует следы; Flow исполняет процессы; интеграция не установлена.
+LINK-OSS-028,PRD-125,PRD-015,functional_overlap,I,S-612,BI и OLAP пересекаются; не идентичность.
+LINK-OSS-029,PRD-126,PRD-098,functional_distinction,I,S-616,Макроаналитика против банковского сервиса курсов; прямой обмен не установлен.
+LINK-OSS-030,PRD-127,PRD-090,functional_distinction,I,S-620,Low-code ML против model-driven backend.

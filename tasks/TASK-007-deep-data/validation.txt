@@ -1,0 +1,6 @@
+PASS: prior registry 213; new 21; cumulative 234.
+PASS: unique product and claim IDs; no old claim collisions.
+PASS: sources append IDs disjoint from previous archives; reuse by URL.
+PASS: claim/source references and link endpoints.
+PASS: 44 comparison cards.
+NOT RUN: live product tests, full-document verification of indexed snippets, local Codex model, ArchiMate metamodel.

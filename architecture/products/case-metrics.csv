@@ -1,0 +1,6 @@
+﻿origin_file,origin_row,metric,baseline,result,period,source_ids,limitation,original_source_ids
+tasks/TASK-007-deep-internal/case-metrics.csv,2,Количество сервисов,65,около 200,к 2024,S-644,Самоотчет; не актуальные данные 2026,S-644
+tasks/TASK-007-deep-internal/case-metrics.csv,3,Время простой заявки,4 дня,2 дня,к 2024,S-644,Самоотчет; не изолированный эффект ПО,S-644
+tasks/TASK-007-deep-internal/case-metrics.csv,4,CSI,,"99,5%",к 2024,S-643;S-644,Внутренний опрос,S-643;S-644
+tasks/TASK-007-deep-internal/case-metrics.csv,5,Скорость подключения услуг,1x,2x,к 2024,S-644,Самоотчет,S-644
+tasks/TASK-007-deep-internal/case-metrics.csv,6,Количество заявок,1x,2x,IV квартал 2024 против аналогичного периода до внедрения,S-644,Самоотчет,S-644

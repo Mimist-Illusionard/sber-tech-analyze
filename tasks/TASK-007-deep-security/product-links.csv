@@ -1,0 +1,48 @@
+﻿link_id,source_product_id,target_product_id,relation_kind,status,source_ids,note
+T7SEC-L-001,PRD-045,PRD-287,contains_or_offers_utility,F,S-410;S-412,Провайдер идентификации Keycloak.SE в IAM; может применяться с IAM Proxy.
+T7SEC-L-002,PRD-045,PRD-288,contains_or_offers_utility,F,S-411;S-412,"Реверсивный прокси; OIDC, проверка ролей, передача сведений и сессии."
+T7SEC-L-003,PRD-046,PRD-289,contains_or_offers_utility,F,S-415;S-419;S-420,Основной компонент IDM; учетные карточки и назначения; журналы idmx-engine.
+T7SEC-L-004,PRD-046,PRD-290,contains_or_offers_utility,F,S-416,Коннекторы и конфигурации интеграции с внешними ресурсами.
+T7SEC-L-005,PRD-046,PRD-291,contains_or_offers_utility,F,S-417,Передает события аудита из БД IDM во внешнюю систему Audit или Monitor.
+T7SEC-L-006,PRD-052,PRD-292,contains_or_offers_utility,F,S-424;S-425,Сервер выпуска токенов в документированных сценариях OTT.
+T7SEC-L-007,PRD-052,PRD-293,contains_or_offers_utility,F,S-424;S-425;S-426,Sidecar взаимодействует с OTTS и проверяет межсервисные вызовы.
+T7SEC-L-008,PRD-052,PRD-294,contains_or_offers_utility,F,S-424,Java-клиент для интеграции приложения с OTTS.
+T7SEC-L-009,PRD-052,PRD-295,contains_or_offers_utility,F,S-427,Документирован отдельный дистрибутив и конфигурирование OTCL.
+T7SEC-L-010,PRD-049,PRD-296,contains_or_offers_utility,F,S-438;S-439,"Серверный аудит с метамоделями, хранением и интерфейсом оператора."
+T7SEC-L-011,PRD-049,PRD-297,contains_or_offers_utility,F,S-438,Клиент проверяет событие по метамодели перед передачей в транспорт.
+T7SEC-L-012,PRD-049,PRD-298,contains_or_offers_utility,F,S-438,HTTPS endpoint приема и валидации сообщений аудита.
+T7SEC-L-013,PRD-050,PRD-299,contains_or_offers_utility,F,S-444,Оркестрация SAST и адаптеры внешних анализаторов PTAI и Svace.
+T7SEC-L-014,PRD-050,PRD-300,contains_or_offers_utility,F,S-445,Композиционный анализ; документирован Dependency-Track.
+T7SEC-L-015,PRD-050,PRD-301,contains_or_offers_utility,F,S-139,ASOC 1.0.0 описывает динамический анализ работающих приложений и API.
+T7SEC-L-016,PRD-050,PRD-302,contains_or_offers_utility,F,S-139,ASOC 1.0.0 описывает фаззинг как отдельный механизм.
+T7SEC-L-017,PRD-050,PRD-303,contains_or_offers_utility,F,S-448,Справка команд и флагов присутствует в документации 3.0.0.
+T7SEC-L-018,PRD-050,PRD-304,contains_or_offers_utility,F,S-442,React-приложение для интеграции в OneWork.
+T7SEC-L-019,PRD-051,PRD-305,contains_or_offers_utility,F,S-451,Координирует задачи и запуск инструментов анализа.
+T7SEC-L-020,PRD-051,PRD-307,contains_or_offers_utility,F,S-451,"Создает и анализирует цифровые отпечатки, оценивает сходство файлов."
+T7SEC-L-021,PRD-051,PRD-308,contains_or_offers_utility,F,S-451,"Статический анализ кода и бинарных файлов, включая поиск скрытых угроз."
+T7SEC-L-022,PRD-051,PRD-309,contains_or_offers_utility,F,S-451,"Анализ состава ПО, библиотек и известных уязвимостей."
+T7SEC-L-023,PRD-032,PRD-313,contains_or_offers_utility,F,S-457,Отдельное руководство установки REQV в Service Mesh 2.10 рекомендует AUDT.
+T7SEC-L-024,PRD-305,PRD-306,contains_module,F,S-451,sandcore — ядро ORCH.
+T7SEC-L-025,PRD-045,PRD-049,documented_integration,F,S-413,IAM Proxy: проверка аудита в Audit SE.
+T7SEC-L-026,PRD-046,PRD-045,optional_authentication,F,S-422,Встроенная авторизация или IAM SE.
+T7SEC-L-027,PRD-046,PRD-049,documented_integration,F,S-417,datapipe передает аудит.
+T7SEC-L-028,PRD-046,PRD-107,documented_integration,F,S-417,Monitor как целевая система событий.
+T7SEC-L-029,PRD-046,PRD-010,documented_database_option,F,S-421,Pangolin или PostgreSQL в версии 3.4.0.
+T7SEC-L-030,PRD-049,PRD-042,documented_transport,F,S-438,Corax/Kafka.
+T7SEC-L-031,PRD-049,PRD-045,documented_authentication,F,S-440,Учетная политика IAM SE.
+T7SEC-L-032,PRD-050,PRD-063,documented_ui_integration,F,S-442,"Общая инфраструктура OneWork, React microfrontend."
+T7SEC-L-033,PRD-052,PRD-032,documented_integration,F,S-425;S-426,Envoy и Service Mesh в сценариях запросов/ответов.
+T7SEC-L-034,PRD-052,PRD-238,documented_monitoring,F,S-428,GATM для сбора метрик.
+T7SEC-L-035,PRD-085,PRD-292,historical_packaging,F,S-429,Print 1.2 относит OTTS к Backend; не доказывает актуальную поставку.
+T7SEC-L-036,PRD-047,PRD-212,contains_feature,F,S-253,ИИ-агент настройки шлюза.
+T7SEC-L-037,PRD-142,PRD-045,possible_alias,I,S-410,Сверить редакции и лицензию.
+T7SEC-L-038,PRD-048,PRD-047,overlap_and_distinct_offering,I,S-434;S-431;S-435,Разные предложения и пересечение функций; кодовая база не установлена.
+T7SEC-L-039,PRD-050,PRD-051,overlapping_analysis_scope,I,S-441;S-451,Пересечение SCA/SAST; различные основные сценарии.
+T7SEC-L-040,PRD-143,PRD-047,contains,F,S-455,ПАК
+T7SEC-L-041,PRD-143,PRD-048,contains,F,S-455,ПАК
+T7SEC-L-042,PRD-143,PRD-045,contains,F,S-455,ПАК
+T7SEC-L-043,PRD-143,PRD-010,contains,F,S-455,ПАК
+T7SEC-L-044,PRD-310,PRD-051,joint_business_direction,F,S-032,Экспертиза и Orchestrator.
+T7SEC-L-045,PRD-311,PRD-051,possible_product_packaging,H,S-454;S-032,Точное соответствие поставки лаборатории MNC не установлено.
+T7SEC-L-046,PRD-312,PRD-167,possible_identity,H,S-454,Тождество исторического портала и подписного сервиса не установлено.
+T7SEC-L-047,PRD-313,PRD-049,recommended_dependency,F,S-457,Историческое руководство REQV 2.10 рекомендует AUDT.

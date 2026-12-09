@@ -1,0 +1,426 @@
+﻿origin_file,origin_row,link_id,source_product_id,target_product_id,relation_kind,status,source_ids,note
+tasks/TASK-007-deep-works/product-links.csv,2,T7B-L-001,PRD-054,PRD-055,integrates_with,I,S-141,Нативная интеграция указана; направление вызовов U
+tasks/TASK-007-deep-works/product-links.csv,3,T7B-L-002,PRD-054,PRD-065,integrates_with,F,S-141,Интеграция указана
+tasks/TASK-007-deep-works/product-links.csv,4,T7B-L-003,PRD-054,PRD-056,integrates_with,F,S-141,Интеграция указана
+tasks/TASK-007-deep-works/product-links.csv,5,T7B-L-004,PRD-056,PRD-057,scanner_configuration,I,S-145,Настраивается сканер; проверить конкретную версию
+tasks/TASK-007-deep-works/product-links.csv,6,T7B-L-005,PRD-074,PRD-180,documented_alternative_name,F,S-190,Одна идентичность DPM/Orchestra R в 2.18.0; сохранить оба ID
+tasks/TASK-007-deep-works/product-links.csv,7,T7B-L-006,PRD-066,PRD-180,integrates_with,F,S-189,DPM интегрируется с JSSE
+tasks/TASK-007-deep-works/product-links.csv,8,T7B-L-007,PRD-060,PRD-066,integrates_with,F,S-175,Установка RepoWork 1.4.0
+tasks/TASK-007-deep-works/product-links.csv,9,T7B-L-008,PRD-060,PRD-070,integrates_with,F,S-175,Установка RepoWork 1.4.0
+tasks/TASK-007-deep-works/product-links.csv,10,T7B-L-009,PRD-060,PRD-063,platform_dependency,F,S-175,Для версии 1.4.0 указана зависимость OneWork; не переносить на все версии
+tasks/TASK-007-deep-works/product-links.csv,11,T7B-L-010,PRD-063,PRD-042,recommended_broker,F,S-184,Corax/Kafka в 1.3.0
+tasks/TASK-007-deep-works/product-links.csv,12,T7B-L-011,PRD-057,PRD-189,contains,F,S-146,ScanWork в 3.9.0
+tasks/TASK-007-deep-works/product-links.csv,13,T7B-L-012,PRD-073,PRD-178,contains,F,S-191,CDJE в 1.12.3
+tasks/TASK-007-deep-works/product-links.csv,14,T7B-L-013,PRD-059,PRD-010,database_requirement,F,S-173,Pangolin DB в требованиях 2.0.0
+tasks/TASK-007-deep-works/product-links.csv,15,T7B-L-014,PRD-114,PRD-144,edition,F,S-198,Локальная версия
+tasks/TASK-007-deep-works/product-links.csv,16,T7B-L-015,PRD-114,PRD-190,contains_or_offers_utility,F,S-199,Массовый перенос репозиториев GitLab через публичный API.
+tasks/TASK-007-deep-works/product-links.csv,17,T7B-L-016,PRD-056,PRD-191,contains_or_offers_utility,F,S-165,Компонент SourceControl 5.0; назначение уточнить по руководству.
+tasks/TASK-007-deep-works/product-links.csv,18,T7B-L-017,PRD-056,PRD-192,contains_or_offers_utility,F,S-165,Сервис версионного хранения кода и конфигураций.
+tasks/TASK-007-deep-works/product-links.csv,19,T7B-L-018,PRD-066,PRD-193,contains_or_offers_utility,F,S-188,Оркестровщик CI/CD в документации 1.4.0.
+tasks/TASK-007-deep-works/product-links.csv,20,T7B-L-019,PRD-180,PRD-194,contains_or_offers_utility,F,S-188,Сервис управления конвейером DPM.
+tasks/TASK-007-deep-works/product-links.csv,21,T7B-L-020,PRD-060,PRD-195,contains_or_offers_utility,F,S-175,Репозиторий дистрибутивов и контейнеров.
+tasks/TASK-007-deep-works/product-links.csv,22,T7B-L-021,PRD-070,PRD-196,contains_or_offers_utility,F,S-175,Анализ зависимостей.
+tasks/TASK-007-deep-works/product-links.csv,23,T7B-L-022,PRD-073,PRD-197,contains_or_offers_utility,F,S-192,Компонент DevOps Tools в руководстве 1.12.8.
+tasks/TASK-007-deep-ai/product-links.csv,2,T7C-L-001,PRD-153,PRD-077,functional_scope_or_family,I,S-216;S-217;S-218;S-219;S-220;S-261;S-259,Классификация по назначению; не доказательство общей кодовой базы/лицензии.
+tasks/TASK-007-deep-ai/product-links.csv,3,T7C-L-002,PRD-078,PRD-155,functional_scope_or_family,I,S-227;S-226;S-112;S-263,Классификация по назначению; не доказательство общей кодовой базы/лицензии.
+tasks/TASK-007-deep-ai/product-links.csv,4,T7C-L-003,PRD-069,PRD-155,functional_scope_or_family,I,S-226;S-228;S-229;S-264,Классификация по назначению; не доказательство общей кодовой базы/лицензии.
+tasks/TASK-007-deep-ai/product-links.csv,5,T7C-L-004,PRD-150,PRD-114,functional_scope_or_family,I,S-236;S-237;S-230;S-262;S-261,Классификация по назначению; не доказательство общей кодовой базы/лицензии.
+tasks/TASK-007-deep-ai/product-links.csv,6,T7C-L-005,PRD-152,PRD-114,functional_scope_or_family,I,S-230;S-234;S-236;S-239;S-260,Классификация по назначению; не доказательство общей кодовой базы/лицензии.
+tasks/TASK-007-deep-ai/product-links.csv,7,T7C-L-006,PRD-151,PRD-090,functional_scope_or_family,I,S-251;S-244,Классификация по назначению; не доказательство общей кодовой базы/лицензии.
+tasks/TASK-007-deep-ai/product-links.csv,8,T7C-L-007,PRD-198,PRD-077,functional_scope_or_family,I,S-215;S-112;S-259,Классификация по назначению; не доказательство общей кодовой базы/лицензии.
+tasks/TASK-007-deep-ai/product-links.csv,9,T7C-L-008,PRD-199,PRD-077,functional_scope_or_family,I,S-213;S-221;S-222;S-259;S-262,Классификация по назначению; не доказательство общей кодовой базы/лицензии.
+tasks/TASK-007-deep-ai/product-links.csv,10,T7C-L-009,PRD-200,PRD-077,functional_scope_or_family,I,S-213;S-223;S-224;S-263;S-259,Классификация по назначению; не доказательство общей кодовой базы/лицензии.
+tasks/TASK-007-deep-ai/product-links.csv,11,T7C-L-010,PRD-201,PRD-155,functional_scope_or_family,I,S-226;S-112;S-263,Классификация по назначению; не доказательство общей кодовой базы/лицензии.
+tasks/TASK-007-deep-ai/product-links.csv,12,T7C-L-011,PRD-202,PRD-114,functional_scope_or_family,I,S-231;S-230;S-257,Классификация по назначению; не доказательство общей кодовой базы/лицензии.
+tasks/TASK-007-deep-ai/product-links.csv,13,T7C-L-012,PRD-203,PRD-114,functional_scope_or_family,I,S-232;S-161;S-238;S-258,Классификация по назначению; не доказательство общей кодовой базы/лицензии.
+tasks/TASK-007-deep-ai/product-links.csv,14,T7C-L-013,PRD-204,PRD-114,functional_scope_or_family,I,S-230;S-160;S-238;S-239;S-260,Классификация по назначению; не доказательство общей кодовой базы/лицензии.
+tasks/TASK-007-deep-ai/product-links.csv,15,T7C-L-014,PRD-205,PRD-114,functional_scope_or_family,I,S-233;S-237;S-235;S-236;S-260,Классификация по назначению; не доказательство общей кодовой базы/лицензии.
+tasks/TASK-007-deep-ai/product-links.csv,16,T7C-L-015,PRD-206,PRD-114,functional_scope_or_family,I,S-234;S-236;S-160;S-259,Классификация по назначению; не доказательство общей кодовой базы/лицензии.
+tasks/TASK-007-deep-ai/product-links.csv,17,T7C-L-016,PRD-207,PRD-114,functional_scope_or_family,I,S-241;S-242;S-259,Классификация по назначению; не доказательство общей кодовой базы/лицензии.
+tasks/TASK-007-deep-ai/product-links.csv,18,T7C-L-017,PRD-208,PRD-114,functional_scope_or_family,I,S-243;S-259,Классификация по назначению; не доказательство общей кодовой базы/лицензии.
+tasks/TASK-007-deep-ai/product-links.csv,19,T7C-L-018,PRD-209,PRD-114,functional_scope_or_family,I,S-240;S-230;S-257,Классификация по назначению; не доказательство общей кодовой базы/лицензии.
+tasks/TASK-007-deep-ai/product-links.csv,20,T7C-L-019,PRD-210,PRD-114,functional_scope_or_family,I,S-230;S-257,Классификация по назначению; не доказательство общей кодовой базы/лицензии.
+tasks/TASK-007-deep-ai/product-links.csv,21,T7C-L-020,PRD-211,PRD-144,functional_scope_or_family,I,S-160;S-198,Классификация по назначению; не доказательство общей кодовой базы/лицензии.
+tasks/TASK-007-deep-ai/product-links.csv,22,T7C-L-021,PRD-212,PRD-047,functional_scope_or_family,I,S-253;S-254,Классификация по назначению; не доказательство общей кодовой базы/лицензии.
+tasks/TASK-007-deep-ai/product-links.csv,23,T7C-L-022,PRD-213,PRD-097,functional_scope_or_family,I,S-252,Классификация по назначению; не доказательство общей кодовой базы/лицензии.
+tasks/TASK-007-deep-ai/product-links.csv,24,T7C-L-023,PRD-044,PRD-030,functional_scope_or_family,I,S-255;S-256,Классификация по назначению; не доказательство общей кодовой базы/лицензии.
+tasks/TASK-007-deep-ai/product-links.csv,25,T7C-L-024,PRD-079,PRD-114,creates_repository,F,S-246,Проект автоматически создаёт репозиторий; изменения сохраняются коммитами.
+tasks/TASK-007-deep-ai/product-links.csv,26,T7C-L-025,PRD-198,PRD-153,embeds,F,S-215,Desktop включает CLI.
+tasks/TASK-007-deep-ai/product-links.csv,27,T7C-L-026,PRD-069,PRD-114,opens_repository,F,S-229,Запуск среды из репозитория.
+tasks/TASK-007-deep-ai/product-links.csv,28,T7C-L-027,PRD-203,PRD-204,distinct_function,F,S-230,Ревью и выполнение задачи — разные сценарии.
+tasks/TASK-007-deep-ai/product-links.csv,29,T7C-L-028,PRD-205,PRD-204,distinct_function,F,S-233,Диалоговая сессия и назначенная задача различаются по взаимодействию.
+tasks/TASK-007-deep-ai/product-links.csv,30,T7C-L-029,PRD-150,PRD-205,skills_used_in,F,S-236,Навыки репозитория доступны сессиям.
+tasks/TASK-007-deep-ai/product-links.csv,31,T7C-L-030,PRD-150,PRD-204,skills_used_in,F,S-236,Навыки репозитория доступны разработчику.
+tasks/TASK-007-deep-ai/product-links.csv,32,T7C-L-031,PRD-150,PRD-206,skills_used_in,F,S-236,Навыки репозитория доступны AI workflow.
+tasks/TASK-007-deep-ai/product-links.csv,33,T7C-L-032,PRD-150,PRD-202,not_used_in_chat,F,S-231,Репозиторные skills не применяются в веб-чате по документации.
+tasks/TASK-007-deep-ai/product-links.csv,34,T7C-L-033,PRD-213,PRD-139,uses_model_service,F,S-252,Агент One Report основан на GigaChat. Правообладание GigaChat не выводится.
+tasks/TASK-007-deep-ai/product-links.csv,35,T7C-L-034,PRD-212,PRD-048,identity_not_established,U,S-254,Помощник настройки SOWA не отождествлён с продуктом защиты ИИ.
+tasks/TASK-007-deep-ai/product-links.csv,36,T7C-L-035,PRD-151,PRD-079,overlapping_scenario,I,S-251,"Генерация приложений по описанию; разные контексты, равенство не доказано."
+tasks/TASK-007-deep-data/product-links.csv,2,T7D-L-001,PRD-010,PRD-214,contains_or_offers_utility,F,S-269,Версионное свидетельство; самостоятельная поставка не доказана.
+tasks/TASK-007-deep-data/product-links.csv,3,T7D-L-002,PRD-010,PRD-215,contains_or_offers_utility,F,S-268,Версионное свидетельство; самостоятельная поставка не доказана.
+tasks/TASK-007-deep-data/product-links.csv,4,T7D-L-003,PRD-014,PRD-216,contains_or_offers_utility,F,S-277,Версионное свидетельство; самостоятельная поставка не доказана.
+tasks/TASK-007-deep-data/product-links.csv,5,T7D-L-004,PRD-015,PRD-217,contains_or_offers_utility,F,S-279,Версионное свидетельство; самостоятельная поставка не доказана.
+tasks/TASK-007-deep-data/product-links.csv,6,T7D-L-005,PRD-015,PRD-218,contains_or_offers_utility,F,S-279,Версионное свидетельство; самостоятельная поставка не доказана.
+tasks/TASK-007-deep-data/product-links.csv,7,T7D-L-006,PRD-015,PRD-219,contains_or_offers_utility,F,S-279,Версионное свидетельство; самостоятельная поставка не доказана.
+tasks/TASK-007-deep-data/product-links.csv,8,T7D-L-007,PRD-015,PRD-220,contains_or_offers_utility,F,S-279,Версионное свидетельство; самостоятельная поставка не доказана.
+tasks/TASK-007-deep-data/product-links.csv,9,T7D-L-008,PRD-016,PRD-221,contains_or_offers_utility,F,S-283,Версионное свидетельство; самостоятельная поставка не доказана.
+tasks/TASK-007-deep-data/product-links.csv,10,T7D-L-009,PRD-023,PRD-222,contains_or_offers_utility,F,S-300,Версионное свидетельство; самостоятельная поставка не доказана.
+tasks/TASK-007-deep-data/product-links.csv,11,T7D-L-010,PRD-023,PRD-223,contains_or_offers_utility,F,S-300,Версионное свидетельство; самостоятельная поставка не доказана.
+tasks/TASK-007-deep-data/product-links.csv,12,T7D-L-011,PRD-023,PRD-224,contains_or_offers_utility,F,S-300,Версионное свидетельство; самостоятельная поставка не доказана.
+tasks/TASK-007-deep-data/product-links.csv,13,T7D-L-012,PRD-026,PRD-225,contains_or_offers_utility,F,S-306,Версионное свидетельство; самостоятельная поставка не доказана.
+tasks/TASK-007-deep-data/product-links.csv,14,T7D-L-013,PRD-026,PRD-226,contains_or_offers_utility,F,S-307,Версионное свидетельство; самостоятельная поставка не доказана.
+tasks/TASK-007-deep-data/product-links.csv,15,T7D-L-014,PRD-026,PRD-227,contains_or_offers_utility,F,S-308,Версионное свидетельство; самостоятельная поставка не доказана.
+tasks/TASK-007-deep-data/product-links.csv,16,T7D-L-015,PRD-026,PRD-228,contains_or_offers_utility,F,S-309,Версионное свидетельство; самостоятельная поставка не доказана.
+tasks/TASK-007-deep-data/product-links.csv,17,T7D-L-016,PRD-229,PRD-230,contains_or_offers_utility,F,S-318,Версионное свидетельство; самостоятельная поставка не доказана.
+tasks/TASK-007-deep-data/product-links.csv,18,T7D-L-017,PRD-028,PRD-232,component_candidate,I,S-316,Версионное свидетельство; самостоятельная поставка не доказана.
+tasks/TASK-007-deep-data/product-links.csv,19,T7D-L-018,PRD-024,PRD-233,contains_or_offers_utility,F,S-303,Версионное свидетельство; самостоятельная поставка не доказана.
+tasks/TASK-007-deep-data/product-links.csv,20,T7D-L-019,PRD-021,PRD-234,contains_or_offers_utility,F,S-295,Версионное свидетельство; самостоятельная поставка не доказана.
+tasks/TASK-007-deep-data/product-links.csv,21,T7D-L-020,PRD-011,PRD-148,optional_component,F,S-052,Kintsugi 2.3.0
+tasks/TASK-007-deep-data/product-links.csv,22,T7D-L-021,PRD-148,PRD-149,uses_database,F,S-052,PostgreSQL aiagent
+tasks/TASK-007-deep-data/product-links.csv,23,T7D-L-022,PRD-014,PRD-013,administers,F,S-278,Grid Center управляет DataGrid
+tasks/TASK-007-deep-data/product-links.csv,24,T7D-L-023,PRD-015,PRD-021,supported_integration,F,S-281,"DataMarts как источник, не тождество DTMS"
+tasks/TASK-007-deep-data/product-links.csv,25,T7D-L-024,PRD-220,PRD-021,identity_question,U,S-279,DTMS и DMS сравнить
+tasks/TASK-007-deep-data/product-links.csv,26,T7D-L-025,PRD-016,PRD-020,backs_up,F,S-284,CopyWala 1.3.1
+tasks/TASK-007-deep-data/product-links.csv,27,T7D-L-026,PRD-221,PRD-020,backs_up,F,S-284,Векторная СУБД
+tasks/TASK-007-deep-data/product-links.csv,28,T7D-L-027,PRD-010,PRD-016,bundled_utility_version_specific,F,S-287,7.3.2: bundled CLI; не весь продукт
+tasks/TASK-007-deep-data/product-links.csv,29,T7D-L-028,PRD-020,PRD-177,upstream_component,F,S-104,QDNT
+tasks/TASK-007-deep-data/product-links.csv,30,T7D-L-029,PRD-019,PRD-018,identity_question,U,S-005,Не сливать
+tasks/TASK-007-deep-data/product-links.csv,31,T7D-L-030,PRD-022,PRD-231,identity_question,U,S-299,RDH/RDSH
+tasks/TASK-007-deep-data/product-links.csv,32,T7D-L-031,PRD-028,PRD-222,requires_in_version,F,S-314,1.24.0
+tasks/TASK-007-deep-data/product-links.csv,33,T7D-L-032,PRD-027,PRD-187,contains,F,S-127,6.2.0
+tasks/TASK-007-deep-data/product-links.csv,34,T7D-L-033,PRD-027,PRD-230,uses_in_replication,F,S-310,6.6.0
+tasks/TASK-007-deep-data/product-links.csv,35,T7D-L-034,PRD-027,PRD-024,documented_scenario,F,S-313,6.5.0
+tasks/TASK-007-deep-data/product-links.csv,36,T7D-L-035,PRD-228,PRD-230,integrates,F,S-309,ASDT 1.0.1
+tasks/TASK-007-deep-data/product-links.csv,37,T7D-L-036,PRD-090,PRD-233,integrates,F,S-303,DataSpace Core 1.10.2
+tasks/TASK-007-deep-data/product-links.csv,38,T7D-L-037,PRD-090,PRD-225,optional_integration,F,S-319,DataSpace Core 1.6
+tasks/TASK-007-deep-data/product-links.csv,39,T7D-L-038,PRD-090,PRD-230,integrates,F,S-319,DataSpace Core 1.6
+tasks/TASK-007-deep-data/product-links.csv,40,T7D-L-039,PRD-052,PRD-025,migration_context,F,S-304,OTT 4.9.0.0
+tasks/TASK-007-deep-synapse/product-links.csv,2,T7S-L-001,PRD-043,PRD-116,has_edition,F,S-390;S-407,Принадлежность в исследованной версии; не административная и не обязательная зависимость.
+tasks/TASK-007-deep-synapse/product-links.csv,3,T7S-L-002,PRD-036,PRD-133,contains_documented_component,F,S-355;S-356;S-362;S-364,Принадлежность в исследованной версии; не административная и не обязательная зависимость.
+tasks/TASK-007-deep-synapse/product-links.csv,4,T7S-L-003,PRD-033,PRD-133,contains_or_reuses_component,F,S-355;S-356;S-362;S-364,Состав/связь документированного комплекта; версии сверять.
+tasks/TASK-007-deep-synapse/product-links.csv,5,T7S-L-004,PRD-035,PRD-134,contains_documented_component,F,S-359;S-354,Принадлежность в исследованной версии; не административная и не обязательная зависимость.
+tasks/TASK-007-deep-synapse/product-links.csv,6,T7S-L-005,PRD-033,PRD-134,contains_or_reuses_component,F,S-359;S-354,Состав/связь документированного комплекта; версии сверять.
+tasks/TASK-007-deep-synapse/product-links.csv,7,T7S-L-006,PRD-033,PRD-136,contains_documented_component,F,S-364;S-355,Принадлежность в исследованной версии; не административная и не обязательная зависимость.
+tasks/TASK-007-deep-synapse/product-links.csv,8,T7S-L-007,PRD-033,PRD-137,contains_documented_component,F,S-355,Принадлежность в исследованной версии; не административная и не обязательная зависимость.
+tasks/TASK-007-deep-synapse/product-links.csv,9,T7S-L-008,PRD-033,PRD-138,contains_documented_component,F,S-354;S-357,Принадлежность в исследованной версии; не административная и не обязательная зависимость.
+tasks/TASK-007-deep-synapse/product-links.csv,10,T7S-L-009,PRD-042,PRD-174,contains_documented_component,F,S-385,Принадлежность в исследованной версии; не административная и не обязательная зависимость.
+tasks/TASK-007-deep-synapse/product-links.csv,11,T7S-L-010,PRD-042,PRD-176,contains_documented_component,F,S-385,Принадлежность в исследованной версии; не административная и не обязательная зависимость.
+tasks/TASK-007-deep-synapse/product-links.csv,12,T7S-L-011,PRD-030,PRD-231,contains_documented_component,F,S-341,Принадлежность в исследованной версии; не административная и не обязательная зависимость.
+tasks/TASK-007-deep-synapse/product-links.csv,13,T7S-L-012,PRD-030,PRD-235,contains_documented_component,F,S-341,Принадлежность в исследованной версии; не административная и не обязательная зависимость.
+tasks/TASK-007-deep-synapse/product-links.csv,14,T7S-L-013,PRD-030,PRD-236,contains_documented_component,F,S-341;S-369,Принадлежность в исследованной версии; не административная и не обязательная зависимость.
+tasks/TASK-007-deep-synapse/product-links.csv,15,T7S-L-014,PRD-039,PRD-236,contains_or_reuses_component,F,S-341;S-369,Состав/связь документированного комплекта; версии сверять.
+tasks/TASK-007-deep-synapse/product-links.csv,16,T7S-L-015,PRD-030,PRD-237,contains_documented_component,F,S-341,Принадлежность в исследованной версии; не административная и не обязательная зависимость.
+tasks/TASK-007-deep-synapse/product-links.csv,17,T7S-L-016,PRD-030,PRD-238,contains_documented_component,F,S-341,Принадлежность в исследованной версии; не административная и не обязательная зависимость.
+tasks/TASK-007-deep-synapse/product-links.csv,18,T7S-L-017,PRD-030,PRD-239,contains_documented_component,F,S-341,Принадлежность в исследованной версии; не административная и не обязательная зависимость.
+tasks/TASK-007-deep-synapse/product-links.csv,19,T7S-L-018,PRD-030,PRD-240,contains_documented_component,F,S-341;S-377,Принадлежность в исследованной версии; не административная и не обязательная зависимость.
+tasks/TASK-007-deep-synapse/product-links.csv,20,T7S-L-019,PRD-032,PRD-240,contains_or_reuses_component,F,S-341;S-377,Состав/связь документированного комплекта; версии сверять.
+tasks/TASK-007-deep-synapse/product-links.csv,21,T7S-L-020,PRD-030,PRD-241,contains_documented_component,F,S-341,Принадлежность в исследованной версии; не административная и не обязательная зависимость.
+tasks/TASK-007-deep-synapse/product-links.csv,22,T7S-L-021,PRD-030,PRD-242,contains_documented_component,F,S-341;S-349;S-350;S-396,Принадлежность в исследованной версии; не административная и не обязательная зависимость.
+tasks/TASK-007-deep-synapse/product-links.csv,23,T7S-L-022,PRD-032,PRD-242,contains_or_reuses_component,F,S-341;S-349;S-350;S-396,Состав/связь документированного комплекта; версии сверять.
+tasks/TASK-007-deep-synapse/product-links.csv,24,T7S-L-023,PRD-030,PRD-243,contains_documented_component,F,S-341;S-371,Принадлежность в исследованной версии; не административная и не обязательная зависимость.
+tasks/TASK-007-deep-synapse/product-links.csv,25,T7S-L-024,PRD-039,PRD-243,contains_or_reuses_component,F,S-341;S-371,Состав/связь документированного комплекта; версии сверять.
+tasks/TASK-007-deep-synapse/product-links.csv,26,T7S-L-025,PRD-030,PRD-244,contains_documented_component,F,S-341;S-369,Принадлежность в исследованной версии; не административная и не обязательная зависимость.
+tasks/TASK-007-deep-synapse/product-links.csv,27,T7S-L-026,PRD-039,PRD-244,contains_or_reuses_component,F,S-341;S-369,Состав/связь документированного комплекта; версии сверять.
+tasks/TASK-007-deep-synapse/product-links.csv,28,T7S-L-027,PRD-030,PRD-245,contains_documented_component,F,S-341;S-342;S-347;S-372,Принадлежность в исследованной версии; не административная и не обязательная зависимость.
+tasks/TASK-007-deep-synapse/product-links.csv,29,T7S-L-028,PRD-031,PRD-245,contains_or_reuses_component,F,S-341;S-342;S-347;S-372,Состав/связь документированного комплекта; версии сверять.
+tasks/TASK-007-deep-synapse/product-links.csv,30,T7S-L-029,PRD-039,PRD-245,contains_or_reuses_component,F,S-341;S-342;S-347;S-372,Состав/связь документированного комплекта; версии сверять.
+tasks/TASK-007-deep-synapse/product-links.csv,31,T7S-L-030,PRD-030,PRD-246,contains_documented_component,F,S-341,Принадлежность в исследованной версии; не административная и не обязательная зависимость.
+tasks/TASK-007-deep-synapse/product-links.csv,32,T7S-L-031,PRD-030,PRD-247,contains_documented_component,F,S-341;S-349;S-351,Принадлежность в исследованной версии; не административная и не обязательная зависимость.
+tasks/TASK-007-deep-synapse/product-links.csv,33,T7S-L-032,PRD-032,PRD-247,contains_or_reuses_component,F,S-341;S-349;S-351,Состав/связь документированного комплекта; версии сверять.
+tasks/TASK-007-deep-synapse/product-links.csv,34,T7S-L-033,PRD-030,PRD-248,contains_documented_component,F,S-341,Принадлежность в исследованной версии; не административная и не обязательная зависимость.
+tasks/TASK-007-deep-synapse/product-links.csv,35,T7S-L-034,PRD-030,PRD-249,contains_documented_component,F,S-341;S-369,Принадлежность в исследованной версии; не административная и не обязательная зависимость.
+tasks/TASK-007-deep-synapse/product-links.csv,36,T7S-L-035,PRD-039,PRD-249,contains_or_reuses_component,F,S-341;S-369,Состав/связь документированного комплекта; версии сверять.
+tasks/TASK-007-deep-synapse/product-links.csv,37,T7S-L-036,PRD-030,PRD-250,contains_documented_component,F,S-341;S-349;S-351,Принадлежность в исследованной версии; не административная и не обязательная зависимость.
+tasks/TASK-007-deep-synapse/product-links.csv,38,T7S-L-037,PRD-032,PRD-250,contains_or_reuses_component,F,S-341;S-349;S-351,Состав/связь документированного комплекта; версии сверять.
+tasks/TASK-007-deep-synapse/product-links.csv,39,T7S-L-038,PRD-030,PRD-251,contains_documented_component,F,S-341,Принадлежность в исследованной версии; не административная и не обязательная зависимость.
+tasks/TASK-007-deep-synapse/product-links.csv,40,T7S-L-039,PRD-030,PRD-252,contains_documented_component,F,S-341,Принадлежность в исследованной версии; не административная и не обязательная зависимость.
+tasks/TASK-007-deep-synapse/product-links.csv,41,T7S-L-040,PRD-030,PRD-253,contains_documented_component,F,S-341;S-397,Принадлежность в исследованной версии; не административная и не обязательная зависимость.
+tasks/TASK-007-deep-synapse/product-links.csv,42,T7S-L-041,PRD-030,PRD-254,contains_documented_component,F,S-341;S-349,Принадлежность в исследованной версии; не административная и не обязательная зависимость.
+tasks/TASK-007-deep-synapse/product-links.csv,43,T7S-L-042,PRD-032,PRD-254,contains_or_reuses_component,F,S-341;S-349,Состав/связь документированного комплекта; версии сверять.
+tasks/TASK-007-deep-synapse/product-links.csv,44,T7S-L-043,PRD-034,PRD-255,contains_documented_component,F,S-382;S-341;S-383;S-403,Принадлежность в исследованной версии; не административная и не обязательная зависимость.
+tasks/TASK-007-deep-synapse/product-links.csv,45,T7S-L-044,PRD-030,PRD-255,contains_or_reuses_component,F,S-382;S-341;S-383;S-403,Состав/связь документированного комплекта; версии сверять.
+tasks/TASK-007-deep-synapse/product-links.csv,46,T7S-L-045,PRD-038,PRD-256,contains_documented_component,F,S-373;S-341;S-374;S-377,Принадлежность в исследованной версии; не административная и не обязательная зависимость.
+tasks/TASK-007-deep-synapse/product-links.csv,47,T7S-L-046,PRD-030,PRD-256,contains_or_reuses_component,F,S-373;S-341;S-374;S-377,Состав/связь документированного комплекта; версии сверять.
+tasks/TASK-007-deep-synapse/product-links.csv,48,T7S-L-047,PRD-030,PRD-257,contains_documented_component,F,S-341;S-369;S-405,Принадлежность в исследованной версии; не административная и не обязательная зависимость.
+tasks/TASK-007-deep-synapse/product-links.csv,49,T7S-L-048,PRD-039,PRD-257,contains_or_reuses_component,F,S-341;S-369;S-405,Состав/связь документированного комплекта; версии сверять.
+tasks/TASK-007-deep-synapse/product-links.csv,50,T7S-L-049,PRD-031,PRD-258,contains_documented_component,F,S-344;S-346,Принадлежность в исследованной версии; не административная и не обязательная зависимость.
+tasks/TASK-007-deep-synapse/product-links.csv,51,T7S-L-050,PRD-031,PRD-259,has_documented_pattern,F,S-345;S-346;S-400,Принадлежность в исследованной версии; не административная и не обязательная зависимость.
+tasks/TASK-007-deep-synapse/product-links.csv,52,T7S-L-051,PRD-035,PRD-260,contains_documented_component,F,S-359;S-354;S-360,Принадлежность в исследованной версии; не административная и не обязательная зависимость.
+tasks/TASK-007-deep-synapse/product-links.csv,53,T7S-L-052,PRD-033,PRD-260,contains_or_reuses_component,F,S-359;S-354;S-360,Состав/связь документированного комплекта; версии сверять.
+tasks/TASK-007-deep-synapse/product-links.csv,54,T7S-L-053,PRD-036,PRD-261,contains_documented_component,F,S-362;S-354;S-366,Принадлежность в исследованной версии; не административная и не обязательная зависимость.
+tasks/TASK-007-deep-synapse/product-links.csv,55,T7S-L-054,PRD-033,PRD-261,contains_or_reuses_component,F,S-362;S-354;S-366,Состав/связь документированного комплекта; версии сверять.
+tasks/TASK-007-deep-synapse/product-links.csv,56,T7S-L-055,PRD-040,PRD-262,contains_documented_component,F,S-366;S-367;S-361;S-362;S-402,Принадлежность в исследованной версии; не административная и не обязательная зависимость.
+tasks/TASK-007-deep-synapse/product-links.csv,57,T7S-L-056,PRD-036,PRD-262,contains_or_reuses_component,F,S-366;S-367;S-361;S-362;S-402,Состав/связь документированного комплекта; версии сверять.
+tasks/TASK-007-deep-synapse/product-links.csv,58,T7S-L-057,PRD-037,PRD-263,contains_documented_component,F,S-363;S-365;S-355;S-404,Принадлежность в исследованной версии; не административная и не обязательная зависимость.
+tasks/TASK-007-deep-synapse/product-links.csv,59,T7S-L-058,PRD-033,PRD-263,contains_or_reuses_component,F,S-363;S-365;S-355;S-404,Состав/связь документированного комплекта; версии сверять.
+tasks/TASK-007-deep-synapse/product-links.csv,60,T7S-L-059,PRD-037,PRD-264,contains_documented_component,F,S-364;S-355,Принадлежность в исследованной версии; не административная и не обязательная зависимость.
+tasks/TASK-007-deep-synapse/product-links.csv,61,T7S-L-060,PRD-038,PRD-265,contains_documented_component,F,S-373;S-376,Принадлежность в исследованной версии; не административная и не обязательная зависимость.
+tasks/TASK-007-deep-synapse/product-links.csv,62,T7S-L-061,PRD-038,PRD-266,contains_documented_component,F,S-373;S-375,Принадлежность в исследованной версии; не административная и не обязательная зависимость.
+tasks/TASK-007-deep-synapse/product-links.csv,63,T7S-L-062,PRD-038,PRD-267,contains_documented_component,F,S-373,Принадлежность в исследованной версии; не административная и не обязательная зависимость.
+tasks/TASK-007-deep-synapse/product-links.csv,64,T7S-L-063,PRD-038,PRD-268,contains_documented_component,F,S-373;S-375;S-376,Принадлежность в исследованной версии; не административная и не обязательная зависимость.
+tasks/TASK-007-deep-synapse/product-links.csv,65,T7S-L-064,PRD-038,PRD-269,contains_documented_component,F,S-373,Принадлежность в исследованной версии; не административная и не обязательная зависимость.
+tasks/TASK-007-deep-synapse/product-links.csv,66,T7S-L-065,PRD-038,PRD-270,contains_documented_component,F,S-373;S-374,Принадлежность в исследованной версии; не административная и не обязательная зависимость.
+tasks/TASK-007-deep-synapse/product-links.csv,67,T7S-L-066,PRD-038,PRD-271,contains_documented_component,F,S-373,Принадлежность в исследованной версии; не административная и не обязательная зависимость.
+tasks/TASK-007-deep-synapse/product-links.csv,68,T7S-L-067,PRD-039,PRD-272,contains_documented_component,F,S-369;S-370;S-381,Принадлежность в исследованной версии; не административная и не обязательная зависимость.
+tasks/TASK-007-deep-synapse/product-links.csv,69,T7S-L-068,PRD-041,PRD-273,contains_documented_component,F,S-378;S-379;S-380;S-381,Принадлежность в исследованной версии; не административная и не обязательная зависимость.
+tasks/TASK-007-deep-synapse/product-links.csv,70,T7S-L-069,PRD-039,PRD-274,contains_documented_component,F,S-369;S-405,Принадлежность в исследованной версии; не административная и не обязательная зависимость.
+tasks/TASK-007-deep-synapse/product-links.csv,71,T7S-L-070,PRD-039,PRD-275,contains_documented_component,F,S-369;S-370,Принадлежность в исследованной версии; не административная и не обязательная зависимость.
+tasks/TASK-007-deep-synapse/product-links.csv,72,T7S-L-071,PRD-039,PRD-276,contains_documented_component,F,S-370,Принадлежность в исследованной версии; не административная и не обязательная зависимость.
+tasks/TASK-007-deep-synapse/product-links.csv,73,T7S-L-072,PRD-042,PRD-277,contains_documented_component,F,S-385,Принадлежность в исследованной версии; не административная и не обязательная зависимость.
+tasks/TASK-007-deep-synapse/product-links.csv,74,T7S-L-073,PRD-043,PRD-278,contains_documented_component,F,S-387;S-389;S-388,Принадлежность в исследованной версии; не административная и не обязательная зависимость.
+tasks/TASK-007-deep-synapse/product-links.csv,75,T7S-L-074,PRD-044,PRD-279,contains_documented_component,F,S-391;S-408;S-409,Принадлежность в исследованной версии; не административная и не обязательная зависимость.
+tasks/TASK-007-deep-synapse/product-links.csv,76,T7S-L-075,PRD-044,PRD-280,contains_documented_component,F,S-391,Принадлежность в исследованной версии; не административная и не обязательная зависимость.
+tasks/TASK-007-deep-synapse/product-links.csv,77,T7S-L-076,PRD-044,PRD-281,contains_documented_component,F,S-391,Принадлежность в исследованной версии; не административная и не обязательная зависимость.
+tasks/TASK-007-deep-synapse/product-links.csv,78,T7S-L-077,PRD-044,PRD-282,contains_documented_component,F,S-393,Принадлежность в исследованной версии; не административная и не обязательная зависимость.
+tasks/TASK-007-deep-synapse/product-links.csv,79,T7S-L-078,PRD-044,PRD-283,contains_documented_component,F,S-394,Принадлежность в исследованной версии; не административная и не обязательная зависимость.
+tasks/TASK-007-deep-synapse/product-links.csv,80,T7S-L-079,PRD-044,PRD-284,contains_documented_component,F,S-395;S-392,Принадлежность в исследованной версии; не административная и не обязательная зависимость.
+tasks/TASK-007-deep-synapse/product-links.csv,81,T7S-L-080,PRD-032,PRD-285,contains_documented_component,F,S-352,Принадлежность в исследованной версии; не административная и не обязательная зависимость.
+tasks/TASK-007-deep-synapse/product-links.csv,82,T7S-L-081,PRD-032,PRD-286,contains_documented_component,F,S-353,Принадлежность в исследованной версии; не административная и не обязательная зависимость.
+tasks/TASK-007-deep-synapse/product-links.csv,83,T7S-L-082,PRD-031,PRD-032,uses_configuration_plane,F,S-344;S-346,"APIO формирует Istio-конфигурацию, POLM применяет её; не зависимость всех редакций."
+tasks/TASK-007-deep-synapse/product-links.csv,84,T7S-L-083,PRD-031,PRD-047,optional_integration,F,S-348,SOWA 6.0+ указан необязательным security gateway.
+tasks/TASK-007-deep-synapse/product-links.csv,85,T7S-L-084,PRD-033,PRD-036,documented_dependency,F,S-356,EVTA из EVD как необязательная зависимость в таблице требований.
+tasks/TASK-007-deep-synapse/product-links.csv,86,T7S-L-085,PRD-033,PRD-035,documented_dependency,F,S-356,EDM как необязательная зависимость.
+tasks/TASK-007-deep-synapse/product-links.csv,87,T7S-L-086,PRD-033,PRD-037,documented_dependency,F,S-355;S-364,EVPT/EVP для обработки; уточнять компонент и версию.
+tasks/TASK-007-deep-synapse/product-links.csv,88,T7S-L-087,PRD-033,PRD-042,supported_transport,F,S-354;S-355,Corax как транспорт; Apache Kafka также упоминается.
+tasks/TASK-007-deep-synapse/product-links.csv,89,T7S-L-088,PRD-033,PRD-032,documented_dependency,F,S-356;S-355,Service Mesh в системных требованиях; опциональность по компонентам.
+tasks/TASK-007-deep-synapse/product-links.csv,90,T7S-L-089,PRD-039,PRD-042,integration,F,S-371,KFGT настраивается на Corax.
+tasks/TASK-007-deep-synapse/product-links.csv,91,T7S-L-090,PRD-039,PRD-032,integration,F,S-371,KFGT использует SVPX в описанном сценарии.
+tasks/TASK-007-deep-synapse/product-links.csv,92,T7S-L-091,PRD-040,PRD-036,replicates_between_instances,F,S-340;S-366,SER между инстансами EVD.
+tasks/TASK-007-deep-synapse/product-links.csv,93,T7S-L-092,PRD-041,PRD-042,integration,F,S-380,ADEX получает письмо через топик Corax.
+tasks/TASK-007-deep-synapse/product-links.csv,94,T7S-L-093,PRD-038,PRD-049,integration,F,S-377,FXIA интегрируется с Audit SE.
+tasks/TASK-007-deep-synapse/product-links.csv,95,T7S-L-094,PRD-038,PRD-107,integration,F,S-377,FXIA интегрируется с Monitor.
+tasks/TASK-007-deep-synapse/product-links.csv,96,T7S-L-095,PRD-038,PRD-032,integration,F,S-377,FXIA использует IGEG в Service Mesh.
+tasks/TASK-007-deep-synapse/product-links.csv,97,T7S-L-096,PRD-273,PRD-272,documented_migration_from,F,S-381,Миграция из SEI-MAIL в SCT-ADEX; не доказательство полного тождества.
+tasks/TASK-007-deep-security/product-links.csv,2,T7SEC-L-001,PRD-045,PRD-287,contains_or_offers_utility,F,S-410;S-412,Провайдер идентификации Keycloak.SE в IAM; может применяться с IAM Proxy.
+tasks/TASK-007-deep-security/product-links.csv,3,T7SEC-L-002,PRD-045,PRD-288,contains_or_offers_utility,F,S-411;S-412,"Реверсивный прокси; OIDC, проверка ролей, передача сведений и сессии."
+tasks/TASK-007-deep-security/product-links.csv,4,T7SEC-L-003,PRD-046,PRD-289,contains_or_offers_utility,F,S-415;S-419;S-420,Основной компонент IDM; учетные карточки и назначения; журналы idmx-engine.
+tasks/TASK-007-deep-security/product-links.csv,5,T7SEC-L-004,PRD-046,PRD-290,contains_or_offers_utility,F,S-416,Коннекторы и конфигурации интеграции с внешними ресурсами.
+tasks/TASK-007-deep-security/product-links.csv,6,T7SEC-L-005,PRD-046,PRD-291,contains_or_offers_utility,F,S-417,Передает события аудита из БД IDM во внешнюю систему Audit или Monitor.
+tasks/TASK-007-deep-security/product-links.csv,7,T7SEC-L-006,PRD-052,PRD-292,contains_or_offers_utility,F,S-424;S-425,Сервер выпуска токенов в документированных сценариях OTT.
+tasks/TASK-007-deep-security/product-links.csv,8,T7SEC-L-007,PRD-052,PRD-293,contains_or_offers_utility,F,S-424;S-425;S-426,Sidecar взаимодействует с OTTS и проверяет межсервисные вызовы.
+tasks/TASK-007-deep-security/product-links.csv,9,T7SEC-L-008,PRD-052,PRD-294,contains_or_offers_utility,F,S-424,Java-клиент для интеграции приложения с OTTS.
+tasks/TASK-007-deep-security/product-links.csv,10,T7SEC-L-009,PRD-052,PRD-295,contains_or_offers_utility,F,S-427,Документирован отдельный дистрибутив и конфигурирование OTCL.
+tasks/TASK-007-deep-security/product-links.csv,11,T7SEC-L-010,PRD-049,PRD-296,contains_or_offers_utility,F,S-438;S-439,"Серверный аудит с метамоделями, хранением и интерфейсом оператора."
+tasks/TASK-007-deep-security/product-links.csv,12,T7SEC-L-011,PRD-049,PRD-297,contains_or_offers_utility,F,S-438,Клиент проверяет событие по метамодели перед передачей в транспорт.
+tasks/TASK-007-deep-security/product-links.csv,13,T7SEC-L-012,PRD-049,PRD-298,contains_or_offers_utility,F,S-438,HTTPS endpoint приема и валидации сообщений аудита.
+tasks/TASK-007-deep-security/product-links.csv,14,T7SEC-L-013,PRD-050,PRD-299,contains_or_offers_utility,F,S-444,Оркестрация SAST и адаптеры внешних анализаторов PTAI и Svace.
+tasks/TASK-007-deep-security/product-links.csv,15,T7SEC-L-014,PRD-050,PRD-300,contains_or_offers_utility,F,S-445,Композиционный анализ; документирован Dependency-Track.
+tasks/TASK-007-deep-security/product-links.csv,16,T7SEC-L-015,PRD-050,PRD-301,contains_or_offers_utility,F,S-139,ASOC 1.0.0 описывает динамический анализ работающих приложений и API.
+tasks/TASK-007-deep-security/product-links.csv,17,T7SEC-L-016,PRD-050,PRD-302,contains_or_offers_utility,F,S-139,ASOC 1.0.0 описывает фаззинг как отдельный механизм.
+tasks/TASK-007-deep-security/product-links.csv,18,T7SEC-L-017,PRD-050,PRD-303,contains_or_offers_utility,F,S-448,Справка команд и флагов присутствует в документации 3.0.0.
+tasks/TASK-007-deep-security/product-links.csv,19,T7SEC-L-018,PRD-050,PRD-304,contains_or_offers_utility,F,S-442,React-приложение для интеграции в OneWork.
+tasks/TASK-007-deep-security/product-links.csv,20,T7SEC-L-019,PRD-051,PRD-305,contains_or_offers_utility,F,S-451,Координирует задачи и запуск инструментов анализа.
+tasks/TASK-007-deep-security/product-links.csv,21,T7SEC-L-020,PRD-051,PRD-307,contains_or_offers_utility,F,S-451,"Создает и анализирует цифровые отпечатки, оценивает сходство файлов."
+tasks/TASK-007-deep-security/product-links.csv,22,T7SEC-L-021,PRD-051,PRD-308,contains_or_offers_utility,F,S-451,"Статический анализ кода и бинарных файлов, включая поиск скрытых угроз."
+tasks/TASK-007-deep-security/product-links.csv,23,T7SEC-L-022,PRD-051,PRD-309,contains_or_offers_utility,F,S-451,"Анализ состава ПО, библиотек и известных уязвимостей."
+tasks/TASK-007-deep-security/product-links.csv,24,T7SEC-L-023,PRD-032,PRD-313,contains_or_offers_utility,F,S-457,Отдельное руководство установки REQV в Service Mesh 2.10 рекомендует AUDT.
+tasks/TASK-007-deep-security/product-links.csv,25,T7SEC-L-024,PRD-305,PRD-306,contains_module,F,S-451,sandcore — ядро ORCH.
+tasks/TASK-007-deep-security/product-links.csv,26,T7SEC-L-025,PRD-045,PRD-049,documented_integration,F,S-413,IAM Proxy: проверка аудита в Audit SE.
+tasks/TASK-007-deep-security/product-links.csv,27,T7SEC-L-026,PRD-046,PRD-045,optional_authentication,F,S-422,Встроенная авторизация или IAM SE.
+tasks/TASK-007-deep-security/product-links.csv,28,T7SEC-L-027,PRD-046,PRD-049,documented_integration,F,S-417,datapipe передает аудит.
+tasks/TASK-007-deep-security/product-links.csv,29,T7SEC-L-028,PRD-046,PRD-107,documented_integration,F,S-417,Monitor как целевая система событий.
+tasks/TASK-007-deep-security/product-links.csv,30,T7SEC-L-029,PRD-046,PRD-010,documented_database_option,F,S-421,Pangolin или PostgreSQL в версии 3.4.0.
+tasks/TASK-007-deep-security/product-links.csv,31,T7SEC-L-030,PRD-049,PRD-042,documented_transport,F,S-438,Corax/Kafka.
+tasks/TASK-007-deep-security/product-links.csv,32,T7SEC-L-031,PRD-049,PRD-045,documented_authentication,F,S-440,Учетная политика IAM SE.
+tasks/TASK-007-deep-security/product-links.csv,33,T7SEC-L-032,PRD-050,PRD-063,documented_ui_integration,F,S-442,"Общая инфраструктура OneWork, React microfrontend."
+tasks/TASK-007-deep-security/product-links.csv,34,T7SEC-L-033,PRD-052,PRD-032,documented_integration,F,S-425;S-426,Envoy и Service Mesh в сценариях запросов/ответов.
+tasks/TASK-007-deep-security/product-links.csv,35,T7SEC-L-034,PRD-052,PRD-238,documented_monitoring,F,S-428,GATM для сбора метрик.
+tasks/TASK-007-deep-security/product-links.csv,36,T7SEC-L-035,PRD-085,PRD-292,historical_packaging,F,S-429,Print 1.2 относит OTTS к Backend; не доказывает актуальную поставку.
+tasks/TASK-007-deep-security/product-links.csv,37,T7SEC-L-036,PRD-047,PRD-212,contains_feature,F,S-253,ИИ-агент настройки шлюза.
+tasks/TASK-007-deep-security/product-links.csv,38,T7SEC-L-037,PRD-142,PRD-045,possible_alias,I,S-410,Сверить редакции и лицензию.
+tasks/TASK-007-deep-security/product-links.csv,39,T7SEC-L-038,PRD-048,PRD-047,overlap_and_distinct_offering,I,S-434;S-431;S-435,Разные предложения и пересечение функций; кодовая база не установлена.
+tasks/TASK-007-deep-security/product-links.csv,40,T7SEC-L-039,PRD-050,PRD-051,overlapping_analysis_scope,I,S-441;S-451,Пересечение SCA/SAST; различные основные сценарии.
+tasks/TASK-007-deep-security/product-links.csv,41,T7SEC-L-040,PRD-143,PRD-047,contains,F,S-455,ПАК
+tasks/TASK-007-deep-security/product-links.csv,42,T7SEC-L-041,PRD-143,PRD-048,contains,F,S-455,ПАК
+tasks/TASK-007-deep-security/product-links.csv,43,T7SEC-L-042,PRD-143,PRD-045,contains,F,S-455,ПАК
+tasks/TASK-007-deep-security/product-links.csv,44,T7SEC-L-043,PRD-143,PRD-010,contains,F,S-455,ПАК
+tasks/TASK-007-deep-security/product-links.csv,45,T7SEC-L-044,PRD-310,PRD-051,joint_business_direction,F,S-032,Экспертиза и Orchestrator.
+tasks/TASK-007-deep-security/product-links.csv,46,T7SEC-L-045,PRD-311,PRD-051,possible_product_packaging,H,S-454;S-032,Точное соответствие поставки лаборатории MNC не установлено.
+tasks/TASK-007-deep-security/product-links.csv,47,T7SEC-L-046,PRD-312,PRD-167,possible_identity,H,S-454,Тождество исторического портала и подписного сервиса не установлено.
+tasks/TASK-007-deep-security/product-links.csv,48,T7SEC-L-047,PRD-313,PRD-049,recommended_dependency,F,S-457,Историческое руководство REQV 2.10 рекомендует AUDT.
+tasks/TASK-007-deep-infra/product-links.csv,2,T7INF-L-001,PRD-001,PRD-314,contains_or_offers_utility,F,S-458;S-462,Ядро Kubernetes и набор операторов в DropApp 5.0.0.
+tasks/TASK-007-deep-infra/product-links.csv,3,T7INF-L-002,PRD-001,PRD-315,contains_or_offers_utility,F,S-458,"Дополнительные утилиты и инструменты, устанавливаемые на K8SC."
+tasks/TASK-007-deep-infra/product-links.csv,4,T7INF-L-003,PRD-001,PRD-316,contains_or_offers_utility,F,S-458;S-460,Сбор и хранение метрик кластера DropApp в версии 5.0.0.
+tasks/TASK-007-deep-infra/product-links.csv,5,T7INF-L-004,PRD-001,PRD-317,contains_or_offers_utility,F,S-458;S-461,В 5.0.0 компонент включает ИИ-операторы; документация инструментов описывает локальный инференс.
+tasks/TASK-007-deep-infra/product-links.csv,6,T7INF-L-005,PRD-001,PRD-318,contains_or_offers_utility,F,S-458,"Отдельная сертифицированная сборка; документация 5.0.0 указывает сертификат №4883, срок до 04.12.2029."
+tasks/TASK-007-deep-infra/product-links.csv,7,T7INF-L-006,PRD-001,PRD-319,contains_or_offers_utility,F,S-458,"Отдельная сборка для замещения OSE, по документации 5.0.0."
+tasks/TASK-007-deep-infra/product-links.csv,8,T7INF-L-007,PRD-001,PRD-320,contains_or_offers_utility,F,S-459,Управляет CRD компонентов DropApp 5.2.1.
+tasks/TASK-007-deep-infra/product-links.csv,9,T7INF-L-008,PRD-001,PRD-321,contains_or_offers_utility,F,S-459;S-460,"CLI для управления установкой компонентов, документированный раздел installation-guide-dactl."
+tasks/TASK-007-deep-infra/product-links.csv,10,T7INF-L-009,PRD-003,PRD-322,contains_or_offers_utility,F,S-463;S-466,"Базовые контейнерные образы SberLinux, документирован пакетный состав версии 10.2.2."
+tasks/TASK-007-deep-infra/product-links.csv,11,T7INF-L-010,PRD-003,PRD-323,contains_or_offers_utility,F,S-465;S-505,Утилита миграции RHEL на SberLinux OS Server 9.7.0.
+tasks/TASK-007-deep-infra/product-links.csv,12,T7INF-L-011,PRD-003,PRD-324,contains_or_offers_utility,F,S-464,"Сертифицированное исполнение ОС, документировано в 9.3.0-fstec."
+tasks/TASK-007-deep-infra/product-links.csv,13,T7INF-L-012,PRD-004,PRD-325,contains_or_offers_utility,F,S-467;S-506,Компонент Core 9.2 использует rpm-ostree и Zincati.
+tasks/TASK-007-deep-infra/product-links.csv,14,T7INF-L-013,PRD-005,PRD-326,contains_or_offers_utility,F,S-122;S-471;S-507,Комплект сервисов Stack 1.0.1 для работы облачной инфраструктуры.
+tasks/TASK-007-deep-infra/product-links.csv,15,T7INF-L-014,PRD-005,PRD-327,contains_or_offers_utility,F,S-122,Компонент с RPM-репозиторием дополнительных пакетов Stack 1.0.1.
+tasks/TASK-007-deep-infra/product-links.csv,16,T7INF-L-015,PRD-005,PRD-328,contains_or_offers_utility,F,S-122;S-470,Средство автоматизированного развертывания и обновления Stack 1.0.1.
+tasks/TASK-007-deep-infra/product-links.csv,17,T7INF-L-016,PRD-005,PRD-329,contains_or_offers_utility,F,S-122;S-470,"Образ ОС и пакеты Stack; ISO/QCOW2, допускается SberLinux 9.8.1+."
+tasks/TASK-007-deep-infra/product-links.csv,18,T7INF-L-017,PRD-005,PRD-330,contains_or_offers_utility,F,S-473,В документации 1.0.1.ai присутствует сервис управления питанием узлов.
+tasks/TASK-007-deep-infra/product-links.csv,19,T7INF-L-018,PRD-006,PRD-331,contains_or_offers_utility,F,S-474,Основной сервис хранения объектов с S3 API в S-UP 1.4.0.
+tasks/TASK-007-deep-infra/product-links.csv,20,T7INF-L-019,PRD-006,PRD-332,contains_or_offers_utility,F,S-474,Обязательная программно-определяемая система хранения S-UP 1.4.0.
+tasks/TASK-007-deep-infra/product-links.csv,21,T7INF-L-020,PRD-006,PRD-333,contains_or_offers_utility,F,S-474,Автоматизированное развертывание S-UP через Ansible и конфигурацию inventory.
+tasks/TASK-007-deep-infra/product-links.csv,22,T7INF-L-021,PRD-107,PRD-334,contains_or_offers_utility,F,S-158,Сбор метрик приложений и инфраструктуры в Monitor 6.3.0.
+tasks/TASK-007-deep-infra/product-links.csv,23,T7INF-L-022,PRD-107,PRD-335,contains_or_offers_utility,F,S-158;S-481,Визуализация метрик; Monitor 4.1 документирует поддержку React-плагинов.
+tasks/TASK-007-deep-infra/product-links.csv,24,T7INF-L-023,PRD-107,PRD-336,contains_or_offers_utility,F,S-158;S-481,"Центральный прием, обработка, хранение и API телеметрии; авторизация компонентов OPM."
+tasks/TASK-007-deep-infra/product-links.csv,25,T7INF-L-024,PRD-107,PRD-337,contains_or_offers_utility,F,S-158;S-483,Запись и анализ логов и трейсов; Corax рекомендован в 5.1.1.
+tasks/TASK-007-deep-infra/product-links.csv,26,T7INF-L-025,PRD-107,PRD-338,contains_or_offers_utility,F,S-158;S-511,"Обнаружение отклонений по условиям метрик и запуск действий, включая уведомления."
+tasks/TASK-007-deep-infra/product-links.csv,27,T7INF-L-026,PRD-107,PRD-339,contains_or_offers_utility,F,S-158;S-482,Обработка бизнес-событий; 7.1.70 документирует подключения Flow.
+tasks/TASK-007-deep-infra/product-links.csv,28,T7INF-L-027,PRD-107,PRD-340,contains_or_offers_utility,F,S-158;S-510,Унифицированный конфигурируемый конвейер сбора телеметрии.
+tasks/TASK-007-deep-infra/product-links.csv,29,T7INF-L-028,PRD-107,PRD-341,contains_or_offers_utility,F,S-158;S-484,Статистическое выявление аномалий в Monitor 4.1 и анализ метрик по периодам в 6.3.0.
+tasks/TASK-007-deep-infra/product-links.csv,30,T7INF-L-029,PRD-107,PRD-342,contains_or_offers_utility,F,S-158;S-482,Централизация бизнес-операций в Monitor; 7.1.70 описывает ресурсы data views.
+tasks/TASK-007-deep-infra/product-links.csv,31,T7INF-L-030,PRD-107,PRD-343,contains_or_offers_utility,F,S-158,Запись событий журналирования в хранилище и файл.
+tasks/TASK-007-deep-infra/product-links.csv,32,T7INF-L-031,PRD-107,PRD-344,contains_or_offers_utility,F,S-158;S-485,Клиентские библиотеки доставки телеметрии; конфигурация 6.3.0 содержит временную БД и circuit breaker.
+tasks/TASK-007-deep-infra/product-links.csv,33,T7INF-L-032,PRD-107,PRD-345,contains_or_offers_utility,F,S-158,"Сбор, обогащение и преобразование телеметрии перед отправкой."
+tasks/TASK-007-deep-infra/product-links.csv,34,T7INF-L-033,PRD-107,PRD-346,contains_or_offers_utility,F,S-480,Дополнительный компонент Monitor в руководстве установки 7.0.31.
+tasks/TASK-007-deep-infra/product-links.csv,35,T7INF-L-034,PRD-108,PRD-347,contains_or_offers_utility,F,S-488;S-487;S-509,Основной модуль View 1.0.0; Grafana 12+ в описании 1.6.0.
+tasks/TASK-007-deep-infra/product-links.csv,36,T7INF-L-035,PRD-108,PRD-348,contains_or_offers_utility,F,S-486;S-487;S-509,"Библиотека плагинов View 1.6.0, расширяет интеграции с источниками."
+tasks/TASK-007-deep-infra/product-links.csv,37,T7INF-L-036,PRD-108,PRD-349,contains_or_offers_utility,F,S-486;S-488,"Рендеринг дашбордов в статические изображения, документирован в 1.0.0."
+tasks/TASK-007-deep-infra/product-links.csv,38,T7INF-L-037,PRD-109,PRD-350,contains_or_offers_utility,F,S-489;S-490,Компонент расчетов ресурсов; использует элементы моделей и метрики Prometheus.
+tasks/TASK-007-deep-infra/product-links.csv,39,T7INF-L-038,PRD-109,PRD-351,contains_or_offers_utility,F,S-490,В документации 5.7.0 связан с получением метрик Prometheus.
+tasks/TASK-007-deep-infra/product-links.csv,40,T7INF-L-039,PRD-110,PRD-352,contains_or_offers_utility,F,S-492;S-493,Компонент Incident Manager; справочник CorrectiveSubProcess связывает коды сервиса и ошибки со сценариями.
+tasks/TASK-007-deep-infra/product-links.csv,41,T7INF-L-040,PRD-110,PRD-353,contains_or_offers_utility,F,S-492,В USSX 4.7 документирована метрика счётчика инцидентов модуля ERRM.
+tasks/TASK-007-deep-infra/product-links.csv,42,T7INF-L-041,PRD-112,PRD-354,contains_or_offers_utility,F,S-484;S-495;S-496,"Центральное управление параметрами; динамическая настройка тенантов Batch; встречается в составе CFG, Backend и Frontend Std."
+tasks/TASK-007-deep-infra/product-links.csv,43,T7INF-L-042,PRD-084,PRD-355,contains_or_offers_utility,F,S-497,Index Search 1.3 документирует CFGE в составе Frontend Std для хранения и выдачи параметров.
+tasks/TASK-007-deep-infra/product-links.csv,44,T7INF-L-043,PRD-113,PRD-356,contains_or_offers_utility,F,S-477;S-479,UI backend Controller Partner API 1.0.0 подключается к gRPC API Evolution Stack.
+tasks/TASK-007-deep-infra/product-links.csv,45,T7INF-L-044,PRD-113,PRD-357,contains_or_offers_utility,F,S-477,Сервис svc-billing перечислен в системных требованиях CPA 1.0.0.
+tasks/TASK-007-deep-infra/product-links.csv,46,T7INF-L-045,PRD-001,PRD-004,supported_environment,F,S-462,RPM для SberLinux Core в DropApp 5.2.1
+tasks/TASK-007-deep-infra/product-links.csv,47,T7INF-L-046,PRD-001,PRD-003,supported_environment,F,S-458,DropApp Server в числе поддерживаемых ОС
+tasks/TASK-007-deep-infra/product-links.csv,48,T7INF-L-047,PRD-002,PRD-003,family_variant,F,S-464,Server
+tasks/TASK-007-deep-infra/product-links.csv,49,T7INF-L-048,PRD-002,PRD-004,family_variant,F,S-464,Core
+tasks/TASK-007-deep-infra/product-links.csv,50,T7INF-L-049,PRD-005,PRD-003,supported_environment,F,S-470,SberLinux Server 9.8.1+
+tasks/TASK-007-deep-infra/product-links.csv,51,T7INF-L-050,PRD-006,PRD-045,optional_integration,F,S-474,OIDC через IAM SE
+tasks/TASK-007-deep-infra/product-links.csv,52,T7INF-L-051,PRD-008,PRD-047,uses,F,S-094,Management Gateway на основе SOWA
+tasks/TASK-007-deep-infra/product-links.csv,53,T7INF-L-052,PRD-008,PRD-003,partner_context,I,S-476,Cloud.ru Evolution Stack использует SberLinux; связь с коммерческим EVOLUTION не тождество
+tasks/TASK-007-deep-infra/product-links.csv,54,T7INF-L-053,PRD-113,PRD-010,documented_dependency,F,S-477,Pangolin 6.4.2-cve4
+tasks/TASK-007-deep-infra/product-links.csv,55,T7INF-L-054,PRD-113,PRD-008,related_cloud_offer,I,S-477;S-094,"CPA зависит от Evolution Stack, не доказано тождество PRD-008"
+tasks/TASK-007-deep-infra/product-links.csv,56,T7INF-L-055,PRD-107,PRD-042,recommended_dependency,F,S-483,LOGA 5.1.1 рекомендует Corax
+tasks/TASK-007-deep-infra/product-links.csv,57,T7INF-L-056,PRD-107,PRD-089,documented_integration,F,S-482,BAMN/Flow в политике доступа
+tasks/TASK-007-deep-infra/product-links.csv,58,T7INF-L-057,PRD-337,PRD-336,documented_dependency,F,S-483,Abyss — рекомендуемое хранилище
+tasks/TASK-007-deep-infra/product-links.csv,59,T7INF-L-058,PRD-337,PRD-335,documented_dependency,F,S-483,Indicator — UI
+tasks/TASK-007-deep-infra/product-links.csv,60,T7INF-L-059,PRD-338,PRD-336,documented_dependency,I,S-481,Совместное окружение Monitor 4.1; точная обязательность по отдельному ALRT guide
+tasks/TASK-007-deep-infra/product-links.csv,61,T7INF-L-060,PRD-109,PRD-006,documented_system_requirement,F,S-491,S-UP в системных требованиях 5.7.0; обязательность уточнить
+tasks/TASK-007-deep-infra/product-links.csv,62,T7INF-L-061,PRD-110,PRD-001,supported_environment,F,S-493,DropApp/OpenShift в установке 4.7
+tasks/TASK-007-deep-infra/product-links.csv,63,T7INF-L-062,PRD-110,PRD-049,documented_integration,F,S-493,AUDT в установке 4.7
+tasks/TASK-007-deep-infra/product-links.csv,64,T7INF-L-063,PRD-110,PRD-010,documented_dependency,F,S-494,Pangolin в руководстве 4.3
+tasks/TASK-007-deep-infra/product-links.csv,65,T7INF-L-064,PRD-111,PRD-112,possible_alias,I,S-495;S-484,Одинаковые CFG и CFGA; требуется юридическая нормализация
+tasks/TASK-007-deep-infra/product-links.csv,66,T7INF-L-065,PRD-093,PRD-354,documented_integration,F,S-496,Batch 4.19.0 — параметры тенантов
+tasks/TASK-007-deep-infra/product-links.csv,67,T7INF-L-066,PRD-045,PRD-354,documented_integration,F,S-498,IAM Proxy миграция интеграции PACMAN
+tasks/TASK-007-deep-infra/product-links.csv,68,T7INF-L-067,PRD-085,PRD-354,historical_component_context,F,S-496,CFGA назван компонентом Backend (#BD)
+tasks/TASK-007-deep-infra/product-links.csv,69,T7INF-L-068,PRD-111,PRD-354,documented_component,F,S-495,Dictionaries 1.9.12 называет CFGA компонентом Application Configuration Manager
+tasks/TASK-007-deep-infra/product-links.csv,70,T7INF-L-069,PRD-028,PRD-355,historical_dependency,F,S-497,Index Search 1.3 — CFGE
+tasks/TASK-007-deep-infra/product-links.csv,71,T7INF-L-070,PRD-358,PRD-090,historical_integration,F,S-500,Пример Java Functions и DataSpace SDK
+tasks/TASK-007-deep-infra/product-links.csv,72,T7INF-L-071,PRD-108,PRD-335,functional_overlap,I,S-486;S-158,View и Indicator визуализируют метрики; идентичность не установлена
+tasks/TASK-007-deep-infra/product-links.csv,73,T7INF-L-072,PRD-009,PRD-026,functional_overlap,I,S-091,Миграция наборов между шардами; прямую интеграцию не утверждать
+tasks/TASK-007-deep-infra/product-links.csv,74,T7INF-L-073,PRD-316,PRD-107,functional_overlap,I,S-458;S-158,Мониторинг кластера vs комплекс OPM; не дубликаты автоматически
+tasks/TASK-007-deep-lowcode/product-links.csv,2,T7LOW-L-001,PRD-090,PRD-360,contains_or_offers_utility,F,S-517;S-518,Серверный runtime работы с предметной моделью.
+tasks/TASK-007-deep-lowcode/product-links.csv,3,T7LOW-L-002,PRD-090,PRD-361,contains_or_offers_utility,F,S-515;S-516,"Работа с несколькими моделями в одном сервисе, GraphQL."
+tasks/TASK-007-deep-lowcode/product-links.csv,4,T7LOW-L-003,PRD-090,PRD-362,contains_or_offers_utility,F,S-515,"Вопросы по документации, редактирование моделей, GraphQL."
+tasks/TASK-007-deep-lowcode/product-links.csv,5,T7LOW-L-004,PRD-090,PRD-363,contains_or_offers_utility,F,S-519,Среда выпуска модели и работы с данными через GraphQL.
+tasks/TASK-007-deep-lowcode/product-links.csv,6,T7LOW-L-005,PRD-090,PRD-364,contains_or_offers_utility,F,S-517;S-518,"Типизированный Java/Kotlin клиент, генерируемый из модели."
+tasks/TASK-007-deep-lowcode/product-links.csv,7,T7LOW-L-006,PRD-090,PRD-365,contains_or_offers_utility,F,S-517,"Генерация JPA, Liquibase, SDK."
+tasks/TASK-007-deep-lowcode/product-links.csv,8,T7LOW-L-007,PRD-091,PRD-366,contains_or_offers_utility,F,S-522;S-523,Работа с продуктами и спецификациями.
+tasks/TASK-007-deep-lowcode/product-links.csv,9,T7LOW-L-008,PRD-092,PRD-367,possible_alias,I,S-525;S-527,Имя в документации DYP 23.02; тождество проверить по поставке.
+tasks/TASK-007-deep-lowcode/product-links.csv,10,T7LOW-L-009,PRD-092,PRD-368,contains_or_offers_utility,F,S-527,Исполнение бизнес-расчетов в DYP.
+tasks/TASK-007-deep-lowcode/product-links.csv,11,T7LOW-L-010,PRD-093,PRD-369,contains_or_offers_utility,F,S-529;S-528,Асинхронные вычислительные задачи в очереди.
+tasks/TASK-007-deep-lowcode/product-links.csv,12,T7LOW-L-011,PRD-093,PRD-370,contains_or_offers_utility,F,S-530,Планирование и возобновление заданий.
+tasks/TASK-007-deep-lowcode/product-links.csv,13,T7LOW-L-012,PRD-093,PRD-371,contains_or_offers_utility,F,S-529;S-528,Пользовательский интерфейс Batch.
+tasks/TASK-007-deep-lowcode/product-links.csv,14,T7LOW-L-013,PRD-103,PRD-372,contains_or_offers_utility,F,S-532;S-533,Менеджер фоновых задач.
+tasks/TASK-007-deep-lowcode/product-links.csv,15,T7LOW-L-014,PRD-094,PRD-373,contains_or_offers_utility,F,S-534;S-535,Генерация деловых документов.
+tasks/TASK-007-deep-lowcode/product-links.csv,16,T7LOW-L-015,PRD-373,PRD-374,contains_or_offers_utility,F,S-534,Получение шаблонов в DCGN.
+tasks/TASK-007-deep-lowcode/product-links.csv,17,T7LOW-L-016,PRD-373,PRD-375,contains_or_offers_utility,F,S-534,Реестр шаблонов DCGN.
+tasks/TASK-007-deep-lowcode/product-links.csv,18,T7LOW-L-017,PRD-373,PRD-376,contains_or_offers_utility,F,S-534,Версионированный REST API генерации.
+tasks/TASK-007-deep-lowcode/product-links.csv,19,T7LOW-L-018,PRD-097,PRD-377,contains_or_offers_utility,F,S-538,"Реестр шаблонов, указанный в карточке One Report."
+tasks/TASK-007-deep-lowcode/product-links.csv,20,T7LOW-L-019,PRD-096,PRD-378,contains_or_offers_utility,F,S-539;S-542,Встраиваемая библиотека редактирования и предпросмотра.
+tasks/TASK-007-deep-lowcode/product-links.csv,21,T7LOW-L-020,PRD-096,PRD-379,contains_or_offers_utility,F,S-539;S-541,Сервис с UI взаимодействия с агентом.
+tasks/TASK-007-deep-lowcode/product-links.csv,22,T7LOW-L-021,PRD-096,PRD-380,contains_or_offers_utility,F,S-541;S-540,Генерация JRXML из файла/описания.
+tasks/TASK-007-deep-lowcode/product-links.csv,23,T7LOW-L-022,PRD-380,PRD-381,contains_or_offers_utility,F,S-540,Обработка примеров документов; точная OCR-технология неизвестна.
+tasks/TASK-007-deep-lowcode/product-links.csv,24,T7LOW-L-023,PRD-380,PRD-382,contains_or_offers_utility,F,S-540,"Генерация шаблона, обращение к OCR, GigaChat и SDCT."
+tasks/TASK-007-deep-lowcode/product-links.csv,25,T7LOW-L-024,PRD-380,PRD-383,uses_external_service,F,S-540,Определение конфиденциальности данных; правообладатель не установлен.
+tasks/TASK-007-deep-lowcode/product-links.csv,26,T7LOW-L-025,PRD-099,PRD-384,contains_or_offers_utility,F,S-545,"REST-поиск ГАР, без редактирования справочника."
+tasks/TASK-007-deep-lowcode/product-links.csv,27,T7LOW-L-026,PRD-099,PRD-385,contains_or_offers_utility,F,S-545,Загрузка архивов ГАР в S3.
+tasks/TASK-007-deep-lowcode/product-links.csv,28,T7LOW-L-027,PRD-100,PRD-386,contains_or_offers_utility,F,S-546,"Хранение, актуализация и выдача справочников."
+tasks/TASK-007-deep-lowcode/product-links.csv,29,T7LOW-L-028,PRD-098,PRD-387,contains_or_offers_utility,F,S-548;S-549,Выдача курсов и интеграция с Kafka.
+tasks/TASK-007-deep-lowcode/product-links.csv,30,T7LOW-L-029,PRD-101,PRD-388,contains_or_offers_utility,F,S-550;S-553,Доставка шаблонов форм и интеграция UI Workflow.
+tasks/TASK-007-deep-lowcode/product-links.csv,31,T7LOW-L-030,PRD-102,PRD-389,contains_or_offers_utility,F,S-554;S-556,Хранение сессионного контекста.
+tasks/TASK-007-deep-lowcode/product-links.csv,32,T7LOW-L-031,PRD-105,PRD-390,contains_or_offers_utility,F,S-557,Навигационный портал.
+tasks/TASK-007-deep-lowcode/product-links.csv,33,T7LOW-L-032,PRD-086,PRD-391,contains_or_offers_utility,F,S-551;S-552,"Исполнение сценариев UI, Java/HTTP API."
+tasks/TASK-007-deep-lowcode/product-links.csv,34,T7LOW-L-033,PRD-082,PRD-392,contains_or_offers_utility,F,S-560,Библиотека визуальных компонентов.
+tasks/TASK-007-deep-lowcode/product-links.csv,35,T7LOW-L-034,PRD-082,PRD-393,contains_or_offers_utility,F,S-560,UI kit инженерной дизайн-системы.
+tasks/TASK-007-deep-lowcode/product-links.csv,36,T7LOW-L-035,PRD-082,PRD-394,contains_or_offers_utility,F,S-560;S-561,Управление темами и ролями.
+tasks/TASK-007-deep-lowcode/product-links.csv,37,T7LOW-L-036,PRD-083,PRD-395,contains_or_offers_utility,F,S-563,"Публикация API, доступ, аналитика."
+tasks/TASK-007-deep-lowcode/product-links.csv,38,T7LOW-L-037,PRD-084,PRD-396,contains_or_offers_utility,F,S-564,Компонент Frontend Std в руководстве Index Search.
+tasks/TASK-007-deep-lowcode/product-links.csv,39,T7LOW-L-038,PRD-085,PRD-397,contains_or_offers_utility,F,S-567;S-551,Указан в Backend и IAM SE разных документов.
+tasks/TASK-007-deep-lowcode/product-links.csv,40,T7LOW-L-039,PRD-088,PRD-089,trial_bundle_contains,F,S-514,Оферта Standard
+tasks/TASK-007-deep-lowcode/product-links.csv,41,T7LOW-L-040,PRD-088,PRD-090,trial_bundle_contains,F,S-514,Оферта Standard
+tasks/TASK-007-deep-lowcode/product-links.csv,42,T7LOW-L-041,PRD-088,PRD-094,trial_bundle_contains,F,S-514,Оферта Standard
+tasks/TASK-007-deep-lowcode/product-links.csv,43,T7LOW-L-042,PRD-088,PRD-096,trial_bundle_contains,F,S-514,Оферта Standard
+tasks/TASK-007-deep-lowcode/product-links.csv,44,T7LOW-L-043,PRD-089,PRD-090,technical_lcp_combination,F,S-513,Два продукта технического ядра
+tasks/TASK-007-deep-lowcode/product-links.csv,45,T7LOW-L-044,PRD-097,PRD-096,bundle_contains,F,S-538,Карточка One Report
+tasks/TASK-007-deep-lowcode/product-links.csv,46,T7LOW-L-045,PRD-104,PRD-105,bundle_contains,F,S-559,Карточка One Desk
+tasks/TASK-007-deep-lowcode/product-links.csv,47,T7LOW-L-046,PRD-104,PRD-111,bundle_contains,F,S-559,Configuration в пакете
+tasks/TASK-007-deep-lowcode/product-links.csv,48,T7LOW-L-047,PRD-099,PRD-023,uses,F,S-545,Сохранение в Search
+tasks/TASK-007-deep-lowcode/product-links.csv,49,T7LOW-L-048,PRD-099,PRD-006,compatible_storage_candidate,I,S-545,"S3, конкретный S-UP не указан"
+tasks/TASK-007-deep-lowcode/product-links.csv,50,T7LOW-L-049,PRD-086,PRD-101,integrates,F,S-553,UIWF и UFTM
+tasks/TASK-007-deep-lowcode/product-links.csv,51,T7LOW-L-050,PRD-086,PRD-107,integrates,F,S-553,Метрики MONA
+tasks/TASK-007-deep-lowcode/product-links.csv,52,T7LOW-L-051,PRD-102,PRD-107,integrates,F,S-556,LOGA
+tasks/TASK-007-deep-lowcode/product-links.csv,53,T7LOW-L-052,PRD-084,PRD-355,historical_contains,F,S-565,CFGE в #FS
+tasks/TASK-007-deep-lowcode/product-links.csv,54,T7LOW-L-053,PRD-085,PRD-292,historical_contains,F,S-566,OTTS в #BD
+tasks/TASK-007-deep-lowcode/product-links.csv,55,T7LOW-L-054,PRD-095,PRD-094,possible_alias_or_package,I,S-537;S-534,Точное тождество не установлено
+tasks/TASK-007-deep-lowcode/product-links.csv,56,T7LOW-L-055,PRD-097,PRD-094,possible_shared_generation,I,S-538;S-534,Связь Report Kit и DCGN не доказана
+tasks/TASK-007-deep-lowcode/product-links.csv,57,T7LOW-L-056,PRD-087,PRD-086,possible_alias,I,S-551,Workflow как компонент UIW
+tasks/TASK-007-deep-lowcode/product-links.csv,58,T7LOW-L-057,PRD-213,PRD-380,possible_same_feature,I,S-541;S-540,Тождество по версиям требует проверки
+tasks/TASK-007-deep-lowcode/product-links.csv,59,T7LOW-L-058,PRD-151,PRD-362,possible_related_feature,I,S-515,Skills не равнозначны DSAI
+tasks/TASK-007-deep-lowcode/product-links.csv,60,T7LOW-L-059,PRD-089,PRD-181,contains_in_version_6_5,F,S-513,Существующий ID; не создавать дубликат.
+tasks/TASK-007-deep-lowcode/product-links.csv,61,T7LOW-L-060,PRD-089,PRD-182,contains_in_version_6_5,F,S-513,Существующий ID; не создавать дубликат.
+tasks/TASK-007-deep-lowcode/product-links.csv,62,T7LOW-L-061,PRD-089,PRD-183,contains_in_version_6_5,F,S-513,Существующий ID; не создавать дубликат.
+tasks/TASK-007-deep-lowcode/product-links.csv,63,T7LOW-L-062,PRD-089,PRD-184,contains_in_version_6_5,F,S-513,Существующий ID; не создавать дубликат.
+tasks/TASK-007-deep-lowcode/product-links.csv,64,T7LOW-L-063,PRD-089,PRD-185,contains_in_version_6_5,F,S-513,Существующий ID; не создавать дубликат.
+tasks/TASK-007-deep-lowcode/product-links.csv,65,T7LOW-L-064,PRD-089,PRD-186,contains_in_version_6_5,F,S-513,Существующий ID; не создавать дубликат.
+tasks/TASK-007-deep-lowcode/product-links.csv,66,T7LOW-L-065,PRD-090,PRD-181,documented_component_name_in_APT_2_0,I,S-515;S-516,"Совпадение имени/кода, тождество бинарного компонента не подтверждено."
+tasks/TASK-007-deep-lowcode/product-links.csv,67,T7LOW-L-066,PRD-090,PRD-183,documented_component_name_in_APT_2_0,I,S-515;S-516,"Совпадение имени/кода, тождество бинарного компонента не подтверждено."
+tasks/TASK-007-deep-lowcode/product-links.csv,68,T7LOW-L-067,PRD-090,PRD-184,documented_component_name_in_APT_2_0,I,S-515;S-516,"Совпадение имени/кода, тождество бинарного компонента не подтверждено."
+tasks/TASK-007-deep-oss-distribution/product-links.csv,2,LINK-OSS-001,PRD-116,PRD-043,edition_or_family_relation,F,S-586;S-583,Семейство/редакция по названию; паритет не доказан.
+tasks/TASK-007-deep-oss-distribution/product-links.csv,3,LINK-OSS-002,PRD-117,PRD-090,edition_or_family_relation,F,S-587;S-589,Семейство/редакция по названию; паритет не доказан.
+tasks/TASK-007-deep-oss-distribution/product-links.csv,4,LINK-OSS-003,PRD-398,PRD-082,edition_or_family_relation,I,S-594;S-583,Семейство/редакция по названию; паритет не доказан.
+tasks/TASK-007-deep-oss-distribution/product-links.csv,5,LINK-OSS-004,PRD-122,PRD-082,edition_or_family_relation,I,S-595;S-583,Семейство/редакция по названию; паритет не доказан.
+tasks/TASK-007-deep-oss-distribution/product-links.csv,6,LINK-OSS-005,PRD-118,PRD-242,related_component,I,S-590,KBLT и CE близки по названию; общий код не доказан.
+tasks/TASK-007-deep-oss-distribution/product-links.csv,7,LINK-OSS-006,PRD-119,PRD-253,related_component,I,S-591,SYTE и CE; паритет не доказан.
+tasks/TASK-007-deep-oss-distribution/product-links.csv,8,LINK-OSS-007,PRD-120,PRD-013,client_for,F,S-592,Тонкий клиент для DataGrid.
+tasks/TASK-007-deep-oss-distribution/product-links.csv,9,LINK-OSS-008,PRD-121,PRD-013,upstream_engine_candidate,I,S-583;S-593,H2 для Ignite; фактическое использование в конкретной версии DataGrid не доказано.
+tasks/TASK-007-deep-oss-distribution/product-links.csv,10,LINK-OSS-009,PRD-123,PRD-413,fork_of,F,S-596;S-597,Форк указан обеими сторонами.
+tasks/TASK-007-deep-oss-distribution/product-links.csv,11,LINK-OSS-010,PRD-146,PRD-015,compatibility_identity_candidate,H,S-632;S-633,Подтверждена совместимость с Platform V Analytics; связь именно с OLAP Analytics не доказана.
+tasks/TASK-007-deep-oss-distribution/product-links.csv,12,LINK-OSS-011,PRD-402,PRD-117,published_package_of,F,S-587,Пакет перечислен в репозитории.
+tasks/TASK-007-deep-oss-distribution/product-links.csv,13,LINK-OSS-012,PRD-403,PRD-117,published_package_of,F,S-587,Пакет перечислен в репозитории.
+tasks/TASK-007-deep-oss-distribution/product-links.csv,14,LINK-OSS-013,PRD-404,PRD-117,published_package_of,F,S-587,Пакет перечислен в репозитории.
+tasks/TASK-007-deep-oss-distribution/product-links.csv,15,LINK-OSS-014,PRD-404,PRD-364,sdk_identity_candidate,H,S-587,Тождество с DataSpace SDK требует проверки.
+tasks/TASK-007-deep-oss-distribution/product-links.csv,16,LINK-OSS-015,PRD-405,PRD-124,integrates_with,F,S-608;S-610,Отдельный агент и интеграция с процессной аналитикой.
+tasks/TASK-007-deep-oss-distribution/product-links.csv,17,LINK-OSS-016,PRD-406,PRD-124,service_using,F,S-608,Отдельное предложение на сайте платформы.
+tasks/TASK-007-deep-oss-distribution/product-links.csv,18,LINK-OSS-017,PRD-407,PRD-124,service_using,F,S-608,Отдельное предложение на сайте платформы.
+tasks/TASK-007-deep-oss-distribution/product-links.csv,19,LINK-OSS-018,PRD-408,PRD-124,embedded_feature,F,S-609,Релиз SPM 2.10.21.
+tasks/TASK-007-deep-oss-distribution/product-links.csv,20,LINK-OSS-019,PRD-409,PRD-126,announced_feature,F,S-618,Анонс в официальном индексированном сообщении.
+tasks/TASK-007-deep-oss-distribution/product-links.csv,21,LINK-OSS-020,PRD-409,PRD-139,uses_model,F,S-618,Заявлена модель GigaChat; не вывод о владельце.
+tasks/TASK-007-deep-oss-distribution/product-links.csv,22,LINK-OSS-021,PRD-410,PRD-129,feature_or_sdk,F,S-627;S-628,Название/SDK подтверждено; лицензия отдельно.
+tasks/TASK-007-deep-oss-distribution/product-links.csv,23,LINK-OSS-022,PRD-414,PRD-129,feature_or_sdk,F,S-627;S-628,Название/SDK подтверждено; лицензия отдельно.
+tasks/TASK-007-deep-oss-distribution/product-links.csv,24,LINK-OSS-023,PRD-415,PRD-129,feature_or_sdk,F,S-627;S-628,Название/SDK подтверждено; лицензия отдельно.
+tasks/TASK-007-deep-oss-distribution/product-links.csv,25,LINK-OSS-024,PRD-411,PRD-114,integration_asset,F,S-629;S-630,Публичный SDK/спецификация GitVerse.
+tasks/TASK-007-deep-oss-distribution/product-links.csv,26,LINK-OSS-025,PRD-412,PRD-114,integration_asset,F,S-631,Публичный SDK/спецификация GitVerse.
+tasks/TASK-007-deep-oss-distribution/product-links.csv,27,LINK-OSS-026,PRD-416,PRD-405,component_of,F,S-610,Панель управления.
+tasks/TASK-007-deep-oss-distribution/product-links.csv,28,LINK-OSS-027,PRD-124,PRD-089,functional_distinction,I,S-607,Process mining анализирует следы; Flow исполняет процессы; интеграция не установлена.
+tasks/TASK-007-deep-oss-distribution/product-links.csv,29,LINK-OSS-028,PRD-125,PRD-015,functional_overlap,I,S-612,BI и OLAP пересекаются; не идентичность.
+tasks/TASK-007-deep-oss-distribution/product-links.csv,30,LINK-OSS-029,PRD-126,PRD-098,functional_distinction,I,S-616,Макроаналитика против банковского сервиса курсов; прямой обмен не установлен.
+tasks/TASK-007-deep-oss-distribution/product-links.csv,31,LINK-OSS-030,PRD-127,PRD-090,functional_distinction,I,S-620,Low-code ML против model-driven backend.
+tasks/TASK-007-deep-internal/product-links.csv,2,LINK-INT-001,PRD-417,PRD-089,uses,F,S-644,Подтверждена эксплуатация Flow в Операционном департаменте на момент кейса.
+tasks/TASK-007-deep-internal/product-links.csv,3,LINK-INT-002,PRD-163,PRD-417,integrates_with,F,S-645,Интеграция портала с заявочным комплексом.
+tasks/TASK-007-deep-internal/product-links.csv,4,LINK-INT-003,PRD-163,PRD-418,integrates_with,F,S-645,СЭД Тезис.
+tasks/TASK-007-deep-internal/product-links.csv,5,LINK-INT-004,PRD-163,PRD-419,integrates_with,F,S-645,Роли пользователей.
+tasks/TASK-007-deep-internal/product-links.csv,6,LINK-INT-005,PRD-417,PRD-421,integrates_with,F,S-644,Конфигурация 1С неизвестна.
+tasks/TASK-007-deep-internal/product-links.csv,7,LINK-INT-006,PRD-417,PRD-420,integrates_with,F,S-644,Кадровые данные.
+tasks/TASK-007-deep-internal/product-links.csv,8,LINK-INT-007,PRD-417,PRD-418,possible_sed_identity,I,S-644;S-645,"Кейс Flow не называет СЭД; Тезис — кандидат, не факт."
+tasks/TASK-007-deep-internal/product-links.csv,9,LINK-INT-008,PRD-163,PRD-422,historical_predecessor,F,S-645,Прежний интранет.
+tasks/TASK-007-deep-internal/product-links.csv,10,LINK-INT-009,PRD-425,PRD-168,uses,F,S-648,Запуск quality gates.
+tasks/TASK-007-deep-internal/product-links.csv,11,LINK-INT-010,PRD-425,PRD-169,uses_historical,F,S-648,Список проверок до автоматизации.
+tasks/TASK-007-deep-internal/product-links.csv,12,LINK-INT-011,PRD-425,PRD-010,supports_release_of,F,S-648,Команда Pangolin.
+tasks/TASK-007-deep-internal/product-links.csv,13,LINK-INT-012,PRD-426,PRD-134,identity_candidate,H,S-649,Одно название; идентичность не установлена.
+tasks/TASK-007-deep-internal/product-links.csv,14,LINK-INT-013,PRD-154,PRD-153,development_uses,F,S-650,Перенос логики в навыки.
+tasks/TASK-007-deep-internal/product-links.csv,15,LINK-INT-014,PRD-154,PRD-399,related_glossary_candidate,H,S-650,Точное тождество глоссария публичному репозиторию не проверено.
+tasks/TASK-007-deep-internal/product-links.csv,16,LINK-INT-015,PRD-430,PRD-312,supports_service,F,S-652,Подписка на отчеты.
+tasks/TASK-007-deep-internal/product-links.csv,17,LINK-INT-016,PRD-166,PRD-051,related_direction,I,S-651;S-652,Точная установка MNC внутри лаборатории не доказана.

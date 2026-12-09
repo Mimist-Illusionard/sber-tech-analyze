@@ -1,0 +1,9 @@
+{
+  "state": "partial",
+  "report_sha256": "4d71398ba78867b068d148f727de51c449f8536c8bcf192094cc8637bfda4188",
+  "changed_file_manifest_sha256": "f622c00788af2791ee38782de8df5cc71d75901a3de0b60f6601549079eac731",
+  "test_log_sha256": "58d2d2abb13a1b8cde865abdc633c3e232b8d89890dc53bd270b17091faf5556",
+  "checks": 66,
+  "quality_issues": 448,
+  "normalization_issues": 16
+}

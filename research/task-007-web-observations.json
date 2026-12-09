@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-09",
+  "method": "web.open/click; собственная выборочная проверка Codex, отдельно от предоставленных проверок",
+  "observations": [
+    {
+      "url": "https://platformv.sbertech.ru/docs/public/PSQ/8.3.0/common/documents/installation-guide/other-information/pg18-migration.html",
+      "state": "INACCESSIBLE",
+      "locator": "web.open: tool internal error",
+      "finding": "Полный документ не получен; переход Pangolin 8.3.0 на PostgreSQL 18.3 самостоятельно не подтверждён.",
+      "product_ids": "PRD-010"
+    },
+    {
+      "url": "https://platformv.sbertech.ru/docs/public/PSQ/8.3.0/",
+      "state": "INACCESSIBLE",
+      "locator": "Попытка перехода к родительскому индексу после ошибки документа",
+      "finding": "Индекс также недоступен инструменту. Проверка версии остаётся U.",
+      "product_ids": "PRD-010"
+    },
+    {
+      "url": "https://www.postgresql.org/docs/18/logical-replication.html",
+      "state": "OPENED",
+      "locator": "Chapter 29, lines 65–83",
+      "finding": "Документация PostgreSQL 18 описывает логическую репликацию через публикации и подписки. Это возможность upstream, не собственная инновация СберТеха.",
+      "product_ids": "PRD-010;PRD-012"
+    },
+    {
+      "url": "https://www.postgresql.org/docs/18/logical-replication-restrictions.html",
+      "state": "OPENED",
+      "locator": "29.8 Restrictions; переход из Chapter 29",
+      "finding": "В документации PostgreSQL 18 схема/DDL и состояние sequence исключены из логической репликации; схемы требуется синхронизировать отдельно. Ограничения upstream не переносятся автоматически на GraDeLy или Pangolin.",
+      "product_ids": "PRD-010;PRD-012"
+    },
+    {
+      "url": "https://postgrespro.ru/docs/enterprise/17/tde?lang=ru",
+      "state": "OPENED",
+      "locator": "G.13.1–G.13.8; раздел ограничений открыт дополнительным переходом",
+      "finding": "Документация Postgres Pro Enterprise 17 описывает pgpro_tde, отдельный пакет и ограничения резервного копирования. Наличие TDE у альтернативы подтверждено документом; сравнительная производительность не измерялась.",
+      "product_ids": "PRD-010"
+    },
+    {
+      "url": "https://platformv.sbertech.ru/docs/public/DPM/2.18.0/common/documents/about/about.html",
+      "state": "OPENED",
+      "locator": "Описание, lines 17–22",
+      "finding": "Руководство DPM 2.18.0 прямо называет Platform V Works::Orchestra R альтернативным наименованием DPM и указывает единственный компонент DPMS. Оба PRD-ID сохраняются; равенство всех версий и поставок не утверждается.",
+      "product_ids": "PRD-074;PRD-180"
+    },
+    {
+      "url": "https://reestr.registration.group/company/7736632467-sbertekh/",
+      "state": "INACCESSIBLE",
+      "locator": "web.open: tool internal error",
+      "finding": "Зеркало не открылось. 94 предоставленные записи не являются собственной первичной юридической проверкой.",
+      "product_ids": ""
+    },
+    {
+      "url": "https://reestr.digital.gov.ru/promo/owner/2840243/2750370/",
+      "state": "INACCESSIBLE",
+      "locator": "web.open: tool internal error",
+      "finding": "Первичный реестр не получен; сведения о правах не повышены до подтверждённых этой проверкой.",
+      "product_ids": "PRD-124;PRD-125;PRD-126;PRD-127;PRD-128;PRD-129"
+    },
+    {
+      "url": "https://gitverse.ru/sbertech/dataspace-ce/content/master/LICENSE",
+      "state": "INACCESSIBLE",
+      "locator": "web.open: tool internal error; дополнительный поиск дал страницу проекта, не текст LICENSE",
+      "finding": "Текст лицензии не получен. Предоставленное свидетельство о лицензии сохранено; собственной проверки текста/версии нет.",
+      "product_ids": "PRD-117"
+    },
+    {
+      "url": "https://sbertech.ru/products/it-resheniya",
+      "state": "OPENED",
+      "locator": "Раздел Решения для бизнеса и государства, lines 43–77",
+      "finding": "В каталоге СберТеха перечислены решения Сбера. Присутствие на витрине не доказывает авторство или исключительное право СберТеха.",
+      "product_ids": "PRD-124;PRD-125;PRD-126;PRD-127"
+    },
+    {
+      "url": "https://developers.sber.ru/docs/ru/policies/jazz",
+      "state": "OPENED",
+      "locator": "Обновлено 28.01.2026; преамбула и 1.8; lines 44–60",
+      "finding": "Опубликована оферта АО СберТех; лицензия определена как неисключительная сублицензия. Для договоров до октября 2025 указана другая оферта. Это не доказательство исключительных прав СберТеха на код.",
+      "product_ids": "PRD-129"
+    },
+    {
+      "url": "https://sbertech.ru/about/legal-info",
+      "state": "OPENED",
+      "locator": "Юридическая информация; переход из каталога",
+      "finding": "Получена юридическая страница компании; не является полной технической спецификацией продуктового портфеля.",
+      "product_ids": ""
+    },
+    {
+      "url": "https://platformv.sbertech.ru/products/it-resheniya/sber-process-mining",
+      "state": "OPENED",
+      "locator": "Редирект с прежнего пути analitika-dannyh; раздел инструментов, lines 160–208",
+      "finding": "Вендор описывает Task Mining как инструмент процессной аналитики. Отдельная продажа и независимый измеренный эффект этим не подтверждены.",
+      "product_ids": "PRD-124"
+    },
+    {
+      "url": "https://sbertech.ru/documents/platform-v-ocean-db/1.2.0",
+      "state": "OPENED",
+      "locator": "Platform V Ocean DB, lines 34–48; переход к странице О.К.Е.А.Н. и техническому индексу",
+      "finding": "Страница Platform V Ocean DB 1.2.0 прямо ссылается на Базу данных О.К.Е.А.Н. и указывает запись №33689. Это свидетельство связи названий у вендора; первичная карточка реестра проверяется отдельно.",
+      "product_ids": "PRD-018;PRD-019"
+    },
+    {
+      "url": "https://platformv.sbertech.ru/products/rabota-s-dannymi/oceanbase",
+      "state": "OPENED",
+      "locator": "FAQ, lines 130–152",
+      "finding": "Открыта страница О.К.Е.А.Н.; FAQ различает решение и upstream OceanBase. Публикация вендора не устанавливает полный бинарный diff, договорный SLA или измеренное превосходство.",
+      "product_ids": "PRD-018;PRD-019"
+    },
+    {
+      "url": "https://platformv.sbertech.ru/docs/public/OCN/1.2.0/common/index.html",
+      "state": "OPENED",
+      "locator": "Индекс Platform V Ocean DB 1.2.0, lines 23–48",
+      "finding": "Открыт технический индекс версии 1.2.0; полные руководства и лицензионные условия не вычитаны.",
+      "product_ids": "PRD-018;PRD-019"
+    },
+    {
+      "url": "https://reestr.digital.gov.ru/reestr/10836961/",
+      "state": "INACCESSIBLE",
+      "locator": "Переход по ссылке №33689 со страницы Ocean DB 1.2.0; tool internal error",
+      "finding": "Первичная карточка №33689 не получена. Сведения о регистрации остаются свидетельством вендора и вторичного зеркала, не собственной юридической верификацией.",
+      "product_ids": "PRD-018;PRD-019"
+    },
+    {
+      "url": "https://platformv.sbertech.ru/docs/public/OCN/1.2.0/common/documents/about/index.html",
+      "state": "OPENED",
+      "locator": "Переход из индекса OCN 1.2.0; содержание описания, lines 28–66",
+      "finding": "Открыто содержание описания Ocean DB 1.2.0 с разделами назначения, требований, функций и сценариев. Перечень ссылок не означает проверки каждого технического раздела.",
+      "product_ids": "PRD-018;PRD-019"
+    }
+  ]
+}

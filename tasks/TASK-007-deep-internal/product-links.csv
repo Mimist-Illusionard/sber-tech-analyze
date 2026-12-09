@@ -1,0 +1,17 @@
+﻿link_id,source_product_id,target_product_id,relation_kind,status,source_ids,note
+LINK-INT-001,PRD-417,PRD-089,uses,F,S-644,Подтверждена эксплуатация Flow в Операционном департаменте на момент кейса.
+LINK-INT-002,PRD-163,PRD-417,integrates_with,F,S-645,Интеграция портала с заявочным комплексом.
+LINK-INT-003,PRD-163,PRD-418,integrates_with,F,S-645,СЭД Тезис.
+LINK-INT-004,PRD-163,PRD-419,integrates_with,F,S-645,Роли пользователей.
+LINK-INT-005,PRD-417,PRD-421,integrates_with,F,S-644,Конфигурация 1С неизвестна.
+LINK-INT-006,PRD-417,PRD-420,integrates_with,F,S-644,Кадровые данные.
+LINK-INT-007,PRD-417,PRD-418,possible_sed_identity,I,S-644;S-645,"Кейс Flow не называет СЭД; Тезис — кандидат, не факт."
+LINK-INT-008,PRD-163,PRD-422,historical_predecessor,F,S-645,Прежний интранет.
+LINK-INT-009,PRD-425,PRD-168,uses,F,S-648,Запуск quality gates.
+LINK-INT-010,PRD-425,PRD-169,uses_historical,F,S-648,Список проверок до автоматизации.
+LINK-INT-011,PRD-425,PRD-010,supports_release_of,F,S-648,Команда Pangolin.
+LINK-INT-012,PRD-426,PRD-134,identity_candidate,H,S-649,Одно название; идентичность не установлена.
+LINK-INT-013,PRD-154,PRD-153,development_uses,F,S-650,Перенос логики в навыки.
+LINK-INT-014,PRD-154,PRD-399,related_glossary_candidate,H,S-650,Точное тождество глоссария публичному репозиторию не проверено.
+LINK-INT-015,PRD-430,PRD-312,supports_service,F,S-652,Подписка на отчеты.
+LINK-INT-016,PRD-166,PRD-051,related_direction,I,S-651;S-652,Точная установка MNC внутри лаборатории не доказана.

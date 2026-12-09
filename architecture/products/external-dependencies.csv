@@ -1,0 +1,6 @@
+﻿origin_file,origin_row,name,context,source_ids,status,note,original_source_ids
+tasks/TASK-007-deep-ai/external-dependencies.csv,2,Cloud.ru / Evolution Container Apps,PRD-079,S-245;S-247;S-249,F,Внешняя облачная инфраструктура; не приписывать собственность СберТеху.,S-245;S-247;S-249
+tasks/TASK-007-deep-ai/external-dependencies.csv,3,Evolution Foundation Models,PRD-079,S-244,F,"Поставщик моделей в документации; продукт группы/внешняя зависимость, правообладание отдельно.",S-244
+tasks/TASK-007-deep-ai/external-dependencies.csv,4,Red Mad Router,PRD-077;PRD-079,S-112;S-244,F,Интеграция/провайдер; не считать продуктом СберТеха.,S-112;S-244
+tasks/TASK-007-deep-ai/external-dependencies.csv,5,IntelliJ/PyCharm; VS Code; OpenVSX,PRD-155;PRD-069;PRD-078,S-226,F,Технологические основы и экосистемы; конкретная лицензия сборок отдельно.,S-226
+tasks/TASK-007-deep-ai/external-dependencies.csv,6,AI Gateway / IdP,PRD-144;PRD-211,S-198;S-160,F,Компоненты развёртывания; не объединять с Bifrost без проверки.,S-198;S-160

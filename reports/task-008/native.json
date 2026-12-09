@@ -1,0 +1,6291 @@
+{
+  "status": "PASS",
+  "mapping": [
+    {
+      "id": "PA-PRD-001",
+      "xml_id": "id-7adfb5e29ce84f969ab67ac50ae42871",
+      "type": "SystemSoftware",
+      "name": "DropApp",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-002",
+      "xml_id": "id-4a2b0dc2b58f404dad46a1d711ad4d3c",
+      "type": "Grouping",
+      "name": "SberLinux OS",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-003",
+      "xml_id": "id-d5827cb1ec484c4888e2e78ddc1ad35b",
+      "type": "SystemSoftware",
+      "name": "SberLinux OS Server",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-004",
+      "xml_id": "id-591ec85821d54a938606b5694c9614d3",
+      "type": "SystemSoftware",
+      "name": "SberLinux OS Core",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-005",
+      "xml_id": "id-7ac7d3dac9bb4994bdb4b7b372b9d2dc",
+      "type": "SystemSoftware",
+      "name": "Stack",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-006",
+      "xml_id": "id-619bc3eddcda48ceb23f1297b2b4bd05",
+      "type": "SystemSoftware",
+      "name": "S-UP",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-008",
+      "xml_id": "id-d54ba78ab91e42388aef76143a4f6347",
+      "type": "ApplicationComponent",
+      "name": "EVOLUTION",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-009",
+      "xml_id": "id-8cb05acb5bbb454ebf4c66cb581e3b6b",
+      "type": "SystemSoftware",
+      "name": "Failover",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-010",
+      "xml_id": "id-ade35a9bf5b04a978368db413d099d92",
+      "type": "SystemSoftware",
+      "name": "Pangolin DB",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-011",
+      "xml_id": "id-454ee59c72db4a92847db2e749c3ef86",
+      "type": "ApplicationComponent",
+      "name": "Kintsugi",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-012",
+      "xml_id": "id-61001c7a89094fa2b1c030bb2ac11932",
+      "type": "ApplicationComponent",
+      "name": "GraDeLy",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-013",
+      "xml_id": "id-0d8acf4733d24331b66168f62a0a552d",
+      "type": "SystemSoftware",
+      "name": "DataGrid",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-014",
+      "xml_id": "id-f7f59841157e40799435451b39eeb3d0",
+      "type": "ApplicationComponent",
+      "name": "Grid Center",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-015",
+      "xml_id": "id-af5c50ca85794d518162b6fb57790441",
+      "type": "SystemSoftware",
+      "name": "OLAP Analytics",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-016",
+      "xml_id": "id-632909fd996948e99d2ef72fd010f29b",
+      "type": "ApplicationComponent",
+      "name": "CopyWala",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-017",
+      "xml_id": "id-044e5e014d074005a2bb8b2c0c9e1d94",
+      "type": "SystemSoftware",
+      "name": "Distributed DB",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-019",
+      "xml_id": "id-e33d2031dfde4ede99c24f39ebc0cceb",
+      "type": "SystemSoftware",
+      "name": "О.К.Е.А.Н.",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-020",
+      "xml_id": "id-633a686ef3354b0f91231a5d9ae53938",
+      "type": "SystemSoftware",
+      "name": "Vector DB",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-021",
+      "xml_id": "id-490203d92d804833a0b715ba5461a714",
+      "type": "SystemSoftware",
+      "name": "DataMarts",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-022",
+      "xml_id": "id-7d2fde65a5c544a0a9ac42cb34496bb8",
+      "type": "SystemSoftware",
+      "name": "Radish",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-023",
+      "xml_id": "id-a08687d9649b4175bdf512b2653300f3",
+      "type": "SystemSoftware",
+      "name": "Search",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-024",
+      "xml_id": "id-1a441218e8f6415d8e01db09a2d32361",
+      "type": "SystemSoftware",
+      "name": "Archiving",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-026",
+      "xml_id": "id-9b055e10e0a247c4af7acc9fe1aa9ca9",
+      "type": "ApplicationComponent",
+      "name": "Application Sharding",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-027",
+      "xml_id": "id-f2e3f7678b844d9eb93a9614fe0127e6",
+      "type": "Artifact",
+      "name": "Persistence",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-028",
+      "xml_id": "id-18670f955be549368f483ea6baa19156",
+      "type": "SystemSoftware",
+      "name": "Index Search",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-029",
+      "xml_id": "id-31baa06a78564488bdd64951003d1a90",
+      "type": "Grouping",
+      "name": "Synapse",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-030",
+      "xml_id": "id-bd2cdbe882684828a02d5c1c8bd9b572",
+      "type": "SystemSoftware",
+      "name": "Synapse App Mesh",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-031",
+      "xml_id": "id-e0f6b9ff8ba04d29ad06632c4da5765a",
+      "type": "SystemSoftware",
+      "name": "Synapse API Mesh",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-032",
+      "xml_id": "id-e1ca46e2f5dc49f1b77ca22bbfb50ced",
+      "type": "SystemSoftware",
+      "name": "Synapse Service Mesh",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-033",
+      "xml_id": "id-c8c7bfee5a4f4f80925e875d1e10768c",
+      "type": "SystemSoftware",
+      "name": "Synapse Event Mesh",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-034",
+      "xml_id": "id-6ebbd65b1b5549e786fa184a01a05964",
+      "type": "SystemSoftware",
+      "name": "Synapse Messaging",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-035",
+      "xml_id": "id-c548965a953c44079995bc61fa3e47d8",
+      "type": "SystemSoftware",
+      "name": "Synapse Event-domain management",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-036",
+      "xml_id": "id-1079cf33ce784770880a3e52f45bf2a8",
+      "type": "SystemSoftware",
+      "name": "Synapse Event Transfer Service",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-037",
+      "xml_id": "id-02f47466d44941a0851f7eab503056a5",
+      "type": "SystemSoftware",
+      "name": "Synapse Streaming Event Processing",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-038",
+      "xml_id": "id-1e552d2c67b24c749c40502c47aaedc4",
+      "type": "SystemSoftware",
+      "name": "Synapse File Exchange",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-039",
+      "xml_id": "id-a3f8105e122f4b4e91d542e569968693",
+      "type": "SystemSoftware",
+      "name": "Synapse Enterprise Integration",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-040",
+      "xml_id": "id-046bc14031d440c6859bfa75e62a0093",
+      "type": "SystemSoftware",
+      "name": "Synapse Event replication",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-041",
+      "xml_id": "id-070ca716c4be4c238896b9fda78d90b6",
+      "type": "SystemSoftware",
+      "name": "Synapse Communications Transport",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-042",
+      "xml_id": "id-eedbc759f2d24b8db9a7d7285d7ba31b",
+      "type": "SystemSoftware",
+      "name": "Corax",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-043",
+      "xml_id": "id-007c7ec7df8a4f35b4231c842fc95fa9",
+      "type": "SystemSoftware",
+      "name": "SynGX",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-044",
+      "xml_id": "id-6ea8263dbad94985adf2084b41f43031",
+      "type": "SystemSoftware",
+      "name": "SynAI",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-045",
+      "xml_id": "id-637e8802e11f45ba81e421370b75aca8",
+      "type": "SystemSoftware",
+      "name": "IAM SE",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-046",
+      "xml_id": "id-35150aa18f4f42e9b243d112e80d048f",
+      "type": "SystemSoftware",
+      "name": "IDM",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-047",
+      "xml_id": "id-47e29417462e426f99c965ea34b479bf",
+      "type": "SystemSoftware",
+      "name": "SOWA",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-048",
+      "xml_id": "id-b8310a79a32e4f6aabec9e857da04b6e",
+      "type": "SystemSoftware",
+      "name": "SOWA AI",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-049",
+      "xml_id": "id-622da1630be248d58a917b5dfb825dee",
+      "type": "SystemSoftware",
+      "name": "Audit SE",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-050",
+      "xml_id": "id-8573ea024ab9466da7005f89f0522268",
+      "type": "SystemSoftware",
+      "name": "ASOC Control Center",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-051",
+      "xml_id": "id-7e45151877de48a6bca2e53a723eae96",
+      "type": "SystemSoftware",
+      "name": "Orchestrator for Security Services",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-052",
+      "xml_id": "id-7ec75e45a1e84ac49cc47b548a9229fe",
+      "type": "SystemSoftware",
+      "name": "One-Time-Token",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-053",
+      "xml_id": "id-5d88f71830a84cc2ad9d9cf554e32a89",
+      "type": "Grouping",
+      "name": "Works",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-054",
+      "xml_id": "id-31685f6908c2432b98847c5786506b24",
+      "type": "ApplicationComponent",
+      "name": "Works::TaskTracker",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-055",
+      "xml_id": "id-35535ccf49b540e582c4822893ead1e8",
+      "type": "ApplicationComponent",
+      "name": "Works::Wiki",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-056",
+      "xml_id": "id-909198d3b9374e2a9bc3e07018ffe194",
+      "type": "ApplicationComponent",
+      "name": "Works::SourceControl",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-057",
+      "xml_id": "id-b07809d1c73a46e5925db18b0477e3a5",
+      "type": "ApplicationComponent",
+      "name": "Works::CodeScanner",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-058",
+      "xml_id": "id-c3efc61e1e36436bbcb6787d6c38efd5",
+      "type": "ApplicationComponent",
+      "name": "Works::Architect",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-059",
+      "xml_id": "id-ab7eabdccd7c4b1c83e79873c244f05d",
+      "type": "ApplicationComponent",
+      "name": "Works::Architect Hub",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-060",
+      "xml_id": "id-895e0ded8ceb4d18be99589b620b9eb9",
+      "type": "ApplicationComponent",
+      "name": "Works::Artifactory",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-061",
+      "xml_id": "id-e2400e638ecb41bb8d96e51b3bd00dc9",
+      "type": "ApplicationComponent",
+      "name": "Test Data Management",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-062",
+      "xml_id": "id-069677d082ae41c495038de619bd03b4",
+      "type": "ApplicationComponent",
+      "name": "Overload",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-063",
+      "xml_id": "id-18a3aaafb94342feaafff30475824b90",
+      "type": "ApplicationComponent",
+      "name": "Works::OneWork",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-064",
+      "xml_id": "id-fb1c9af2e2da4870905582448efba164",
+      "type": "ApplicationComponent",
+      "name": "Works::Projects",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-065",
+      "xml_id": "id-e481709c191e48058473fa3d9e7fb238",
+      "type": "ApplicationComponent",
+      "name": "Works::TestCulture",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-066",
+      "xml_id": "id-0cbdfdbccd97455dad289032c8b5df43",
+      "type": "ApplicationComponent",
+      "name": "Works::Pipeliner",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-067",
+      "xml_id": "id-692bb5a8ab4c47dea38c2c7e370fe6fa",
+      "type": "ApplicationComponent",
+      "name": "Works::TestAPI",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-069",
+      "xml_id": "id-bcb572d1b7244b229f0cb983e7549438",
+      "type": "ApplicationComponent",
+      "name": "Works::GigaIDE Cloud",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-070",
+      "xml_id": "id-ab1a4bf6dd844b9ea506d3f650885a42",
+      "type": "ApplicationComponent",
+      "name": "Works::Liblic",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-073",
+      "xml_id": "id-e333f3cf1a1949d8907e4ca88c458595",
+      "type": "ApplicationComponent",
+      "name": "DevOps Tools",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-074",
+      "xml_id": "id-18be33cf4cd64d4cbf99069e5d0b486b",
+      "type": "ApplicationComponent",
+      "name": "DevOps Pipeline Management",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-075",
+      "xml_id": "id-1ab750e3000f48aaa815342753ce8619",
+      "type": "ApplicationComponent",
+      "name": "GetDocs",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-077",
+      "xml_id": "id-0b3e926bf8004a498bd10967f4fd70f2",
+      "type": "ApplicationComponent",
+      "name": "GigaCode",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-078",
+      "xml_id": "id-b538c4e08bb248f99bfb66781404c8ea",
+      "type": "ApplicationComponent",
+      "name": "GigaIDE Desktop PRO",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-081",
+      "xml_id": "id-a43f876eacdc4f1098ab6c4f137fbc46",
+      "type": "ApplicationComponent",
+      "name": "One UI",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-082",
+      "xml_id": "id-3b7b452830f2431899142570d5de55f7",
+      "type": "Artifact",
+      "name": "UI Kits",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-086",
+      "xml_id": "id-87b72e1a911e48ddbaea56d9eeb9193d",
+      "type": "ApplicationComponent",
+      "name": "UI Workflow",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-088",
+      "xml_id": "id-a6476d705a7c441c9f38adfe9c2c6b30",
+      "type": "Grouping",
+      "name": "Low-code",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-089",
+      "xml_id": "id-408b2820893a4edf8b2e992eee84492f",
+      "type": "ApplicationComponent",
+      "name": "Flow",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-090",
+      "xml_id": "id-7d4ea23600c749e4871463bfdf248745",
+      "type": "ApplicationComponent",
+      "name": "DataSpace",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-091",
+      "xml_id": "id-fa355dbeb9a143b790c4dbacc57229b3",
+      "type": "ApplicationComponent",
+      "name": "Product360",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-092",
+      "xml_id": "id-589a0454a50b4afb9d9b3131172d4440",
+      "type": "ApplicationComponent",
+      "name": "Product Pricing",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-093",
+      "xml_id": "id-ed0653db287340398cc3e4fd78afad81",
+      "type": "ApplicationComponent",
+      "name": "Batch",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-094",
+      "xml_id": "id-2c7774f4b8b44d6682b9b4942e844f9e",
+      "type": "ApplicationComponent",
+      "name": "Print",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-096",
+      "xml_id": "id-91a43ea18d454be88a55aeb3d6e75dd3",
+      "type": "ApplicationComponent",
+      "name": "Report Designer",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-097",
+      "xml_id": "id-c346c9082af84893be1aaf8ac39eac6f",
+      "type": "ApplicationComponent",
+      "name": "One Report",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-098",
+      "xml_id": "id-562b17d0c3424ad5a1e639f19592cada",
+      "type": "ApplicationComponent",
+      "name": "Exchange Rates",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-099",
+      "xml_id": "id-ac8cdd0f83d342a0899477f63eec2734",
+      "type": "ApplicationComponent",
+      "name": "Addresses",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-100",
+      "xml_id": "id-744b6b9bcb764386b87851e530b5d485",
+      "type": "ApplicationComponent",
+      "name": "Dictionaries",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-101",
+      "xml_id": "id-29cd99d164ec48f08facd33c4f0c1db1",
+      "type": "ApplicationComponent",
+      "name": "Content Management",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-102",
+      "xml_id": "id-e1ab3d022bb9453ba9579396f56beaef",
+      "type": "ApplicationComponent",
+      "name": "SessionsData",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-103",
+      "xml_id": "id-3c6c1b39f5c744048c7f76da82a0a9d6",
+      "type": "ApplicationComponent",
+      "name": "Asynchronous Tasks",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-104",
+      "xml_id": "id-feeb27ae5828485f9b31be1cc0d4067f",
+      "type": "ApplicationComponent",
+      "name": "One Desk",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-105",
+      "xml_id": "id-fa3a9dc8004743fd8a6443c028f94ca1",
+      "type": "ApplicationComponent",
+      "name": "Starting Manager",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-106",
+      "xml_id": "id-b350ba8fd4434c8cb53645efe5412a98",
+      "type": "ApplicationComponent",
+      "name": "Карта ветерана",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-107",
+      "xml_id": "id-63bf42d53ad0402fbfaad23b1e360d38",
+      "type": "ApplicationComponent",
+      "name": "Monitor",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-108",
+      "xml_id": "id-463be873293341be9f6b8522c4305f30",
+      "type": "ApplicationComponent",
+      "name": "View",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-109",
+      "xml_id": "id-8d1a361e1dfb4e3285626fca656cf76b",
+      "type": "ApplicationComponent",
+      "name": "Cost Calculator",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-110",
+      "xml_id": "id-978ecd30b52b42f486adc46fd3f30572",
+      "type": "ApplicationComponent",
+      "name": "Incident Manager",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-112",
+      "xml_id": "id-e632c7181e234c4bb0c3574a8edb4708",
+      "type": "ApplicationComponent",
+      "name": "Configuration",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-113",
+      "xml_id": "id-580d367dbdda490b90f579d53566be5b",
+      "type": "ApplicationComponent",
+      "name": "Controller Partner API",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-116",
+      "xml_id": "id-e3eb262bb6ed4f69af1331f75f9a82d3",
+      "type": "ApplicationComponent",
+      "name": "SynGX CE",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-117",
+      "xml_id": "id-a2c8d4b957574de989773290edfd8bea",
+      "type": "ApplicationComponent",
+      "name": "DataSpace CE",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-118",
+      "xml_id": "id-7da8c358b3874a86899f81bb4753b4f6",
+      "type": "ApplicationComponent",
+      "name": "KubeLatte CE",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-119",
+      "xml_id": "id-d39ede87687b4c77ad062c9cbbd2b4ad",
+      "type": "ApplicationComponent",
+      "name": "SyTester CE",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-120",
+      "xml_id": "id-db7fc5b81d74494eb69eb139395bf7ba",
+      "type": "Artifact",
+      "name": "Ignite-go-client",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-121",
+      "xml_id": "id-ec426b76446f40e7acecf57999fa2445",
+      "type": "Artifact",
+      "name": "Ignite-h2",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-122",
+      "xml_id": "id-aa413629862e4d3289e152189f1a1a0b",
+      "type": "Artifact",
+      "name": "UI Kit EDS",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-123",
+      "xml_id": "id-5801bbbb7e85409d9489f3a402b0f09b",
+      "type": "Artifact",
+      "name": "ZAPP",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-124",
+      "xml_id": "id-49ea400afafd432ebb08ff439e5ed476",
+      "type": "ApplicationComponent",
+      "name": "Процессная аналитика от Сбера",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-125",
+      "xml_id": "id-2c6b75c6cfe9448396a98c1860e1a9da",
+      "type": "ApplicationComponent",
+      "name": "Навигатор BI",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-126",
+      "xml_id": "id-b990bf4df7dd4b8d8ea056dda09bb969",
+      "type": "ApplicationComponent",
+      "name": "Data Tracker",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-127",
+      "xml_id": "id-1a141bbb41ed4ffa8f970e03940c19ac",
+      "type": "ApplicationComponent",
+      "name": "Data Science от Сбера",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-143",
+      "xml_id": "id-584eba8a8a72495fab079c17063bd52a",
+      "type": "Grouping",
+      "name": "ПАК СберТех и ENTERPRISE",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-155",
+      "xml_id": "id-3451e80c34c84f68b5eee95f451281b7",
+      "type": "Grouping",
+      "name": "GigaIDE",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-163",
+      "xml_id": "id-5b368a4dfe774c5698e92766118f5091",
+      "type": "ApplicationComponent",
+      "name": "Корпоративный портал СберТеха [кейс 2024]",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-164",
+      "xml_id": "id-3aa8652c1dee4b56a105f333d2a0b0ad",
+      "type": "ApplicationComponent",
+      "name": "Трайбы и подразделения [кейс 2024]",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-165",
+      "xml_id": "id-3098acf4476e4e80af500885a87d6802",
+      "type": "ApplicationComponent",
+      "name": "Сообщества [кейс 2024]",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-166",
+      "xml_id": "id-5e87875cb5fb49958cdaa36a32052ddb",
+      "type": "ApplicationComponent",
+      "name": "Песочница глубокого анализа ПО",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-167",
+      "xml_id": "id-6e0c4619c99d4261bacb33f4da327ed7",
+      "type": "ApplicationComponent",
+      "name": "Защищённый портал-репозиторий проверки ПО",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-170",
+      "xml_id": "id-094004351ae24c9c8fec4124f700f8fe",
+      "type": "ApplicationComponent",
+      "name": "Recovery Catalog",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-171",
+      "xml_id": "id-b9c87eab1055465f9872f236e31b88bd",
+      "type": "ApplicationComponent",
+      "name": "FUSE-драйвер CopyWala",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-172",
+      "xml_id": "id-97ffb0607e924ac18004975caf945f26",
+      "type": "ApplicationComponent",
+      "name": "Контейнер резервных копий CopyWala",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-173",
+      "xml_id": "id-b7b9866c46a64359b2f2ca215c823353",
+      "type": "ApplicationComponent",
+      "name": "Помощник по блокировкам",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-174",
+      "xml_id": "id-ea286cd020224d6a891f1b4263c485b1",
+      "type": "SystemSoftware",
+      "name": "Corax Schema Registry",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-175",
+      "xml_id": "id-9c4d64dd12ad4d9985f18d95288befbf",
+      "type": "SystemSoftware",
+      "name": "Corax MirrorMaker",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-176",
+      "xml_id": "id-15977ca755f24a85892046a503d0d60c",
+      "type": "SystemSoftware",
+      "name": "Corax UI",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-181",
+      "xml_id": "id-9bd93fe5ceb24a5fb9b8cf684cc27274",
+      "type": "ApplicationComponent",
+      "name": "Flow Engine",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-182",
+      "xml_id": "id-0885d62418e54f67b7e700d9ebb768c9",
+      "type": "ApplicationComponent",
+      "name": "Flow TaskList",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-183",
+      "xml_id": "id-c03f7d0ef8b1459dad9a57f4f3597ab0",
+      "type": "ApplicationComponent",
+      "name": "BPM User Plane",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-184",
+      "xml_id": "id-4af6524405a449cb9cf367de0dcb8214",
+      "type": "ApplicationComponent",
+      "name": "Flow Designer",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-185",
+      "xml_id": "id-cc871300717d440686e4abbc549bf8a6",
+      "type": "ApplicationComponent",
+      "name": "Плеер форм Flow",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-186",
+      "xml_id": "id-2fdd14fec15846ce8a30565e4eea6e64",
+      "type": "ApplicationComponent",
+      "name": "Конструктор веб-приложений Flow",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-190",
+      "xml_id": "id-12a04e6a9cd24d3d853b88dce991f761",
+      "type": "ApplicationComponent",
+      "name": "GitVerse Migration Tool (gmt)",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-194",
+      "xml_id": "id-8893627169524bfcb2a481394c49e957",
+      "type": "ApplicationComponent",
+      "name": "PipeWork (DPMS)",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-195",
+      "xml_id": "id-c5ea5ae5d99249d697a163a3d75efd7f",
+      "type": "ApplicationComponent",
+      "name": "RepoWork (RGSE)",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-196",
+      "xml_id": "id-7a60f24ada384de581b9169e59af1214",
+      "type": "ApplicationComponent",
+      "name": "FOSSWork (FOSE)",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-199",
+      "xml_id": "id-3b5419f74e6e43aba2bba2d5a2af85dd",
+      "type": "ApplicationComponent",
+      "name": "GigaCode для VS Code",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-200",
+      "xml_id": "id-2943f66bfe7841c7a37efe0457d52c0f",
+      "type": "ApplicationComponent",
+      "name": "GigaCode для GigaIDE и JetBrains",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-201",
+      "xml_id": "id-98b7350f89be483f86baf5829ca0511c",
+      "type": "ApplicationComponent",
+      "name": "GigaIDE Desktop Community",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-207",
+      "xml_id": "id-3d6d27bee7244caebdeaa16ca40d7053",
+      "type": "ApplicationInterface",
+      "name": "GitVerse MCP",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-213",
+      "xml_id": "id-7427f612cc05431cbde00f871962494b",
+      "type": "ApplicationFunction",
+      "name": "One Report: ИИ-агент",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-217",
+      "xml_id": "id-bebffad5bbcb4185895f30fdddffc76e",
+      "type": "SystemSoftware",
+      "name": "OLAP (OLAP)",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-218",
+      "xml_id": "id-e852c722dcfa4b57bf7513ce9fbc4ae0",
+      "type": "SystemSoftware",
+      "name": "MDX for OLAP (MDXK)",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-219",
+      "xml_id": "id-74c06019ea8c420eb2ef8ef58f17444c",
+      "type": "SystemSoftware",
+      "name": "SberOLAP Suite (SBOS)",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-220",
+      "xml_id": "id-05e32b6a68b941079079b7299c99c5fe",
+      "type": "SystemSoftware",
+      "name": "DataMarts (DTMS)",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-235",
+      "xml_id": "id-5420b876ba85406e8076d38cb5e77854",
+      "type": "SystemSoftware",
+      "name": "Adapter Exchange Lite (AELT)",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-236",
+      "xml_id": "id-c43838efa49b4aa6b50682e53cc73ca8",
+      "type": "SystemSoftware",
+      "name": "App Hub Application Controller (AHAC)",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-237",
+      "xml_id": "id-aadbf1d568914c22ade9c39de7ed35cd",
+      "type": "SystemSoftware",
+      "name": "JMS Gateway (ASGT)",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-238",
+      "xml_id": "id-eacabb1bc517434f899df897f29fef4b",
+      "type": "SystemSoftware",
+      "name": "Сбор и анализ метрик (GATM)",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-239",
+      "xml_id": "id-3b584e0caa0d4b918312cf5ae338a74f",
+      "type": "SystemSoftware",
+      "name": "JDBC Gateway (JDBC)",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-240",
+      "xml_id": "id-4e6d071878cc4749abbd77c72101860d",
+      "type": "SystemSoftware",
+      "name": "Граничный прокси (IGEG)",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-241",
+      "xml_id": "id-4761063a6e144e22a9d6e5b104a751d1",
+      "type": "SystemSoftware",
+      "name": "Управление ключами и сертификатами (KACM)",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-242",
+      "xml_id": "id-464be624ccce425daeb47843d3818785",
+      "type": "SystemSoftware",
+      "name": "KubeLatte (KBLT)",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-243",
+      "xml_id": "id-0285aec2efe94b26a3ebca582b8ba6f2",
+      "type": "SystemSoftware",
+      "name": "Kafka Gateway (KFGT)",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-244",
+      "xml_id": "id-cbb3496185f14c289109886de607904b",
+      "type": "SystemSoftware",
+      "name": "Low-Code Integration Designer (LIND)",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-245",
+      "xml_id": "id-02b1453e38964334ae341db038bd4e19",
+      "type": "SystemSoftware",
+      "name": "MarketPlace Service Mesh (MPSM)",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-246",
+      "xml_id": "id-1dfa8d5c3a0f4b7db866fc00866638a0",
+      "type": "SystemSoftware",
+      "name": "1C Universal Integration Plugin (OCPL)",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-247",
+      "xml_id": "id-67d7fcb6857540359f521e08f1910130",
+      "type": "SystemSoftware",
+      "name": "Управление политиками / Istio SE (POLM)",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-248",
+      "xml_id": "id-a7c0ed4d6c144786b10b9f1c403a8d5d",
+      "type": "SystemSoftware",
+      "name": "SAP Gateway (SAPG)",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-249",
+      "xml_id": "id-d42f7efbf60d418ab9f5f4556575205f",
+      "type": "SystemSoftware",
+      "name": "Synapse Distributed Transaction Manager (SDTM)",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-250",
+      "xml_id": "id-049f77f7febe44048c3a0f4b07d5c753",
+      "type": "SystemSoftware",
+      "name": "Сервисный прокси (SVPX)",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-251",
+      "xml_id": "id-8ac4880e9e734dea86211d9b432388c7",
+      "type": "SystemSoftware",
+      "name": "Synapse Ansible Provider (SYAP)",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-252",
+      "xml_id": "id-f355ceed7e374dd7ba77e428a30ad63c",
+      "type": "SystemSoftware",
+      "name": "Synapse operator (SYOP)",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-253",
+      "xml_id": "id-40299730038c4bd29c37bd2104cecb14",
+      "type": "SystemSoftware",
+      "name": "SyTester (SYTE)",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-254",
+      "xml_id": "id-0a8fd43ed61441eeb3439cd9e428c1bc",
+      "type": "SystemSoftware",
+      "name": "Visual SSM (VISL)",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-255",
+      "xml_id": "id-bab9bae231b242dba19da5dc221981b5",
+      "type": "SystemSoftware",
+      "name": "Синапс.Брокер сообщений (SMBX)",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-256",
+      "xml_id": "id-9256eebe2e7948dda1ff4ac040084534",
+      "type": "SystemSoftware",
+      "name": "File Exchange Integration Adapter (FXIA)",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-257",
+      "xml_id": "id-2a5e31c750e346cb82c17c89dc5f8ced",
+      "type": "SystemSoftware",
+      "name": "MICRo Integration Runtime (MICR)",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-277",
+      "xml_id": "id-3058b6464def40ae89d5e2a89e8dd105",
+      "type": "SystemSoftware",
+      "name": "Corax (KFKA)",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-279",
+      "xml_id": "id-f7454fad4e874fb68fa793b7a2ca5f85",
+      "type": "SystemSoftware",
+      "name": "SynAI Autoscaler",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-280",
+      "xml_id": "id-36d7ed54c29945a4817a5039919ea155",
+      "type": "SystemSoftware",
+      "name": "Metrics Predictor (PREM)",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-281",
+      "xml_id": "id-7aa762c145b3454691935d699ab119fe",
+      "type": "SystemSoftware",
+      "name": "Workload Digital Twin (WLDT)",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-310",
+      "xml_id": "id-4a288acbb583445ba3ea16802f1c602c",
+      "type": "BusinessService",
+      "name": "Лаборатория проверки ПО — экспертная услуга",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-311",
+      "xml_id": "id-d2535596988741ffa36099674eb714d4",
+      "type": "ApplicationComponent",
+      "name": "Лаборатория проверки ПО — поставка в контур заказчика",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-312",
+      "xml_id": "id-b3cb66d5d77242f4ba5628817bf380b7",
+      "type": "BusinessService",
+      "name": "Лаборатория проверки ПО — подписка на отчеты",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-314",
+      "xml_id": "id-1eb18671ce034cdd9cffb87ad5390a7d",
+      "type": "SystemSoftware",
+      "name": "K8S Core (K8SC)",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-315",
+      "xml_id": "id-ca19590e66544d56a61827fd998cf77d",
+      "type": "SystemSoftware",
+      "name": "Utilities (K8SU)",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-316",
+      "xml_id": "id-f3fc25f44f3c4950b08956580ae01d97",
+      "type": "SystemSoftware",
+      "name": "HyperSight (K8SO)",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-317",
+      "xml_id": "id-308135fd7eaf47a79d8d1774ee933392",
+      "type": "SystemSoftware",
+      "name": "K8S Artificial Intelligence (K8SI)",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-318",
+      "xml_id": "id-f3dfe2e3c179498d803dc82baf6ceb03",
+      "type": "SystemSoftware",
+      "name": "DropApp Certified (K8SF)",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-319",
+      "xml_id": "id-28e4c59e6e394ba9b3347504acb140b3",
+      "type": "SystemSoftware",
+      "name": "DropApp Plus (K8SP)",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-377",
+      "xml_id": "id-5b7895728dd34393b06bded4c209e123",
+      "type": "Artifact",
+      "name": "Report Kit",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-384",
+      "xml_id": "id-ad63e303121f42b181e1b060a7747489",
+      "type": "ApplicationComponent",
+      "name": "FIAS — поиск адресов",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-385",
+      "xml_id": "id-121a8cdf09ae47149f1b40e97c545a6e",
+      "type": "ApplicationComponent",
+      "name": "DDOW — загрузка справочников",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-392",
+      "xml_id": "id-d81d5ef6da0741c1b89306723a177377",
+      "type": "ApplicationComponent",
+      "name": "UIUF — UFSUI",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-393",
+      "xml_id": "id-676e9b359701407b8eafa07e7ce530ed",
+      "type": "ApplicationComponent",
+      "name": "ENDS — инженерная дизайн-система",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-394",
+      "xml_id": "id-6fe4f892f6e742d49a0e00ef095dde66",
+      "type": "ApplicationComponent",
+      "name": "STLR — Styler",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-398",
+      "xml_id": "id-bad50f90037146debf15ccace3183fd9",
+      "type": "Artifact",
+      "name": "UI Kit CE",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-399",
+      "xml_id": "id-adca5adb967443b59b409499d6836a19",
+      "type": "ApplicationComponent",
+      "name": "it-glossary",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-402",
+      "xml_id": "id-4263c5f104f749f4a775471c668e9028",
+      "type": "Artifact",
+      "name": "dataspace-builder",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-403",
+      "xml_id": "id-97e35e8b2c544409a86afa2464b5025c",
+      "type": "Artifact",
+      "name": "dataspace-app",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-404",
+      "xml_id": "id-d0af360ff4b742269cacc6961a2b02a0",
+      "type": "Artifact",
+      "name": "ru.sbertech.dataspace.sdk:pprb-client-bom",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-405",
+      "xml_id": "id-8909b6b7d2ca441b8c7046f989dbeff8",
+      "type": "ApplicationComponent",
+      "name": "Агент логирования от Сбера (Task Mining)",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-406",
+      "xml_id": "id-ec079b4119ca44b4ac13d2e3500ee2d6",
+      "type": "BusinessService",
+      "name": "Пилотный проект Процессной аналитики",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-407",
+      "xml_id": "id-e28fff8c46354511a0d584495ead3da6",
+      "type": "BusinessService",
+      "name": "Цифровой аудит Процессной аналитики",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-408",
+      "xml_id": "id-89b21eabbd2c47758f66e728c19849be",
+      "type": "ApplicationFunction",
+      "name": "AI-агент / AI-ассистент Process Mining",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-410",
+      "xml_id": "id-4cae646c3b9e4d6cb6e3159604f5b6e6",
+      "type": "Artifact",
+      "name": "SaluteJazz SDK",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-411",
+      "xml_id": "id-23c9954fbaf54bb79d4c064a1d8f348c",
+      "type": "Artifact",
+      "name": "GitVerse Go SDK",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-412",
+      "xml_id": "id-fe7a3bb1674d4451aa5ee80a7ca9de14",
+      "type": "ApplicationComponent",
+      "name": "GitVerse REST API Description",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-417",
+      "xml_id": "id-2e18b5d1357b409897a21f12ef36cbe1",
+      "type": "ApplicationComponent",
+      "name": "Заявочный комплекс СберТеха [кейс 2024]",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-418",
+      "xml_id": "id-55eaddf0c6ae4d20a3e7307d9ba50f7e",
+      "type": "ApplicationComponent",
+      "name": "Тезис (СЭД СберТеха) [кейс 2024]",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-419",
+      "xml_id": "id-62515386612b4a3b870d04419b889008",
+      "type": "ApplicationComponent",
+      "name": "UserManager [кейс 2024]",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "PA-PRD-422",
+      "xml_id": "id-b970756c4a04441390c87f51be930c0e",
+      "type": "ApplicationComponent",
+      "name": "SharePoint — прежний интранет [кейс 2024]",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "GRP8-PORTFOLIO",
+      "xml_id": "id-9a4b2dc201664ad488b74e39f4927c2a",
+      "type": "Grouping",
+      "name": "Продуктовый портфель: исследовательский охват",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "GRP8-2",
+      "xml_id": "id-8ee0e3a61f704fdb8bb320d33d4c9fe0",
+      "type": "Grouping",
+      "name": "Platform V Works и GitVerse",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "GRP8-3",
+      "xml_id": "id-d5c24cb12cd34f63a6e6bd56bebfbe5e",
+      "type": "Grouping",
+      "name": "AI/ML",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "GRP8-4",
+      "xml_id": "id-1da532373d004ec2a1333037216665e7",
+      "type": "Grouping",
+      "name": "Управление данными",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "GRP8-5",
+      "xml_id": "id-5bea2fde49284476a01ea48502867c21",
+      "type": "Grouping",
+      "name": "Synapse и интеграция",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "GRP8-6",
+      "xml_id": "id-b968f277a9524eb4b0b6fd84dc24a49c",
+      "type": "Grouping",
+      "name": "Информационная безопасность",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "GRP8-7",
+      "xml_id": "id-e998fd62457e46be8a4546b594f4cf70",
+      "type": "Grouping",
+      "name": "Инфраструктура",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "GRP8-8",
+      "xml_id": "id-5a493dc5e78841a4a0503d9ddcd4e5ef",
+      "type": "Grouping",
+      "name": "Эксплуатация и мониторинг",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "GRP8-9",
+      "xml_id": "id-ba62d1ff4be549a8b94b25b21ebaae6b",
+      "type": "Grouping",
+      "name": "Low-code и прикладные решения",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "GRP8-10",
+      "xml_id": "id-bae5edd498e14afcb01e0c9a9465e6e1",
+      "type": "Grouping",
+      "name": "OSS и инженерные артефакты",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "GRP8-11",
+      "xml_id": "id-5ee8561b9de84a4d8f3ffc8c525d4c64",
+      "type": "Grouping",
+      "name": "Решения группы и партнёров",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "GRP8-12",
+      "xml_id": "id-6f325cc071134929a2543fad20a02b64",
+      "type": "Grouping",
+      "name": "Внутренние ИС: датированные публичные кейсы",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "GRP8-18",
+      "xml_id": "id-a8bbba34f22a47f494a15fbc9ca165c3",
+      "type": "Grouping",
+      "name": "Исторические свидетельства",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "FN8-PRD-089",
+      "xml_id": "id-d82a76e19bf84a4a8b3a67cdd7673a29",
+      "type": "ApplicationFunction",
+      "name": "Исполнение моделей бизнес-процессов",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "SVC8-PRD-089",
+      "xml_id": "id-624502f3530b43e79d799318cc4b4438",
+      "type": "ApplicationService",
+      "name": "Автоматизация бизнес-процессов",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "FN8-PRD-030",
+      "xml_id": "id-141054a6a7a34b179b74f94211b51fc7",
+      "type": "TechnologyFunction",
+      "name": "Обеспечение интеграционных взаимодействий",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "SVC8-PRD-030",
+      "xml_id": "id-ff1d49abec614542a600c9901daff466",
+      "type": "TechnologyService",
+      "name": "Интеграционное взаимодействие приложений",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "FN8-PRD-001",
+      "xml_id": "id-fb21faf5531e432c8fdbb22e9722db96",
+      "type": "TechnologyFunction",
+      "name": "Управление контейнерными приложениями",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "SVC8-PRD-001",
+      "xml_id": "id-f499342154d44d26b16c993b61eccf84",
+      "type": "TechnologyService",
+      "name": "Оркестрация контейнерных приложений",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "FN8-PRD-042",
+      "xml_id": "id-0ca5f7b83bb84a86b4ea711f8a92c37e",
+      "type": "TechnologyFunction",
+      "name": "Приём и доставка сообщений",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "SVC8-PRD-042",
+      "xml_id": "id-08e301e6e9f64b8e8e698733e4fcda54",
+      "type": "TechnologyService",
+      "name": "Публикация и подписка на сообщения",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "FN8-PRD-114",
+      "xml_id": "id-7417573c16274374824457c8d4b79772",
+      "type": "ApplicationFunction",
+      "name": "Совместная работа с кодом",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "SVC8-PRD-114",
+      "xml_id": "id-24ad657d46e343aea6e9b2d05304c9ab",
+      "type": "ApplicationService",
+      "name": "Среда совместной разработки GitVerse",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "OFFER8-PRD-001",
+      "xml_id": "id-c6f4fd8bcb874e77a0ddba34b000ca74",
+      "type": "Product",
+      "name": "Лицензионное предложение DropApp",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "OFFER8-PRD-010",
+      "xml_id": "id-827a4b5febfd4215926820991e15a41c",
+      "type": "Product",
+      "name": "Лицензионное предложение Pangolin DB",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "OFFER8-PRD-089",
+      "xml_id": "id-a838b62f1b8c403c95017bca7820efc1",
+      "type": "Product",
+      "name": "Лицензионное предложение Flow",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "CAP8-01",
+      "xml_id": "id-ad919cb5c1da4a41959e9b558ab37cdf",
+      "type": "Capability",
+      "name": "Развитие платформенного программного обеспечения",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "CAP8-02",
+      "xml_id": "id-3d31e5fe42e8410cb64657b57d75b0a5",
+      "type": "Capability",
+      "name": "Предоставление среды совместной разработки",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "CAP8-03",
+      "xml_id": "id-a31fd10e3e7643e3a77ce3623fb3ad9f",
+      "type": "Capability",
+      "name": "Техническое сопровождение программных решений",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "R8-SCOPE",
+      "xml_id": "id-9083d0bdcc66447382e73c29c263ef28",
+      "type": "AssociationRelationship",
+      "name": "Исследовательский охват",
+      "status": "I",
+      "source": "ENT-001",
+      "target": "GRP8-PORTFOLIO",
+      "created": false
+    },
+    {
+      "id": "R8-GROUP-2",
+      "xml_id": "id-415b5b90a1af4a93a7a01ed15d84b406",
+      "type": "AggregationRelationship",
+      "name": "Классификация",
+      "status": "I",
+      "source": "GRP8-PORTFOLIO",
+      "target": "GRP8-2",
+      "created": false
+    },
+    {
+      "id": "R8-GROUP-3",
+      "xml_id": "id-973493a36e464b31ba6d03228eee57c5",
+      "type": "AggregationRelationship",
+      "name": "Классификация",
+      "status": "I",
+      "source": "GRP8-PORTFOLIO",
+      "target": "GRP8-3",
+      "created": false
+    },
+    {
+      "id": "R8-GROUP-4",
+      "xml_id": "id-e59b41d886a949bdaf90ba09ffa977bc",
+      "type": "AggregationRelationship",
+      "name": "Классификация",
+      "status": "I",
+      "source": "GRP8-PORTFOLIO",
+      "target": "GRP8-4",
+      "created": false
+    },
+    {
+      "id": "R8-GROUP-5",
+      "xml_id": "id-533ef2da029845f0ab315b51a980c65d",
+      "type": "AggregationRelationship",
+      "name": "Классификация",
+      "status": "I",
+      "source": "GRP8-PORTFOLIO",
+      "target": "GRP8-5",
+      "created": false
+    },
+    {
+      "id": "R8-GROUP-6",
+      "xml_id": "id-caab35e3576743be94f75cab0c097e67",
+      "type": "AggregationRelationship",
+      "name": "Классификация",
+      "status": "I",
+      "source": "GRP8-PORTFOLIO",
+      "target": "GRP8-6",
+      "created": false
+    },
+    {
+      "id": "R8-GROUP-7",
+      "xml_id": "id-9bde242247c24c61b01d13a4c7fbb9a5",
+      "type": "AggregationRelationship",
+      "name": "Классификация",
+      "status": "I",
+      "source": "GRP8-PORTFOLIO",
+      "target": "GRP8-7",
+      "created": false
+    },
+    {
+      "id": "R8-GROUP-8",
+      "xml_id": "id-3d40ee8d1a81491b88ef8f116d5515b5",
+      "type": "AggregationRelationship",
+      "name": "Классификация",
+      "status": "I",
+      "source": "GRP8-PORTFOLIO",
+      "target": "GRP8-8",
+      "created": false
+    },
+    {
+      "id": "R8-GROUP-9",
+      "xml_id": "id-777c39abd12e46b9ba2353cb9722611d",
+      "type": "AggregationRelationship",
+      "name": "Классификация",
+      "status": "I",
+      "source": "GRP8-PORTFOLIO",
+      "target": "GRP8-9",
+      "created": false
+    },
+    {
+      "id": "R8-GROUP-10",
+      "xml_id": "id-95f28218b2ad4f01bbe486aa07813e58",
+      "type": "AggregationRelationship",
+      "name": "Классификация",
+      "status": "I",
+      "source": "GRP8-PORTFOLIO",
+      "target": "GRP8-10",
+      "created": false
+    },
+    {
+      "id": "R8-GROUP-11",
+      "xml_id": "id-16961671b5174f3285434bee0076e513",
+      "type": "AggregationRelationship",
+      "name": "Классификация",
+      "status": "I",
+      "source": "GRP8-PORTFOLIO",
+      "target": "GRP8-11",
+      "created": false
+    },
+    {
+      "id": "R8-GROUP-12",
+      "xml_id": "id-5b5276f98e2c4061a88167e1c30e5564",
+      "type": "AggregationRelationship",
+      "name": "Классификация",
+      "status": "I",
+      "source": "GRP8-PORTFOLIO",
+      "target": "GRP8-12",
+      "created": false
+    },
+    {
+      "id": "R8-GROUP-18",
+      "xml_id": "id-ad2f8ab3e9cd450ea1abc7d9af2d3afb",
+      "type": "AggregationRelationship",
+      "name": "Классификация",
+      "status": "I",
+      "source": "GRP8-PORTFOLIO",
+      "target": "GRP8-18",
+      "created": false
+    },
+    {
+      "id": "R8-PRREL-009",
+      "xml_id": "id-4d4450f6b5124c74be0e6daafa484b4e",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав",
+      "status": "I",
+      "source": "PA-PRD-042",
+      "target": "PA-PRD-174",
+      "created": false
+    },
+    {
+      "id": "R8-PRREL-010",
+      "xml_id": "id-323f2090681a4f7f93aea5d7be9d0a46",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав",
+      "status": "I",
+      "source": "PA-PRD-042",
+      "target": "PA-PRD-176",
+      "created": false
+    },
+    {
+      "id": "R8-T7B-L-002",
+      "xml_id": "id-c5b1c961563b4513ac56863863a23c8d",
+      "type": "AssociationRelationship",
+      "name": "Документированная структурная интеграция",
+      "status": "I",
+      "source": "PA-PRD-054",
+      "target": "PA-PRD-065",
+      "created": false
+    },
+    {
+      "id": "R8-T7B-L-003",
+      "xml_id": "id-016f81c0a363479fb2ad9cdbf9a8b062",
+      "type": "AssociationRelationship",
+      "name": "Документированная структурная интеграция",
+      "status": "I",
+      "source": "PA-PRD-054",
+      "target": "PA-PRD-056",
+      "created": false
+    },
+    {
+      "id": "R8-T7B-L-007",
+      "xml_id": "id-d46d06e811ae407e977f8d9cc1deb909",
+      "type": "AssociationRelationship",
+      "name": "Документированная структурная интеграция",
+      "status": "I",
+      "source": "PA-PRD-060",
+      "target": "PA-PRD-066",
+      "created": false
+    },
+    {
+      "id": "R8-T7B-L-008",
+      "xml_id": "id-21aa7e512f67421691ece6285129b2bf",
+      "type": "AssociationRelationship",
+      "name": "Документированная структурная интеграция",
+      "status": "I",
+      "source": "PA-PRD-060",
+      "target": "PA-PRD-070",
+      "created": false
+    },
+    {
+      "id": "R8-T7B-L-015",
+      "xml_id": "id-5730cfd988b24355999e23f4ae14fd78",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав",
+      "status": "I",
+      "source": "PA-PRD-114",
+      "target": "PA-PRD-190",
+      "created": false
+    },
+    {
+      "id": "R8-T7B-L-020",
+      "xml_id": "id-b00ce03fa9f24d17a71f462e0678eb64",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав",
+      "status": "I",
+      "source": "PA-PRD-060",
+      "target": "PA-PRD-195",
+      "created": false
+    },
+    {
+      "id": "R8-T7B-L-021",
+      "xml_id": "id-0c0fe125042248ff8ec2abfa2318d9a0",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав",
+      "status": "I",
+      "source": "PA-PRD-070",
+      "target": "PA-PRD-196",
+      "created": false
+    },
+    {
+      "id": "R8-T7D-L-004",
+      "xml_id": "id-2909ae0716fe47738a43299ff00255c9",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав",
+      "status": "I",
+      "source": "PA-PRD-015",
+      "target": "PA-PRD-217",
+      "created": false
+    },
+    {
+      "id": "R8-T7D-L-005",
+      "xml_id": "id-4b36c6d33bea47c5a0dd09e7c611b7ff",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав",
+      "status": "I",
+      "source": "PA-PRD-015",
+      "target": "PA-PRD-218",
+      "created": false
+    },
+    {
+      "id": "R8-T7D-L-006",
+      "xml_id": "id-3a48a19d9656493088190e6e19407a08",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав",
+      "status": "I",
+      "source": "PA-PRD-015",
+      "target": "PA-PRD-219",
+      "created": false
+    },
+    {
+      "id": "R8-T7D-L-007",
+      "xml_id": "id-6c66725fcdaa4e888cc596b5bc0ab660",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав",
+      "status": "I",
+      "source": "PA-PRD-015",
+      "target": "PA-PRD-220",
+      "created": false
+    },
+    {
+      "id": "R8-T7S-L-012",
+      "xml_id": "id-689d6d95e6f346f79719d1f8d547871c",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав",
+      "status": "I",
+      "source": "PA-PRD-030",
+      "target": "PA-PRD-235",
+      "created": false
+    },
+    {
+      "id": "R8-T7S-L-013",
+      "xml_id": "id-3604df24a94c4f1eb169be5914a38ce8",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав",
+      "status": "I",
+      "source": "PA-PRD-030",
+      "target": "PA-PRD-236",
+      "created": false
+    },
+    {
+      "id": "R8-T7S-L-014",
+      "xml_id": "id-1906d956f96e4372855aec59acaf3c48",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав",
+      "status": "I",
+      "source": "PA-PRD-039",
+      "target": "PA-PRD-236",
+      "created": false
+    },
+    {
+      "id": "R8-T7S-L-015",
+      "xml_id": "id-d055e0188f1847c5a48677c09afeee77",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав",
+      "status": "I",
+      "source": "PA-PRD-030",
+      "target": "PA-PRD-237",
+      "created": false
+    },
+    {
+      "id": "R8-T7S-L-016",
+      "xml_id": "id-74fabadb79a0498287f8ec2edd42733f",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав",
+      "status": "I",
+      "source": "PA-PRD-030",
+      "target": "PA-PRD-238",
+      "created": false
+    },
+    {
+      "id": "R8-T7S-L-017",
+      "xml_id": "id-18ff7e2308df4a5fb0ae04300faf4d08",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав",
+      "status": "I",
+      "source": "PA-PRD-030",
+      "target": "PA-PRD-239",
+      "created": false
+    },
+    {
+      "id": "R8-T7S-L-018",
+      "xml_id": "id-ab7cbe8b28d6495bb9e9fcc44b4ce14d",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав",
+      "status": "I",
+      "source": "PA-PRD-030",
+      "target": "PA-PRD-240",
+      "created": false
+    },
+    {
+      "id": "R8-T7S-L-019",
+      "xml_id": "id-fa394abb5e404a6791a0975219b125d7",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав",
+      "status": "I",
+      "source": "PA-PRD-032",
+      "target": "PA-PRD-240",
+      "created": false
+    },
+    {
+      "id": "R8-T7S-L-020",
+      "xml_id": "id-1c2e3143faa5478e82b5967c1f7c2c96",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав",
+      "status": "I",
+      "source": "PA-PRD-030",
+      "target": "PA-PRD-241",
+      "created": false
+    },
+    {
+      "id": "R8-T7S-L-021",
+      "xml_id": "id-c1b6b4f4118441f3a95393457c7cfef5",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав",
+      "status": "I",
+      "source": "PA-PRD-030",
+      "target": "PA-PRD-242",
+      "created": false
+    },
+    {
+      "id": "R8-T7S-L-022",
+      "xml_id": "id-cb6b65e9b5cd45e299181506d8b9056b",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав",
+      "status": "I",
+      "source": "PA-PRD-032",
+      "target": "PA-PRD-242",
+      "created": false
+    },
+    {
+      "id": "R8-T7S-L-023",
+      "xml_id": "id-043dcf4e3f8d412db5585adbc621024d",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав",
+      "status": "I",
+      "source": "PA-PRD-030",
+      "target": "PA-PRD-243",
+      "created": false
+    },
+    {
+      "id": "R8-T7S-L-024",
+      "xml_id": "id-c8fca29573764eb499c4e6d0f285f7a5",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав",
+      "status": "I",
+      "source": "PA-PRD-039",
+      "target": "PA-PRD-243",
+      "created": false
+    },
+    {
+      "id": "R8-T7S-L-025",
+      "xml_id": "id-606256efd9db4a90a8d3811f80bd6770",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав",
+      "status": "I",
+      "source": "PA-PRD-030",
+      "target": "PA-PRD-244",
+      "created": false
+    },
+    {
+      "id": "R8-T7S-L-026",
+      "xml_id": "id-a12c5503f9524478b942fec2be7b6bc9",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав",
+      "status": "I",
+      "source": "PA-PRD-039",
+      "target": "PA-PRD-244",
+      "created": false
+    },
+    {
+      "id": "R8-T7S-L-027",
+      "xml_id": "id-9bcba4f89ab84534b69ac99dcf7fbe73",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав",
+      "status": "I",
+      "source": "PA-PRD-030",
+      "target": "PA-PRD-245",
+      "created": false
+    },
+    {
+      "id": "R8-T7S-L-028",
+      "xml_id": "id-be141f1738184fc88a9008180bd749f8",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав",
+      "status": "I",
+      "source": "PA-PRD-031",
+      "target": "PA-PRD-245",
+      "created": false
+    },
+    {
+      "id": "R8-T7S-L-029",
+      "xml_id": "id-aee74dcbdda5412896d793f90941de16",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав",
+      "status": "I",
+      "source": "PA-PRD-039",
+      "target": "PA-PRD-245",
+      "created": false
+    },
+    {
+      "id": "R8-T7S-L-030",
+      "xml_id": "id-8c69e952603d4de0a60d83fb7c38405e",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав",
+      "status": "I",
+      "source": "PA-PRD-030",
+      "target": "PA-PRD-246",
+      "created": false
+    },
+    {
+      "id": "R8-T7S-L-031",
+      "xml_id": "id-6267073635c84f3a855c55895a88eb09",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав",
+      "status": "I",
+      "source": "PA-PRD-030",
+      "target": "PA-PRD-247",
+      "created": false
+    },
+    {
+      "id": "R8-T7S-L-032",
+      "xml_id": "id-e3c73a5e6e4247c5b0d65f89ba3b6cef",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав",
+      "status": "I",
+      "source": "PA-PRD-032",
+      "target": "PA-PRD-247",
+      "created": false
+    },
+    {
+      "id": "R8-T7S-L-033",
+      "xml_id": "id-0a8ff9de6cec4c618ed6123f84417db1",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав",
+      "status": "I",
+      "source": "PA-PRD-030",
+      "target": "PA-PRD-248",
+      "created": false
+    },
+    {
+      "id": "R8-T7S-L-034",
+      "xml_id": "id-f4793c0d79d3403b844e91066f7a87bf",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав",
+      "status": "I",
+      "source": "PA-PRD-030",
+      "target": "PA-PRD-249",
+      "created": false
+    },
+    {
+      "id": "R8-T7S-L-035",
+      "xml_id": "id-766d0cd4777b4925bffda6b50db8dbbf",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав",
+      "status": "I",
+      "source": "PA-PRD-039",
+      "target": "PA-PRD-249",
+      "created": false
+    },
+    {
+      "id": "R8-T7S-L-036",
+      "xml_id": "id-fba065f44e354851980ba0fce4751502",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав",
+      "status": "I",
+      "source": "PA-PRD-030",
+      "target": "PA-PRD-250",
+      "created": false
+    },
+    {
+      "id": "R8-T7S-L-037",
+      "xml_id": "id-130fae46176c4c279a485518cabec5d4",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав",
+      "status": "I",
+      "source": "PA-PRD-032",
+      "target": "PA-PRD-250",
+      "created": false
+    },
+    {
+      "id": "R8-T7S-L-038",
+      "xml_id": "id-992ed956f5254c60aa34577b94fb796f",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав",
+      "status": "I",
+      "source": "PA-PRD-030",
+      "target": "PA-PRD-251",
+      "created": false
+    },
+    {
+      "id": "R8-T7S-L-039",
+      "xml_id": "id-f3ddf85dbf43435b9c95c8df0af2d967",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав",
+      "status": "I",
+      "source": "PA-PRD-030",
+      "target": "PA-PRD-252",
+      "created": false
+    },
+    {
+      "id": "R8-T7S-L-040",
+      "xml_id": "id-68eee56816014bd2baef954610db5ebb",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав",
+      "status": "I",
+      "source": "PA-PRD-030",
+      "target": "PA-PRD-253",
+      "created": false
+    },
+    {
+      "id": "R8-T7S-L-041",
+      "xml_id": "id-1b90e92650da4fc3aca28c9086227d83",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав",
+      "status": "I",
+      "source": "PA-PRD-030",
+      "target": "PA-PRD-254",
+      "created": false
+    },
+    {
+      "id": "R8-T7S-L-042",
+      "xml_id": "id-5c714a4989634708a0f4d98a7b944c3c",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав",
+      "status": "I",
+      "source": "PA-PRD-032",
+      "target": "PA-PRD-254",
+      "created": false
+    },
+    {
+      "id": "R8-T7S-L-043",
+      "xml_id": "id-b5dd854dea224f57abe033e66ccb4cd8",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав",
+      "status": "I",
+      "source": "PA-PRD-034",
+      "target": "PA-PRD-255",
+      "created": false
+    },
+    {
+      "id": "R8-T7S-L-044",
+      "xml_id": "id-83d2d3eac0534886a7acaaad3d1a33a2",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав",
+      "status": "I",
+      "source": "PA-PRD-030",
+      "target": "PA-PRD-255",
+      "created": false
+    },
+    {
+      "id": "R8-T7S-L-045",
+      "xml_id": "id-3b6ced4b013f4280bfdc0f613454108f",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав",
+      "status": "I",
+      "source": "PA-PRD-038",
+      "target": "PA-PRD-256",
+      "created": false
+    },
+    {
+      "id": "R8-T7S-L-046",
+      "xml_id": "id-63d1402aab564f368396ba23273b6760",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав",
+      "status": "I",
+      "source": "PA-PRD-030",
+      "target": "PA-PRD-256",
+      "created": false
+    },
+    {
+      "id": "R8-T7S-L-047",
+      "xml_id": "id-1b051112a0ce454eaaa7164ac3d82180",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав",
+      "status": "I",
+      "source": "PA-PRD-030",
+      "target": "PA-PRD-257",
+      "created": false
+    },
+    {
+      "id": "R8-T7S-L-048",
+      "xml_id": "id-49d8d3d7338b48e89652aebd97efc0e9",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав",
+      "status": "I",
+      "source": "PA-PRD-039",
+      "target": "PA-PRD-257",
+      "created": false
+    },
+    {
+      "id": "R8-T7S-L-072",
+      "xml_id": "id-c8b09b8a4d9d415abe2f42de62545d6a",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав",
+      "status": "I",
+      "source": "PA-PRD-042",
+      "target": "PA-PRD-277",
+      "created": false
+    },
+    {
+      "id": "R8-T7S-L-074",
+      "xml_id": "id-16a4390d142345dda102d412f464d53b",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав",
+      "status": "I",
+      "source": "PA-PRD-044",
+      "target": "PA-PRD-279",
+      "created": false
+    },
+    {
+      "id": "R8-T7S-L-075",
+      "xml_id": "id-eb4c76c2dd844042bb5129388cce2c95",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав",
+      "status": "I",
+      "source": "PA-PRD-044",
+      "target": "PA-PRD-280",
+      "created": false
+    },
+    {
+      "id": "R8-T7S-L-076",
+      "xml_id": "id-0ce89df967b146fdb29139acf175195b",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав",
+      "status": "I",
+      "source": "PA-PRD-044",
+      "target": "PA-PRD-281",
+      "created": false
+    },
+    {
+      "id": "R8-T7SEC-L-040",
+      "xml_id": "id-94256afcde444168ac05778d836ef571",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав",
+      "status": "I",
+      "source": "PA-PRD-143",
+      "target": "PA-PRD-047",
+      "created": false
+    },
+    {
+      "id": "R8-T7SEC-L-041",
+      "xml_id": "id-5e08b587319942b096807702a948d8cd",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав",
+      "status": "I",
+      "source": "PA-PRD-143",
+      "target": "PA-PRD-048",
+      "created": false
+    },
+    {
+      "id": "R8-T7SEC-L-042",
+      "xml_id": "id-380f5cd6e2e4490daf5d9e6158a863ec",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав",
+      "status": "I",
+      "source": "PA-PRD-143",
+      "target": "PA-PRD-045",
+      "created": false
+    },
+    {
+      "id": "R8-T7SEC-L-043",
+      "xml_id": "id-10814947faed423a86f8906d229e5f85",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав",
+      "status": "I",
+      "source": "PA-PRD-143",
+      "target": "PA-PRD-010",
+      "created": false
+    },
+    {
+      "id": "R8-T7INF-L-001",
+      "xml_id": "id-92b9b52375a944ac9057dddb95336e2f",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав",
+      "status": "I",
+      "source": "PA-PRD-001",
+      "target": "PA-PRD-314",
+      "created": false
+    },
+    {
+      "id": "R8-T7INF-L-002",
+      "xml_id": "id-2585930e73a84168a804a47162d2cfc1",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав",
+      "status": "I",
+      "source": "PA-PRD-001",
+      "target": "PA-PRD-315",
+      "created": false
+    },
+    {
+      "id": "R8-T7INF-L-003",
+      "xml_id": "id-2fc3adbf5c20412c8cc5a209f5acaa7b",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав",
+      "status": "I",
+      "source": "PA-PRD-001",
+      "target": "PA-PRD-316",
+      "created": false
+    },
+    {
+      "id": "R8-T7INF-L-004",
+      "xml_id": "id-8d2fc068553a4fc5b9519935957d53e3",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав",
+      "status": "I",
+      "source": "PA-PRD-001",
+      "target": "PA-PRD-317",
+      "created": false
+    },
+    {
+      "id": "R8-T7LOW-L-025",
+      "xml_id": "id-3900638031b945cba882e3ba727b0864",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав",
+      "status": "I",
+      "source": "PA-PRD-099",
+      "target": "PA-PRD-384",
+      "created": false
+    },
+    {
+      "id": "R8-T7LOW-L-026",
+      "xml_id": "id-6223be3b0ce546a99abecce09becb657",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав",
+      "status": "I",
+      "source": "PA-PRD-099",
+      "target": "PA-PRD-385",
+      "created": false
+    },
+    {
+      "id": "R8-T7LOW-L-059",
+      "xml_id": "id-c897d7275d194d748c7cb5d1e63c75cc",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав",
+      "status": "I",
+      "source": "PA-PRD-089",
+      "target": "PA-PRD-181",
+      "created": false
+    },
+    {
+      "id": "R8-T7LOW-L-060",
+      "xml_id": "id-c7306c247b8d41a9a227fb936888eb95",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав",
+      "status": "I",
+      "source": "PA-PRD-089",
+      "target": "PA-PRD-182",
+      "created": false
+    },
+    {
+      "id": "R8-T7LOW-L-061",
+      "xml_id": "id-0caa11caa00a4bd3b5e1f6f4fb6ce0ed",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав",
+      "status": "I",
+      "source": "PA-PRD-089",
+      "target": "PA-PRD-183",
+      "created": false
+    },
+    {
+      "id": "R8-T7LOW-L-062",
+      "xml_id": "id-a5fcb333c56c45b885e1474c850b7d39",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав",
+      "status": "I",
+      "source": "PA-PRD-089",
+      "target": "PA-PRD-184",
+      "created": false
+    },
+    {
+      "id": "R8-T7LOW-L-063",
+      "xml_id": "id-e1c0ad43ef844f33b0a88462b6d51997",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав",
+      "status": "I",
+      "source": "PA-PRD-089",
+      "target": "PA-PRD-185",
+      "created": false
+    },
+    {
+      "id": "R8-T7LOW-L-064",
+      "xml_id": "id-0fc9f722423845beb11528fb80c5afc1",
+      "type": "AggregationRelationship",
+      "name": "Документированный состав",
+      "status": "I",
+      "source": "PA-PRD-089",
+      "target": "PA-PRD-186",
+      "created": false
+    },
+    {
+      "id": "R8-LINK-OSS-015",
+      "xml_id": "id-3c242a386945416890a7dff0d945fdf4",
+      "type": "AssociationRelationship",
+      "name": "Документированная структурная интеграция",
+      "status": "I",
+      "source": "PA-PRD-405",
+      "target": "PA-PRD-124",
+      "created": false
+    },
+    {
+      "id": "R8-LINK-INT-002",
+      "xml_id": "id-fc296c3d87dd44439a4c36cdc6212b0f",
+      "type": "AssociationRelationship",
+      "name": "Документированная структурная интеграция",
+      "status": "I",
+      "source": "PA-PRD-163",
+      "target": "PA-PRD-417",
+      "created": false
+    },
+    {
+      "id": "R8-LINK-INT-003",
+      "xml_id": "id-4cbc907faa4a4eb388bc7140ea0baff6",
+      "type": "AssociationRelationship",
+      "name": "Документированная структурная интеграция",
+      "status": "I",
+      "source": "PA-PRD-163",
+      "target": "PA-PRD-418",
+      "created": false
+    },
+    {
+      "id": "R8-LINK-INT-004",
+      "xml_id": "id-9d10a17ae67942968ac45556bec8457f",
+      "type": "AssociationRelationship",
+      "name": "Документированная структурная интеграция",
+      "status": "I",
+      "source": "PA-PRD-163",
+      "target": "PA-PRD-419",
+      "created": false
+    },
+    {
+      "id": "R8-CORAX-KAFKA",
+      "xml_id": "id-6d5d1d2a47414d4f95ba33431ebc8875",
+      "type": "AggregationRelationship",
+      "name": "Состав KFKA 12.381.0",
+      "status": "I",
+      "source": "PA-PRD-277",
+      "target": "EXT8-KAFKA",
+      "created": false
+    },
+    {
+      "id": "R8-DROP-K8S",
+      "xml_id": "id-07f03e980081466bb80c34a76a54b1a8",
+      "type": "AggregationRelationship",
+      "name": "Состав K8SC 5.0.0",
+      "status": "I",
+      "source": "PA-PRD-314",
+      "target": "EXT8-K8S",
+      "created": false
+    },
+    {
+      "id": "R8-ASSIGN-PRD-089",
+      "xml_id": "id-0f21a6d0932f4c1fa5dd2c4de1d9aab7",
+      "type": "AssignmentRelationship",
+      "name": "Ответственность реализации",
+      "status": "I",
+      "source": "PA-PRD-089",
+      "target": "FN8-PRD-089",
+      "created": false
+    },
+    {
+      "id": "R8-SVC-PRD-089",
+      "xml_id": "id-926f2fbd4d8649f4b26e591104bf83c7",
+      "type": "RealizationRelationship",
+      "name": "Реализация сервиса",
+      "status": "I",
+      "source": "FN8-PRD-089",
+      "target": "SVC8-PRD-089",
+      "created": false
+    },
+    {
+      "id": "R8-ASSIGN-PRD-030",
+      "xml_id": "id-2878a5aea7a8490ba9130a72335b2b27",
+      "type": "AssignmentRelationship",
+      "name": "Ответственность реализации",
+      "status": "I",
+      "source": "PA-PRD-030",
+      "target": "FN8-PRD-030",
+      "created": false
+    },
+    {
+      "id": "R8-SVC-PRD-030",
+      "xml_id": "id-3c7c54fe3b714a999e077dfe23b257e3",
+      "type": "RealizationRelationship",
+      "name": "Реализация сервиса",
+      "status": "I",
+      "source": "FN8-PRD-030",
+      "target": "SVC8-PRD-030",
+      "created": false
+    },
+    {
+      "id": "R8-ASSIGN-PRD-001",
+      "xml_id": "id-cad9cec826464e8d90744cfe8c110020",
+      "type": "AssignmentRelationship",
+      "name": "Ответственность реализации",
+      "status": "I",
+      "source": "PA-PRD-001",
+      "target": "FN8-PRD-001",
+      "created": false
+    },
+    {
+      "id": "R8-SVC-PRD-001",
+      "xml_id": "id-b87e399d85744262bea3014dbc60d417",
+      "type": "RealizationRelationship",
+      "name": "Реализация сервиса",
+      "status": "I",
+      "source": "FN8-PRD-001",
+      "target": "SVC8-PRD-001",
+      "created": false
+    },
+    {
+      "id": "R8-ASSIGN-PRD-042",
+      "xml_id": "id-8df17312b04e408fad7de76bd21ebeff",
+      "type": "AssignmentRelationship",
+      "name": "Ответственность реализации",
+      "status": "I",
+      "source": "PA-PRD-042",
+      "target": "FN8-PRD-042",
+      "created": false
+    },
+    {
+      "id": "R8-SVC-PRD-042",
+      "xml_id": "id-ed31afc0581f4fa5b64b5169597603c7",
+      "type": "RealizationRelationship",
+      "name": "Реализация сервиса",
+      "status": "I",
+      "source": "FN8-PRD-042",
+      "target": "SVC8-PRD-042",
+      "created": false
+    },
+    {
+      "id": "R8-ASSIGN-PRD-114",
+      "xml_id": "id-723b97359e314029821c817619d1b84f",
+      "type": "AssignmentRelationship",
+      "name": "Ответственность реализации",
+      "status": "I",
+      "source": "PA-PRD-114",
+      "target": "FN8-PRD-114",
+      "created": false
+    },
+    {
+      "id": "R8-SVC-PRD-114",
+      "xml_id": "id-2f91fa2bf0b74b7b84f4873415919dfb",
+      "type": "RealizationRelationship",
+      "name": "Реализация сервиса",
+      "status": "I",
+      "source": "FN8-PRD-114",
+      "target": "SVC8-PRD-114",
+      "created": false
+    },
+    {
+      "id": "R8-OFFER-PRD-001",
+      "xml_id": "id-e33b2a3e114a4b128c72dbc37045d1e1",
+      "type": "AggregationRelationship",
+      "name": "Состав предложения",
+      "status": "I",
+      "source": "OFFER8-PRD-001",
+      "target": "BS-001",
+      "created": false
+    },
+    {
+      "id": "R8-OFFER-PRD-010",
+      "xml_id": "id-d563499039524dc1be6a07919da0a2f1",
+      "type": "AggregationRelationship",
+      "name": "Состав предложения",
+      "status": "I",
+      "source": "OFFER8-PRD-010",
+      "target": "BS-001",
+      "created": false
+    },
+    {
+      "id": "R8-OFFER-PRD-089",
+      "xml_id": "id-58bae4f3ed804c5ebd6ab919786ae50f",
+      "type": "AggregationRelationship",
+      "name": "Состав предложения",
+      "status": "I",
+      "source": "OFFER8-PRD-089",
+      "target": "BS-001",
+      "created": false
+    },
+    {
+      "id": "R8-GITVERSE-BS",
+      "xml_id": "id-c66785fd80904557bdfc387fa1dcd45e",
+      "type": "RealizationRelationship",
+      "name": "Реализация бизнес-сервиса",
+      "status": "I",
+      "source": "SVC8-PRD-114",
+      "target": "BS-002",
+      "created": false
+    },
+    {
+      "id": "R8-CAP-01",
+      "xml_id": "id-4df07fe521294718b4201784b4f69118",
+      "type": "RealizationRelationship",
+      "name": "Реализация способности",
+      "status": "I",
+      "source": "BF-001",
+      "target": "CAP8-01",
+      "created": false
+    },
+    {
+      "id": "R8-CAP-02",
+      "xml_id": "id-ff52ef06f2c04f4c973c0c78b6786bef",
+      "type": "RealizationRelationship",
+      "name": "Реализация способности",
+      "status": "I",
+      "source": "BF-002",
+      "target": "CAP8-02",
+      "created": false
+    },
+    {
+      "id": "R8-CAP-03",
+      "xml_id": "id-5390d94932cd4598b433842e368deebc",
+      "type": "RealizationRelationship",
+      "name": "Реализация способности",
+      "status": "I",
+      "source": "BF-005",
+      "target": "CAP8-03",
+      "created": false
+    },
+    {
+      "id": "R8-GITVERSE-INTEREST",
+      "xml_id": "id-24c602c75442431cbd28a59dd24423ca",
+      "type": "AssociationRelationship",
+      "name": "Интерес к сервису",
+      "status": "I",
+      "source": "ST-006",
+      "target": "SVC8-PRD-114",
+      "created": false
+    }
+  ],
+  "rejected": [
+    {
+      "id": "R8-T7LOW-L-018",
+      "source": "PA-PRD-097",
+      "target": "PA-PRD-377",
+      "type": "AggregationRelationship",
+      "reason": "Rejected by installed Archi metamodel; no substitution"
+    },
+    {
+      "id": "R8-T7LOW-L-033",
+      "source": "PA-PRD-082",
+      "target": "PA-PRD-392",
+      "type": "AggregationRelationship",
+      "reason": "Rejected by installed Archi metamodel; no substitution"
+    },
+    {
+      "id": "R8-T7LOW-L-034",
+      "source": "PA-PRD-082",
+      "target": "PA-PRD-393",
+      "type": "AggregationRelationship",
+      "reason": "Rejected by installed Archi metamodel; no substitution"
+    },
+    {
+      "id": "R8-T7LOW-L-035",
+      "source": "PA-PRD-082",
+      "target": "PA-PRD-394",
+      "type": "AggregationRelationship",
+      "reason": "Rejected by installed Archi metamodel; no substitution"
+    },
+    {
+      "id": "R8-LINK-OSS-018",
+      "source": "PA-PRD-408",
+      "target": "PA-PRD-124",
+      "type": "AggregationRelationship",
+      "reason": "Rejected by installed Archi metamodel; no substitution"
+    }
+  ],
+  "missing": [],
+  "views": [
+    {
+      "id": "EA-05.0a",
+      "xml_id": "id-9c192e2f6c75432481ead096d3dcc3f1",
+      "name": "EA-05.0a. Карта направлений продуктового портфеля — лист 1/2"
+    },
+    {
+      "id": "EA-05.0b",
+      "xml_id": "id-5c35a19b200b41f9b823da93b1d92879",
+      "name": "EA-05.0b. Карта направлений продуктового портфеля — лист 2/2"
+    },
+    {
+      "id": "EA-05.1",
+      "xml_id": "id-da9b52ea4f814b0bbaab4af7462c804d",
+      "name": "EA-05.1. Семейства, рыночные и технические аспекты"
+    },
+    {
+      "id": "EA-05.7a",
+      "xml_id": "id-9c4ce2ed711849f78b5ec6bc507b4417",
+      "name": "EA-05.7a. Инфраструктура — лист 1/2"
+    },
+    {
+      "id": "EA-05.7b",
+      "xml_id": "id-23d0d66666f64bb7962da14044d134b5",
+      "name": "EA-05.7b. Инфраструктура — лист 2/2"
+    },
+    {
+      "id": "EA-05.4a",
+      "xml_id": "id-9aa5a121201f40ab967d8e3aa455fd1e",
+      "name": "EA-05.4a. Управление данными — лист 1/3"
+    },
+    {
+      "id": "EA-05.4b",
+      "xml_id": "id-3df1a14badbc41a4979166623fcc3f96",
+      "name": "EA-05.4b. Управление данными — лист 2/3"
+    },
+    {
+      "id": "EA-05.4c",
+      "xml_id": "id-b730c4dca4e7498e8fd6ae180f77eb98",
+      "name": "EA-05.4c. Управление данными — лист 3/3"
+    },
+    {
+      "id": "EA-05.5a",
+      "xml_id": "id-d28590d849e64ab0ab75ef5ea134ec18",
+      "name": "EA-05.5a. Synapse и интеграция — лист 1/4"
+    },
+    {
+      "id": "EA-05.5b",
+      "xml_id": "id-39b14a10ab9c4eaab00285a58dfc3eb1",
+      "name": "EA-05.5b. Synapse и интеграция — лист 2/4"
+    },
+    {
+      "id": "EA-05.5c",
+      "xml_id": "id-2da7e22f6b31471ca56e3652d762c465",
+      "name": "EA-05.5c. Synapse и интеграция — лист 3/4"
+    },
+    {
+      "id": "EA-05.5d",
+      "xml_id": "id-a7c45d58c5e94377a6dcef00cf82005b",
+      "name": "EA-05.5d. Synapse и интеграция — лист 4/4"
+    },
+    {
+      "id": "EA-05.3",
+      "xml_id": "id-182ede7b48224bcea8f8f23a6939b9e3",
+      "name": "EA-05.3. AI/ML"
+    },
+    {
+      "id": "EA-05.6",
+      "xml_id": "id-72105c07c18240b0806246e2dc77da59",
+      "name": "EA-05.6. Информационная безопасность"
+    },
+    {
+      "id": "EA-05.2a",
+      "xml_id": "id-b2331e985aec401bb3e25df0cf7ed168",
+      "name": "EA-05.2a. Platform V Works и GitVerse — лист 1/2"
+    },
+    {
+      "id": "EA-05.2b",
+      "xml_id": "id-09eccce99d2f4bc5984ba6409e8f29ac",
+      "name": "EA-05.2b. Platform V Works и GitVerse — лист 2/2"
+    },
+    {
+      "id": "EA-05.9a",
+      "xml_id": "id-63243b1218fb48ff9af9ef2aaf97334f",
+      "name": "EA-05.9a. Low-code и прикладные решения — лист 1/3"
+    },
+    {
+      "id": "EA-05.9b",
+      "xml_id": "id-40cad70110b2429d8de6ba7495703bf7",
+      "name": "EA-05.9b. Low-code и прикладные решения — лист 2/3"
+    },
+    {
+      "id": "EA-05.9c",
+      "xml_id": "id-9eebf9157b014cec80a1b2ec42d54989",
+      "name": "EA-05.9c. Low-code и прикладные решения — лист 3/3"
+    },
+    {
+      "id": "EA-05.8",
+      "xml_id": "id-388b0ebdf15248a5bdff80f2229f3be3",
+      "name": "EA-05.8. Эксплуатация и мониторинг"
+    },
+    {
+      "id": "EA-05.10a",
+      "xml_id": "id-f4703a91c3654b6fbce1c6be6cf172d7",
+      "name": "EA-05.10a. OSS и инженерные артефакты — лист 1/2"
+    },
+    {
+      "id": "EA-05.10b",
+      "xml_id": "id-ddd2f67588f24d19a1b3945e6d9fc7ce",
+      "name": "EA-05.10b. OSS и инженерные артефакты — лист 2/2"
+    },
+    {
+      "id": "EA-05.11",
+      "xml_id": "id-7ca7dab47c7f41cbbb2264ba12232c8b",
+      "name": "EA-05.11. Решения группы и партнёров"
+    },
+    {
+      "id": "EA-05.12",
+      "xml_id": "id-e7144cfdba864302b8dff8d6bdf2fc66",
+      "name": "EA-05.12. Внутренние ИС: датированные публичные кейсы"
+    },
+    {
+      "id": "EA-05.18",
+      "xml_id": "id-2b237c667f734514a7cfaa43b60070d1",
+      "name": "EA-05.18. Исторические свидетельства"
+    },
+    {
+      "id": "EA-05.0-detaila",
+      "xml_id": "id-ec12b85df0744640a331a40452bff3cd",
+      "name": "EA-05.0-detaila. Граница каталога и аналитические направления"
+    },
+    {
+      "id": "EA-05.0-detailb",
+      "xml_id": "id-aa3520cbadfe4529b20b1fd5fae90ef8",
+      "name": "EA-05.0-detailb. Граница каталога и аналитические направления"
+    },
+    {
+      "id": "EA-05.0-detailc",
+      "xml_id": "id-cb2bb67a401e4899bcb6d212a20a5a65",
+      "name": "EA-05.0-detailc. Граница каталога и аналитические направления"
+    },
+    {
+      "id": "EA-05.14-PRD-001",
+      "xml_id": "id-03dca4aa04c04766b22fb6afd588f707",
+      "name": "EA-05.14-PRD-001. Состав: DropApp"
+    },
+    {
+      "id": "EA-05.14-PRD-015",
+      "xml_id": "id-e90040a7391a4082a659ec00d2ff2d5a",
+      "name": "EA-05.14-PRD-015. Состав: OLAP Analytics"
+    },
+    {
+      "id": "EA-05.14-PRD-030a",
+      "xml_id": "id-1011bfd2f1a242e4bb58e75060294c25",
+      "name": "EA-05.14-PRD-030a. Состав: Synapse App Mesh"
+    },
+    {
+      "id": "EA-05.14-PRD-030b",
+      "xml_id": "id-83276b5b9a354d629602c90a7979ba96",
+      "name": "EA-05.14-PRD-030b. Состав: Synapse App Mesh"
+    },
+    {
+      "id": "EA-05.14-PRD-030c",
+      "xml_id": "id-7e029759d0b243ef88ec64503dcf8947",
+      "name": "EA-05.14-PRD-030c. Состав: Synapse App Mesh"
+    },
+    {
+      "id": "EA-05.14-PRD-030d",
+      "xml_id": "id-560e710893aa43c79d9fa8820f790a4a",
+      "name": "EA-05.14-PRD-030d. Состав: Synapse App Mesh"
+    },
+    {
+      "id": "EA-05.14-PRD-030e",
+      "xml_id": "id-6acb1bf3c1b740a1bc1ea8edb7e284ea",
+      "name": "EA-05.14-PRD-030e. Состав: Synapse App Mesh"
+    },
+    {
+      "id": "EA-05.14-PRD-031",
+      "xml_id": "id-45f9d265a1414fb4bccee9387ada37b3",
+      "name": "EA-05.14-PRD-031. Состав: Synapse API Mesh"
+    },
+    {
+      "id": "EA-05.14-PRD-032",
+      "xml_id": "id-919f1a01f3c74b139451e0f0bccbf849",
+      "name": "EA-05.14-PRD-032. Состав: Synapse Service Mesh"
+    },
+    {
+      "id": "EA-05.14-PRD-034",
+      "xml_id": "id-66ccf320df374269ae0e30b8c43bd6f3",
+      "name": "EA-05.14-PRD-034. Состав: Synapse Messaging"
+    },
+    {
+      "id": "EA-05.14-PRD-038",
+      "xml_id": "id-7e392074b7de49feba90928bbdd5b107",
+      "name": "EA-05.14-PRD-038. Состав: Synapse File Exchange"
+    },
+    {
+      "id": "EA-05.14-PRD-039a",
+      "xml_id": "id-e23c3cc1c7784a8cab2063fe0d14ffef",
+      "name": "EA-05.14-PRD-039a. Состав: Synapse Enterprise Integration"
+    },
+    {
+      "id": "EA-05.14-PRD-039b",
+      "xml_id": "id-4c0d7e16a749471aa22926065910b31b",
+      "name": "EA-05.14-PRD-039b. Состав: Synapse Enterprise Integration"
+    },
+    {
+      "id": "EA-05.14-PRD-042",
+      "xml_id": "id-15eed999ba254b3c8884361c4e6073ce",
+      "name": "EA-05.14-PRD-042. Состав: Corax"
+    },
+    {
+      "id": "EA-05.14-PRD-044",
+      "xml_id": "id-4d4aa733f8b44208bd3eb294922248fc",
+      "name": "EA-05.14-PRD-044. Состав: SynAI"
+    },
+    {
+      "id": "EA-05.14-PRD-060",
+      "xml_id": "id-a46f258e446c4dae9f2ff875ba76667e",
+      "name": "EA-05.14-PRD-060. Состав: Works::Artifactory"
+    },
+    {
+      "id": "EA-05.14-PRD-070",
+      "xml_id": "id-a9af24ee559e4a1bbd9aa9779c5db098",
+      "name": "EA-05.14-PRD-070. Состав: Works::Liblic"
+    },
+    {
+      "id": "EA-05.14-PRD-089a",
+      "xml_id": "id-5c8b41ae73c94541873a46185ed81d3a",
+      "name": "EA-05.14-PRD-089a. Состав: Flow"
+    },
+    {
+      "id": "EA-05.14-PRD-089b",
+      "xml_id": "id-77d97a9838674f2ebc6c3b061d2366be",
+      "name": "EA-05.14-PRD-089b. Состав: Flow"
+    },
+    {
+      "id": "EA-05.14-PRD-099",
+      "xml_id": "id-befc40b8669640f898647232ec4eb8db",
+      "name": "EA-05.14-PRD-099. Состав: Addresses"
+    },
+    {
+      "id": "EA-05.14-PRD-114",
+      "xml_id": "id-8f4d57ae905c435eaf6b5a07d64272cc",
+      "name": "EA-05.14-PRD-114. Состав: GitVerse"
+    },
+    {
+      "id": "EA-05.14-PRD-143",
+      "xml_id": "id-af9b20bdb1b042aa8bb42446e92985fb",
+      "name": "EA-05.14-PRD-143. Состав: ПАК СберТех и ENTERPRISE"
+    },
+    {
+      "id": "EA-05.13a",
+      "xml_id": "id-63d21d8a1d4a43fe89f480f4812e57d4",
+      "name": "EA-05.13a. Сервисы и функции: реализация предоставляемого поведения"
+    },
+    {
+      "id": "EA-05.13b",
+      "xml_id": "id-a634634c926c4fac8c27d9c8b98b7f80",
+      "name": "EA-05.13b. Сервисы и функции: реализация предоставляемого поведения"
+    },
+    {
+      "id": "EA-05.15",
+      "xml_id": "id-0c3029d8adaa4946b075e26016d28f4d",
+      "name": "EA-05.15. Бизнес-возможности: основания в существующих функциях"
+    },
+    {
+      "id": "EA-05.16",
+      "xml_id": "id-c59d2ff63e3b4ef5b8ee37fbdebacfc3",
+      "name": "EA-05.16. Категории потребителей: интерес к GitVerse"
+    },
+    {
+      "id": "EA-05.17a",
+      "xml_id": "id-e37c439c2d2647888f4e2f9c219de2b2",
+      "name": "EA-05.17a. Документированные межпродуктовые интеграции"
+    },
+    {
+      "id": "EA-05.17b",
+      "xml_id": "id-53a037ed76274f3c827cfc8c8a01173e",
+      "name": "EA-05.17b. Документированные межпродуктовые интеграции"
+    },
+    {
+      "id": "EA-05.19",
+      "xml_id": "id-991401f58082460e8fb0c698aa954303",
+      "name": "EA-05.19. Сквозные аспекты: предложение, сервис, предприятие"
+    },
+    {
+      "id": "EA-05.14-upstream",
+      "xml_id": "id-284152efec9f46c2b64443e71f1c8b71",
+      "name": "EA-05.14-upstream. Технологическая основа и опубликованный состав"
+    }
+  ],
+  "relationships": [
+    {
+      "id": "",
+      "xml_id": "id-eee2c0a956275ae08131a52b34707a01",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-5d393eb684a455a5b250d8aee0dcd847",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-9d332db6d0775529b6f56d522791f6c9",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-aff73942a3c851c796b3ca044ec29ffd",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-39152ae497f95be4adcf81dae97b8026",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-fd105652b4005a10b623510a6f6b4ec0",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-093fc6062b615fb29fc2ec56e68143d6",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-aac810b9a4f7568a989175dbeec19afe",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-b1d94f419bfd5708bf447da9e9a1dbd4",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-db69175fd7485ef8942de3c4cddad728",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-5ba990e9e722540aa54364452bbc2614",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-1a8508c38db850e799d7ff94815efd3a",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-37fef8aa3b985487a1f273de859d75a3",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-cbb1fcc06ff358b7a5144be1213c3fe1",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-ea8d3e9709c95ef3837207d658ae2323",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-3982b1f61cc2505c9aa48ecbca49e027",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-0ec7c5d3ceb05aa2821f92c35e59ad4b",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-e77d8e1f23285337b4fb0d178d11f601",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-bab38469e4c75b05890a648ee6097778",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-63a2ef20d7af5b52bd68173ba1f2730e",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-55e51b78983d59318a1bdc6d9f725bb5",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-8f207ba63bfd5cdbad5011f96e4889c7",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-5a7e953b6db859bd87556902a45cf15d",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-ec418984ca025bc990253dfdb87eb9a9",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-be7a50c46a2d5337bf89df076320d31e",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-152a4b249d1f548cbe7f9a411d72de3a",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-5c623c4a0e0d5d3fa8c43aeec817daf7",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-813b16589f8f59ea897fb206832defff",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-fbb7f92890bf5a87991f1e8ca10c27fb",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-13d9db0ca3f5518187d3c40ffa786686",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-05c34721b1355ffd9f3d7ad14cc3b672",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-4e5e366d855154b6adcef33adcb347ea",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-b6d6d6db4a015c72a145841e4cea53ec",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-a81e001b74485fdbb58691d2f0fa3439",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-10907b6c159d5f788b890064b2c63064",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-fb3007fd838551a393f4bb4366370f3a",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-e4d32a6abcf9588baca7834011fec4d6",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-062a2350523a5c318dcbb5d404918ba3",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-57bd255b10bc5e6a9ac0306ce4ac077e",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-a23b1ab8185f5a3396e194670f10d46e",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-eae7200920b85bd6a94ad720e7be3c03",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-dee19eeb05205e7bb81429d2f85fd9f2",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-a858ef8def725215b781cbcd4ad65a37",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-1b7bec2095c15d0bb41346b2bfb7aa6f",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-9c6fca8129aa541a899c3168f5c71b3e",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-4c59bdd27f7958d09cda6d5629dfd413",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-947db01eda2e51fea84dc58ce4f248a6",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-3efb5e5ab9895ded9f4722134273211f",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-59d1f5678d2f56ee9f2351fa9cdae049",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-b0c5d7cbd3d15f59a293763d6b7740f0",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-f74af9a2f4c7546c930f567c98012333",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-9392d249f784556abef2e276c7a50e6b",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-a0d1f3634ba7571abb4ab30fc82fdec1",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-60d4d4ce4a865167b611b72b2bf7a69e",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-63d78987904a593a9111bebaffe8afa8",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-afcc3f61019858278b175157c0864f59",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-c6cfe7aa7bac5003b1d3912d889af3ee",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-f2501d7abc2b53a28b694cda9ac22610",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-3da0d542986f5011abe2008bbf873249",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-4940bc3a3c4f5fa5a9192afc200c0c7f",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-ce6e0ab659825311ba159c5b1f6ff166",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-0283673addb45ecc805bffa9758111cf",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-e85e7b2f7b395f3db7de054f59869aa3",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-4615bafae9a95669a3b9ba98b7228628",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-7dd6c579220956c2a86187ac20fce959",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-53c5de86ff225cb6b0ddb072060388f3",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-c7bfcaa827405210b8be76ef87bf37f7",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-f6ae8cd169af5a53b97aadf81cc149bf",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-63fb72627346552c99342a556d7f6d54",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-bbc317a82f725800b6a9e6c7f9b48b40",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-ac62a1016e4e55a08a799e0175fb15f8",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-7dcdb6cc8e8a572dafb2da66f24846a4",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-23a42298d630532db831726d3452691e",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-3253f6313087573992ee303cad385411",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-f1e2b791aa4b514784969e60a20dbb74",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-fc188b8f155c5b8c9bbdecd0500ffdfd",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-5e84614ff0d15a6e99b204e8d3c2b07d",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-8e529ccc288d53539db28304b112f4c9",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-8742dbc6158e57bba9fea44f3c0db274",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-bf2f0ab7f5be5c24a639fa70099b9569",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-dfac76a86c7657ae920b3c70885e0adf",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-4b3d8e6dcf485704a7e21d3c840ba8bd",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-af6256863ef95e269a448c9fbda2c3c2",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-40dbc9e265de5bb9828b2164560965b8",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-2213c819d1d35aeaa9a4a475cce07caf",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-23f89607e032538caf318cfd1876cc20",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-829060b69def5d98a3c2fe6672c2eada",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-ba8aaf524daa5d6394f286afb566821c",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-9f87f923e0b95d69b99c5dd1678c9d81",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-6aafdac6c4c2551083535140dea6380a",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-e74062af444854b792178b0d24a9d868",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-d0d8cc01190c5be3ab1755bcae33be31",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-6e65edac5fc150aeae93a0d1b84ed5e7",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-84b6fb6c774e59e090a34590864b1a54",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-a44dff5528415df8a5327110098c4d97",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-09f8e0d13a4b5665916ce93484612ec0",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-2682d877f8fa56e38abd8d022ff17e08",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-3d72a86c8b8f5ceab0d60b97a5bfe443",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-c6faa54f146b5e2a9801a9fff5507aa4",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-3aebde80fb4655c19d5a0ff8c4b8d76d",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-d64395b7563f5fd0a06adffe3c70067f",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-70031ddb39685fd69626d583a84610f2",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-10361adee4fd5ee4a0fc02057dffdcfd",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-fee3573f8796582aa5fac08dfba20b9f",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-0e641c07f2c65484bf491ec561ef0d1e",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-0a86ff28c67858a3be01d71e88dc37cb",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-513be8650937545ba546d81453fc3c3d",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-bbcb646b15fb51e8aff8506e6646e7eb",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-405394a0ddf45a94a773ea4469fab6f0",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-17f2ef7e7cc45d3eb36dc8b30ac76850",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-5674796d423557d59d4e9d424cba6b5f",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-fd7e90419ba8579f8991893e92d24cf8",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-e4a0788bfff15edaa2f1fa9624db94a1",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-72a03bb2536451c6b6935c9482b71fa9",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-cfc644fa80a858e9ad250e39afbea32a",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-6bc459ac83165275b48c00779235778c",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-b3904531e08a5f9c9d03f1545dc6a9e2",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-6b94a15798f9576ba9d8b7aec163bf57",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-74bd34ee8db750afb27fdd4c0b5df08a",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-c80a34acba245d64afc683a54bff91ef",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-4fcd285062635fbb9417f83f49a17659",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-0715051a49b15dfca3e1d96ebe6f5411",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-08cbfe52aecf54188ba5a84873545996",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-b206b54489c5526fa771e2f2e075852c",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-019391336e4a5859a1cd93bb0d93d5cc",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-732538aba8705c58bf029af27adccf65",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-dbeaea4aa9b754d48e7c0150d33879d3",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-2fa73f538f1a5c67acfadc7102e02183",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-88c419b3f8715e7ab7ab0f1fb2eb16a5",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-57e5371b900c5826863631c541de70c7",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-b9f09f39f48a562fad604e80cdf5ab11",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-6c05916dc4445c01aae3d6a89122b999",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-4f0aa321e5a05c8a865894b87522098f",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-fb6041349e825163bafa1469b04e8cb5",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-7e6eabd376bf5f179e2ec68d701dcb4b",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-f3507969a07d5b3d90dc89844020f5bd",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-699a52f932f55a8690c83057dfd3fe3a",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-863def77211f51f49307fa6a8cb0f46b",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-7091a4fb89bb5921ab885d37425aa000",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-3530847e209551948f8df93da8cbd3e1",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-aae51328d15a56e490191c506945f707",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-9d235fdc09d6569981944d1016e87bc9",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-ee3371a0d60156959e4e206ff066cae8",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-a7aece76cfa65f47be4e6878225b117a",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-a6cb924be12451e2b14afdc4f6f9ad3a",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-91d2cf2a02b75163b58aeab940b88aec",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-dd41b052355c5ec89840eaddb618b164",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-5230ba6148605bca8f573a86c27ec62c",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-47ce9fbf97a758ba94bd84e663050aa9",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-545b78fb69815c0a87499ddfd724f773",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-58ba0a23bef352339c7df3ca6a141a11",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-78ae85d3479c5bac96ec7591360e14a5",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-00393a7900a95ad38092eee7d8f739af",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-b553d31d1d095fd0b07b824d572b3367",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-f14c0780ead450119b9c631bffb0c478",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-fbb065ea6f275b3cb4f6e9c0835097de",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-d8b26bc491a65553ab3a1ef9cab440da",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-822b75770adf5441b56a9be4750531bf",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-c648e35444b95b63ba0c97438ea182f6",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-443fcaa66e035335bcfe975e0594598f",
+      "allowed": true
+    },
+    {
+      "id": "REL-EA-001",
+      "xml_id": "id-6d25d70f8fb040c49157ff3a06310336",
+      "allowed": true
+    },
+    {
+      "id": "REL-EA-002",
+      "xml_id": "id-11f790222d2245bea2306703cddf2ff4",
+      "allowed": true
+    },
+    {
+      "id": "REL-EA-003",
+      "xml_id": "id-eb1352f6c1674cf79c0e1b3721069026",
+      "allowed": true
+    },
+    {
+      "id": "REL-EA-004",
+      "xml_id": "id-88f9adec790149b388808a079c0359cd",
+      "allowed": true
+    },
+    {
+      "id": "REL-EA-005",
+      "xml_id": "id-1f87a1fa6fd04fdc8cbb9ee93ffd4a80",
+      "allowed": true
+    },
+    {
+      "id": "REL-EA-006",
+      "xml_id": "id-30e6423a5e514a4aa3c27a900f9883ac",
+      "allowed": true
+    },
+    {
+      "id": "REL-EA-007",
+      "xml_id": "id-aa1f8798c6d445afa7257eda1409b8e4",
+      "allowed": true
+    },
+    {
+      "id": "REL-EA-009",
+      "xml_id": "id-7f5e54a0f01944ec895d4ec34c98a82a",
+      "allowed": true
+    },
+    {
+      "id": "REL-EA-010",
+      "xml_id": "id-4ca85ed848604a768d10bcb4c49c6dcb",
+      "allowed": true
+    },
+    {
+      "id": "REL-CH-001",
+      "xml_id": "id-ef1b818e92d74468acbacd130704a317",
+      "allowed": true
+    },
+    {
+      "id": "REL-CH-002",
+      "xml_id": "id-acd0192154e244f29f842706375ec304",
+      "allowed": true
+    },
+    {
+      "id": "REL-CH-003",
+      "xml_id": "id-947630056c87404f86cae4d2e17d70e6",
+      "allowed": true
+    },
+    {
+      "id": "REL-CH-004",
+      "xml_id": "id-c70af291bf164ad5b5134bc3e449d657",
+      "allowed": true
+    },
+    {
+      "id": "REL-CH-005",
+      "xml_id": "id-c32944c85e6542a5aac06febf136f78b",
+      "allowed": true
+    },
+    {
+      "id": "REL-CH-006",
+      "xml_id": "id-d8d1e049abfa45ab899e01208adb881e",
+      "allowed": true
+    },
+    {
+      "id": "REL-CH-007",
+      "xml_id": "id-1131294700fb405ea25e939e4aff9719",
+      "allowed": true
+    },
+    {
+      "id": "REL-CH-008",
+      "xml_id": "id-4fe1c14b8a69406bacc4cddcb2bd8a30",
+      "allowed": true
+    },
+    {
+      "id": "REL-CH-009",
+      "xml_id": "id-325c707b10e0442891b26dd3f0def407",
+      "allowed": true
+    },
+    {
+      "id": "REL-CH-010",
+      "xml_id": "id-31358dad2f28415497ffae7c7dde83cf",
+      "allowed": true
+    },
+    {
+      "id": "REL-CH-011",
+      "xml_id": "id-9fc7a06f89f24be9b7e29263222419ce",
+      "allowed": true
+    },
+    {
+      "id": "REL-CH-012",
+      "xml_id": "id-c08f73dc279d4c43a53cb7e8720cae92",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-001",
+      "xml_id": "id-c978c60250a54bf5a8b705e8adcae2fa",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-002",
+      "xml_id": "id-d0a864ed31c74a5bac17923eb35f0982",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-003",
+      "xml_id": "id-784cfb73ee2441a8b9cb624546369d44",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-004",
+      "xml_id": "id-a3ffa0a5439f4b7aa5fb9492583dbd30",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-005",
+      "xml_id": "id-4d3a631d0a8b46899c5eda02c5da48b5",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-006",
+      "xml_id": "id-a87c75daf0b34d5899d7c7ad828cdecb",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-007",
+      "xml_id": "id-0761cd3437e34f9a83f75c0cf5861368",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-008",
+      "xml_id": "id-1882a36d53b34ec4950782da5c0e54bb",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-009",
+      "xml_id": "id-75b8dac5f8ad450e86b3e24627d6ba7b",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-010",
+      "xml_id": "id-1135049fed354eeb947b85acfb38b699",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-011",
+      "xml_id": "id-0c17a1b817fa4e39b43caffe7d5b9f1e",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-012",
+      "xml_id": "id-c456418c18af4b1ca09338d585b62ba9",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-013",
+      "xml_id": "id-85d12429890945cc8d21e24e6bc64135",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-014",
+      "xml_id": "id-1a3cf1458cf34deea69efdc89976bf5d",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-015",
+      "xml_id": "id-fe545253347a45218dc6fd4cde913c03",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-016",
+      "xml_id": "id-99de0d3b32cf4d3e9d4165b128fa329d",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-017",
+      "xml_id": "id-be2707f8c89f48e8a166ca9f95ab59c4",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-018",
+      "xml_id": "id-ddb352ad51f1495ca728cfe549b1f62c",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-019",
+      "xml_id": "id-38b4002c484f484b8502bc538f4990a4",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-020",
+      "xml_id": "id-dd22c502ec894aaabad62d40701e9d99",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-021",
+      "xml_id": "id-b2d37b56b5e04559b4c98f57139d6883",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-022",
+      "xml_id": "id-fa0b9c1a4cc148d9a0d7a488e1b07836",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-023",
+      "xml_id": "id-155ee5659cf04f6cb8591dee33ca83ab",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-024",
+      "xml_id": "id-d0f5ca738ad44e0cb356210f49e4683b",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-025",
+      "xml_id": "id-8b601485c7f144bc8e148d865a248edd",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-026",
+      "xml_id": "id-481f7e9066334ef2a1fd0019999968d9",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-027",
+      "xml_id": "id-3e7bda45320d40c588289039ed1500a4",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-028",
+      "xml_id": "id-d9e41a595bfe45a1bc93897535e82bcb",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-029",
+      "xml_id": "id-2a266c134198438095378f5b32eac0ba",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-030",
+      "xml_id": "id-ee3ccf52009f458490df848295cdf2f1",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-031",
+      "xml_id": "id-a1a01e5497fd4cb8a00f5864b1bf3bcb",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-032",
+      "xml_id": "id-28042cad705b4a7886f660ce173f74ab",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-033",
+      "xml_id": "id-b6a8edc88438445398cb1a9e29c91500",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-034",
+      "xml_id": "id-25ac658cd4184cb084a08b624aeb7888",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-035",
+      "xml_id": "id-06f489cd42b64b899c62510aa13b0296",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-036",
+      "xml_id": "id-553f1cfc3d8e41818a25f0996f098cff",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-037",
+      "xml_id": "id-195b77404e2e44fe8d8c0dd1f3e0d716",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-038",
+      "xml_id": "id-d1a025fbc2254bf1b629a6afe04e552a",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-039",
+      "xml_id": "id-196b2c27e8b1428e950e482eb993a984",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-040",
+      "xml_id": "id-4db25ba9eddc4775818a5fa389cd4e25",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-041",
+      "xml_id": "id-bf31874a353f48f786ad6eda5c080e63",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-042",
+      "xml_id": "id-627a7139fb9c43da8e4d77541e9ea38c",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-043",
+      "xml_id": "id-26256eb918c8444184447da5e1b1a5dd",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-044",
+      "xml_id": "id-7acf2c3ede6d43ab849bab5e8acacb79",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-045",
+      "xml_id": "id-7c450a71a3064ff1a04dae1dfc188a59",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-046",
+      "xml_id": "id-a6731009b46b4466a10eff015a5a9142",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-047",
+      "xml_id": "id-42383d41b6cf4bec893270886d1731fe",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-048",
+      "xml_id": "id-daf9b9e7e56947c696fb6cfff793a4f8",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-049",
+      "xml_id": "id-af583d85a84f4b7db6bab286c65c417a",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-050",
+      "xml_id": "id-a2f49770434544e789261974d013e2eb",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-051",
+      "xml_id": "id-53b5024355a44d65acbffc95b41dbb66",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-052",
+      "xml_id": "id-df027d040f0a40559bf34c062b2e53f3",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-053",
+      "xml_id": "id-dad36cfca270461db20f55acfd4e89df",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-054",
+      "xml_id": "id-8bc7bfeccafc4348a5b619750bc4fe32",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-055",
+      "xml_id": "id-dcac87659cb9422b8583557962ce2033",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-056",
+      "xml_id": "id-4fa0fce63a384b6f9350ce50b021e6e1",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-057",
+      "xml_id": "id-7d3616c1eb704695a3bd28d161ac9cf8",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-058",
+      "xml_id": "id-db5f59c10a7e4b67ab69cde18295cee0",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-059",
+      "xml_id": "id-d996e729ff354ee1bfb0a41c22054c43",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-060",
+      "xml_id": "id-6c2ebc1fa85748408a9fcd57eb97fdb4",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-061",
+      "xml_id": "id-bbb67f5286d94ecf84961c6b97921865",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-062",
+      "xml_id": "id-dacc74560afb4aaabff4f53a248a34ce",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-063",
+      "xml_id": "id-6a384ebee1934baeaa44961d6e00e1ea",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-064",
+      "xml_id": "id-b867c206d75f4697aec0e314ee7d60b8",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-065",
+      "xml_id": "id-48f499f1567c4678a1285b90cd6a08e2",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-066",
+      "xml_id": "id-1c1db3935396497886270c5acb6cb9cb",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-067",
+      "xml_id": "id-48fde7dead09415f8a6d055e81300213",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-068",
+      "xml_id": "id-7b472fe86416437c920f271a000da787",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-069",
+      "xml_id": "id-0e372b2667b9412aa25ac4ab350d0cc3",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-070",
+      "xml_id": "id-13eba701535943fc9df28190e04ce5bd",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-071",
+      "xml_id": "id-1518b0185bc44fdab7ae98f2a08b301b",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-072",
+      "xml_id": "id-828bc6a1002547c983ccd9f1c09ad4f7",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-073",
+      "xml_id": "id-ead9190952e449c29c99dd5689bcde8c",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-074",
+      "xml_id": "id-3c29c13183204d47bc583aee4f3a779c",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-075",
+      "xml_id": "id-a0cacc09ae0c414ebf317afbd69043bb",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-076",
+      "xml_id": "id-cb74e2262670454985a9f442da15daa2",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-077",
+      "xml_id": "id-25b05e6a156b4a2da7bf43a5b1d3028d",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-078",
+      "xml_id": "id-d359014a5e1140d5ae8be056d19fa961",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-079",
+      "xml_id": "id-7ba7547ea45c4edea038cccb041d2a34",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-080",
+      "xml_id": "id-eb504faac3ec44ee81c8a72d3ca98d5c",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-001",
+      "xml_id": "id-4610134a8b3242349e5476fd3dcf8bf3",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-002",
+      "xml_id": "id-0b04e27e8c7d41bba93e6d0716c0cf2f",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-003",
+      "xml_id": "id-897c3071440848fe86ddea35406b9bc3",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-004",
+      "xml_id": "id-584a1d9a50524c9d9f0d6194bbf4e0bd",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-005",
+      "xml_id": "id-6781f3b9a30243acb9806ba543c9d2f1",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-006",
+      "xml_id": "id-c6e47b0fe1544bb89b80c0da0a0a3f20",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-007",
+      "xml_id": "id-91d0d89436b24c4c94b1dc2b39733380",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-008",
+      "xml_id": "id-b4ee25acbe1d46d197c54ba38a27e08c",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-009",
+      "xml_id": "id-c96e7faea91e4b168441ab3c2942c311",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-010",
+      "xml_id": "id-9f7de5fe919b4671aade89ddb9b8f7ff",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-011",
+      "xml_id": "id-ddaae7651cec4523bb64894a6d957376",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-012",
+      "xml_id": "id-d9a9d7e457c5407c9772217e76de0bc9",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-013",
+      "xml_id": "id-5a7f89aa36034ffeb9fadfd869258329",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-014",
+      "xml_id": "id-527ff34c2dd544c2827ffd26e32dac78",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-015",
+      "xml_id": "id-64b383d9e0d14be8a15e66aa05d53ff9",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-016",
+      "xml_id": "id-fdd651d219f64227aabbf89de135def9",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-017",
+      "xml_id": "id-7dac8ce06a734580ac5c2b7dc09e86f6",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-018",
+      "xml_id": "id-127b7b5214634f6387c542e8e245e4e6",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-019",
+      "xml_id": "id-f13d8ba2b37141c0b7a2216f48dc373f",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-020",
+      "xml_id": "id-3831559da0c34170ae2ea6a2f1f14d42",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-021",
+      "xml_id": "id-e937ce5d61dd4b91b17e6d058bb2f702",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-022",
+      "xml_id": "id-8eec48c54a464ca6bfd0738f9753fd5a",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-023",
+      "xml_id": "id-5f6abf023e6e4799a3dc55f6dbd9c6a1",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-024",
+      "xml_id": "id-b243ad1b66384ee9ad04f6d08526c95b",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-025",
+      "xml_id": "id-75e5ad74b5134963b552de9e57730a96",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-026",
+      "xml_id": "id-da2646a669b940debf382d9e5155b758",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-027",
+      "xml_id": "id-c794208c9bc749548ca3c85c204bf90e",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-028",
+      "xml_id": "id-f6b8d7c4c7424cbe96241326eabf6fc7",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-029",
+      "xml_id": "id-f297f17f881c44bc974d2f72a03b8b9c",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-030",
+      "xml_id": "id-c427f8e2959544a49b8b5cbbb4abd58d",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-031",
+      "xml_id": "id-bdd58bcfac8246579e70cd5745e2e2f0",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-032",
+      "xml_id": "id-a2f75e7187c14c0fb73251693969d280",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-033",
+      "xml_id": "id-2a381b49754844d6986bbebb387d380e",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-034",
+      "xml_id": "id-1e48a572c82049dca8a28cc488c8ff5f",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-035",
+      "xml_id": "id-3f0653660ede4bd7a2636d10a5ed04b1",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-036",
+      "xml_id": "id-9acbb5e4473c49a2aef0e10480a21f1a",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-037",
+      "xml_id": "id-274ce798712c44749263f39c9ab0f09d",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-038",
+      "xml_id": "id-90a79aa683104820adf8be7989ec3e3e",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-039",
+      "xml_id": "id-6bcc9bd5b3f5452387dd3ceb5c29a34d",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-040",
+      "xml_id": "id-56ef02de6edd4f4ebe5b172c2007d09d",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-041",
+      "xml_id": "id-1e5fd77aa418404b8dddbb967d6cde5a",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-042",
+      "xml_id": "id-08171c44b18b46a4985af9c535e4d001",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-043",
+      "xml_id": "id-ef5f7f2bc7e3414aacfcc0f105b87f08",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-044",
+      "xml_id": "id-103b33e30a474576a1fdba49aa09b01a",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-045",
+      "xml_id": "id-f4f73931d9054176b76f8ea5d92b7d46",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-046",
+      "xml_id": "id-62756fe875b347e7b152eb8fee5bc6f9",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-047",
+      "xml_id": "id-948c0ee6112d45eba5351a7522c0da4c",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-048",
+      "xml_id": "id-e5fdbb963e214e919a5c9cbe899107bb",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-049",
+      "xml_id": "id-c39a8ccfb5fd414490a43eb176856930",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-050",
+      "xml_id": "id-20a6e8e27b484000a1af7a8edff45af1",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-051",
+      "xml_id": "id-8992df48ad2b4f7cb2d2133362306ec7",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-052",
+      "xml_id": "id-e7ae5baa7cee4396a3b393be937d794b",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-053",
+      "xml_id": "id-89d07358f364401c8f294a6498f9f2b6",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-054",
+      "xml_id": "id-0de03f209d8d4591bd3982ae9e0fd2b6",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-055",
+      "xml_id": "id-f2214196beb244e79a5073ed5ada67bf",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-056",
+      "xml_id": "id-28da98f2b3b048de89d1173fc6004f1e",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-057",
+      "xml_id": "id-cbe057d6b50845c3a2cffe2c357a7f04",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-058",
+      "xml_id": "id-046c11d0ed5f498e84747fe4e87dede0",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-059",
+      "xml_id": "id-af0d0a92b6da4e4b844eb3df64d81973",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-060",
+      "xml_id": "id-2e4f3e417f3940c181bf537683f48524",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-061",
+      "xml_id": "id-c24b3eaccfba41ed8ce239a96390fdf8",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-062",
+      "xml_id": "id-9b1afed82258438d9b9840058207ef65",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-063",
+      "xml_id": "id-34adcabbcd4d45cb8c698c4f96ac6700",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-064",
+      "xml_id": "id-4d9a6eac4bd24601b6574b8a624c1a37",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-065",
+      "xml_id": "id-0da00b8153d148bda7cd04678cacbf24",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-066",
+      "xml_id": "id-0046c8512d3c40ff9b46206055488bc5",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-067",
+      "xml_id": "id-546f82b304f64b6783b9a0fe7a526f44",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-068",
+      "xml_id": "id-47eb6c2d707244da984249742aee3e9c",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-069",
+      "xml_id": "id-b2c408d0f24748ca8fa1252fbec21899",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-070",
+      "xml_id": "id-06ae6e74766b457ebf8be57d0865b476",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-071",
+      "xml_id": "id-ba318ab3cab04ebebdc993865920bb2a",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-072",
+      "xml_id": "id-5712a2e997f841b3805daa0a9d58fbf2",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-073",
+      "xml_id": "id-de35c8a72a7b4f67b3780eea831d44c1",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-074",
+      "xml_id": "id-bf875953a08f440d84a955237ecc1c8c",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-075",
+      "xml_id": "id-13c9cc6af3c3445da9fef5997312adac",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-076",
+      "xml_id": "id-41c17cf1475b4f59ab10a739eb8c0db7",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-077",
+      "xml_id": "id-079796583a644bfa8b088c8f499ef892",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-078",
+      "xml_id": "id-9212e5f7f5cb452f8797d3bc3d231699",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-079",
+      "xml_id": "id-b7eb2eeb123f41cb80cf2dba0d62daa6",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-080",
+      "xml_id": "id-1c87efe014e34888bb221a1bb3f0c5fa",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-081",
+      "xml_id": "id-6d63b0bb5d0d473eadbb252d50245219",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-082",
+      "xml_id": "id-417acbde13ab494da6429b3c83735432",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-083",
+      "xml_id": "id-a2a304e492dd49b29c2ed65dfbec5747",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-084",
+      "xml_id": "id-bfd1e30bf50f47929576ce34200e3209",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-085",
+      "xml_id": "id-1dbb9f9b49a44dc9a8003ec928c6c764",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-086",
+      "xml_id": "id-07a51e327edb4548aff19d5e264d5639",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-087",
+      "xml_id": "id-f72e50a0894b46b8b5fea3b31452fbbe",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-088",
+      "xml_id": "id-e9cec91c800c438fa969b7b0696e35d9",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-089",
+      "xml_id": "id-4a010ce3befa4e12aede55533818a6db",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-090",
+      "xml_id": "id-326f259d5b7141ddaffc2cdd9214cced",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-091",
+      "xml_id": "id-0c1f048fce70458fa67fa94ec8950b7a",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-092",
+      "xml_id": "id-03a70e3cce91403cb5614a6bd6fed18a",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-093",
+      "xml_id": "id-f80d884fe2564d9f9159d3258a554064",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-094",
+      "xml_id": "id-0ca0a6a1ba954d84adeccd084894c9e4",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-095",
+      "xml_id": "id-b1b87a04a6cd4203b834534301c01227",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-096",
+      "xml_id": "id-ff2d296dbc7d42c191db76979c045a41",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-097",
+      "xml_id": "id-808c4a1b29b045409ec85b1f0dd6396e",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-098",
+      "xml_id": "id-014634ab92f34448b6d947db9ff324ef",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-099",
+      "xml_id": "id-7a0b3da0e9664a3db51eb52382648c9a",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-100",
+      "xml_id": "id-c081bf5da2ae4b8d8c92be1c9c8a558d",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-101",
+      "xml_id": "id-5eb40c8ae1ca435ebc976e64c3bcacf6",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-102",
+      "xml_id": "id-9136acc78a084b8f95cd9f5649c6484b",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-103",
+      "xml_id": "id-648538e4350c493a8475021587b5ec97",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-104",
+      "xml_id": "id-21302f7a4520446cbc56051068c99254",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-105",
+      "xml_id": "id-f10aee80e83245cd9f0a6b1a5b0efad6",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-106",
+      "xml_id": "id-5a4db136eb6e44ae93f5409202174c98",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-107",
+      "xml_id": "id-638883877c4244c4b4fb2d56ce78bf81",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-108",
+      "xml_id": "id-47cd809ac72d45caaff75c52278f9e11",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-109",
+      "xml_id": "id-d0577ba96b9b45578f6e5f3fb6b726ea",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-110",
+      "xml_id": "id-8724e7749f4b4852adbe47d38d3fe3dc",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-111",
+      "xml_id": "id-d28c4ba41e2a455b8e4763b664f4b394",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-112",
+      "xml_id": "id-a856bc86bcbe4c5a80863143adce0e19",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-113",
+      "xml_id": "id-4a40353ab541465aa7f04e7d30f95fbf",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-114",
+      "xml_id": "id-ade3bdd968e64ebba7a04a39df0a28e3",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-115",
+      "xml_id": "id-6ebe6306db4b42b7ad4c02643e7a0352",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-116",
+      "xml_id": "id-dbad6c1b4eb24f5f85982fa7b48e8042",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-117",
+      "xml_id": "id-46a47c3826bf416287dfc3a7718e3d6e",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-118",
+      "xml_id": "id-16df6174bcd24c9497a7b8228cebf3d4",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-001",
+      "xml_id": "id-c42e2eeef2524d65b892fcc32731eebd",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-002",
+      "xml_id": "id-cf6c0af8a88e45e8ac305c967751e101",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-003",
+      "xml_id": "id-bf5b8e472d84413bbd97a5c3e81124ac",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-004",
+      "xml_id": "id-192380e4dd8c4621b749c9a37d78ad77",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-005",
+      "xml_id": "id-ca4b849c75224738bc1c8b51cd016a24",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-006",
+      "xml_id": "id-81de79b9f2664bdab1c4d8c2ce8363cd",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-007",
+      "xml_id": "id-27eb57f94ea64708826db8b724bb3c62",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-008",
+      "xml_id": "id-7ec4eedb93114cbe8d972c7920f35e27",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-009",
+      "xml_id": "id-f4c1889189c04c0e9a64643373926086",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-010",
+      "xml_id": "id-07de3cb4da5e44ff8ae0314e5a63aa18",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-011",
+      "xml_id": "id-caad604b3ccd4fefaab04d264e0f44a6",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-012",
+      "xml_id": "id-41e6bf3f17dc42b8a49e65ba158bc211",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-013",
+      "xml_id": "id-186c5ea7c60042d08c94e9e8a4223c5a",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-014",
+      "xml_id": "id-dce658f4c5f34b03be42b17cdcdc5bef",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-015",
+      "xml_id": "id-a98d7d850f4f4564a741a589beb8a7b7",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-016",
+      "xml_id": "id-9060f2fe1d42497eaab49fc999dbece3",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-017",
+      "xml_id": "id-e6615ae5707945f2a11d1cf5741df422",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-018",
+      "xml_id": "id-a6fdc78d1c244f82a01a78e1329ffe1c",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-019",
+      "xml_id": "id-976cce18c7b2468d91df1b73984defec",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-020",
+      "xml_id": "id-7db33bcdd0534e118ffae329dfa9939a",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-021",
+      "xml_id": "id-c7d40d1e35ba443c8eb8aa52717d8858",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-022",
+      "xml_id": "id-e91f5e4495f8427695a17af27f32e7c5",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-023",
+      "xml_id": "id-4c23af1972494e808f81a3bcbb314680",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-024",
+      "xml_id": "id-af7d4ebb92c446519a8e4ddef749f8b2",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-025",
+      "xml_id": "id-88ec8aa82a2243b0afb53f9fa0d5b841",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-026",
+      "xml_id": "id-5ad8f25293364c898e46c89888711ce1",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-027",
+      "xml_id": "id-b661b9297b1247c0ad6ed75854045ce4",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-028",
+      "xml_id": "id-1f729af2efd149e5a22dad7702f26854",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-029",
+      "xml_id": "id-cf04ea7db5404bd0b0b7616f40dfedb9",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-030",
+      "xml_id": "id-114a90d824634613b90bee5da612b6c3",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-031",
+      "xml_id": "id-8901821507254a7ab0d2baa3bc9fe295",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-032",
+      "xml_id": "id-bcec8f5f0b8945e09e1e5347f8f99213",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-033",
+      "xml_id": "id-d97c89a8c39b401797b151a71d7c802c",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-034",
+      "xml_id": "id-8f645f5b0b4e4cb9a8f6600d38574cfa",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-035",
+      "xml_id": "id-2ad0d3527e094637afbbf7f8811e1880",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-036",
+      "xml_id": "id-7d14cadc2d6e4aef8da38d596eab201f",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-037",
+      "xml_id": "id-64099fb5d9fd4924a3c917cacf229653",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-038",
+      "xml_id": "id-20553c34351f489aa1a84ac9ba9734ac",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-039",
+      "xml_id": "id-190ef364eff443478a516fd47a9c1964",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-040",
+      "xml_id": "id-c18e7312b3be4ceba56cc4c22aca41fd",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-041",
+      "xml_id": "id-ffcb9e6ba83f43879e9a9b5b06d9cc39",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-042",
+      "xml_id": "id-4ac87257fc544d3f9ecc8d926ecf5cea",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-043",
+      "xml_id": "id-9b0f22013f2d4d5e9a8ce55e595353f2",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-044",
+      "xml_id": "id-fc661c3ac847450ebb13f027225393a5",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-045",
+      "xml_id": "id-4001728222394fcdb113cad5cd5162d0",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-046",
+      "xml_id": "id-f0534e163dbc4b7cb0332a72e428a2f5",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-047",
+      "xml_id": "id-621b7beaf9fa4780b7f7d41fa626161c",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-048",
+      "xml_id": "id-4924c3c4d195447eb0b9ba2d715c4e2d",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-049",
+      "xml_id": "id-c298afc0e5e34d33bad1438485329247",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-050",
+      "xml_id": "id-83c6c66577424435bbbd8e92aea15b97",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-051",
+      "xml_id": "id-8c3abe729b3c4ab784830c5d5ae9a882",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-052",
+      "xml_id": "id-b67fdd872e1542e39569763a2e23d711",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-053",
+      "xml_id": "id-adc18e339fb04a5393740a8755868607",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-054",
+      "xml_id": "id-b3722363e2f440e4a139ef212f3fbc72",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-055",
+      "xml_id": "id-4031bcf6b62c4bc3baf0266c7caebd51",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-056",
+      "xml_id": "id-e8144c4649f74fabb4c8e13ee676fbf0",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-057",
+      "xml_id": "id-0a68965ccf614b7ab6d7dead5844ad66",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-058",
+      "xml_id": "id-2a2902f101ac4115b82e3ac1121f00ec",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-059",
+      "xml_id": "id-3cd08aa682fa45aebd672c80d0d0f19b",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-060",
+      "xml_id": "id-54a826d4e0384b94a7ec5349a0b7a7a7",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-061",
+      "xml_id": "id-6512e45c353b4117b294cdaea89e8125",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-062",
+      "xml_id": "id-3a9da13257574279977b01b4f7ba85bd",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-063",
+      "xml_id": "id-9a63f8da546f4f69be3e036395a5ff77",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-064",
+      "xml_id": "id-e872934ed7db4afbbf39c3cd7facd82a",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-065",
+      "xml_id": "id-f44915ec47904bd895154f23510466b7",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-066",
+      "xml_id": "id-7a58b5b173e1444ab759fe6909322ce2",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-067",
+      "xml_id": "id-dd5344a075074ba7b59a4634f43476c4",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-068",
+      "xml_id": "id-43b7b79a993146d39d2d09f87d9db017",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-069",
+      "xml_id": "id-3c060d7ef2c34e64a691d2ab6b12f419",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-070",
+      "xml_id": "id-fbd0f393a11546269ee2ca6e19432421",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-071",
+      "xml_id": "id-293cfd0e16724a8da330028f4ab23586",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-072",
+      "xml_id": "id-a479996f11ef424ebc5f03870ef29057",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-073",
+      "xml_id": "id-90368b80e2a94971b2e790c0533e2acd",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-074",
+      "xml_id": "id-5b602770d9d94ef69f20fae65a9118d0",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-075",
+      "xml_id": "id-153212ef4d0e4ebfb6b0bc72323dfe0a",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-076",
+      "xml_id": "id-f172d79b670f481fb030c305d80e5937",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-077",
+      "xml_id": "id-5c8b5f3f22b44957929e16d906b8c22d",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-078",
+      "xml_id": "id-026fdc59edda41b5a15befe17dbfe84f",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-079",
+      "xml_id": "id-7fa7226ffa76406296d2751cd7f83177",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-080",
+      "xml_id": "id-d3b860756d2c4bdeb5fa1ca56c3fe87b",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-081",
+      "xml_id": "id-f0ce6365831c4c51b1de4a83a21dbf73",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-082",
+      "xml_id": "id-4a06e9a9b1a843eab040673ec3a14310",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-083",
+      "xml_id": "id-d812362c79074e119749bffbf53f1f1a",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-084",
+      "xml_id": "id-fa532a0854244f0a8ef40783f20a0c00",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-085",
+      "xml_id": "id-00d5ff2c55294f0a891306381c7df8b0",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-086",
+      "xml_id": "id-95b9a3ea326b4b3cb748469a21c29582",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-087",
+      "xml_id": "id-8a499e9be2354e7fba7e013d67f37df6",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-088",
+      "xml_id": "id-d3d2ff4b9e0f4bcc84c9c2cca18bd4cf",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-089",
+      "xml_id": "id-3c66cf9d12d44eefa509c7222619b02b",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-090",
+      "xml_id": "id-cd6d92a8a4174961954a7b45ed53ae9f",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-091",
+      "xml_id": "id-aacde4ed13e443389e373c9a3443733d",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-092",
+      "xml_id": "id-974b243d6740458ea32d903ecae16242",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-093",
+      "xml_id": "id-62f63bf2d9fc41659334bdb1b46d521c",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-094",
+      "xml_id": "id-19920499bc6c418385f78b4dd3e12b24",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-095",
+      "xml_id": "id-b51b04a51ec743a285e71e58ed3300c4",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-096",
+      "xml_id": "id-73fd3be4430e49a29cf754de978f7dcb",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-097",
+      "xml_id": "id-44319ddf2fff4bda88a5f325b96090a6",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-098",
+      "xml_id": "id-fe5eeca4b9ef4720babe4b81b6316a8c",
+      "allowed": true
+    },
+    {
+      "id": "R8-SCOPE",
+      "xml_id": "id-9083d0bdcc66447382e73c29c263ef28",
+      "allowed": true
+    },
+    {
+      "id": "R8-GROUP-2",
+      "xml_id": "id-415b5b90a1af4a93a7a01ed15d84b406",
+      "allowed": true
+    },
+    {
+      "id": "R8-GROUP-3",
+      "xml_id": "id-973493a36e464b31ba6d03228eee57c5",
+      "allowed": true
+    },
+    {
+      "id": "R8-GROUP-4",
+      "xml_id": "id-e59b41d886a949bdaf90ba09ffa977bc",
+      "allowed": true
+    },
+    {
+      "id": "R8-GROUP-5",
+      "xml_id": "id-533ef2da029845f0ab315b51a980c65d",
+      "allowed": true
+    },
+    {
+      "id": "R8-GROUP-6",
+      "xml_id": "id-caab35e3576743be94f75cab0c097e67",
+      "allowed": true
+    },
+    {
+      "id": "R8-GROUP-7",
+      "xml_id": "id-9bde242247c24c61b01d13a4c7fbb9a5",
+      "allowed": true
+    },
+    {
+      "id": "R8-GROUP-8",
+      "xml_id": "id-3d40ee8d1a81491b88ef8f116d5515b5",
+      "allowed": true
+    },
+    {
+      "id": "R8-GROUP-9",
+      "xml_id": "id-777c39abd12e46b9ba2353cb9722611d",
+      "allowed": true
+    },
+    {
+      "id": "R8-GROUP-10",
+      "xml_id": "id-95f28218b2ad4f01bbe486aa07813e58",
+      "allowed": true
+    },
+    {
+      "id": "R8-GROUP-11",
+      "xml_id": "id-16961671b5174f3285434bee0076e513",
+      "allowed": true
+    },
+    {
+      "id": "R8-GROUP-12",
+      "xml_id": "id-5b5276f98e2c4061a88167e1c30e5564",
+      "allowed": true
+    },
+    {
+      "id": "R8-GROUP-18",
+      "xml_id": "id-ad2f8ab3e9cd450ea1abc7d9af2d3afb",
+      "allowed": true
+    },
+    {
+      "id": "R8-PRREL-009",
+      "xml_id": "id-4d4450f6b5124c74be0e6daafa484b4e",
+      "allowed": true
+    },
+    {
+      "id": "R8-PRREL-010",
+      "xml_id": "id-323f2090681a4f7f93aea5d7be9d0a46",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7B-L-002",
+      "xml_id": "id-c5b1c961563b4513ac56863863a23c8d",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7B-L-003",
+      "xml_id": "id-016f81c0a363479fb2ad9cdbf9a8b062",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7B-L-007",
+      "xml_id": "id-d46d06e811ae407e977f8d9cc1deb909",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7B-L-008",
+      "xml_id": "id-21aa7e512f67421691ece6285129b2bf",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7B-L-015",
+      "xml_id": "id-5730cfd988b24355999e23f4ae14fd78",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7B-L-020",
+      "xml_id": "id-b00ce03fa9f24d17a71f462e0678eb64",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7B-L-021",
+      "xml_id": "id-0c0fe125042248ff8ec2abfa2318d9a0",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7D-L-004",
+      "xml_id": "id-2909ae0716fe47738a43299ff00255c9",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7D-L-005",
+      "xml_id": "id-4b36c6d33bea47c5a0dd09e7c611b7ff",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7D-L-006",
+      "xml_id": "id-3a48a19d9656493088190e6e19407a08",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7D-L-007",
+      "xml_id": "id-6c66725fcdaa4e888cc596b5bc0ab660",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-012",
+      "xml_id": "id-689d6d95e6f346f79719d1f8d547871c",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-013",
+      "xml_id": "id-3604df24a94c4f1eb169be5914a38ce8",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-014",
+      "xml_id": "id-1906d956f96e4372855aec59acaf3c48",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-015",
+      "xml_id": "id-d055e0188f1847c5a48677c09afeee77",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-016",
+      "xml_id": "id-74fabadb79a0498287f8ec2edd42733f",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-017",
+      "xml_id": "id-18ff7e2308df4a5fb0ae04300faf4d08",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-018",
+      "xml_id": "id-ab7cbe8b28d6495bb9e9fcc44b4ce14d",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-019",
+      "xml_id": "id-fa394abb5e404a6791a0975219b125d7",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-020",
+      "xml_id": "id-1c2e3143faa5478e82b5967c1f7c2c96",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-021",
+      "xml_id": "id-c1b6b4f4118441f3a95393457c7cfef5",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-022",
+      "xml_id": "id-cb6b65e9b5cd45e299181506d8b9056b",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-023",
+      "xml_id": "id-043dcf4e3f8d412db5585adbc621024d",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-024",
+      "xml_id": "id-c8fca29573764eb499c4e6d0f285f7a5",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-025",
+      "xml_id": "id-606256efd9db4a90a8d3811f80bd6770",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-026",
+      "xml_id": "id-a12c5503f9524478b942fec2be7b6bc9",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-027",
+      "xml_id": "id-9bcba4f89ab84534b69ac99dcf7fbe73",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-028",
+      "xml_id": "id-be141f1738184fc88a9008180bd749f8",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-029",
+      "xml_id": "id-aee74dcbdda5412896d793f90941de16",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-030",
+      "xml_id": "id-8c69e952603d4de0a60d83fb7c38405e",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-031",
+      "xml_id": "id-6267073635c84f3a855c55895a88eb09",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-032",
+      "xml_id": "id-e3c73a5e6e4247c5b0d65f89ba3b6cef",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-033",
+      "xml_id": "id-0a8ff9de6cec4c618ed6123f84417db1",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-034",
+      "xml_id": "id-f4793c0d79d3403b844e91066f7a87bf",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-035",
+      "xml_id": "id-766d0cd4777b4925bffda6b50db8dbbf",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-036",
+      "xml_id": "id-fba065f44e354851980ba0fce4751502",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-037",
+      "xml_id": "id-130fae46176c4c279a485518cabec5d4",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-038",
+      "xml_id": "id-992ed956f5254c60aa34577b94fb796f",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-039",
+      "xml_id": "id-f3ddf85dbf43435b9c95c8df0af2d967",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-040",
+      "xml_id": "id-68eee56816014bd2baef954610db5ebb",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-041",
+      "xml_id": "id-1b90e92650da4fc3aca28c9086227d83",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-042",
+      "xml_id": "id-5c714a4989634708a0f4d98a7b944c3c",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-043",
+      "xml_id": "id-b5dd854dea224f57abe033e66ccb4cd8",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-044",
+      "xml_id": "id-83d2d3eac0534886a7acaaad3d1a33a2",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-045",
+      "xml_id": "id-3b6ced4b013f4280bfdc0f613454108f",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-046",
+      "xml_id": "id-63d1402aab564f368396ba23273b6760",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-047",
+      "xml_id": "id-1b051112a0ce454eaaa7164ac3d82180",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-048",
+      "xml_id": "id-49d8d3d7338b48e89652aebd97efc0e9",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-072",
+      "xml_id": "id-c8b09b8a4d9d415abe2f42de62545d6a",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-074",
+      "xml_id": "id-16a4390d142345dda102d412f464d53b",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-075",
+      "xml_id": "id-eb4c76c2dd844042bb5129388cce2c95",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-076",
+      "xml_id": "id-0ce89df967b146fdb29139acf175195b",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7SEC-L-040",
+      "xml_id": "id-94256afcde444168ac05778d836ef571",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7SEC-L-041",
+      "xml_id": "id-5e08b587319942b096807702a948d8cd",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7SEC-L-042",
+      "xml_id": "id-380f5cd6e2e4490daf5d9e6158a863ec",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7SEC-L-043",
+      "xml_id": "id-10814947faed423a86f8906d229e5f85",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7INF-L-001",
+      "xml_id": "id-92b9b52375a944ac9057dddb95336e2f",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7INF-L-002",
+      "xml_id": "id-2585930e73a84168a804a47162d2cfc1",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7INF-L-003",
+      "xml_id": "id-2fc3adbf5c20412c8cc5a209f5acaa7b",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7INF-L-004",
+      "xml_id": "id-8d2fc068553a4fc5b9519935957d53e3",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7LOW-L-025",
+      "xml_id": "id-3900638031b945cba882e3ba727b0864",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7LOW-L-026",
+      "xml_id": "id-6223be3b0ce546a99abecce09becb657",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7LOW-L-059",
+      "xml_id": "id-c897d7275d194d748c7cb5d1e63c75cc",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7LOW-L-060",
+      "xml_id": "id-c7306c247b8d41a9a227fb936888eb95",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7LOW-L-061",
+      "xml_id": "id-0caa11caa00a4bd3b5e1f6f4fb6ce0ed",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7LOW-L-062",
+      "xml_id": "id-a5fcb333c56c45b885e1474c850b7d39",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7LOW-L-063",
+      "xml_id": "id-e1c0ad43ef844f33b0a88462b6d51997",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7LOW-L-064",
+      "xml_id": "id-0fc9f722423845beb11528fb80c5afc1",
+      "allowed": true
+    },
+    {
+      "id": "R8-LINK-OSS-015",
+      "xml_id": "id-3c242a386945416890a7dff0d945fdf4",
+      "allowed": true
+    },
+    {
+      "id": "R8-LINK-INT-002",
+      "xml_id": "id-fc296c3d87dd44439a4c36cdc6212b0f",
+      "allowed": true
+    },
+    {
+      "id": "R8-LINK-INT-003",
+      "xml_id": "id-4cbc907faa4a4eb388bc7140ea0baff6",
+      "allowed": true
+    },
+    {
+      "id": "R8-LINK-INT-004",
+      "xml_id": "id-9d10a17ae67942968ac45556bec8457f",
+      "allowed": true
+    },
+    {
+      "id": "R8-CORAX-KAFKA",
+      "xml_id": "id-6d5d1d2a47414d4f95ba33431ebc8875",
+      "allowed": true
+    },
+    {
+      "id": "R8-DROP-K8S",
+      "xml_id": "id-07f03e980081466bb80c34a76a54b1a8",
+      "allowed": true
+    },
+    {
+      "id": "R8-ASSIGN-PRD-089",
+      "xml_id": "id-0f21a6d0932f4c1fa5dd2c4de1d9aab7",
+      "allowed": true
+    },
+    {
+      "id": "R8-SVC-PRD-089",
+      "xml_id": "id-926f2fbd4d8649f4b26e591104bf83c7",
+      "allowed": true
+    },
+    {
+      "id": "R8-ASSIGN-PRD-030",
+      "xml_id": "id-2878a5aea7a8490ba9130a72335b2b27",
+      "allowed": true
+    },
+    {
+      "id": "R8-SVC-PRD-030",
+      "xml_id": "id-3c7c54fe3b714a999e077dfe23b257e3",
+      "allowed": true
+    },
+    {
+      "id": "R8-ASSIGN-PRD-001",
+      "xml_id": "id-cad9cec826464e8d90744cfe8c110020",
+      "allowed": true
+    },
+    {
+      "id": "R8-SVC-PRD-001",
+      "xml_id": "id-b87e399d85744262bea3014dbc60d417",
+      "allowed": true
+    },
+    {
+      "id": "R8-ASSIGN-PRD-042",
+      "xml_id": "id-8df17312b04e408fad7de76bd21ebeff",
+      "allowed": true
+    },
+    {
+      "id": "R8-SVC-PRD-042",
+      "xml_id": "id-ed31afc0581f4fa5b64b5169597603c7",
+      "allowed": true
+    },
+    {
+      "id": "R8-ASSIGN-PRD-114",
+      "xml_id": "id-723b97359e314029821c817619d1b84f",
+      "allowed": true
+    },
+    {
+      "id": "R8-SVC-PRD-114",
+      "xml_id": "id-2f91fa2bf0b74b7b84f4873415919dfb",
+      "allowed": true
+    },
+    {
+      "id": "R8-OFFER-PRD-001",
+      "xml_id": "id-e33b2a3e114a4b128c72dbc37045d1e1",
+      "allowed": true
+    },
+    {
+      "id": "R8-OFFER-PRD-010",
+      "xml_id": "id-d563499039524dc1be6a07919da0a2f1",
+      "allowed": true
+    },
+    {
+      "id": "R8-OFFER-PRD-089",
+      "xml_id": "id-58bae4f3ed804c5ebd6ab919786ae50f",
+      "allowed": true
+    },
+    {
+      "id": "R8-GITVERSE-BS",
+      "xml_id": "id-c66785fd80904557bdfc387fa1dcd45e",
+      "allowed": true
+    },
+    {
+      "id": "R8-CAP-01",
+      "xml_id": "id-4df07fe521294718b4201784b4f69118",
+      "allowed": true
+    },
+    {
+      "id": "R8-CAP-02",
+      "xml_id": "id-ff52ef06f2c04f4c973c0c78b6786bef",
+      "allowed": true
+    },
+    {
+      "id": "R8-CAP-03",
+      "xml_id": "id-5390d94932cd4598b433842e368deebc",
+      "allowed": true
+    },
+    {
+      "id": "R8-GITVERSE-INTEREST",
+      "xml_id": "id-24c602c75442431cbd28a59dd24423ca",
+      "allowed": true
+    }
+  ],
+  "exports": [
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.0a.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.0a.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.0b.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.0b.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.1.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.1.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.7a.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.7a.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.7b.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.7b.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.4a.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.4a.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.4b.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.4b.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.4c.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.4c.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.5a.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.5a.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.5b.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.5b.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.5c.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.5c.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.5d.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.5d.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.3.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.3.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.6.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.6.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.2a.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.2a.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.2b.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.2b.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.9a.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.9a.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.9b.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.9b.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.9c.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.9c.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.8.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.8.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.10a.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.10a.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.10b.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.10b.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.11.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.11.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.12.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.12.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.18.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.18.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.0-detaila.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.0-detaila.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.0-detailb.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.0-detailb.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.0-detailc.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.0-detailc.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.14-PRD-001.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.14-PRD-001.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.14-PRD-015.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.14-PRD-015.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.14-PRD-030a.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.14-PRD-030a.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.14-PRD-030b.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.14-PRD-030b.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.14-PRD-030c.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.14-PRD-030c.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.14-PRD-030d.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.14-PRD-030d.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.14-PRD-030e.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.14-PRD-030e.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.14-PRD-031.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.14-PRD-031.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.14-PRD-032.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.14-PRD-032.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.14-PRD-034.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.14-PRD-034.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.14-PRD-038.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.14-PRD-038.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.14-PRD-039a.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.14-PRD-039a.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.14-PRD-039b.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.14-PRD-039b.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.14-PRD-042.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.14-PRD-042.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.14-PRD-044.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.14-PRD-044.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.14-PRD-060.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.14-PRD-060.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.14-PRD-070.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.14-PRD-070.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.14-PRD-089a.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.14-PRD-089a.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.14-PRD-089b.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.14-PRD-089b.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.14-PRD-099.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.14-PRD-099.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.14-PRD-114.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.14-PRD-114.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.14-PRD-143.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.14-PRD-143.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.13a.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.13a.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.13b.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.13b.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.15.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.15.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.16.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.16.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.17a.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.17a.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.17b.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.17b.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.19.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.19.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.14-upstream.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\task-008\\EA-05.14-upstream.svg"
+  ],
+  "loaded": true,
+  "saved": true,
+  "reloaded": true,
+  "archiVersion": "5.10.0.202608252016",
+  "jArchiVersion": "1.12.0.local",
+  "model_sha256": "eccb0f3edf2250c694fca04dfbeec5f96faed90afe160b3f78578918fdaa4b6d"
+}

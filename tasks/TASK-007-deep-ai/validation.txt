@@ -1,0 +1,5 @@
+PASS: previous registry 197 IDs, new candidates 16, total 213 IDs.
+PASS: 28 cards, 192 claims, 35 research links.
+PASS: 59 source entries, 53 append, 6 reuse.
+PASS: new ID uniqueness, source references, claim references, link endpoints, old ID preservation; previous ZIPs unchanged.
+NOT RUN: live product tests, commercial terms, actual Codex repository, ArchiMate validation.

@@ -1,0 +1,53 @@
+﻿product_id,name,kind,parent_id,description,source_ids,claim_id,action
+PRD-235,Adapter Exchange Lite (AELT),компонент,PRD-030,Защищённая отправка e-mail и создание встреч.,S-341,T7S-F-093,registry_only
+PRD-236,App Hub Application Controller (AHAC),компонент,PRD-030,Управление автоматическим развёртыванием low-code приложений в CloudESB.,S-341;S-369,T7S-F-095,registry_only
+PRD-237,JMS Gateway (ASGT),компонент,PRD-030,"Связывает микросервисы с внешними MQ, изолируя специфичную логику провайдера.",S-341,T7S-F-097,registry_only
+PRD-238,Сбор и анализ метрик (GATM),компонент,PRD-030,Агрегация и передача телеметрии интеграционных сервисов.,S-341,T7S-F-099,registry_only
+PRD-239,JDBC Gateway (JDBC),компонент,PRD-030,Вызов хранимых процедур внешних БД из облачных приложений.,S-341,T7S-F-101,registry_only
+PRD-240,Граничный прокси (IGEG),компонент,PRD-030,Управляемый вызов сервисов в Kubernetes.,S-341;S-377,T7S-F-103,registry_only
+PRD-241,Управление ключами и сертификатами (KACM),компонент,PRD-030,Интеграция с PKI для выпуска и ротации X.509.,S-341,T7S-F-105,registry_only
+PRD-242,KubeLatte (KBLT),компонент,PRD-030,"Шаблонизация, мутация и валидация ресурсов Kubernetes.",S-341;S-349;S-350;S-396,T7S-F-107,registry_only
+PRD-243,Kafka Gateway (KFGT),компонент,PRD-030,Адаптер Kafka для микросервисов; SEI 5.11 документирует Corax и SVPX.,S-341;S-371,T7S-F-109,registry_only
+PRD-244,Low-Code Integration Designer (LIND),компонент,PRD-030,Визуальная настройка компонентов маршрута и маппинга сообщений.,S-341;S-369,T7S-F-111,registry_only
+PRD-245,MarketPlace Service Mesh (MPSM),компонент,PRD-030,"Общий портал разработчиков, каталог API/систем; документирована совместная установка AM и SNE.",S-341;S-342;S-347;S-372,T7S-F-113,registry_only
+PRD-246,1C Universal Integration Plugin (OCPL),компонент,PRD-030,Расширение интеграций платформы 1С:Предприятие 8.,S-341,T7S-F-115,registry_only
+PRD-247,Управление политиками / Istio SE (POLM),компонент,PRD-030,Рассылка конфигураций политик прокси; компонент Istio SE расширяет Istio.,S-341;S-349;S-351,T7S-F-117,registry_only
+PRD-248,SAP Gateway (SAPG),компонент,PRD-030,Адаптация вызовов SAP по RFC.,S-341,T7S-F-119,registry_only
+PRD-249,Synapse Distributed Transaction Manager (SDTM),компонент,PRD-030,Средство построения распределённых транзакций клиентских сервисов.,S-341;S-369,T7S-F-121,registry_only
+PRD-250,Сервисный прокси (SVPX),компонент,PRD-030,Прокси прикладной части интеграционных сервисов; связан с istio-proxy.,S-341;S-349;S-351,T7S-F-123,registry_only
+PRD-251,Synapse Ansible Provider (SYAP),компонент,PRD-030,Установка и настройка сервисов вне Kubernetes через Ansible.,S-341,T7S-F-125,registry_only
+PRD-252,Synapse operator (SYOP),компонент,PRD-030,Установка Helm charts компонентов.,S-341,T7S-F-127,registry_only
+PRD-253,SyTester (SYTE),компонент,PRD-030,Облачное автоматическое и интеграционное тестирование; сайт семейства описывает нагрузку и заглушки.,S-341;S-397,T7S-F-129,registry_only
+PRD-254,Visual SSM (VISL),компонент,PRD-030,Панель ресурсов Istio SE и приложений под его управлением.,S-341;S-349,T7S-F-131,registry_only
+PRD-255,Синапс.Брокер сообщений (SMBX),компонент,PRD-034,Artemis-брокер; также включён в AM 1.6.0.,S-382;S-341;S-383;S-403,T7S-F-133,registry_only
+PRD-256,File Exchange Integration Adapter (FXIA),компонент,PRD-038,Передача файлов от одного источника к одному или нескольким получателям.,S-373;S-341;S-374;S-377,T7S-F-135,registry_only
+PRD-257,MICRo Integration Runtime (MICR),компонент,PRD-030,Исполнение интеграционных маршрутов и подключение к технологиям/протоколам.,S-341;S-369;S-405,T7S-F-137,registry_only
+PRD-258,APIO,компонент,PRD-031,Оператор формирования Kubernetes/Istio конфигурации для API Gateway.,S-344;S-346,T7S-F-139,registry_only
+PRD-259,MCP Gateway API Mesh,функциональный паттерн,PRD-031,Паттерн централизованного доступа агентов к инструментам и RBAC tools.,S-345;S-346;S-400,T7S-F-141,registry_only_pending_identity_check
+PRD-260,Сервис управления событийными доменами (EDMS),компонент,PRD-035,"Управляет заявками на публикацию, подписку и репликацию; стек Java/React/PostgreSQL в EM.",S-359;S-354;S-360,T7S-F-143,registry_only
+PRD-261,Сервис передачи событий (EVTD),компонент,PRD-036,"Транспорт событий, связан с Kafka/Corax; указан в EM.",S-362;S-354;S-366,T7S-F-145,registry_only
+PRD-262,Сервис междоменной репликации (SEDR),компонент,PRD-040,"Междоменная репликация событий, подключение к Kafka/Corax; EVD также упоминает SEDR.",S-366;S-367;S-361;S-362;S-402,T7S-F-147,registry_only
+PRD-263,Сервис потоковой обработки (EVTP),компонент,PRD-037,Компонент на основе Apache Flink.,S-363;S-365;S-355;S-404,T7S-F-149,registry_only
+PRD-264,EVPT,компонент,PRD-037,"Код компонента EVP, который указан зависимостью EVPC.",S-364;S-355,T7S-F-151,registry_only_pending_identity_check
+PRD-265,Cordon (CRDN),компонент,PRD-038,Единый интерфейс к системам проверки файлов.,S-373;S-376,T7S-F-153,registry_only
+PRD-266,File storage gateway (FSGW),компонент,PRD-038,Прозрачный шлюз доступа к S3-хранилищу.,S-373;S-375,T7S-F-155,registry_only
+PRD-267,File transfer (FTRF),компонент,PRD-038,Файловые интеграции в контейнерных приложениях.,S-373,T7S-F-157,registry_only
+PRD-268,Micro File Exchange (MFEX),компонент,PRD-038,Передача файлов между АС с изолированными ресурсами заказчика.,S-373;S-375;S-376,T7S-F-159,registry_only
+PRD-269,Micro File Project Manager (MFPM),компонент,PRD-038,GUI конфигурирования файловых интеграций.,S-373,T7S-F-161,registry_only
+PRD-270,Транспортная файловая система (TFSX),компонент,PRD-038,Сервис доставки файлов между АС.,S-373;S-374,T7S-F-163,registry_only
+PRD-271,Extended FTP Server (XFTP),компонент,PRD-038,FTP-интеграция с S3-хранилищем.,S-373,T7S-F-165,registry_only
+PRD-272,Adapter Exchange (MAIL),компонент,PRD-039,Шлюз почты; инструкция SCT 1.1.0 описывает миграцию с SEI-MAIL.,S-369;S-370;S-381,T7S-F-167,registry_only
+PRD-273,Adapter Exchange (ADEX),компонент,PRD-041,"Отправка почты по REST и через Corax, управление ящиками и вложениями.",S-378;S-379;S-380;S-381,T7S-F-169,registry_only
+PRD-274,Unimapper (UNIM),компонент,PRD-039,Преобразование тела сообщения и перенаправление запроса.,S-369;S-405,T7S-F-171,registry_only
+PRD-275,Synapse Management Console (SMCX),компонент,PRD-039,Администрирование GlobalRateLimit в Kubernetes/OSE.,S-369;S-370,T7S-F-173,registry_only
+PRD-276,Synapse Rate Limiter,компонент,PRD-039,Ограничение нагрузки потребителей на сервисы Service Mesh.,S-370,T7S-F-175,registry_only
+PRD-277,Corax (KFKA),компонент,PRD-042,"Компонент поставки Corax; в 12.381.0 включает Kafka, ZooKeeper, опциональные registry/UI.",S-385,T7S-F-177,registry_only
+PRD-278,SynGX (SNGX),компонент,PRD-043,Компонент веб-сервера и прокси на основе NGINX.,S-387;S-389;S-388,T7S-F-179,registry_only
+PRD-279,SynAI Autoscaler,компонент,PRD-044,Расширяет HPA пользовательскими сценариями масштабирования.,S-391;S-408;S-409,T7S-F-181,registry_only
+PRD-280,Metrics Predictor (PREM),компонент,PRD-044,Прогноз метрик по временным рядам.,S-391,T7S-F-183,registry_only
+PRD-281,Workload Digital Twin (WLDT),компонент,PRD-044,"Модель нагрузки по CPU/RAM, RPS и графу сервисов.",S-391,T7S-F-185,registry_only
+PRD-282,SynAI Tools (SYTL),компонент,PRD-044,"Компонент SynAI, документирована установка 3.4.0.",S-393,T7S-F-187,registry_only
+PRD-283,Colocator (CLCT),исторический компонент,PRD-044,"Исторически документированный сервис оптимизации взаимодействий, CRD colocations.",S-394,T7S-F-189,registry_only_pending_identity_check
+PRD-284,Ai Anomaly Detection (ANOM),исторический компонент,PRD-044,Исторически документированный компонент выявления аномалий.,S-395;S-392,T7S-F-191,registry_only_pending_identity_check
+PRD-285,Инструмент нагрузочного тестирования Service Mesh (LTST),компонент,PRD-032,"Компонент нагрузочного тестирования, документирован в SSM 4.3.",S-352,T7S-F-193,registry_only
+PRD-286,Сервис трассировки (TRAS),исторический компонент,PRD-032,"Компонент трассировки, руководство установки SSM 3.9.",S-353,T7S-F-195,registry_only_pending_identity_check

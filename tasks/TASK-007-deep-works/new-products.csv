@@ -1,0 +1,9 @@
+﻿product_id,name,kind,parent_id,description,source_ids,claim_id,action
+PRD-190,GitVerse Migration Tool (gmt),компонент/утилита,PRD-114,Массовый перенос репозиториев GitLab через публичный API.,S-199,T7B-F-071,registry_only_pending_identity_check
+PRD-191,GitTech (GITT),компонент,PRD-056,Компонент SourceControl 5.0; назначение уточнить по руководству.,S-165,T7B-F-072,registry_only_pending_identity_check
+PRD-192,CodeWork (VCSE),компонент,PRD-056,Сервис версионного хранения кода и конфигураций.,S-165,T7B-F-073,registry_only_pending_identity_check
+PRD-193,CIWork / CDWork (JSSE),компонент,PRD-066,Оркестровщик CI/CD в документации 1.4.0.,S-188,T7B-F-074,registry_only_pending_identity_check
+PRD-194,PipeWork (DPMS),компонент,PRD-180,Сервис управления конвейером DPM.,S-188,T7B-F-075,registry_only_pending_identity_check
+PRD-195,RepoWork (RGSE),компонент,PRD-060,Репозиторий дистрибутивов и контейнеров.,S-175,T7B-F-076,registry_only_pending_identity_check
+PRD-196,FOSSWork (FOSE),компонент,PRD-070,Анализ зависимостей.,S-175,T7B-F-077,registry_only_pending_identity_check
+PRD-197,Delivery Tools (DTDS),компонент,PRD-073,Компонент DevOps Tools в руководстве 1.12.8.,S-192,T7B-F-078,registry_only_pending_identity_check

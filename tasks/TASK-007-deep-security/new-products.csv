@@ -1,0 +1,28 @@
+﻿product_id,name,kind,parent_id,description,source_ids,claim_id,action
+PRD-287,KeyCloak.SE (KCSE),компонент,PRD-045,Провайдер идентификации Keycloak.SE в IAM; может применяться с IAM Proxy.,S-410;S-412,T7SEC-F-122,registry_only_pending_identity_check
+PRD-288,IAM Proxy (AUTH),компонент,PRD-045,"Реверсивный прокси; OIDC, проверка ролей, передача сведений и сессии.",S-411;S-412,T7SEC-F-129,registry_only_pending_identity_check
+PRD-289,IDM Engine (IDMX),компонент,PRD-046,Основной компонент IDM; учетные карточки и назначения; журналы idmx-engine.,S-415;S-419;S-420,T7SEC-F-136,registry_only_pending_identity_check
+PRD-290,IDMC,компонент,PRD-046,Коннекторы и конфигурации интеграции с внешними ресурсами.,S-416,T7SEC-F-143,registry_only_pending_identity_check
+PRD-291,idmx-datapipe,дополнительный сервис,PRD-046,Передает события аудита из БД IDM во внешнюю систему Audit или Monitor.,S-417,T7SEC-F-150,registry_only_pending_identity_check
+PRD-292,OTTS,компонент,PRD-052,Сервер выпуска токенов в документированных сценариях OTT.,S-424;S-425,T7SEC-F-157,registry_only_pending_identity_check
+PRD-293,OTT Sidecar (OTSI),компонент,PRD-052,Sidecar взаимодействует с OTTS и проверяет межсервисные вызовы.,S-424;S-425;S-426,T7SEC-F-164,registry_only_pending_identity_check
+PRD-294,OTKM,SDK,PRD-052,Java-клиент для интеграции приложения с OTTS.,S-424,T7SEC-F-171,registry_only_pending_identity_check
+PRD-295,OTCL,утилита,PRD-052,Документирован отдельный дистрибутив и конфигурирование OTCL.,S-427,T7SEC-F-178,registry_only_pending_identity_check
+PRD-296,AUDT,компонент,PRD-049,"Серверный аудит с метамоделями, хранением и интерфейсом оператора.",S-438;S-439,T7SEC-F-185,registry_only_pending_identity_check
+PRD-297,AUDC,клиентский модуль,PRD-049,Клиент проверяет событие по метамодели перед передачей в транспорт.,S-438,T7SEC-F-192,registry_only_pending_identity_check
+PRD-298,audit2-proxy (AUDP),компонент,PRD-049,HTTPS endpoint приема и валидации сообщений аудита.,S-438,T7SEC-F-199,registry_only_pending_identity_check
+PRD-299,SASTMASTER,модуль,PRD-050,Оркестрация SAST и адаптеры внешних анализаторов PTAI и Svace.,S-444,T7SEC-F-206,registry_only_pending_identity_check
+PRD-300,SCAMASTER,модуль,PRD-050,Композиционный анализ; документирован Dependency-Track.,S-445,T7SEC-F-213,registry_only_pending_identity_check
+PRD-301,ASOC-DASTMASTER,модуль исторической версии,PRD-050,ASOC 1.0.0 описывает динамический анализ работающих приложений и API.,S-139,T7SEC-F-220,registry_only_pending_identity_check
+PRD-302,ASOC-fuzz,модуль исторической версии,PRD-050,ASOC 1.0.0 описывает фаззинг как отдельный механизм.,S-139,T7SEC-F-227,registry_only_pending_identity_check
+PRD-303,ASOC CLI,утилита,PRD-050,Справка команд и флагов присутствует в документации 3.0.0.,S-448,T7SEC-F-234,registry_only_pending_identity_check
+PRD-304,ASOC microfrontend,компонент,PRD-050,React-приложение для интеграции в OneWork.,S-442,T7SEC-F-241,registry_only_pending_identity_check
+PRD-305,ORCH,компонент,PRD-051,Координирует задачи и запуск инструментов анализа.,S-451,T7SEC-F-248,registry_only_pending_identity_check
+PRD-306,sandcore,модуль ORCH,PRD-305,"Ядро управляет исследованиями артефактов, задачами, отчетами и уведомлениями.",S-451,T7SEC-F-255,registry_only_pending_identity_check
+PRD-307,Fuzzing Hashing Tool (GENS),компонент,PRD-051,"Создает и анализирует цифровые отпечатки, оценивает сходство файлов.",S-451,T7SEC-F-262,registry_only_pending_identity_check
+PRD-308,STAS,компонент,PRD-051,"Статический анализ кода и бинарных файлов, включая поиск скрытых угроз.",S-451,T7SEC-F-269,registry_only_pending_identity_check
+PRD-309,SCAD,компонент,PRD-051,"Анализ состава ПО, библиотек и известных уязвимостей.",S-451,T7SEC-F-276,registry_only_pending_identity_check
+PRD-310,Лаборатория проверки ПО — экспертная услуга,профессиональная услуга,,Предлагается экспертное исследование ПО и моделей ИИ до внедрения.,S-454;S-032,T7SEC-F-283,registry_only_pending_identity_check
+PRD-311,Лаборатория проверки ПО — поставка в контур заказчика,комплексное предложение,,Предлагается развертывание лаборатории on-premise или в приватном облаке.,S-454;S-032,T7SEC-F-290,registry_only_pending_identity_check
+PRD-312,Лаборатория проверки ПО — подписка на отчеты,подписной сервис,,Предлагается портал готовых отчетов с поиском и API.,S-454,T7SEC-F-297,registry_only_pending_identity_check
+PRD-313,Request Validator (REQV),исторический компонент,PRD-032,Отдельное руководство установки REQV в Service Mesh 2.10 рекомендует AUDT.,S-457,T7SEC-F-304,registry_only_pending_identity_check

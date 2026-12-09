@@ -1,0 +1,23 @@
+﻿link_id,source_product_id,target_product_id,relation_kind,status,source_ids,note
+T7B-L-001,PRD-054,PRD-055,integrates_with,I,S-141,Нативная интеграция указана; направление вызовов U
+T7B-L-002,PRD-054,PRD-065,integrates_with,F,S-141,Интеграция указана
+T7B-L-003,PRD-054,PRD-056,integrates_with,F,S-141,Интеграция указана
+T7B-L-004,PRD-056,PRD-057,scanner_configuration,I,S-145,Настраивается сканер; проверить конкретную версию
+T7B-L-005,PRD-074,PRD-180,documented_alternative_name,F,S-190,Одна идентичность DPM/Orchestra R в 2.18.0; сохранить оба ID
+T7B-L-006,PRD-066,PRD-180,integrates_with,F,S-189,DPM интегрируется с JSSE
+T7B-L-007,PRD-060,PRD-066,integrates_with,F,S-175,Установка RepoWork 1.4.0
+T7B-L-008,PRD-060,PRD-070,integrates_with,F,S-175,Установка RepoWork 1.4.0
+T7B-L-009,PRD-060,PRD-063,platform_dependency,F,S-175,Для версии 1.4.0 указана зависимость OneWork; не переносить на все версии
+T7B-L-010,PRD-063,PRD-042,recommended_broker,F,S-184,Corax/Kafka в 1.3.0
+T7B-L-011,PRD-057,PRD-189,contains,F,S-146,ScanWork в 3.9.0
+T7B-L-012,PRD-073,PRD-178,contains,F,S-191,CDJE в 1.12.3
+T7B-L-013,PRD-059,PRD-010,database_requirement,F,S-173,Pangolin DB в требованиях 2.0.0
+T7B-L-014,PRD-114,PRD-144,edition,F,S-198,Локальная версия
+T7B-L-015,PRD-114,PRD-190,contains_or_offers_utility,F,S-199,Массовый перенос репозиториев GitLab через публичный API.
+T7B-L-016,PRD-056,PRD-191,contains_or_offers_utility,F,S-165,Компонент SourceControl 5.0; назначение уточнить по руководству.
+T7B-L-017,PRD-056,PRD-192,contains_or_offers_utility,F,S-165,Сервис версионного хранения кода и конфигураций.
+T7B-L-018,PRD-066,PRD-193,contains_or_offers_utility,F,S-188,Оркестровщик CI/CD в документации 1.4.0.
+T7B-L-019,PRD-180,PRD-194,contains_or_offers_utility,F,S-188,Сервис управления конвейером DPM.
+T7B-L-020,PRD-060,PRD-195,contains_or_offers_utility,F,S-175,Репозиторий дистрибутивов и контейнеров.
+T7B-L-021,PRD-070,PRD-196,contains_or_offers_utility,F,S-175,Анализ зависимостей.
+T7B-L-022,PRD-073,PRD-197,contains_or_offers_utility,F,S-192,Компонент DevOps Tools в руководстве 1.12.8.

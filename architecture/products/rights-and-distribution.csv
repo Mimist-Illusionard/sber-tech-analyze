@@ -1,0 +1,10 @@
+﻿origin_file,origin_row,product_id,rights_holder_or_attribution,status,source_ids,sbertech_role,note,original_source_ids
+tasks/TASK-007-deep-oss-distribution/rights-and-distribution.csv,2,PRD-124,ПАО Сбербанк,F,S-611;S-604,дистрибуция/каталог,Первичный реестр: только поисковый фрагмент.,S-611;S-604
+tasks/TASK-007-deep-oss-distribution/rights-and-distribution.csv,3,PRD-125,ПАО Сбербанк,F,S-613;S-614;S-615,дистрибуция/каталог,"Зеркало 8246, первичный фрагмент; также Сбер2В.",S-613;S-614;S-615
+tasks/TASK-007-deep-oss-distribution/rights-and-distribution.csv,4,PRD-126,ПАО Сбербанк,I,S-617;S-604,дистрибуция/каталог,"Зеркало 25690, первичная карточка U.",S-617;S-604
+tasks/TASK-007-deep-oss-distribution/rights-and-distribution.csv,5,PRD-127,ПАО Сбербанк,I,S-621;S-620,дистрибуция/каталог,"Зеркало 10973, первичная карточка U.",S-621;S-620
+tasks/TASK-007-deep-oss-distribution/rights-and-distribution.csv,6,PRD-128,ПАО Сбербанк,I,S-623;S-622;S-606,каталог/историческое распространение,Зеркало 17802; действующая оферта U.,S-623;S-622;S-606
+tasks/TASK-007-deep-oss-distribution/rights-and-distribution.csv,7,PRD-129,ПАО Сбербанк,I,S-624;S-625;S-626,сублицензиар по оферте 2026 (F),Зеркало 14737; до октября 2025 отдельный договорный контур СалютДевайсы.,S-624;S-625;S-626
+tasks/TASK-007-deep-oss-distribution/rights-and-distribution.csv,8,PRD-146,АЛМИ Партнер (разработчик),F,S-632;S-633,совместимость,Исключительные права и договор дистрибуции U.,S-632;S-633
+tasks/TASK-007-deep-oss-distribution/rights-and-distribution.csv,9,PRD-117,АО СберТех,F,S-588,публикация исходного кода,Уведомление в LICENSE; не права на все зависимости.,S-588
+tasks/TASK-007-deep-oss-distribution/rights-and-distribution.csv,10,PRD-401,upstream odnoklassniki; исключительный правообладатель U,F,S-600;S-601,инженерная работа/использование,Не собственный коммерческий продукт СберТеха.,S-600;S-601

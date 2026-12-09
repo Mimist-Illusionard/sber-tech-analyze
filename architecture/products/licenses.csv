@@ -1,0 +1,16 @@
+﻿origin_file,origin_row,product_id,license,status,source_ids,note,osi_status,original_source_ids
+tasks/TASK-007-deep-oss-distribution/licenses.csv,2,PRD-117,GitVerse 1.0,F,S-588,"Коммерческое использование, модификация и сублицензии разрешены; уведомление обязательно; no warranty.",U — отдельная проверка,S-588
+tasks/TASK-007-deep-oss-distribution/licenses.csv,3,PRD-118,GitVerse 1.0,F,S-590,Название по фрагменту; текст не открыт.,U — отдельная проверка,S-590
+tasks/TASK-007-deep-oss-distribution/licenses.csv,4,PRD-119,GitVerse 1.0,F,S-591,Название по фрагменту; текст не открыт.,U — отдельная проверка,S-591
+tasks/TASK-007-deep-oss-distribution/licenses.csv,5,PRD-120,MIT,I,S-592,Название коммита смены лицензии; файл не прочитан.,MIT общепринята; точный текст версии не проверен,S-592
+tasks/TASK-007-deep-oss-distribution/licenses.csv,6,PRD-116,U,U,S-586,Файл/условия конкретной версии не вычитаны; открытый репозиторий не равен проверенной лицензии.,U,S-586
+tasks/TASK-007-deep-oss-distribution/licenses.csv,7,PRD-121,U,U,S-593,Файл/условия конкретной версии не вычитаны; открытый репозиторий не равен проверенной лицензии.,U,S-593
+tasks/TASK-007-deep-oss-distribution/licenses.csv,8,PRD-122,U,U,S-595,Файл/условия конкретной версии не вычитаны; открытый репозиторий не равен проверенной лицензии.,U,S-595
+tasks/TASK-007-deep-oss-distribution/licenses.csv,9,PRD-123,U,U,S-596,Файл/условия конкретной версии не вычитаны; открытый репозиторий не равен проверенной лицензии.,U,S-596
+tasks/TASK-007-deep-oss-distribution/licenses.csv,10,PRD-398,U,U,S-594,Файл/условия конкретной версии не вычитаны; открытый репозиторий не равен проверенной лицензии.,U,S-594
+tasks/TASK-007-deep-oss-distribution/licenses.csv,11,PRD-399,U,U,S-598,Файл/условия конкретной версии не вычитаны; открытый репозиторий не равен проверенной лицензии.,U,S-598
+tasks/TASK-007-deep-oss-distribution/licenses.csv,12,PRD-400,U,U,S-599,Файл/условия конкретной версии не вычитаны; открытый репозиторий не равен проверенной лицензии.,U,S-599
+tasks/TASK-007-deep-oss-distribution/licenses.csv,13,PRD-401,U,U,S-600,Файл/условия конкретной версии не вычитаны; открытый репозиторий не равен проверенной лицензии.,U,S-600
+tasks/TASK-007-deep-oss-distribution/licenses.csv,14,PRD-411,U,U,S-629,Файл/условия конкретной версии не вычитаны; открытый репозиторий не равен проверенной лицензии.,U,S-629
+tasks/TASK-007-deep-oss-distribution/licenses.csv,15,PRD-412,U,U,S-631,Файл/условия конкретной версии не вычитаны; открытый репозиторий не равен проверенной лицензии.,U,S-631
+tasks/TASK-007-deep-oss-distribution/licenses.csv,16,PRD-413,U,U,S-597,Файл/условия конкретной версии не вычитаны; открытый репозиторий не равен проверенной лицензии.,U,S-597

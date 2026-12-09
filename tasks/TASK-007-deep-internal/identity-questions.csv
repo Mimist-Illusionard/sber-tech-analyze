@@ -1,0 +1,9 @@
+﻿question_id,product_ids,question,action
+IQ-INT-001,PRD-092;PRD-367,Product Pricing (Dynamic Decisions),preserve_ids; canonical_alias_only_if_explicit; no_auto_merge
+IQ-INT-002,PRD-074;PRD-180,DevOps Pipeline Management (Works::Orchestra R),preserve_ids; canonical_alias_only_if_explicit; no_auto_merge
+IQ-INT-003,PRD-082;PRD-398,"UI Kits / UI Kit: CE отдельно, не равен коммерческой редакции",preserve_ids; canonical_alias_only_if_explicit; no_auto_merge
+IQ-INT-004,PRD-001;PRD-319,DropApp (DropApp Plus): семейство и вариант,preserve_ids; canonical_alias_only_if_explicit; no_auto_merge
+IQ-INT-005,PRD-111;PRD-112,"CFG: общая идентичность вероятна, не доказана одним перечнем",preserve_ids; canonical_alias_only_if_explicit; no_auto_merge
+IQ-INT-006,PRD-018;PRD-019,Ocean DB и О.К.Е.А.Н.: не объединять без подтверждения,preserve_ids; canonical_alias_only_if_explicit; no_auto_merge
+IQ-INT-007,PRD-134;PRD-426,"Два объекта Маяк: проверить название, код и область применения",preserve_ids; canonical_alias_only_if_explicit; no_auto_merge
+IQ-INT-008,PRD-167;PRD-430,Портал загрузки и портал отчетов: проверить границы,preserve_ids; canonical_alias_only_if_explicit; no_auto_merge

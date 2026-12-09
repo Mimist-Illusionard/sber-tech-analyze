@@ -1,0 +1,74 @@
+﻿link_id,source_product_id,target_product_id,relation_kind,status,source_ids,note
+T7INF-L-001,PRD-001,PRD-314,contains_or_offers_utility,F,S-458;S-462,Ядро Kubernetes и набор операторов в DropApp 5.0.0.
+T7INF-L-002,PRD-001,PRD-315,contains_or_offers_utility,F,S-458,"Дополнительные утилиты и инструменты, устанавливаемые на K8SC."
+T7INF-L-003,PRD-001,PRD-316,contains_or_offers_utility,F,S-458;S-460,Сбор и хранение метрик кластера DropApp в версии 5.0.0.
+T7INF-L-004,PRD-001,PRD-317,contains_or_offers_utility,F,S-458;S-461,В 5.0.0 компонент включает ИИ-операторы; документация инструментов описывает локальный инференс.
+T7INF-L-005,PRD-001,PRD-318,contains_or_offers_utility,F,S-458,"Отдельная сертифицированная сборка; документация 5.0.0 указывает сертификат №4883, срок до 04.12.2029."
+T7INF-L-006,PRD-001,PRD-319,contains_or_offers_utility,F,S-458,"Отдельная сборка для замещения OSE, по документации 5.0.0."
+T7INF-L-007,PRD-001,PRD-320,contains_or_offers_utility,F,S-459,Управляет CRD компонентов DropApp 5.2.1.
+T7INF-L-008,PRD-001,PRD-321,contains_or_offers_utility,F,S-459;S-460,"CLI для управления установкой компонентов, документированный раздел installation-guide-dactl."
+T7INF-L-009,PRD-003,PRD-322,contains_or_offers_utility,F,S-463;S-466,"Базовые контейнерные образы SberLinux, документирован пакетный состав версии 10.2.2."
+T7INF-L-010,PRD-003,PRD-323,contains_or_offers_utility,F,S-465;S-505,Утилита миграции RHEL на SberLinux OS Server 9.7.0.
+T7INF-L-011,PRD-003,PRD-324,contains_or_offers_utility,F,S-464,"Сертифицированное исполнение ОС, документировано в 9.3.0-fstec."
+T7INF-L-012,PRD-004,PRD-325,contains_or_offers_utility,F,S-467;S-506,Компонент Core 9.2 использует rpm-ostree и Zincati.
+T7INF-L-013,PRD-005,PRD-326,contains_or_offers_utility,F,S-122;S-471;S-507,Комплект сервисов Stack 1.0.1 для работы облачной инфраструктуры.
+T7INF-L-014,PRD-005,PRD-327,contains_or_offers_utility,F,S-122,Компонент с RPM-репозиторием дополнительных пакетов Stack 1.0.1.
+T7INF-L-015,PRD-005,PRD-328,contains_or_offers_utility,F,S-122;S-470,Средство автоматизированного развертывания и обновления Stack 1.0.1.
+T7INF-L-016,PRD-005,PRD-329,contains_or_offers_utility,F,S-122;S-470,"Образ ОС и пакеты Stack; ISO/QCOW2, допускается SberLinux 9.8.1+."
+T7INF-L-017,PRD-005,PRD-330,contains_or_offers_utility,F,S-473,В документации 1.0.1.ai присутствует сервис управления питанием узлов.
+T7INF-L-018,PRD-006,PRD-331,contains_or_offers_utility,F,S-474,Основной сервис хранения объектов с S3 API в S-UP 1.4.0.
+T7INF-L-019,PRD-006,PRD-332,contains_or_offers_utility,F,S-474,Обязательная программно-определяемая система хранения S-UP 1.4.0.
+T7INF-L-020,PRD-006,PRD-333,contains_or_offers_utility,F,S-474,Автоматизированное развертывание S-UP через Ansible и конфигурацию inventory.
+T7INF-L-021,PRD-107,PRD-334,contains_or_offers_utility,F,S-158,Сбор метрик приложений и инфраструктуры в Monitor 6.3.0.
+T7INF-L-022,PRD-107,PRD-335,contains_or_offers_utility,F,S-158;S-481,Визуализация метрик; Monitor 4.1 документирует поддержку React-плагинов.
+T7INF-L-023,PRD-107,PRD-336,contains_or_offers_utility,F,S-158;S-481,"Центральный прием, обработка, хранение и API телеметрии; авторизация компонентов OPM."
+T7INF-L-024,PRD-107,PRD-337,contains_or_offers_utility,F,S-158;S-483,Запись и анализ логов и трейсов; Corax рекомендован в 5.1.1.
+T7INF-L-025,PRD-107,PRD-338,contains_or_offers_utility,F,S-158;S-511,"Обнаружение отклонений по условиям метрик и запуск действий, включая уведомления."
+T7INF-L-026,PRD-107,PRD-339,contains_or_offers_utility,F,S-158;S-482,Обработка бизнес-событий; 7.1.70 документирует подключения Flow.
+T7INF-L-027,PRD-107,PRD-340,contains_or_offers_utility,F,S-158;S-510,Унифицированный конфигурируемый конвейер сбора телеметрии.
+T7INF-L-028,PRD-107,PRD-341,contains_or_offers_utility,F,S-158;S-484,Статистическое выявление аномалий в Monitor 4.1 и анализ метрик по периодам в 6.3.0.
+T7INF-L-029,PRD-107,PRD-342,contains_or_offers_utility,F,S-158;S-482,Централизация бизнес-операций в Monitor; 7.1.70 описывает ресурсы data views.
+T7INF-L-030,PRD-107,PRD-343,contains_or_offers_utility,F,S-158,Запись событий журналирования в хранилище и файл.
+T7INF-L-031,PRD-107,PRD-344,contains_or_offers_utility,F,S-158;S-485,Клиентские библиотеки доставки телеметрии; конфигурация 6.3.0 содержит временную БД и circuit breaker.
+T7INF-L-032,PRD-107,PRD-345,contains_or_offers_utility,F,S-158,"Сбор, обогащение и преобразование телеметрии перед отправкой."
+T7INF-L-033,PRD-107,PRD-346,contains_or_offers_utility,F,S-480,Дополнительный компонент Monitor в руководстве установки 7.0.31.
+T7INF-L-034,PRD-108,PRD-347,contains_or_offers_utility,F,S-488;S-487;S-509,Основной модуль View 1.0.0; Grafana 12+ в описании 1.6.0.
+T7INF-L-035,PRD-108,PRD-348,contains_or_offers_utility,F,S-486;S-487;S-509,"Библиотека плагинов View 1.6.0, расширяет интеграции с источниками."
+T7INF-L-036,PRD-108,PRD-349,contains_or_offers_utility,F,S-486;S-488,"Рендеринг дашбордов в статические изображения, документирован в 1.0.0."
+T7INF-L-037,PRD-109,PRD-350,contains_or_offers_utility,F,S-489;S-490,Компонент расчетов ресурсов; использует элементы моделей и метрики Prometheus.
+T7INF-L-038,PRD-109,PRD-351,contains_or_offers_utility,F,S-490,В документации 5.7.0 связан с получением метрик Prometheus.
+T7INF-L-039,PRD-110,PRD-352,contains_or_offers_utility,F,S-492;S-493,Компонент Incident Manager; справочник CorrectiveSubProcess связывает коды сервиса и ошибки со сценариями.
+T7INF-L-040,PRD-110,PRD-353,contains_or_offers_utility,F,S-492,В USSX 4.7 документирована метрика счётчика инцидентов модуля ERRM.
+T7INF-L-041,PRD-112,PRD-354,contains_or_offers_utility,F,S-484;S-495;S-496,"Центральное управление параметрами; динамическая настройка тенантов Batch; встречается в составе CFG, Backend и Frontend Std."
+T7INF-L-042,PRD-084,PRD-355,contains_or_offers_utility,F,S-497,Index Search 1.3 документирует CFGE в составе Frontend Std для хранения и выдачи параметров.
+T7INF-L-043,PRD-113,PRD-356,contains_or_offers_utility,F,S-477;S-479,UI backend Controller Partner API 1.0.0 подключается к gRPC API Evolution Stack.
+T7INF-L-044,PRD-113,PRD-357,contains_or_offers_utility,F,S-477,Сервис svc-billing перечислен в системных требованиях CPA 1.0.0.
+T7INF-L-045,PRD-001,PRD-004,supported_environment,F,S-462,RPM для SberLinux Core в DropApp 5.2.1
+T7INF-L-046,PRD-001,PRD-003,supported_environment,F,S-458,DropApp Server в числе поддерживаемых ОС
+T7INF-L-047,PRD-002,PRD-003,family_variant,F,S-464,Server
+T7INF-L-048,PRD-002,PRD-004,family_variant,F,S-464,Core
+T7INF-L-049,PRD-005,PRD-003,supported_environment,F,S-470,SberLinux Server 9.8.1+
+T7INF-L-050,PRD-006,PRD-045,optional_integration,F,S-474,OIDC через IAM SE
+T7INF-L-051,PRD-008,PRD-047,uses,F,S-094,Management Gateway на основе SOWA
+T7INF-L-052,PRD-008,PRD-003,partner_context,I,S-476,Cloud.ru Evolution Stack использует SberLinux; связь с коммерческим EVOLUTION не тождество
+T7INF-L-053,PRD-113,PRD-010,documented_dependency,F,S-477,Pangolin 6.4.2-cve4
+T7INF-L-054,PRD-113,PRD-008,related_cloud_offer,I,S-477;S-094,"CPA зависит от Evolution Stack, не доказано тождество PRD-008"
+T7INF-L-055,PRD-107,PRD-042,recommended_dependency,F,S-483,LOGA 5.1.1 рекомендует Corax
+T7INF-L-056,PRD-107,PRD-089,documented_integration,F,S-482,BAMN/Flow в политике доступа
+T7INF-L-057,PRD-337,PRD-336,documented_dependency,F,S-483,Abyss — рекомендуемое хранилище
+T7INF-L-058,PRD-337,PRD-335,documented_dependency,F,S-483,Indicator — UI
+T7INF-L-059,PRD-338,PRD-336,documented_dependency,I,S-481,Совместное окружение Monitor 4.1; точная обязательность по отдельному ALRT guide
+T7INF-L-060,PRD-109,PRD-006,documented_system_requirement,F,S-491,S-UP в системных требованиях 5.7.0; обязательность уточнить
+T7INF-L-061,PRD-110,PRD-001,supported_environment,F,S-493,DropApp/OpenShift в установке 4.7
+T7INF-L-062,PRD-110,PRD-049,documented_integration,F,S-493,AUDT в установке 4.7
+T7INF-L-063,PRD-110,PRD-010,documented_dependency,F,S-494,Pangolin в руководстве 4.3
+T7INF-L-064,PRD-111,PRD-112,possible_alias,I,S-495;S-484,Одинаковые CFG и CFGA; требуется юридическая нормализация
+T7INF-L-065,PRD-093,PRD-354,documented_integration,F,S-496,Batch 4.19.0 — параметры тенантов
+T7INF-L-066,PRD-045,PRD-354,documented_integration,F,S-498,IAM Proxy миграция интеграции PACMAN
+T7INF-L-067,PRD-085,PRD-354,historical_component_context,F,S-496,CFGA назван компонентом Backend (#BD)
+T7INF-L-068,PRD-111,PRD-354,documented_component,F,S-495,Dictionaries 1.9.12 называет CFGA компонентом Application Configuration Manager
+T7INF-L-069,PRD-028,PRD-355,historical_dependency,F,S-497,Index Search 1.3 — CFGE
+T7INF-L-070,PRD-358,PRD-090,historical_integration,F,S-500,Пример Java Functions и DataSpace SDK
+T7INF-L-071,PRD-108,PRD-335,functional_overlap,I,S-486;S-158,View и Indicator визуализируют метрики; идентичность не установлена
+T7INF-L-072,PRD-009,PRD-026,functional_overlap,I,S-091,Миграция наборов между шардами; прямую интеграцию не утверждать
+T7INF-L-073,PRD-316,PRD-107,functional_overlap,I,S-458;S-158,Мониторинг кластера vs комплекс OPM; не дубликаты автоматически

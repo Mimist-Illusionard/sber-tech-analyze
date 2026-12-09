@@ -1,0 +1,10 @@
+// Read-only compatibility check against the installed Archi metamodel.
+var File=Java.type('java.io.File'),root=new File(__DIR__,'..').getCanonicalFile();
+var cfg=JSON.parse(String(java.nio.file.Files.readString(new File(root,'tasks/TASK-008-materials/specification.json').toPath(),java.nio.charset.StandardCharsets.UTF_8)));
+function kebab(s){return s.replace(/([a-z0-9])([A-Z])/g,'$1-$2').toLowerCase();}
+var types={};cfg.elements.concat(cfg.dependencies).forEach(function(r){types[r.id]=r.type;});
+var results=cfg.relationships.map(function(r){return {id:r.id,type:r.type,source_type:types[r.source_id],target_type:types[r.target_id],
+    allowed:$.model.isAllowedRelationship(kebab(r.type),kebab(types[r.source_id]),kebab(types[r.target_id]))};});
+var rejected=results.filter(function(r){return !r.allowed;});
+$.fs.writeFile(new File(root,'reports/task-008/metamodel-preflight.json').getAbsolutePath(),JSON.stringify({checked:results.length,rejected:rejected,relationships:results},null,2));
+console.log('TASK008_PREFLIGHT checked='+results.length+' rejected='+rejected.length);

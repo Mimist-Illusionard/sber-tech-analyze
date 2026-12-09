@@ -5,6 +5,20 @@ $launcher = Get-ChildItem -LiteralPath (Join-Path $archiDirectory 'plugins') -Fi
 if (-not $launcher) { throw 'Archi Eclipse launcher not found' }
 $archiProfile = Join-Path $env:APPDATA 'Archi'
 $runtimeDirectory = Join-Path (Split-Path $PSScriptRoot) '.runtime'
+# Use project-owned Eclipse defaults. The sandboxed Windows Documents folder can
+# resolve to C:\Documents, which is not the installed user's scripts directory.
+$scriptDefaults = Join-Path $runtimeDirectory 'cli-script-defaults.ini'
+@(
+    ('com.archimatetool.script/scriptsFolder=' + ($PSScriptRoot -replace '\\', '/'))
+    'com.archimatetool.script/commonJSEnabled=false'
+) | Set-Content -LiteralPath $scriptDefaults -Encoding utf8
+$scriptSettings = Join-Path $runtimeDirectory 'cli-workspace\.metadata\.plugins\org.eclipse.core.runtime\.settings'
+New-Item -ItemType Directory -Force -Path $scriptSettings | Out-Null
+@(
+    'eclipse.preferences.version=1'
+    ('scriptsFolder=' + ($PSScriptRoot -replace '\\', '/'))
+    'commonJSEnabled=false'
+) | Set-Content -LiteralPath (Join-Path $scriptSettings 'com.archimatetool.script.prefs') -Encoding utf8
 # The GUI can rewrite its linked profile configuration on shutdown and lose CLI
 # provider discovery. Resolve existing bundles in a project-owned configuration;
 # do not modify the installation or the user's GUI profile.
@@ -38,5 +52,5 @@ $compatJar = Get-ChildItem -LiteralPath (Join-Path $archiDirectory 'plugins') -F
     "osgi.framework=$(([uri]$frameworkJar.FullName).AbsoluteUri)"
     "osgi.framework.extensions=reference:$(([uri]$compatJar.FullName).AbsoluteUri)"
 ) | Set-Content -LiteralPath (Join-Path $cliConfiguration 'config.ini') -Encoding utf8
-& (Join-Path $archiDirectory 'jre\bin\java.exe') '-Dfile.encoding=UTF-8' --add-modules=ALL-SYSTEM -jar $launcher.FullName -install $archiDirectory -configuration $cliConfiguration -data (Join-Path $runtimeDirectory 'cli-workspace') -application com.archimatetool.commandline.app -consoleLog -nosplash @args
+& (Join-Path $archiDirectory 'jre\bin\java.exe') '-Dfile.encoding=UTF-8' --add-modules=ALL-SYSTEM -jar $launcher.FullName -install $archiDirectory -configuration $cliConfiguration -data (Join-Path $runtimeDirectory 'cli-workspace') -pluginCustomization $scriptDefaults -application com.archimatetool.commandline.app -consoleLog -nosplash @args
 exit $LASTEXITCODE

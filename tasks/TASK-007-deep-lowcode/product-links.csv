@@ -1,0 +1,68 @@
+﻿link_id,source_product_id,target_product_id,relation_kind,status,source_ids,note
+T7LOW-L-001,PRD-090,PRD-360,contains_or_offers_utility,F,S-517;S-518,Серверный runtime работы с предметной моделью.
+T7LOW-L-002,PRD-090,PRD-361,contains_or_offers_utility,F,S-515;S-516,"Работа с несколькими моделями в одном сервисе, GraphQL."
+T7LOW-L-003,PRD-090,PRD-362,contains_or_offers_utility,F,S-515,"Вопросы по документации, редактирование моделей, GraphQL."
+T7LOW-L-004,PRD-090,PRD-363,contains_or_offers_utility,F,S-519,Среда выпуска модели и работы с данными через GraphQL.
+T7LOW-L-005,PRD-090,PRD-364,contains_or_offers_utility,F,S-517;S-518,"Типизированный Java/Kotlin клиент, генерируемый из модели."
+T7LOW-L-006,PRD-090,PRD-365,contains_or_offers_utility,F,S-517,"Генерация JPA, Liquibase, SDK."
+T7LOW-L-007,PRD-091,PRD-366,contains_or_offers_utility,F,S-522;S-523,Работа с продуктами и спецификациями.
+T7LOW-L-008,PRD-092,PRD-367,possible_alias,I,S-525;S-527,Имя в документации DYP 23.02; тождество проверить по поставке.
+T7LOW-L-009,PRD-092,PRD-368,contains_or_offers_utility,F,S-527,Исполнение бизнес-расчетов в DYP.
+T7LOW-L-010,PRD-093,PRD-369,contains_or_offers_utility,F,S-529;S-528,Асинхронные вычислительные задачи в очереди.
+T7LOW-L-011,PRD-093,PRD-370,contains_or_offers_utility,F,S-530,Планирование и возобновление заданий.
+T7LOW-L-012,PRD-093,PRD-371,contains_or_offers_utility,F,S-529;S-528,Пользовательский интерфейс Batch.
+T7LOW-L-013,PRD-103,PRD-372,contains_or_offers_utility,F,S-532;S-533,Менеджер фоновых задач.
+T7LOW-L-014,PRD-094,PRD-373,contains_or_offers_utility,F,S-534;S-535,Генерация деловых документов.
+T7LOW-L-015,PRD-373,PRD-374,contains_or_offers_utility,F,S-534,Получение шаблонов в DCGN.
+T7LOW-L-016,PRD-373,PRD-375,contains_or_offers_utility,F,S-534,Реестр шаблонов DCGN.
+T7LOW-L-017,PRD-373,PRD-376,contains_or_offers_utility,F,S-534,Версионированный REST API генерации.
+T7LOW-L-018,PRD-097,PRD-377,contains_or_offers_utility,F,S-538,"Реестр шаблонов, указанный в карточке One Report."
+T7LOW-L-019,PRD-096,PRD-378,contains_or_offers_utility,F,S-539;S-542,Встраиваемая библиотека редактирования и предпросмотра.
+T7LOW-L-020,PRD-096,PRD-379,contains_or_offers_utility,F,S-539;S-541,Сервис с UI взаимодействия с агентом.
+T7LOW-L-021,PRD-096,PRD-380,contains_or_offers_utility,F,S-541;S-540,Генерация JRXML из файла/описания.
+T7LOW-L-022,PRD-380,PRD-381,contains_or_offers_utility,F,S-540,Обработка примеров документов; точная OCR-технология неизвестна.
+T7LOW-L-023,PRD-380,PRD-382,contains_or_offers_utility,F,S-540,"Генерация шаблона, обращение к OCR, GigaChat и SDCT."
+T7LOW-L-024,PRD-380,PRD-383,uses_external_service,F,S-540,Определение конфиденциальности данных; правообладатель не установлен.
+T7LOW-L-025,PRD-099,PRD-384,contains_or_offers_utility,F,S-545,"REST-поиск ГАР, без редактирования справочника."
+T7LOW-L-026,PRD-099,PRD-385,contains_or_offers_utility,F,S-545,Загрузка архивов ГАР в S3.
+T7LOW-L-027,PRD-100,PRD-386,contains_or_offers_utility,F,S-546,"Хранение, актуализация и выдача справочников."
+T7LOW-L-028,PRD-098,PRD-387,contains_or_offers_utility,F,S-548;S-549,Выдача курсов и интеграция с Kafka.
+T7LOW-L-029,PRD-101,PRD-388,contains_or_offers_utility,F,S-550;S-553,Доставка шаблонов форм и интеграция UI Workflow.
+T7LOW-L-030,PRD-102,PRD-389,contains_or_offers_utility,F,S-554;S-556,Хранение сессионного контекста.
+T7LOW-L-031,PRD-105,PRD-390,contains_or_offers_utility,F,S-557,Навигационный портал.
+T7LOW-L-032,PRD-086,PRD-391,contains_or_offers_utility,F,S-551;S-552,"Исполнение сценариев UI, Java/HTTP API."
+T7LOW-L-033,PRD-082,PRD-392,contains_or_offers_utility,F,S-560,Библиотека визуальных компонентов.
+T7LOW-L-034,PRD-082,PRD-393,contains_or_offers_utility,F,S-560,UI kit инженерной дизайн-системы.
+T7LOW-L-035,PRD-082,PRD-394,contains_or_offers_utility,F,S-560;S-561,Управление темами и ролями.
+T7LOW-L-036,PRD-083,PRD-395,contains_or_offers_utility,F,S-563,"Публикация API, доступ, аналитика."
+T7LOW-L-037,PRD-084,PRD-396,contains_or_offers_utility,F,S-564,Компонент Frontend Std в руководстве Index Search.
+T7LOW-L-038,PRD-085,PRD-397,contains_or_offers_utility,F,S-567;S-551,Указан в Backend и IAM SE разных документов.
+T7LOW-L-039,PRD-088,PRD-089,trial_bundle_contains,F,S-514,Оферта Standard
+T7LOW-L-040,PRD-088,PRD-090,trial_bundle_contains,F,S-514,Оферта Standard
+T7LOW-L-041,PRD-088,PRD-094,trial_bundle_contains,F,S-514,Оферта Standard
+T7LOW-L-042,PRD-088,PRD-096,trial_bundle_contains,F,S-514,Оферта Standard
+T7LOW-L-043,PRD-089,PRD-090,technical_lcp_combination,F,S-513,Два продукта технического ядра
+T7LOW-L-044,PRD-097,PRD-096,bundle_contains,F,S-538,Карточка One Report
+T7LOW-L-045,PRD-104,PRD-105,bundle_contains,F,S-559,Карточка One Desk
+T7LOW-L-046,PRD-104,PRD-111,bundle_contains,F,S-559,Configuration в пакете
+T7LOW-L-047,PRD-099,PRD-023,uses,F,S-545,Сохранение в Search
+T7LOW-L-048,PRD-099,PRD-006,compatible_storage_candidate,I,S-545,"S3, конкретный S-UP не указан"
+T7LOW-L-049,PRD-086,PRD-101,integrates,F,S-553,UIWF и UFTM
+T7LOW-L-050,PRD-086,PRD-107,integrates,F,S-553,Метрики MONA
+T7LOW-L-051,PRD-102,PRD-107,integrates,F,S-556,LOGA
+T7LOW-L-052,PRD-084,PRD-355,historical_contains,F,S-565,CFGE в #FS
+T7LOW-L-053,PRD-085,PRD-292,historical_contains,F,S-566,OTTS в #BD
+T7LOW-L-054,PRD-095,PRD-094,possible_alias_or_package,I,S-537;S-534,Точное тождество не установлено
+T7LOW-L-055,PRD-097,PRD-094,possible_shared_generation,I,S-538;S-534,Связь Report Kit и DCGN не доказана
+T7LOW-L-056,PRD-087,PRD-086,possible_alias,I,S-551,Workflow как компонент UIW
+T7LOW-L-057,PRD-213,PRD-380,possible_same_feature,I,S-541;S-540,Тождество по версиям требует проверки
+T7LOW-L-058,PRD-151,PRD-362,possible_related_feature,I,S-515,Skills не равнозначны DSAI
+T7LOW-L-059,PRD-089,PRD-181,contains_in_version_6_5,F,S-513,Существующий ID; не создавать дубликат.
+T7LOW-L-060,PRD-089,PRD-182,contains_in_version_6_5,F,S-513,Существующий ID; не создавать дубликат.
+T7LOW-L-061,PRD-089,PRD-183,contains_in_version_6_5,F,S-513,Существующий ID; не создавать дубликат.
+T7LOW-L-062,PRD-089,PRD-184,contains_in_version_6_5,F,S-513,Существующий ID; не создавать дубликат.
+T7LOW-L-063,PRD-089,PRD-185,contains_in_version_6_5,F,S-513,Существующий ID; не создавать дубликат.
+T7LOW-L-064,PRD-089,PRD-186,contains_in_version_6_5,F,S-513,Существующий ID; не создавать дубликат.
+T7LOW-L-065,PRD-090,PRD-181,documented_component_name_in_APT_2_0,I,S-515;S-516,"Совпадение имени/кода, тождество бинарного компонента не подтверждено."
+T7LOW-L-066,PRD-090,PRD-183,documented_component_name_in_APT_2_0,I,S-515;S-516,"Совпадение имени/кода, тождество бинарного компонента не подтверждено."
+T7LOW-L-067,PRD-090,PRD-184,documented_component_name_in_APT_2_0,I,S-515;S-516,"Совпадение имени/кода, тождество бинарного компонента не подтверждено."

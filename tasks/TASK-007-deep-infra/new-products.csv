@@ -1,0 +1,47 @@
+﻿product_id,name,kind,parent_id,description,source_ids,claim_id,action
+PRD-314,K8S Core (K8SC),компонент,PRD-001,Ядро Kubernetes и набор операторов в DropApp 5.0.0.,S-458;S-462,T7INF-F-133,registry_only_pending_identity_check
+PRD-315,Utilities (K8SU),компонент,PRD-001,"Дополнительные утилиты и инструменты, устанавливаемые на K8SC.",S-458,T7INF-F-140,registry_only_pending_identity_check
+PRD-316,HyperSight (K8SO),компонент,PRD-001,Сбор и хранение метрик кластера DropApp в версии 5.0.0.,S-458;S-460,T7INF-F-147,registry_only_pending_identity_check
+PRD-317,K8S Artificial Intelligence (K8SI),компонент,PRD-001,В 5.0.0 компонент включает ИИ-операторы; документация инструментов описывает локальный инференс.,S-458;S-461,T7INF-F-154,registry_only_pending_identity_check
+PRD-318,DropApp Certified (K8SF),вариант поставки,PRD-001,"Отдельная сертифицированная сборка; документация 5.0.0 указывает сертификат №4883, срок до 04.12.2029.",S-458,T7INF-F-161,registry_only_pending_identity_check
+PRD-319,DropApp Plus (K8SP),вариант поставки,PRD-001,"Отдельная сборка для замещения OSE, по документации 5.0.0.",S-458,T7INF-F-168,registry_only_pending_identity_check
+PRD-320,Dapp-operator,компонент,PRD-001,Управляет CRD компонентов DropApp 5.2.1.,S-459,T7INF-F-175,registry_only_pending_identity_check
+PRD-321,dactl,утилита,PRD-001,"CLI для управления установкой компонентов, документированный раздел installation-guide-dactl.",S-459;S-460,T7INF-F-182,registry_only_pending_identity_check
+PRD-322,SberLinux UBI,образ поставки,PRD-003,"Базовые контейнерные образы SberLinux, документирован пакетный состав версии 10.2.2.",S-463;S-466,T7INF-F-189,registry_only_pending_identity_check
+PRD-323,convert2sl,утилита,PRD-003,Утилита миграции RHEL на SberLinux OS Server 9.7.0.,S-465;S-505,T7INF-F-196,registry_only_pending_identity_check
+PRD-324,SberLinux OS Server Certified (SLOF),вариант поставки,PRD-003,"Сертифицированное исполнение ОС, документировано в 9.3.0-fstec.",S-464,T7INF-F-203,registry_only_pending_identity_check
+PRD-325,Базовая ОС (CORE),компонент,PRD-004,Компонент Core 9.2 использует rpm-ostree и Zincati.,S-467;S-506,T7INF-F-210,registry_only_pending_identity_check
+PRD-326,STAK (Virtualization),компонент,PRD-005,Комплект сервисов Stack 1.0.1 для работы облачной инфраструктуры.,S-122;S-471;S-507,T7INF-F-217,registry_only_pending_identity_check
+PRD-327,LCMP (Lifecycle Manager),компонент,PRD-005,Компонент с RPM-репозиторием дополнительных пакетов Stack 1.0.1.,S-122,T7INF-F-224,registry_only_pending_identity_check
+PRD-328,KLAS (Kolla-ansible),компонент,PRD-005,Средство автоматизированного развертывания и обновления Stack 1.0.1.,S-122;S-470,T7INF-F-231,registry_only_pending_identity_check
+PRD-329,HYRV (Virtualization),компонент / образ,PRD-005,"Образ ОС и пакеты Stack; ISO/QCOW2, допускается SberLinux 9.8.1+.",S-122;S-470,T7INF-F-238,registry_only_pending_identity_check
+PRD-330,Stack PowerOps,сервис / принадлежность уточнить,PRD-005,В документации 1.0.1.ai присутствует сервис управления питанием узлов.,S-473,T7INF-F-245,registry_only_pending_identity_check
+PRD-331,PS3-Server,компонент,PRD-006,Основной сервис хранения объектов с S3 API в S-UP 1.4.0.,S-474,T7INF-F-252,registry_only_pending_identity_check
+PRD-332,SDS (S-UP),компонент,PRD-006,Обязательная программно-определяемая система хранения S-UP 1.4.0.,S-474,T7INF-F-259,registry_only_pending_identity_check
+PRD-333,ps3-deployer,утилита,PRD-006,Автоматизированное развертывание S-UP через Ansible и конфигурацию inventory.,S-474,T7INF-F-266,registry_only_pending_identity_check
+PRD-334,Unimon (MONA),компонент,PRD-107,Сбор метрик приложений и инфраструктуры в Monitor 6.3.0.,S-158,T7INF-F-273,registry_only_pending_identity_check
+PRD-335,Indicator (INDA),компонент,PRD-107,Визуализация метрик; Monitor 4.1 документирует поддержку React-плагинов.,S-158;S-481,T7INF-F-280,registry_only_pending_identity_check
+PRD-336,Abyss (LGDB),компонент,PRD-107,"Центральный прием, обработка, хранение и API телеметрии; авторизация компонентов OPM.",S-158;S-481,T7INF-F-287,registry_only_pending_identity_check
+PRD-337,Журналирование (LOGA),компонент,PRD-107,Запись и анализ логов и трейсов; Corax рекомендован в 5.1.1.,S-158;S-483,T7INF-F-294,registry_only_pending_identity_check
+PRD-338,Alert Manager (ALRT),компонент,PRD-107,"Обнаружение отклонений по условиям метрик и запуск действий, включая уведомления.",S-158;S-511,T7INF-F-301,registry_only_pending_identity_check
+PRD-339,Business activity monitoring (BAMN),компонент,PRD-107,Обработка бизнес-событий; 7.1.70 документирует подключения Flow.,S-158;S-482,T7INF-F-308,registry_only_pending_identity_check
+PRD-340,Единый коллектор телеметрии (COTE),компонент,PRD-107,Унифицированный конфигурируемый конвейер сбора телеметрии.,S-158;S-510,T7INF-F-315,registry_only_pending_identity_check
+PRD-341,AIOM,компонент,PRD-107,Статистическое выявление аномалий в Monitor 4.1 и анализ метрик по периодам в 6.3.0.,S-158;S-484,T7INF-F-322,registry_only_pending_identity_check
+PRD-342,Business services (BUSE),компонент,PRD-107,Централизация бизнес-операций в Monitor; 7.1.70 описывает ресурсы data views.,S-158;S-482,T7INF-F-329,registry_only_pending_identity_check
+PRD-343,Агент LOGA (ALOG),компонент,PRD-107,Запись событий журналирования в хранилище и файл.,S-158,T7INF-F-336,registry_only_pending_identity_check
+PRD-344,Единый клиент Monitor (MSDK),компонент,PRD-107,Клиентские библиотеки доставки телеметрии; конфигурация 6.3.0 содержит временную БД и circuit breaker.,S-158;S-485,T7INF-F-343,registry_only_pending_identity_check
+PRD-345,Агент сбора телеметрии (EVVA),компонент,PRD-107,"Сбор, обогащение и преобразование телеметрии перед отправкой.",S-158,T7INF-F-350,registry_only_pending_identity_check
+PRD-346,Micro Frontend (MIND),компонент,PRD-107,Дополнительный компонент Monitor в руководстве установки 7.0.31.,S-480,T7INF-F-357,registry_only_pending_identity_check
+PRD-347,Основной модуль визуализации (GRAF),компонент,PRD-108,Основной модуль View 1.0.0; Grafana 12+ в описании 1.6.0.,S-488;S-487;S-509,T7INF-F-364,registry_only_pending_identity_check
+PRD-348,Библиотека плагинов View (PLUG),компонент,PRD-108,"Библиотека плагинов View 1.6.0, расширяет интеграции с источниками.",S-486;S-487;S-509,T7INF-F-371,registry_only_pending_identity_check
+PRD-349,Grafana Image Renderer (GRIR),компонент,PRD-108,"Рендеринг дашбордов в статические изображения, документирован в 1.0.0.",S-486;S-488,T7INF-F-378,registry_only_pending_identity_check
+PRD-350,Cost Calculator (SZUX),компонент,PRD-109,Компонент расчетов ресурсов; использует элементы моделей и метрики Prometheus.,S-489;S-490,T7INF-F-385,registry_only_pending_identity_check
+PRD-351,szux-vmagent,модуль / зависимость,PRD-109,В документации 5.7.0 связан с получением метрик Prometheus.,S-490,T7INF-F-392,registry_only_pending_identity_check
+PRD-352,Устранение сбойных ситуаций (USSX),компонент,PRD-110,Компонент Incident Manager; справочник CorrectiveSubProcess связывает коды сервиса и ошибки со сценариями.,S-492;S-493,T7INF-F-399,registry_only_pending_identity_check
+PRD-353,Обработка ошибок (ERRM),модуль,PRD-110,В USSX 4.7 документирована метрика счётчика инцидентов модуля ERRM.,S-492,T7INF-F-406,registry_only_pending_identity_check
+PRD-354,PACMAN (CFGA),компонент,PRD-112,"Центральное управление параметрами; динамическая настройка тенантов Batch; встречается в составе CFG, Backend и Frontend Std.",S-484;S-495;S-496,T7INF-F-413,registry_only_pending_identity_check
+PRD-355,Управление параметрами (CFGE),исторический компонент,PRD-084,Index Search 1.3 документирует CFGE в составе Frontend Std для хранения и выдачи параметров.,S-497,T7INF-F-420,registry_only_pending_identity_check
+PRD-356,svc-ui-backend (CPA),сервис,PRD-113,UI backend Controller Partner API 1.0.0 подключается к gRPC API Evolution Stack.,S-477;S-479,T7INF-F-427,registry_only_pending_identity_check
+PRD-357,svc-billing (CPA),сервис,PRD-113,Сервис svc-billing перечислен в системных требованиях CPA 1.0.0.,S-477,T7INF-F-434,registry_only_pending_identity_check
+PRD-358,Platform V Functions,исторический продукт-кандидат,,Исторические публикации СберТеха описывают выполнение функций по требованию и Java-сценарий DataSpace SDK. Зеркало реестра отмечает запись №11306 как исключенную.,S-499;S-500;S-501,T7INF-F-441,registry_only_pending_identity_check
+PRD-359,Веб-калькулятор бюджета ИИ-сервисов,веб-инструмент / не самостоятельная поставка,,На сайте Platform V опубликован калькулятор бюджета на ИИ-сервисы с тарифами Cloud.ru Evolution.,S-502,T7INF-F-448,registry_only_pending_identity_check

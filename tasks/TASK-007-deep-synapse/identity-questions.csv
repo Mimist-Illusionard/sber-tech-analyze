@@ -1,0 +1,13 @@
+﻿question_id,product_ids,question,action
+T7S-Q-01,PRD-132;PRD-033,EDA и Event Mesh: требуется источник переименования и преемственности версий.,keep_ids; verify_version_and_distribution; no_auto_merge
+T7S-Q-02,PRD-022;PRD-231,RDH и RDSH — разная описанная технологическая основа; не объединять.,keep_ids; verify_version_and_distribution; no_auto_merge
+T7S-Q-03,PRD-118;PRD-242,CE и KBLT: точная граница редакций неизвестна.,keep_ids; verify_version_and_distribution; no_auto_merge
+T7S-Q-04,PRD-119;PRD-253,CE и SYTE: функциональный паритет неизвестен.,keep_ids; verify_version_and_distribution; no_auto_merge
+T7S-Q-05,PRD-043;PRD-116,SynGX и CE: сопоставить состав модулей и поддержку.,keep_ids; verify_version_and_distribution; no_auto_merge
+T7S-Q-06,PRD-040;PRD-036,SEDR встречается в SER/EVD; старый документ также относит его к EVP.,keep_ids; verify_version_and_distribution; no_auto_merge
+T7S-Q-07,PRD-264;PRD-263,EVPT и EVTP: не объединять по перестановке букв.,keep_ids; verify_version_and_distribution; no_auto_merge
+T7S-Q-08,PRD-273;PRD-272,"Документирована миграция, но не тождество всех версий.",keep_ids; verify_version_and_distribution; no_auto_merge
+T7S-Q-09,PRD-235;PRD-272,Отдельные коды почтовых адаптеров; область пересечения требует проверки.,keep_ids; verify_version_and_distribution; no_auto_merge
+T7S-Q-10,PRD-175;PRD-262,MirrorMaker и SEDR: класс задач сходен; точный код и происхождение неизвестны.,keep_ids; verify_version_and_distribution; no_auto_merge
+T7S-Q-11,PRD-255;PRD-034,Компонент и коммерческая поставка — не две лицензии автоматически.,keep_ids; verify_version_and_distribution; no_auto_merge
+T7S-Q-12,PRD-277;PRD-042,Компонент и продукт — отдельные уровни каталога.,keep_ids; verify_version_and_distribution; no_auto_merge

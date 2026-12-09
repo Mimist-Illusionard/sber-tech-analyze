@@ -1,0 +1,431 @@
+﻿product_id,name,kind_original,classification_I,catalog_action,comparison_versions,research_state,comparison_complete,source_ids,passport_path
+PRD-001,DropApp,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005;S-084,passports/PRD-001.md
+PRD-002,SberLinux OS,семейство,family,retained_from_task006,2,partial,false,S-005,passports/PRD-002.md
+PRD-003,SberLinux OS Server,продукт/редакция,edition_or_client,retained_from_task006,2,partial,false,S-084;S-087,passports/PRD-003.md
+PRD-004,SberLinux OS Core,продукт/редакция,edition_or_client,retained_from_task006,2,partial,false,S-084;S-086,passports/PRD-004.md
+PRD-005,Stack,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005;S-084,passports/PRD-005.md
+PRD-006,S-UP,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005;S-084,passports/PRD-006.md
+PRD-007,Kubernetes,продукт-кандидат; возможное пересечение,product_or_offer_candidate,retained_from_task006,2,partial,false,S-086;S-088,passports/PRD-007.md
+PRD-008,EVOLUTION,совместный комплекс,product_or_offer_candidate,retained_from_task006,2,partial,false,S-094;S-086,passports/PRD-008.md
+PRD-009,Failover,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-091;S-086,passports/PRD-009.md
+PRD-010,Pangolin DB,продукт-кандидат,product_or_offer_candidate,retained_from_task006,3,partial,false,S-005;S-084;S-097;S-098,passports/PRD-010.md
+PRD-011,Kintsugi,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005;S-084;S-099;S-096,passports/PRD-011.md
+PRD-012,GraDeLy,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005;S-084;S-100;S-101;S-096;S-098,passports/PRD-012.md
+PRD-013,DataGrid,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005;S-084;S-102;S-089;S-086,passports/PRD-013.md
+PRD-014,Grid Center,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005;S-084,passports/PRD-014.md
+PRD-015,OLAP Analytics,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005;S-084;S-096,passports/PRD-015.md
+PRD-016,CopyWala,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005;S-084;S-096,passports/PRD-016.md
+PRD-017,Distributed DB,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005;S-084,passports/PRD-017.md
+PRD-018,Ocean DB,продукт-кандидат; возможное пересечение,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005,passports/PRD-018.md
+PRD-019,О.К.Е.А.Н.,продукт-кандидат; возможное пересечение,product_or_offer_candidate,retained_from_task006,2,partial,false,S-095,passports/PRD-019.md
+PRD-020,Vector DB,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005;S-084;S-103;S-104,passports/PRD-020.md
+PRD-021,DataMarts,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005;S-084,passports/PRD-021.md
+PRD-022,Radish,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005;S-084,passports/PRD-022.md
+PRD-023,Search,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005;S-084,passports/PRD-023.md
+PRD-024,Archiving,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005;S-084,passports/PRD-024.md
+PRD-025,Multi Data Clusters,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005,passports/PRD-025.md
+PRD-026,Application Sharding,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005;S-084,passports/PRD-026.md
+PRD-027,Persistence,библиотека/набор,library_or_package,retained_from_task006,2,partial,false,S-005;S-084,passports/PRD-027.md
+PRD-028,Index Search,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005;S-084,passports/PRD-028.md
+PRD-029,Synapse,семейство,family,retained_from_task006,2,partial,false,S-088,passports/PRD-029.md
+PRD-030,Synapse App Mesh,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005;S-084;S-085,passports/PRD-030.md
+PRD-031,Synapse API Mesh,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005;S-084,passports/PRD-031.md
+PRD-032,Synapse Service Mesh,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005;S-084,passports/PRD-032.md
+PRD-033,Synapse Event Mesh,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005;S-084,passports/PRD-033.md
+PRD-034,Synapse Messaging,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005;S-084,passports/PRD-034.md
+PRD-035,Synapse Event-domain management,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005;S-084,passports/PRD-035.md
+PRD-036,Synapse Event Transfer Service,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005;S-084,passports/PRD-036.md
+PRD-037,Synapse Streaming Event Processing,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005;S-084,passports/PRD-037.md
+PRD-038,Synapse File Exchange,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005;S-084,passports/PRD-038.md
+PRD-039,Synapse Enterprise Integration,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005;S-084,passports/PRD-039.md
+PRD-040,Synapse Event replication,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005;S-084,passports/PRD-040.md
+PRD-041,Synapse Communications Transport,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005;S-084,passports/PRD-041.md
+PRD-042,Corax,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005;S-084;S-096,passports/PRD-042.md
+PRD-043,SynGX,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005;S-084,passports/PRD-043.md
+PRD-044,SynAI,продукт-кандидат,product_or_offer_candidate,retained_from_task006,3,partial,false,S-005;S-084;S-088,passports/PRD-044.md
+PRD-045,IAM SE,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005;S-084,passports/PRD-045.md
+PRD-046,IDM,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005;S-084,passports/PRD-046.md
+PRD-047,SOWA,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005;S-084;S-115,passports/PRD-047.md
+PRD-048,SOWA AI,продукт-кандидат; возможное пересечение,product_or_offer_candidate,retained_from_task006,2,partial,false,S-115,passports/PRD-048.md
+PRD-049,Audit SE,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005;S-084,passports/PRD-049.md
+PRD-050,ASOC Control Center,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005;S-084,passports/PRD-050.md
+PRD-051,Orchestrator for Security Services,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005;S-084,passports/PRD-051.md
+PRD-052,One-Time-Token,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005;S-084,passports/PRD-052.md
+PRD-053,Works,семейство,family,retained_from_task006,1,partial,false,S-085,passports/PRD-053.md
+PRD-054,Works::TaskTracker,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005;S-084,passports/PRD-054.md
+PRD-055,Works::Wiki,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005;S-084,passports/PRD-055.md
+PRD-056,Works::SourceControl,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005;S-084,passports/PRD-056.md
+PRD-057,Works::CodeScanner,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005;S-084,passports/PRD-057.md
+PRD-058,Works::Architect,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005;S-084,passports/PRD-058.md
+PRD-059,Works::Architect Hub,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005;S-084,passports/PRD-059.md
+PRD-060,Works::Artifactory,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005;S-084,passports/PRD-060.md
+PRD-061,Test Data Management,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005;S-084,passports/PRD-061.md
+PRD-062,Overload,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005;S-084,passports/PRD-062.md
+PRD-063,Works::OneWork,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005;S-084,passports/PRD-063.md
+PRD-064,Works::Projects,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005;S-084,passports/PRD-064.md
+PRD-065,Works::TestCulture,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005;S-084,passports/PRD-065.md
+PRD-066,Works::Pipeliner,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005;S-084,passports/PRD-066.md
+PRD-067,Works::TestAPI,продукт-кандидат,product_or_offer_candidate,retained_from_task006,1,partial,false,S-005;S-084,passports/PRD-067.md
+PRD-068,Works::API Mock & Contract Testing,продукт-кандидат; возможное пересечение,product_or_offer_candidate,retained_from_task006,1,partial,false,S-110;S-088,passports/PRD-068.md
+PRD-069,Works::GigaIDE Cloud,продукт/редакция,edition_or_client,retained_from_task006,2,partial,false,S-005;S-087,passports/PRD-069.md
+PRD-070,Works::Liblic,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005;S-087,passports/PRD-070.md
+PRD-071,Works::Autotest,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-087;S-088,passports/PRD-071.md
+PRD-072,Works::Developer Portal,продукт-кандидат,product_or_offer_candidate,retained_from_task006,1,partial,false,S-005,passports/PRD-072.md
+PRD-073,DevOps Tools,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005;S-084,passports/PRD-073.md
+PRD-074,DevOps Pipeline Management,продукт-кандидат,product_or_offer_candidate,retained_from_task006,1,partial,false,S-005;S-084;S-087,passports/PRD-074.md
+PRD-075,GetDocs,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005;S-084,passports/PRD-075.md
+PRD-076,Test Monitor,продукт-кандидат,product_or_offer_candidate,retained_from_task006,1,partial,false,S-109;S-088,passports/PRD-076.md
+PRD-077,GigaCode,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-087;S-111,passports/PRD-077.md
+PRD-078,GigaIDE Desktop PRO,продукт/редакция,edition_or_client,retained_from_task006,2,partial,false,S-088;S-086;S-112,passports/PRD-078.md
+PRD-079,GigaStudio,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-111;S-112,passports/PRD-079.md
+PRD-080,One Env,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-087;S-086,passports/PRD-080.md
+PRD-081,One UI,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-087;S-086,passports/PRD-081.md
+PRD-082,UI Kits,библиотека/набор,library_or_package,retained_from_task006,2,partial,false,S-005;S-084,passports/PRD-082.md
+PRD-083,Frontend High Load,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005,passports/PRD-083.md
+PRD-084,Frontend Std,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005,passports/PRD-084.md
+PRD-085,Backend,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005,passports/PRD-085.md
+PRD-086,UI Workflow,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005;S-084,passports/PRD-086.md
+PRD-087,Workflow,продукт-кандидат; возможное пересечение,product_or_offer_candidate,retained_from_task006,2,partial,false,S-088,passports/PRD-087.md
+PRD-088,Low-code,семейство,family,retained_from_task006,2,partial,false,S-086;S-085,passports/PRD-088.md
+PRD-089,Flow,продукт-кандидат,product_or_offer_candidate,retained_from_task006,3,partial,false,S-005;S-084,passports/PRD-089.md
+PRD-090,DataSpace,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005;S-084,passports/PRD-090.md
+PRD-091,Product360,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005;S-084,passports/PRD-091.md
+PRD-092,Product Pricing,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005;S-084,passports/PRD-092.md
+PRD-093,Batch,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005;S-084,passports/PRD-093.md
+PRD-094,Print,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005;S-084,passports/PRD-094.md
+PRD-095,Document Generation,продукт-кандидат; возможное пересечение,product_or_offer_candidate,retained_from_task006,2,partial,false,S-093;S-086,passports/PRD-095.md
+PRD-096,Report Designer,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005;S-084,passports/PRD-096.md
+PRD-097,One Report,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-086,passports/PRD-097.md
+PRD-098,Exchange Rates,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005;S-084,passports/PRD-098.md
+PRD-099,Addresses,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005;S-084,passports/PRD-099.md
+PRD-100,Dictionaries,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005;S-084,passports/PRD-100.md
+PRD-101,Content Management,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005;S-084,passports/PRD-101.md
+PRD-102,SessionsData,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005;S-084,passports/PRD-102.md
+PRD-103,Asynchronous Tasks,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005;S-084,passports/PRD-103.md
+PRD-104,One Desk,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-092;S-086,passports/PRD-104.md
+PRD-105,Starting Manager,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005;S-084,passports/PRD-105.md
+PRD-106,Карта ветерана,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005,passports/PRD-106.md
+PRD-107,Monitor,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005;S-084,passports/PRD-107.md
+PRD-108,View,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005;S-084;S-116,passports/PRD-108.md
+PRD-109,Cost Calculator,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005;S-084,passports/PRD-109.md
+PRD-110,Incident Manager,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005;S-084;S-118,passports/PRD-110.md
+PRD-111,Application Configuration Manager,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-005,passports/PRD-111.md
+PRD-112,Configuration,продукт-кандидат; возможное пересечение,product_or_offer_candidate,retained_from_task006,2,partial,false,S-090;S-086,passports/PRD-112.md
+PRD-113,Controller Partner API,продукт-кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-084,passports/PRD-113.md
+PRD-114,Works::GitVerse,продукт-кандидат,product_or_offer_candidate,retained_from_task006,3,partial,false,S-005;S-084;S-011,passports/PRD-114.md
+PRD-115,GitVerse AI Cup,платформенный сервис,product_or_offer_candidate,retained_from_task006,1,partial,false,S-114,passports/PRD-115.md
+PRD-116,SynGX CE,открытый проект/редакция,open_source_or_repository,retained_from_task006,3,partial,false,S-089,passports/PRD-116.md
+PRD-117,DataSpace CE,открытый проект/редакция,open_source_or_repository,retained_from_task006,2,partial,false,S-089,passports/PRD-117.md
+PRD-118,KubeLatte CE,открытый проект/редакция,open_source_or_repository,retained_from_task006,3,partial,false,S-089;S-105,passports/PRD-118.md
+PRD-119,SyTester CE,открытый проект/редакция,open_source_or_repository,retained_from_task006,3,partial,false,S-089;S-106,passports/PRD-119.md
+PRD-120,Ignite-go-client,открытый проект/редакция,open_source_or_repository,retained_from_task006,2,partial,false,S-089;S-107,passports/PRD-120.md
+PRD-121,Ignite-h2,открытый проект/редакция,open_source_or_repository,retained_from_task006,2,partial,false,S-089,passports/PRD-121.md
+PRD-122,UI Kit EDS,открытый проект/редакция,open_source_or_repository,retained_from_task006,2,partial,false,S-089,passports/PRD-122.md
+PRD-123,ZAPP,открытый проект/редакция,open_source_or_repository,retained_from_task006,2,partial,false,S-089;S-108,passports/PRD-123.md
+PRD-124,Процессная аналитика от Сбера,распространяемое решение/кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-009,passports/PRD-124.md
+PRD-125,Навигатор BI,распространяемое решение/кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-009,passports/PRD-125.md
+PRD-126,Data Tracker,распространяемое решение/кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-009;S-086,passports/PRD-126.md
+PRD-127,Data Science от Сбера,распространяемое решение/кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-009;S-086,passports/PRD-127.md
+PRD-128,Dialog Enterprise Plus,распространяемое решение/кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-086,passports/PRD-128.md
+PRD-129,SaluteJazz,распространяемое решение/кандидат,product_or_offer_candidate,retained_from_task006,2,partial,false,S-086,passports/PRD-129.md
+PRD-130,Архитектурный консалтинг и ИТ-аудит,услуга,service,retained_from_task006,2,partial,false,S-088;S-008,passports/PRD-130.md
+PRD-131,Расширенная поддержка решений класса СУБД,услуга,service,retained_from_task006,2,partial,false,S-088,passports/PRD-131.md
+PRD-132,Platform V Synapse EDA,Историческое название/компонент,historical,retained_from_task006,2,partial,false,S-016,passports/PRD-132.md
+PRD-133,Reactive Stream Adapter,Компонент,component_or_feature,retained_from_task006,2,partial,false,S-034,passports/PRD-133.md
+PRD-134,Synapse Event Monitoring System (Mayak),Компонент,component_or_feature,retained_from_task006,2,partial,false,S-034,passports/PRD-134.md
+PRD-135,Шедулер Event Mesh,Модуль,component_or_feature,retained_from_task006,2,partial,false,S-034,passports/PRD-135.md
+PRD-136,Synapse Cloud Event Streaming Processing,Компонент,component_or_feature,retained_from_task006,2,partial,false,S-034,passports/PRD-136.md
+PRD-137,Интерсепторы Event Mesh,Модули,component_or_feature,retained_from_task006,2,partial,false,S-034,passports/PRD-137.md
+PRD-138,Event Mesh Integration Portal,Компонент,component_or_feature,retained_from_task006,2,partial,false,S-034,passports/PRD-138.md
+PRD-139,GigaChat,Внешняя зависимость,external_technology_or_offer,retained_from_task006,1,partial,false,S-021,passports/PRD-139.md
+PRD-140,GitVerse Education Pack,Комплект,product_or_offer_candidate,retained_from_task006,1,partial,false,S-028,passports/PRD-140.md
+PRD-141,SmartClass,Платформа-кандидат,product_or_offer_candidate,retained_from_task006,1,partial,false,S-028,passports/PRD-141.md
+PRD-142,Platform V IAM,Продукт/название,product_or_offer_candidate,retained_from_task006,2,partial,false,S-024,passports/PRD-142.md
+PRD-143,ПАК СберТех и ENTERPRISE,Комплекс,product_or_offer_candidate,retained_from_task006,2,partial,false,S-024,passports/PRD-143.md
+PRD-144,GitVerse локальная версия,Редакция/поставка,edition_or_client,retained_from_task006,2,partial,false,S-024,passports/PRD-144.md
+PRD-145,GitVerse SaaS / Free,Тариф/поставка,edition_or_client,retained_from_task006,1,partial,false,S-024,passports/PRD-145.md
+PRD-146,АТаблица,Сторонний продукт,external_technology_or_offer,retained_from_task006,2,partial,false,S-041,passports/PRD-146.md
+PRD-147,СОДА,Заказная система клиента,internal_or_customer_system,retained_from_task006,1,partial,false,S-016,passports/PRD-147.md
+PRD-148,DB Advisor,Опциональный компонент,component_or_feature,retained_from_task006,2,partial,false,S-051;S-052;S-053,passports/PRD-148.md
+PRD-149,AI-agent Database,Внутренний компонент хранения,internal_or_customer_system,retained_from_task006,2,partial,false,S-052,passports/PRD-149.md
+PRD-150,GitVerse каталог навыков,Функциональность,component_or_feature,retained_from_task006,2,partial,false,S-055,passports/PRD-150.md
+PRD-151,DataSpace ИИ-навыки,Функциональность,component_or_feature,retained_from_task006,3,partial,false,S-049,passports/PRD-151.md
+PRD-152,GitVerse агентный конвейер,Функциональность,component_or_feature,retained_from_task006,2,partial,false,S-048,passports/PRD-152.md
+PRD-153,GigaCode CLI,Инструмент/интерфейс,component_or_feature,retained_from_task006,2,partial,false,S-054,passports/PRD-153.md
+PRD-154,ИИ-агент технических писателей,Инженерная разработка/репозиторий,open_source_or_repository,retained_from_task006,3,partial,false,S-054,passports/PRD-154.md
+PRD-155,GigaIDE,Продукт,product_or_offer_candidate,retained_from_task006,2,partial,false,S-043,passports/PRD-155.md
+PRD-156,OceanBase,Сторонняя технологическая основа,external_technology_or_offer,retained_from_task006,1,partial,false,S-057,passports/PRD-156.md
+PRD-157,ClickHouse,Сторонняя технологическая основа,external_technology_or_offer,retained_from_task006,1,partial,false,S-057,passports/PRD-157.md
+PRD-158,Platform V Service Layer,Исторический набор продуктов,historical,retained_from_task006,1,partial,false,S-070,passports/PRD-158.md
+PRD-159,Business Applications: мастер-данные,Ненормализованный продукт-кандидат,product_or_offer_candidate,retained_from_task006,1,partial,false,S-069,passports/PRD-159.md
+PRD-160,Business Applications: продуктовый каталог,Ненормализованный продукт-кандидат,product_or_offer_candidate,retained_from_task006,1,partial,false,S-069,passports/PRD-160.md
+PRD-161,Business Applications: поиск,Ненормализованный продукт-кандидат,product_or_offer_candidate,retained_from_task006,1,partial,false,S-069,passports/PRD-161.md
+PRD-162,Project Capacity Policy (PCP),Концепция/механизм,component_or_feature,retained_from_task006,1,partial,false,S-066,passports/PRD-162.md
+PRD-163,Корпоративный портал СберТеха,Внутренняя ИС,internal_or_customer_system,retained_from_task006,2,partial,false,S-079,passports/PRD-163.md
+PRD-164,Трайбы и подразделения,Модуль корпоративного портала,component_or_feature,retained_from_task006,2,partial,false,S-079,passports/PRD-164.md
+PRD-165,Сообщества,Модуль корпоративного портала,component_or_feature,retained_from_task006,2,partial,false,S-079,passports/PRD-165.md
+PRD-166,Песочница глубокого анализа ПО,Технологический компонент,component_or_feature,retained_from_task006,3,partial,false,S-067,passports/PRD-166.md
+PRD-167,Защищённый портал-репозиторий проверки ПО,Внутренняя/клиентская ИС,internal_or_customer_system,retained_from_task006,3,partial,false,S-067,passports/PRD-167.md
+PRD-168,Jenkins,Сторонняя технология,external_technology_or_offer,retained_from_task006,2,partial,false,S-063,passports/PRD-168.md
+PRD-169,Confluence,Сторонняя технология,external_technology_or_offer,retained_from_task006,2,partial,false,S-063,passports/PRD-169.md
+PRD-170,Recovery Catalog,компонент/зависимость,component_or_feature,retained_from_task006,1,partial,false,S-096,passports/PRD-170.md
+PRD-171,FUSE-драйвер CopyWala,компонент/зависимость,component_or_feature,retained_from_task006,1,partial,false,S-096,passports/PRD-171.md
+PRD-172,Контейнер резервных копий CopyWala,компонент/зависимость,component_or_feature,retained_from_task006,1,partial,false,S-096,passports/PRD-172.md
+PRD-173,Помощник по блокировкам,компонент/зависимость,component_or_feature,retained_from_task006,1,partial,false,S-096,passports/PRD-173.md
+PRD-174,Corax Schema Registry,компонент/зависимость,component_or_feature,retained_from_task006,2,partial,false,S-096,passports/PRD-174.md
+PRD-175,Corax MirrorMaker,компонент/зависимость,component_or_feature,retained_from_task006,2,partial,false,S-096,passports/PRD-175.md
+PRD-176,Corax UI,компонент/зависимость,component_or_feature,retained_from_task006,2,partial,false,S-096,passports/PRD-176.md
+PRD-177,Qdrant (QDNT),компонент/зависимость,component_or_feature,retained_from_task006,2,partial,false,S-104,passports/PRD-177.md
+PRD-178,Deploy Tools (CDJE),компонент/зависимость,component_or_feature,retained_from_task006,1,partial,false,S-117;S-118,passports/PRD-178.md
+PRD-179,GigaID,внешний сервис-кандидат,external_technology_or_offer,retained_from_task006,1,partial,false,S-113,passports/PRD-179.md
+PRD-180,Works::Orchestra R,продукт-кандидат,product_or_offer_candidate,registry_only_pending_identity_check,2,partial,false,S-153,passports/PRD-180.md
+PRD-181,Flow Engine,компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-155,passports/PRD-181.md
+PRD-182,Flow TaskList,компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-155,passports/PRD-182.md
+PRD-183,BPM User Plane,компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-155,passports/PRD-183.md
+PRD-184,Flow Designer,компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-155,passports/PRD-184.md
+PRD-185,Плеер форм Flow,компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-155,passports/PRD-185.md
+PRD-186,Конструктор веб-приложений Flow,компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-155,passports/PRD-186.md
+PRD-187,Интеграционные плагины Hibernate,компонент,component_or_feature,registry_only_pending_identity_check,2,partial,false,S-672,passports/PRD-187.md
+PRD-188,STOR,компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-668,passports/PRD-188.md
+PRD-189,ScanWork,компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-146,passports/PRD-189.md
+PRD-190,GitVerse Migration Tool (gmt),компонент/утилита,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-199,passports/PRD-190.md
+PRD-191,GitTech (GITT),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-165,passports/PRD-191.md
+PRD-192,CodeWork (VCSE),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-165,passports/PRD-192.md
+PRD-193,CIWork / CDWork (JSSE),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-188,passports/PRD-193.md
+PRD-194,PipeWork (DPMS),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-188,passports/PRD-194.md
+PRD-195,RepoWork (RGSE),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-175,passports/PRD-195.md
+PRD-196,FOSSWork (FOSE),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-175,passports/PRD-196.md
+PRD-197,Delivery Tools (DTDS),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-192,passports/PRD-197.md
+PRD-198,GigaCode Desktop,клиентское приложение,edition_or_client,registry_only_pending_identity_check,1,partial,false,S-215;S-112;S-259,passports/PRD-198.md
+PRD-199,GigaCode для VS Code,IDE-плагин,edition_or_client,registry_only_pending_identity_check,1,partial,false,S-213;S-221;S-222;S-259;S-262,passports/PRD-199.md
+PRD-200,GigaCode для GigaIDE и JetBrains,IDE-плагин,edition_or_client,registry_only_pending_identity_check,1,partial,false,S-213;S-223;S-224;S-263;S-259,passports/PRD-200.md
+PRD-201,GigaIDE Desktop Community,редакция,edition_or_client,registry_only_pending_identity_check,1,partial,false,S-226;S-112;S-263,passports/PRD-201.md
+PRD-202,GigaCode-ассистент на GitVerse,функциональность веб-чата,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-231;S-230;S-257,passports/PRD-202.md
+PRD-203,GigaCode-агент / AI PR agent,функциональность ревью,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-232;S-161;S-238;S-258,passports/PRD-203.md
+PRD-204,GigaCode-разработчик (Task2PR),агент-исполнитель задач,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-230;S-160;S-238;S-239;S-260,passports/PRD-204.md
+PRD-205,Агентные сессии GitVerse,интерактивная облачная среда агента,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-233;S-237;S-235;S-236;S-260,passports/PRD-205.md
+PRD-206,AI workflow-сценарии GitVerse,механизм автоматизации,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-234;S-236;S-160;S-259,passports/PRD-206.md
+PRD-207,GitVerse MCP,удалённый MCP-сервис,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-241;S-242;S-259,passports/PRD-207.md
+PRD-208,Каталог MCP-серверов GitVerse,витрина маркетплейса,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-243;S-259,passports/PRD-208.md
+PRD-209,GigaCode: разбор ошибок CI/CD,функциональность,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-240;S-230;S-257,passports/PRD-209.md
+PRD-210,GigaCode: генерация сообщения коммита,функциональность,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-230;S-257,passports/PRD-210.md
+PRD-211,gitverse-llm-proxy (Bifrost),компонент/идентичность уточнить,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-160;S-198,passports/PRD-211.md
+PRD-212,SOWA AI Agent,встроенная функция настройки шлюза,component_or_feature,registry_only_pending_identity_check,2,partial,false,S-253;S-254,passports/PRD-212.md
+PRD-213,One Report: ИИ-агент,встроенная функциональность,component_or_feature,registry_only_pending_identity_check,2,partial,false,S-252,passports/PRD-213.md
+PRD-214,Pangolin Tuner,утилита,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-269,passports/PRD-214.md
+PRD-215,Pangolin Installer,утилита,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-268,passports/PRD-215.md
+PRD-216,grid-center-plugin,плагин,edition_or_client,registry_only_pending_identity_check,1,partial,false,S-277,passports/PRD-216.md
+PRD-217,OLAP (OLAP),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-279,passports/PRD-217.md
+PRD-218,MDX for OLAP (MDXK),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-279,passports/PRD-218.md
+PRD-219,SberOLAP Suite (SBOS),плагин,edition_or_client,registry_only_pending_identity_check,1,partial,false,S-279,passports/PRD-219.md
+PRD-220,DataMarts (DTMS),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-279,passports/PRD-220.md
+PRD-221,copywala-vdb,утилита,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-283,passports/PRD-221.md
+PRD-222,Поисковый движок (SRHX),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-300,passports/PRD-222.md
+PRD-223,OpenSearch Dashboards (SRHD),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-300,passports/PRD-223.md
+PRD-224,DataPrepper (SRHP),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-300,passports/PRD-224.md
+PRD-225,Сервис межкластерной индексации (CCIX),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-306,passports/PRD-225.md
+PRD-226,Прикладной роутер (APPR),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-307,passports/PRD-226.md
+PRD-227,Маршрутизация (RTEF),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-308,passports/PRD-227.md
+PRD-228,Data Transfer Orchestrator (ASDT),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-309,passports/PRD-228.md
+PRD-229,Platform V Data Tools,продукт-кандидат,product_or_offer_candidate,registry_only_pending_identity_check,1,partial,false,S-318,passports/PRD-229.md
+PRD-230,Прикладной журнал (APLJ),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-318,passports/PRD-230.md
+PRD-231,Radish (RDSH),компонент-кандидат,component_or_feature,registry_only_pending_identity_check,2,partial,false,S-299,passports/PRD-231.md
+PRD-232,Index Search ETL / IDXS,компонент-кандидат,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-316,passports/PRD-232.md
+PRD-233,Архивирование (ARCH),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-303,passports/PRD-233.md
+PRD-234,datamarts-audit,компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-295,passports/PRD-234.md
+PRD-235,Adapter Exchange Lite (AELT),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-341,passports/PRD-235.md
+PRD-236,App Hub Application Controller (AHAC),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-341;S-369,passports/PRD-236.md
+PRD-237,JMS Gateway (ASGT),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-341,passports/PRD-237.md
+PRD-238,Сбор и анализ метрик (GATM),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-341,passports/PRD-238.md
+PRD-239,JDBC Gateway (JDBC),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-341,passports/PRD-239.md
+PRD-240,Граничный прокси (IGEG),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-341;S-377,passports/PRD-240.md
+PRD-241,Управление ключами и сертификатами (KACM),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-341,passports/PRD-241.md
+PRD-242,KubeLatte (KBLT),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-341;S-349;S-350;S-396,passports/PRD-242.md
+PRD-243,Kafka Gateway (KFGT),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-341;S-371,passports/PRD-243.md
+PRD-244,Low-Code Integration Designer (LIND),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-341;S-369,passports/PRD-244.md
+PRD-245,MarketPlace Service Mesh (MPSM),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-341;S-342;S-347;S-372,passports/PRD-245.md
+PRD-246,1C Universal Integration Plugin (OCPL),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-341,passports/PRD-246.md
+PRD-247,Управление политиками / Istio SE (POLM),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-341;S-349;S-351,passports/PRD-247.md
+PRD-248,SAP Gateway (SAPG),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-341,passports/PRD-248.md
+PRD-249,Synapse Distributed Transaction Manager (SDTM),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-341;S-369,passports/PRD-249.md
+PRD-250,Сервисный прокси (SVPX),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-341;S-349;S-351,passports/PRD-250.md
+PRD-251,Synapse Ansible Provider (SYAP),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-341,passports/PRD-251.md
+PRD-252,Synapse operator (SYOP),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-341,passports/PRD-252.md
+PRD-253,SyTester (SYTE),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-341;S-397,passports/PRD-253.md
+PRD-254,Visual SSM (VISL),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-341;S-349,passports/PRD-254.md
+PRD-255,Синапс.Брокер сообщений (SMBX),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-382;S-341;S-383;S-403,passports/PRD-255.md
+PRD-256,File Exchange Integration Adapter (FXIA),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-373;S-341;S-374;S-377,passports/PRD-256.md
+PRD-257,MICRo Integration Runtime (MICR),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-341;S-369;S-405,passports/PRD-257.md
+PRD-258,APIO,компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-344;S-346,passports/PRD-258.md
+PRD-259,MCP Gateway API Mesh,функциональный паттерн,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-345;S-346;S-400,passports/PRD-259.md
+PRD-260,Сервис управления событийными доменами (EDMS),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-359;S-354;S-360,passports/PRD-260.md
+PRD-261,Сервис передачи событий (EVTD),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-362;S-354;S-366,passports/PRD-261.md
+PRD-262,Сервис междоменной репликации (SEDR),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-366;S-367;S-361;S-362;S-402,passports/PRD-262.md
+PRD-263,Сервис потоковой обработки (EVTP),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-363;S-365;S-355;S-404,passports/PRD-263.md
+PRD-264,EVPT,компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-364;S-355,passports/PRD-264.md
+PRD-265,Cordon (CRDN),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-373;S-376,passports/PRD-265.md
+PRD-266,File storage gateway (FSGW),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-373;S-375,passports/PRD-266.md
+PRD-267,File transfer (FTRF),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-373,passports/PRD-267.md
+PRD-268,Micro File Exchange (MFEX),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-373;S-375;S-376,passports/PRD-268.md
+PRD-269,Micro File Project Manager (MFPM),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-373,passports/PRD-269.md
+PRD-270,Транспортная файловая система (TFSX),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-373;S-374,passports/PRD-270.md
+PRD-271,Extended FTP Server (XFTP),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-373,passports/PRD-271.md
+PRD-272,Adapter Exchange (MAIL),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-369;S-370;S-381,passports/PRD-272.md
+PRD-273,Adapter Exchange (ADEX),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-378;S-379;S-380;S-381,passports/PRD-273.md
+PRD-274,Unimapper (UNIM),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-369;S-405,passports/PRD-274.md
+PRD-275,Synapse Management Console (SMCX),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-369;S-370,passports/PRD-275.md
+PRD-276,Synapse Rate Limiter,компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-370,passports/PRD-276.md
+PRD-277,Corax (KFKA),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-385,passports/PRD-277.md
+PRD-278,SynGX (SNGX),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-387;S-389;S-388,passports/PRD-278.md
+PRD-279,SynAI Autoscaler,компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-391;S-408;S-409,passports/PRD-279.md
+PRD-280,Metrics Predictor (PREM),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-391,passports/PRD-280.md
+PRD-281,Workload Digital Twin (WLDT),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-391,passports/PRD-281.md
+PRD-282,SynAI Tools (SYTL),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-393,passports/PRD-282.md
+PRD-283,Colocator (CLCT),исторический компонент,historical,registry_only_pending_identity_check,1,partial,false,S-394,passports/PRD-283.md
+PRD-284,Ai Anomaly Detection (ANOM),исторический компонент,historical,registry_only_pending_identity_check,1,partial,false,S-395;S-392,passports/PRD-284.md
+PRD-285,Инструмент нагрузочного тестирования Service Mesh (LTST),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-352,passports/PRD-285.md
+PRD-286,Сервис трассировки (TRAS),исторический компонент,historical,registry_only_pending_identity_check,1,partial,false,S-353,passports/PRD-286.md
+PRD-287,KeyCloak.SE (KCSE),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-410;S-412,passports/PRD-287.md
+PRD-288,IAM Proxy (AUTH),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-411;S-412,passports/PRD-288.md
+PRD-289,IDM Engine (IDMX),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-415;S-419;S-420,passports/PRD-289.md
+PRD-290,IDMC,компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-416,passports/PRD-290.md
+PRD-291,idmx-datapipe,дополнительный сервис,product_or_offer_candidate,registry_only_pending_identity_check,1,partial,false,S-417,passports/PRD-291.md
+PRD-292,OTTS,компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-424;S-425,passports/PRD-292.md
+PRD-293,OTT Sidecar (OTSI),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-424;S-425;S-426,passports/PRD-293.md
+PRD-294,OTKM,SDK,sdk,registry_only_pending_identity_check,1,partial,false,S-424,passports/PRD-294.md
+PRD-295,OTCL,утилита,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-427,passports/PRD-295.md
+PRD-296,AUDT,компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-438;S-439,passports/PRD-296.md
+PRD-297,AUDC,клиентский модуль,edition_or_client,registry_only_pending_identity_check,1,partial,false,S-438,passports/PRD-297.md
+PRD-298,audit2-proxy (AUDP),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-438,passports/PRD-298.md
+PRD-299,SASTMASTER,модуль,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-444,passports/PRD-299.md
+PRD-300,SCAMASTER,модуль,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-445,passports/PRD-300.md
+PRD-301,ASOC-DASTMASTER,модуль исторической версии,historical,registry_only_pending_identity_check,1,partial,false,S-682,passports/PRD-301.md
+PRD-302,ASOC-fuzz,модуль исторической версии,historical,registry_only_pending_identity_check,1,partial,false,S-682,passports/PRD-302.md
+PRD-303,ASOC CLI,утилита,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-448,passports/PRD-303.md
+PRD-304,ASOC microfrontend,компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-442,passports/PRD-304.md
+PRD-305,ORCH,компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-451,passports/PRD-305.md
+PRD-306,sandcore,модуль ORCH,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-451,passports/PRD-306.md
+PRD-307,Fuzzing Hashing Tool (GENS),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-451,passports/PRD-307.md
+PRD-308,STAS,компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-451,passports/PRD-308.md
+PRD-309,SCAD,компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-451,passports/PRD-309.md
+PRD-310,Лаборатория проверки ПО — экспертная услуга,профессиональная услуга,service,registry_only_pending_identity_check,1,partial,false,S-454;S-032,passports/PRD-310.md
+PRD-311,Лаборатория проверки ПО — поставка в контур заказчика,комплексное предложение,product_or_offer_candidate,registry_only_pending_identity_check,1,partial,false,S-454;S-032,passports/PRD-311.md
+PRD-312,Лаборатория проверки ПО — подписка на отчеты,подписной сервис,product_or_offer_candidate,registry_only_pending_identity_check,1,partial,false,S-454,passports/PRD-312.md
+PRD-313,Request Validator (REQV),исторический компонент,historical,registry_only_pending_identity_check,1,partial,false,S-457,passports/PRD-313.md
+PRD-314,K8S Core (K8SC),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-458;S-462,passports/PRD-314.md
+PRD-315,Utilities (K8SU),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-458,passports/PRD-315.md
+PRD-316,HyperSight (K8SO),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-458;S-460,passports/PRD-316.md
+PRD-317,K8S Artificial Intelligence (K8SI),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-458;S-461,passports/PRD-317.md
+PRD-318,DropApp Certified (K8SF),вариант поставки,edition_or_client,registry_only_pending_identity_check,1,partial,false,S-458,passports/PRD-318.md
+PRD-319,DropApp Plus (K8SP),вариант поставки,edition_or_client,registry_only_pending_identity_check,1,partial,false,S-458,passports/PRD-319.md
+PRD-320,Dapp-operator,компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-459,passports/PRD-320.md
+PRD-321,dactl,утилита,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-459;S-460,passports/PRD-321.md
+PRD-322,SberLinux UBI,образ поставки,edition_or_client,registry_only_pending_identity_check,1,partial,false,S-463;S-466,passports/PRD-322.md
+PRD-323,convert2sl,утилита,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-465;S-505,passports/PRD-323.md
+PRD-324,SberLinux OS Server Certified (SLOF),вариант поставки,edition_or_client,registry_only_pending_identity_check,1,partial,false,S-464,passports/PRD-324.md
+PRD-325,Базовая ОС (CORE),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-467;S-506,passports/PRD-325.md
+PRD-326,STAK (Virtualization),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-667;S-471;S-507,passports/PRD-326.md
+PRD-327,LCMP (Lifecycle Manager),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-667,passports/PRD-327.md
+PRD-328,KLAS (Kolla-ansible),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-667;S-470,passports/PRD-328.md
+PRD-329,HYRV (Virtualization),компонент / образ,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-667;S-470,passports/PRD-329.md
+PRD-330,Stack PowerOps,сервис / принадлежность уточнить,product_or_offer_candidate,registry_only_pending_identity_check,1,partial,false,S-473,passports/PRD-330.md
+PRD-331,PS3-Server,компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-474,passports/PRD-331.md
+PRD-332,SDS (S-UP),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-474,passports/PRD-332.md
+PRD-333,ps3-deployer,утилита,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-474,passports/PRD-333.md
+PRD-334,Unimon (MONA),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-158,passports/PRD-334.md
+PRD-335,Indicator (INDA),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-158;S-481,passports/PRD-335.md
+PRD-336,Abyss (LGDB),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-158;S-481,passports/PRD-336.md
+PRD-337,Журналирование (LOGA),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-158;S-483,passports/PRD-337.md
+PRD-338,Alert Manager (ALRT),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-158;S-511,passports/PRD-338.md
+PRD-339,Business activity monitoring (BAMN),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-158;S-482,passports/PRD-339.md
+PRD-340,Единый коллектор телеметрии (COTE),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-158;S-510,passports/PRD-340.md
+PRD-341,AIOM,компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-158;S-484,passports/PRD-341.md
+PRD-342,Business services (BUSE),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-158;S-482,passports/PRD-342.md
+PRD-343,Агент LOGA (ALOG),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-158,passports/PRD-343.md
+PRD-344,Единый клиент Monitor (MSDK),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-158;S-485,passports/PRD-344.md
+PRD-345,Агент сбора телеметрии (EVVA),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-158,passports/PRD-345.md
+PRD-346,Micro Frontend (MIND),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-480,passports/PRD-346.md
+PRD-347,Основной модуль визуализации (GRAF),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-488;S-487;S-509,passports/PRD-347.md
+PRD-348,Библиотека плагинов View (PLUG),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-486;S-487;S-509,passports/PRD-348.md
+PRD-349,Grafana Image Renderer (GRIR),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-486;S-488,passports/PRD-349.md
+PRD-350,Cost Calculator (SZUX),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-489;S-490,passports/PRD-350.md
+PRD-351,szux-vmagent,модуль / зависимость,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-490,passports/PRD-351.md
+PRD-352,Устранение сбойных ситуаций (USSX),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-492;S-493,passports/PRD-352.md
+PRD-353,Обработка ошибок (ERRM),модуль,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-492,passports/PRD-353.md
+PRD-354,PACMAN (CFGA),компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-484;S-495;S-496,passports/PRD-354.md
+PRD-355,Управление параметрами (CFGE),исторический компонент,historical,registry_only_pending_identity_check,1,partial,false,S-497,passports/PRD-355.md
+PRD-356,svc-ui-backend (CPA),сервис,product_or_offer_candidate,registry_only_pending_identity_check,1,partial,false,S-477;S-479,passports/PRD-356.md
+PRD-357,svc-billing (CPA),сервис,product_or_offer_candidate,registry_only_pending_identity_check,1,partial,false,S-477,passports/PRD-357.md
+PRD-358,Platform V Functions,исторический продукт-кандидат,historical,registry_only_pending_identity_check,2,partial,false,S-499;S-500;S-501,passports/PRD-358.md
+PRD-359,Веб-калькулятор бюджета ИИ-сервисов,веб-инструмент / не самостоятельная поставка,edition_or_client,registry_only_pending_identity_check,1,partial,false,S-502,passports/PRD-359.md
+PRD-360,DSPC — DataSpace Core,компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-517;S-518,passports/PRD-360.md
+PRD-361,DSMC — DataSpace MultiCore,компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-515;S-516,passports/PRD-361.md
+PRD-362,DSAI — помощник DataSpace,компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-515,passports/PRD-362.md
+PRD-363,DSLB — DS Lab,компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-519,passports/PRD-363.md
+PRD-364,DataSpace SDK,библиотека,library_or_package,registry_only_pending_identity_check,1,partial,false,S-517;S-518,passports/PRD-364.md
+PRD-365,model-api-generator-maven-plugin,утилита,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-517,passports/PRD-365.md
+PRD-366,PD36 — Product360,компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-522;S-523,passports/PRD-366.md
+PRD-367,Dynamic Decisions,альтернативное название-кандидат,product_or_offer_candidate,registry_only_pending_identity_check,1,partial,false,S-525;S-527,passports/PRD-367.md
+PRD-368,DYPX — Динамический прайсинг,компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-527,passports/PRD-368.md
+PRD-369,TASK — Batch Tasks,компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-529;S-528,passports/PRD-369.md
+PRD-370,SCHD — Batch Scheduler,компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-530,passports/PRD-370.md
+PRD-371,BATU — Batch UI,компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-529;S-528,passports/PRD-371.md
+PRD-372,ASYT — Asynchronous Tasks,компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-532;S-533,passports/PRD-372.md
+PRD-373,DCGN — сервис генерации документов,компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-534;S-535,passports/PRD-373.md
+PRD-374,Template provider,подкомпонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-534,passports/PRD-374.md
+PRD-375,Template registry,подкомпонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-534,passports/PRD-375.md
+PRD-376,Docgen service,подкомпонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-534,passports/PRD-376.md
+PRD-377,Report Kit,составная часть пакета,library_or_package,registry_only_pending_identity_check,1,partial,false,S-538,passports/PRD-377.md
+PRD-378,GCKN — дизайнер шаблонов,компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-539;S-542,passports/PRD-378.md
+PRD-379,GCKS,компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-539;S-541,passports/PRD-379.md
+PRD-380,GCAI — агент верстки,компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-541;S-540,passports/PRD-380.md
+PRD-381,OCR (GCAI),подкомпонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-540,passports/PRD-381.md
+PRD-382,Template Generator (GCAI),подкомпонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-540,passports/PRD-382.md
+PRD-383,SDCT,внешний сервис-кандидат,external_technology_or_offer,registry_only_pending_identity_check,1,partial,false,S-540,passports/PRD-383.md
+PRD-384,FIAS — поиск адресов,компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-545,passports/PRD-384.md
+PRD-385,DDOW — загрузка справочников,компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-545,passports/PRD-385.md
+PRD-386,LNSE — справочные данные,компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-546,passports/PRD-386.md
+PRD-387,CRTX — Курсы валют,компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-548;S-549,passports/PRD-387.md
+PRD-388,UFTM — динамический контент,компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-550;S-553,passports/PRD-388.md
+PRD-389,SUSD — сессионные данные,компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-554;S-556,passports/PRD-389.md
+PRD-390,SMGX — Стартовый менеджер,компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-557,passports/PRD-390.md
+PRD-391,UIWF — Workflow,компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-551;S-552,passports/PRD-391.md
+PRD-392,UIUF — UFSUI,компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-560,passports/PRD-392.md
+PRD-393,ENDS — инженерная дизайн-система,компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-560,passports/PRD-393.md
+PRD-394,STLR — Styler,компонент,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-560;S-561,passports/PRD-394.md
+PRD-395,IAGW — Внутренний шлюз ЕФС,исторический компонент,historical,registry_only_pending_identity_check,1,partial,false,S-563,passports/PRD-395.md
+PRD-396,MONE — Прикладной мониторинг,исторический компонент,historical,registry_only_pending_identity_check,1,partial,false,S-564,passports/PRD-396.md
+PRD-397,AUTZ — Объединенный сервис авторизации,исторический компонент,historical,registry_only_pending_identity_check,1,partial,false,S-567;S-551,passports/PRD-397.md
+PRD-398,UI Kit CE,открытая библиотека/редакция,library_or_package,registry_only_pending_identity_check,1,partial,false,S-594;S-583,passports/PRD-398.md
+PRD-399,it-glossary,справочный репозиторий,open_source_or_repository,registry_only_pending_identity_check,1,partial,false,S-598;S-584,passports/PRD-399.md
+PRD-400,ossreport,исследовательский репозиторий,open_source_or_repository,registry_only_pending_identity_check,1,partial,false,S-599,passports/PRD-400.md
+PRD-401,One Nio,внешняя технология / вклад сообщества,external_technology_or_offer,registry_only_pending_identity_check,1,partial,false,S-600;S-601;S-602,passports/PRD-401.md
+PRD-402,dataspace-builder,публикуемый пакет,library_or_package,registry_only_pending_identity_check,1,partial,false,S-587,passports/PRD-402.md
+PRD-403,dataspace-app,публикуемый пакет,library_or_package,registry_only_pending_identity_check,1,partial,false,S-587,passports/PRD-403.md
+PRD-404,ru.sbertech.dataspace.sdk:pprb-client-bom,Maven BOM,library_or_package,registry_only_pending_identity_check,1,partial,false,S-587,passports/PRD-404.md
+PRD-405,Агент логирования от Сбера (Task Mining),распространяемый продукт,product_or_offer_candidate,registry_only_pending_identity_check,1,partial,false,S-608;S-610,passports/PRD-405.md
+PRD-406,Пилотный проект Процессной аналитики,профессиональная услуга,service,registry_only_pending_identity_check,1,partial,false,S-608,passports/PRD-406.md
+PRD-407,Цифровой аудит Процессной аналитики,профессиональная услуга,service,registry_only_pending_identity_check,1,partial,false,S-608,passports/PRD-407.md
+PRD-408,AI-агент / AI-ассистент Process Mining,встроенная функция,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-609,passports/PRD-408.md
+PRD-409,ИИ-помощник Data Tracker,анонсированная встроенная функция,component_or_feature,registry_only_pending_identity_check,1,partial,false,S-618;S-619,passports/PRD-409.md
+PRD-410,SaluteJazz SDK,SDK внешнего продукта,external_technology_or_offer,registry_only_pending_identity_check,1,partial,false,S-627;S-626,passports/PRD-410.md
+PRD-411,GitVerse Go SDK,SDK,sdk,registry_only_pending_identity_check,1,partial,false,S-629;S-630,passports/PRD-411.md
+PRD-412,GitVerse REST API Description,репозиторий спецификаций,open_source_or_repository,registry_only_pending_identity_check,1,partial,false,S-631,passports/PRD-412.md
+PRD-413,ZAPP upstream Домклик,внешний исторический проект,historical,registry_only_pending_identity_check,1,partial,false,S-597;S-596,passports/PRD-413.md
+PRD-414,Jazz Вебинар,функциональное предложение внешнего продукта,external_technology_or_offer,registry_only_pending_identity_check,1,partial,false,S-628,passports/PRD-414.md
+PRD-415,Jazz XR,функциональное предложение внешнего продукта,external_technology_or_offer,registry_only_pending_identity_check,1,partial,false,S-628;S-626,passports/PRD-415.md
+PRD-416,Панель администрирования Агента логирования,компонент внешнего продукта,external_technology_or_offer,registry_only_pending_identity_check,1,partial,false,S-610,passports/PRD-416.md
+PRD-417,Заявочный комплекс СберТеха,внутренняя ИС,internal_or_customer_system,registry_only_pending_identity_check,1,partial,false,S-643;S-644,passports/PRD-417.md
+PRD-418,Тезис (СЭД СберТеха),сторонняя ИС / инсталляция,internal_or_customer_system,registry_only_pending_identity_check,1,partial,false,S-645,passports/PRD-418.md
+PRD-419,UserManager,внутренняя ИС-кандидат,internal_or_customer_system,registry_only_pending_identity_check,1,partial,false,S-645,passports/PRD-419.md
+PRD-420,Внутренняя система сбора кадровых данных,внутренняя ИС (название неизвестно),internal_or_customer_system,registry_only_pending_identity_check,1,partial,false,S-643;S-644,passports/PRD-420.md
+PRD-421,1С (инсталляция СберТеха),сторонняя ИС,external_technology_or_offer,registry_only_pending_identity_check,1,partial,false,S-643;S-644,passports/PRD-421.md
+PRD-422,SharePoint — прежний интранет,историческая сторонняя ИС,historical,registry_only_pending_identity_check,1,partial,false,S-645,passports/PRD-422.md
+PRD-423,Jira,историческая сторонняя технология,historical,registry_only_pending_identity_check,1,partial,false,S-647,passports/PRD-423.md
+PRD-424,Bitbucket,историческая сторонняя технология,historical,registry_only_pending_identity_check,1,partial,false,S-647,passports/PRD-424.md
+PRD-425,Автоматизация quality gates Pangolin,внутренний инженерный инструмент,internal_or_customer_system,registry_only_pending_identity_check,1,partial,false,S-648,passports/PRD-425.md
+PRD-426,Маяк — внутренний мониторинг,внутренний инженерный сервис,internal_or_customer_system,registry_only_pending_identity_check,1,partial,false,S-649,passports/PRD-426.md
+PRD-427,Корпоративная платформа обучения Сбера,групповая ИС (название неизвестно),product_or_offer_candidate,registry_only_pending_identity_check,1,partial,false,S-660,passports/PRD-427.md
+PRD-428,ИИ-анализ журналов приёмочного тестирования,внутренняя разработка-кандидат,internal_or_customer_system,registry_only_pending_identity_check,1,partial,false,S-661,passports/PRD-428.md
+PRD-429,Технологическая платформа Platform V — запись №10975,внешняя юридическая запись / семейство,legal_record,registry_only_pending_identity_check,1,partial,false,S-657,passports/PRD-429.md
+PRD-430,Портал отчётов лаборатории проверки ПО,клиентский сервис / ИС-кандидат,internal_or_customer_system,registry_only_pending_identity_check,1,partial,false,S-652,passports/PRD-430.md

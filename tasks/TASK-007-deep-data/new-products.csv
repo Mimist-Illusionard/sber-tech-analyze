@@ -1,0 +1,22 @@
+﻿product_id,name,kind,parent_id,description,source_ids,claim_id,action
+PRD-214,Pangolin Tuner,утилита,PRD-010,Настройка параметров СУБД; в руководстве 8.3.0 есть режимы для Pangolin и PostgreSQL.,S-269,T7D-F-095,registry_only_pending_identity_check
+PRD-215,Pangolin Installer,утилита,PRD-010,Автоматизированное обновление исполняемых файлов или с переносом данных.,S-268,T7D-F-096,registry_only_pending_identity_check
+PRD-216,grid-center-plugin,плагин,PRD-014,"Расширяет управление кластерами DataGrid и Ignite, включая idle_verify и расписания снимков.",S-277,T7D-F-097,registry_only_pending_identity_check
+PRD-217,OLAP (OLAP),компонент,PRD-015,Построение аналитических витрин и кубов.,S-279,T7D-F-098,registry_only_pending_identity_check
+PRD-218,MDX for OLAP (MDXK),компонент,PRD-015,Выполняет MDX-запросы и формирует бизнес-семантику из моделей OLAP.,S-279,T7D-F-099,registry_only_pending_identity_check
+PRD-219,SberOLAP Suite (SBOS),плагин,PRD-015,Расширение LibreOffice Calc для многомерной аналитики.,S-279,T7D-F-100,registry_only_pending_identity_check
+PRD-220,DataMarts (DTMS),компонент,PRD-015,Колоночная СУБД в составе OLAP Analytics; идентичность отдельному DMS не доказана.,S-279,T7D-F-101,registry_only_pending_identity_check
+PRD-221,copywala-vdb,утилита,PRD-016,Резервное копирование и восстановление Vector DB/Qdrant.,S-283,T7D-F-102,registry_only_pending_identity_check
+PRD-222,Поисковый движок (SRHX),компонент,PRD-023,Компонент Search на базе OpenSearch.,S-300,T7D-F-105,registry_only_pending_identity_check
+PRD-223,OpenSearch Dashboards (SRHD),компонент,PRD-023,Компонент визуализации Search.,S-300,T7D-F-106,registry_only_pending_identity_check
+PRD-224,DataPrepper (SRHP),компонент,PRD-023,Компонент Search на базе Data Prepper.,S-300,T7D-F-107,registry_only_pending_identity_check
+PRD-225,Сервис межкластерной индексации (CCIX),компонент,PRD-026,Компонент Application Sharding; публикует сведения о размещении данных.,S-306,T7D-F-108,registry_only_pending_identity_check
+PRD-226,Прикладной роутер (APPR),компонент,PRD-026,"Компонент Application Sharding, отдельное руководство установки.",S-307,T7D-F-110,registry_only_pending_identity_check
+PRD-227,Маршрутизация (RTEF),компонент,PRD-026,Компонент Application Sharding с клиентским модулем.,S-308,T7D-F-111,registry_only_pending_identity_check
+PRD-228,Data Transfer Orchestrator (ASDT),компонент,PRD-026,Оркестрация переноса данных; интеграция с прикладным журналом.,S-309,T7D-F-112,registry_only_pending_identity_check
+PRD-229,Platform V Data Tools,продукт-кандидат,,"Упоминается как продукт, включающий прикладной журнал APLJ.",S-318,T7D-F-113,registry_only_pending_identity_check
+PRD-230,Прикладной журнал (APLJ),компонент,PRD-229,"Сервис поддержки отказоустойчивости приложения на уровне БД, используемый в репликации.",S-318,T7D-F-114,registry_only_pending_identity_check
+PRD-231,Radish (RDSH),компонент-кандидат,,Go-компонент in-memory с RESP3 в Synapse Enterprise Integration; тождество RDH не установлено.,S-299,T7D-F-117,registry_only_pending_identity_check
+PRD-232,Index Search ETL / IDXS,компонент-кандидат,PRD-028,Документированы IDXS и ufs-index-search-etl; точную вложенность нужно проверить.,S-316,T7D-F-118,registry_only_pending_identity_check
+PRD-233,Архивирование (ARCH),компонент,PRD-024,"Компонент Archiving, передающий данные в хранилище.",S-303,T7D-F-120,registry_only_pending_identity_check
+PRD-234,datamarts-audit,компонент,PRD-021,Роль установки на узлах ClickHouse устанавливает и конфигурирует datamarts-audit.,S-295,T7D-F-121,registry_only_pending_identity_check

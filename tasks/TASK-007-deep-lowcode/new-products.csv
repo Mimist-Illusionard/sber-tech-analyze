@@ -1,0 +1,39 @@
+﻿product_id,name,kind,parent_id,description,source_ids,claim_id,action
+PRD-360,DSPC — DataSpace Core,компонент,PRD-090,Серверный runtime работы с предметной моделью.,S-517;S-518,T7LOW-F-211,registry_only_pending_identity_check
+PRD-361,DSMC — DataSpace MultiCore,компонент,PRD-090,"Работа с несколькими моделями в одном сервисе, GraphQL.",S-515;S-516,T7LOW-F-214,registry_only_pending_identity_check
+PRD-362,DSAI — помощник DataSpace,компонент,PRD-090,"Вопросы по документации, редактирование моделей, GraphQL.",S-515,T7LOW-F-217,registry_only_pending_identity_check
+PRD-363,DSLB — DS Lab,компонент,PRD-090,Среда выпуска модели и работы с данными через GraphQL.,S-519,T7LOW-F-220,registry_only_pending_identity_check
+PRD-364,DataSpace SDK,библиотека,PRD-090,"Типизированный Java/Kotlin клиент, генерируемый из модели.",S-517;S-518,T7LOW-F-223,registry_only_pending_identity_check
+PRD-365,model-api-generator-maven-plugin,утилита,PRD-090,"Генерация JPA, Liquibase, SDK.",S-517,T7LOW-F-226,registry_only_pending_identity_check
+PRD-366,PD36 — Product360,компонент,PRD-091,Работа с продуктами и спецификациями.,S-522;S-523,T7LOW-F-229,registry_only_pending_identity_check
+PRD-367,Dynamic Decisions,альтернативное название-кандидат,PRD-092,Имя в документации DYP 23.02; тождество проверить по поставке.,S-525;S-527,T7LOW-F-232,registry_only_pending_identity_check
+PRD-368,DYPX — Динамический прайсинг,компонент,PRD-092,Исполнение бизнес-расчетов в DYP.,S-527,T7LOW-F-235,registry_only_pending_identity_check
+PRD-369,TASK — Batch Tasks,компонент,PRD-093,Асинхронные вычислительные задачи в очереди.,S-529;S-528,T7LOW-F-238,registry_only_pending_identity_check
+PRD-370,SCHD — Batch Scheduler,компонент,PRD-093,Планирование и возобновление заданий.,S-530,T7LOW-F-241,registry_only_pending_identity_check
+PRD-371,BATU — Batch UI,компонент,PRD-093,Пользовательский интерфейс Batch.,S-529;S-528,T7LOW-F-244,registry_only_pending_identity_check
+PRD-372,ASYT — Asynchronous Tasks,компонент,PRD-103,Менеджер фоновых задач.,S-532;S-533,T7LOW-F-247,registry_only_pending_identity_check
+PRD-373,DCGN — сервис генерации документов,компонент,PRD-094,Генерация деловых документов.,S-534;S-535,T7LOW-F-250,registry_only_pending_identity_check
+PRD-374,Template provider,подкомпонент,PRD-373,Получение шаблонов в DCGN.,S-534,T7LOW-F-253,registry_only_pending_identity_check
+PRD-375,Template registry,подкомпонент,PRD-373,Реестр шаблонов DCGN.,S-534,T7LOW-F-256,registry_only_pending_identity_check
+PRD-376,Docgen service,подкомпонент,PRD-373,Версионированный REST API генерации.,S-534,T7LOW-F-259,registry_only_pending_identity_check
+PRD-377,Report Kit,составная часть пакета,PRD-097,"Реестр шаблонов, указанный в карточке One Report.",S-538,T7LOW-F-262,registry_only_pending_identity_check
+PRD-378,GCKN — дизайнер шаблонов,компонент,PRD-096,Встраиваемая библиотека редактирования и предпросмотра.,S-539;S-542,T7LOW-F-265,registry_only_pending_identity_check
+PRD-379,GCKS,компонент,PRD-096,Сервис с UI взаимодействия с агентом.,S-539;S-541,T7LOW-F-268,registry_only_pending_identity_check
+PRD-380,GCAI — агент верстки,компонент,PRD-096,Генерация JRXML из файла/описания.,S-541;S-540,T7LOW-F-271,registry_only_pending_identity_check
+PRD-381,OCR (GCAI),подкомпонент,PRD-380,Обработка примеров документов; точная OCR-технология неизвестна.,S-540,T7LOW-F-274,registry_only_pending_identity_check
+PRD-382,Template Generator (GCAI),подкомпонент,PRD-380,"Генерация шаблона, обращение к OCR, GigaChat и SDCT.",S-540,T7LOW-F-277,registry_only_pending_identity_check
+PRD-383,SDCT,внешний сервис-кандидат,PRD-380,Определение конфиденциальности данных; правообладатель не установлен.,S-540,T7LOW-F-280,registry_only_pending_identity_check
+PRD-384,FIAS — поиск адресов,компонент,PRD-099,"REST-поиск ГАР, без редактирования справочника.",S-545,T7LOW-F-283,registry_only_pending_identity_check
+PRD-385,DDOW — загрузка справочников,компонент,PRD-099,Загрузка архивов ГАР в S3.,S-545,T7LOW-F-286,registry_only_pending_identity_check
+PRD-386,LNSE — справочные данные,компонент,PRD-100,"Хранение, актуализация и выдача справочников.",S-546,T7LOW-F-289,registry_only_pending_identity_check
+PRD-387,CRTX — Курсы валют,компонент,PRD-098,Выдача курсов и интеграция с Kafka.,S-548;S-549,T7LOW-F-292,registry_only_pending_identity_check
+PRD-388,UFTM — динамический контент,компонент,PRD-101,Доставка шаблонов форм и интеграция UI Workflow.,S-550;S-553,T7LOW-F-295,registry_only_pending_identity_check
+PRD-389,SUSD — сессионные данные,компонент,PRD-102,Хранение сессионного контекста.,S-554;S-556,T7LOW-F-298,registry_only_pending_identity_check
+PRD-390,SMGX — Стартовый менеджер,компонент,PRD-105,Навигационный портал.,S-557,T7LOW-F-301,registry_only_pending_identity_check
+PRD-391,UIWF — Workflow,компонент,PRD-086,"Исполнение сценариев UI, Java/HTTP API.",S-551;S-552,T7LOW-F-304,registry_only_pending_identity_check
+PRD-392,UIUF — UFSUI,компонент,PRD-082,Библиотека визуальных компонентов.,S-560,T7LOW-F-307,registry_only_pending_identity_check
+PRD-393,ENDS — инженерная дизайн-система,компонент,PRD-082,UI kit инженерной дизайн-системы.,S-560,T7LOW-F-310,registry_only_pending_identity_check
+PRD-394,STLR — Styler,компонент,PRD-082,Управление темами и ролями.,S-560;S-561,T7LOW-F-313,registry_only_pending_identity_check
+PRD-395,IAGW — Внутренний шлюз ЕФС,исторический компонент,PRD-083,"Публикация API, доступ, аналитика.",S-563,T7LOW-F-316,registry_only_pending_identity_check
+PRD-396,MONE — Прикладной мониторинг,исторический компонент,PRD-084,Компонент Frontend Std в руководстве Index Search.,S-564,T7LOW-F-319,registry_only_pending_identity_check
+PRD-397,AUTZ — Объединенный сервис авторизации,исторический компонент,PRD-085,Указан в Backend и IAM SE разных документов.,S-567;S-551,T7LOW-F-322,registry_only_pending_identity_check

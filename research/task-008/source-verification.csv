@@ -1,0 +1,9 @@
+﻿source_id,url,checked_at,state,locator,author
+S-005,https://sbertech.ru/documents,2026-12-09,OPENED,"Перечень ПО и условия; подтверждено название, не фактическая установка",Codex
+S-084,https://platformv.sbertech.ru/docs/public/,2026-12-09,OPENED,"Назначения продуктов; каталог, не внутренний ИТ-ландшафт",Codex
+S-341,https://platformv.sbertech.ru/docs/public/AM/1.6.0/common/documents/about/introduction.html,2026-12-09,OPENED,App Mesh 1.6.0; таблица компонентов,Codex
+S-513,https://platformv.sbertech.ru/docs/public/BPM/6.5.0/common/documents/about/objective.html,2026-12-09,OPENED,"Flow 6.5.0; состав из шести компонентов, редакции",Codex
+S-385,https://platformv.sbertech.ru/docs/public/KFK/12.381.0/common/documents/about/objective.html,2026-12-09,OPENED,"Corax 12.381.0; KFKA, Kafka, ZooKeeper и опциональные Schema Registry/UI",Codex
+S-458,https://platformv.sbertech.ru/docs/public/K8S/5.0.0/common/documents/about/objective.html,2026-12-09,OPENED,DropApp 5.0.0; различие комплекта и вариантов поставки,Codex
+S-643,https://corp.cnews.ru/articles/2024-11-29_kejs_vnedreniya_bpm-sistemy_v_zayavochnyj?erid=LjN8K4f53,2026-12-09,OPENED,Кейс 2024; внутренний заявочный комплекс с 2021; не гарантия эксплуатации в 2026,Codex
+S-645,https://ruward.ru/award/2024/67752/,2026-12-09,OPENED,"Кейс QSOFT 2024; портал и интеграции, историческое состояние",Codex

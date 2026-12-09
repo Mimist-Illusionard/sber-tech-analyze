@@ -1,0 +1,7 @@
+PASS: previous 397 product IDs unique; new 19 IDs PRD-398–416; total 416.
+PASS: unique current product cards, sources and claims, no new ID collisions.
+PASS: all current source, claim, parent and link endpoints resolved.
+PASS: identity question endpoints resolved.
+PASS: CSV generated with headers and UTF-8 BOM.
+NOT RUN: live model / Archi, installations, benchmark, complete registry and GitVerse enumeration, license audit.
+NOTE: repeated URLs are additional evidence snapshots, not independent sources.

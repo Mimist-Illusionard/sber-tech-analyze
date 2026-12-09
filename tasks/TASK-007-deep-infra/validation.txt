@@ -1,0 +1,4 @@
+PASS: unique IDs, previous archives checked, source/claim references and product endpoints resolved, one card per comparison.
+Existing registry: 313. New: 46. Total: 359.
+Sources rows: 62; append: 55; claims: 454; cards: 62; links: 73; domain objects: 20.
+NOT RUN: live product tests, full source contents for snippets, official certification and register verification, local Codex model, commercial license/TCO.

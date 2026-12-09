@@ -1,0 +1,826 @@
+{
+  "checked": 112,
+  "rejected": [
+    {
+      "id": "R8-T7LOW-L-018",
+      "type": "AggregationRelationship",
+      "source_type": "ApplicationComponent",
+      "target_type": "Artifact",
+      "allowed": false
+    },
+    {
+      "id": "R8-T7LOW-L-033",
+      "type": "AggregationRelationship",
+      "source_type": "Artifact",
+      "target_type": "ApplicationComponent",
+      "allowed": false
+    },
+    {
+      "id": "R8-T7LOW-L-034",
+      "type": "AggregationRelationship",
+      "source_type": "Artifact",
+      "target_type": "ApplicationComponent",
+      "allowed": false
+    },
+    {
+      "id": "R8-T7LOW-L-035",
+      "type": "AggregationRelationship",
+      "source_type": "Artifact",
+      "target_type": "ApplicationComponent",
+      "allowed": false
+    },
+    {
+      "id": "R8-LINK-OSS-018",
+      "type": "AggregationRelationship",
+      "source_type": "ApplicationFunction",
+      "target_type": "ApplicationComponent",
+      "allowed": false
+    }
+  ],
+  "relationships": [
+    {
+      "id": "R8-SCOPE",
+      "type": "AssociationRelationship",
+      "source_type": "BusinessActor",
+      "target_type": "Grouping",
+      "allowed": true
+    },
+    {
+      "id": "R8-GROUP-2",
+      "type": "AggregationRelationship",
+      "source_type": "Grouping",
+      "target_type": "Grouping",
+      "allowed": true
+    },
+    {
+      "id": "R8-GROUP-3",
+      "type": "AggregationRelationship",
+      "source_type": "Grouping",
+      "target_type": "Grouping",
+      "allowed": true
+    },
+    {
+      "id": "R8-GROUP-4",
+      "type": "AggregationRelationship",
+      "source_type": "Grouping",
+      "target_type": "Grouping",
+      "allowed": true
+    },
+    {
+      "id": "R8-GROUP-5",
+      "type": "AggregationRelationship",
+      "source_type": "Grouping",
+      "target_type": "Grouping",
+      "allowed": true
+    },
+    {
+      "id": "R8-GROUP-6",
+      "type": "AggregationRelationship",
+      "source_type": "Grouping",
+      "target_type": "Grouping",
+      "allowed": true
+    },
+    {
+      "id": "R8-GROUP-7",
+      "type": "AggregationRelationship",
+      "source_type": "Grouping",
+      "target_type": "Grouping",
+      "allowed": true
+    },
+    {
+      "id": "R8-GROUP-8",
+      "type": "AggregationRelationship",
+      "source_type": "Grouping",
+      "target_type": "Grouping",
+      "allowed": true
+    },
+    {
+      "id": "R8-GROUP-9",
+      "type": "AggregationRelationship",
+      "source_type": "Grouping",
+      "target_type": "Grouping",
+      "allowed": true
+    },
+    {
+      "id": "R8-GROUP-10",
+      "type": "AggregationRelationship",
+      "source_type": "Grouping",
+      "target_type": "Grouping",
+      "allowed": true
+    },
+    {
+      "id": "R8-GROUP-11",
+      "type": "AggregationRelationship",
+      "source_type": "Grouping",
+      "target_type": "Grouping",
+      "allowed": true
+    },
+    {
+      "id": "R8-GROUP-12",
+      "type": "AggregationRelationship",
+      "source_type": "Grouping",
+      "target_type": "Grouping",
+      "allowed": true
+    },
+    {
+      "id": "R8-GROUP-18",
+      "type": "AggregationRelationship",
+      "source_type": "Grouping",
+      "target_type": "Grouping",
+      "allowed": true
+    },
+    {
+      "id": "R8-PRREL-009",
+      "type": "AggregationRelationship",
+      "source_type": "SystemSoftware",
+      "target_type": "SystemSoftware",
+      "allowed": true
+    },
+    {
+      "id": "R8-PRREL-010",
+      "type": "AggregationRelationship",
+      "source_type": "SystemSoftware",
+      "target_type": "SystemSoftware",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7B-L-002",
+      "type": "AssociationRelationship",
+      "source_type": "ApplicationComponent",
+      "target_type": "ApplicationComponent",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7B-L-003",
+      "type": "AssociationRelationship",
+      "source_type": "ApplicationComponent",
+      "target_type": "ApplicationComponent",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7B-L-007",
+      "type": "AssociationRelationship",
+      "source_type": "ApplicationComponent",
+      "target_type": "ApplicationComponent",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7B-L-008",
+      "type": "AssociationRelationship",
+      "source_type": "ApplicationComponent",
+      "target_type": "ApplicationComponent",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7B-L-015",
+      "type": "AggregationRelationship",
+      "source_type": "ApplicationComponent",
+      "target_type": "ApplicationComponent",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7B-L-020",
+      "type": "AggregationRelationship",
+      "source_type": "ApplicationComponent",
+      "target_type": "ApplicationComponent",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7B-L-021",
+      "type": "AggregationRelationship",
+      "source_type": "ApplicationComponent",
+      "target_type": "ApplicationComponent",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7D-L-004",
+      "type": "AggregationRelationship",
+      "source_type": "SystemSoftware",
+      "target_type": "SystemSoftware",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7D-L-005",
+      "type": "AggregationRelationship",
+      "source_type": "SystemSoftware",
+      "target_type": "SystemSoftware",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7D-L-006",
+      "type": "AggregationRelationship",
+      "source_type": "SystemSoftware",
+      "target_type": "SystemSoftware",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7D-L-007",
+      "type": "AggregationRelationship",
+      "source_type": "SystemSoftware",
+      "target_type": "SystemSoftware",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-012",
+      "type": "AggregationRelationship",
+      "source_type": "SystemSoftware",
+      "target_type": "SystemSoftware",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-013",
+      "type": "AggregationRelationship",
+      "source_type": "SystemSoftware",
+      "target_type": "SystemSoftware",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-014",
+      "type": "AggregationRelationship",
+      "source_type": "SystemSoftware",
+      "target_type": "SystemSoftware",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-015",
+      "type": "AggregationRelationship",
+      "source_type": "SystemSoftware",
+      "target_type": "SystemSoftware",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-016",
+      "type": "AggregationRelationship",
+      "source_type": "SystemSoftware",
+      "target_type": "SystemSoftware",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-017",
+      "type": "AggregationRelationship",
+      "source_type": "SystemSoftware",
+      "target_type": "SystemSoftware",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-018",
+      "type": "AggregationRelationship",
+      "source_type": "SystemSoftware",
+      "target_type": "SystemSoftware",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-019",
+      "type": "AggregationRelationship",
+      "source_type": "SystemSoftware",
+      "target_type": "SystemSoftware",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-020",
+      "type": "AggregationRelationship",
+      "source_type": "SystemSoftware",
+      "target_type": "SystemSoftware",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-021",
+      "type": "AggregationRelationship",
+      "source_type": "SystemSoftware",
+      "target_type": "SystemSoftware",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-022",
+      "type": "AggregationRelationship",
+      "source_type": "SystemSoftware",
+      "target_type": "SystemSoftware",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-023",
+      "type": "AggregationRelationship",
+      "source_type": "SystemSoftware",
+      "target_type": "SystemSoftware",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-024",
+      "type": "AggregationRelationship",
+      "source_type": "SystemSoftware",
+      "target_type": "SystemSoftware",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-025",
+      "type": "AggregationRelationship",
+      "source_type": "SystemSoftware",
+      "target_type": "SystemSoftware",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-026",
+      "type": "AggregationRelationship",
+      "source_type": "SystemSoftware",
+      "target_type": "SystemSoftware",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-027",
+      "type": "AggregationRelationship",
+      "source_type": "SystemSoftware",
+      "target_type": "SystemSoftware",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-028",
+      "type": "AggregationRelationship",
+      "source_type": "SystemSoftware",
+      "target_type": "SystemSoftware",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-029",
+      "type": "AggregationRelationship",
+      "source_type": "SystemSoftware",
+      "target_type": "SystemSoftware",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-030",
+      "type": "AggregationRelationship",
+      "source_type": "SystemSoftware",
+      "target_type": "SystemSoftware",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-031",
+      "type": "AggregationRelationship",
+      "source_type": "SystemSoftware",
+      "target_type": "SystemSoftware",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-032",
+      "type": "AggregationRelationship",
+      "source_type": "SystemSoftware",
+      "target_type": "SystemSoftware",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-033",
+      "type": "AggregationRelationship",
+      "source_type": "SystemSoftware",
+      "target_type": "SystemSoftware",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-034",
+      "type": "AggregationRelationship",
+      "source_type": "SystemSoftware",
+      "target_type": "SystemSoftware",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-035",
+      "type": "AggregationRelationship",
+      "source_type": "SystemSoftware",
+      "target_type": "SystemSoftware",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-036",
+      "type": "AggregationRelationship",
+      "source_type": "SystemSoftware",
+      "target_type": "SystemSoftware",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-037",
+      "type": "AggregationRelationship",
+      "source_type": "SystemSoftware",
+      "target_type": "SystemSoftware",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-038",
+      "type": "AggregationRelationship",
+      "source_type": "SystemSoftware",
+      "target_type": "SystemSoftware",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-039",
+      "type": "AggregationRelationship",
+      "source_type": "SystemSoftware",
+      "target_type": "SystemSoftware",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-040",
+      "type": "AggregationRelationship",
+      "source_type": "SystemSoftware",
+      "target_type": "SystemSoftware",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-041",
+      "type": "AggregationRelationship",
+      "source_type": "SystemSoftware",
+      "target_type": "SystemSoftware",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-042",
+      "type": "AggregationRelationship",
+      "source_type": "SystemSoftware",
+      "target_type": "SystemSoftware",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-043",
+      "type": "AggregationRelationship",
+      "source_type": "SystemSoftware",
+      "target_type": "SystemSoftware",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-044",
+      "type": "AggregationRelationship",
+      "source_type": "SystemSoftware",
+      "target_type": "SystemSoftware",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-045",
+      "type": "AggregationRelationship",
+      "source_type": "SystemSoftware",
+      "target_type": "SystemSoftware",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-046",
+      "type": "AggregationRelationship",
+      "source_type": "SystemSoftware",
+      "target_type": "SystemSoftware",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-047",
+      "type": "AggregationRelationship",
+      "source_type": "SystemSoftware",
+      "target_type": "SystemSoftware",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-048",
+      "type": "AggregationRelationship",
+      "source_type": "SystemSoftware",
+      "target_type": "SystemSoftware",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-072",
+      "type": "AggregationRelationship",
+      "source_type": "SystemSoftware",
+      "target_type": "SystemSoftware",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-074",
+      "type": "AggregationRelationship",
+      "source_type": "SystemSoftware",
+      "target_type": "SystemSoftware",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-075",
+      "type": "AggregationRelationship",
+      "source_type": "SystemSoftware",
+      "target_type": "SystemSoftware",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7S-L-076",
+      "type": "AggregationRelationship",
+      "source_type": "SystemSoftware",
+      "target_type": "SystemSoftware",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7SEC-L-040",
+      "type": "AggregationRelationship",
+      "source_type": "Grouping",
+      "target_type": "SystemSoftware",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7SEC-L-041",
+      "type": "AggregationRelationship",
+      "source_type": "Grouping",
+      "target_type": "SystemSoftware",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7SEC-L-042",
+      "type": "AggregationRelationship",
+      "source_type": "Grouping",
+      "target_type": "SystemSoftware",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7SEC-L-043",
+      "type": "AggregationRelationship",
+      "source_type": "Grouping",
+      "target_type": "SystemSoftware",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7INF-L-001",
+      "type": "AggregationRelationship",
+      "source_type": "SystemSoftware",
+      "target_type": "SystemSoftware",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7INF-L-002",
+      "type": "AggregationRelationship",
+      "source_type": "SystemSoftware",
+      "target_type": "SystemSoftware",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7INF-L-003",
+      "type": "AggregationRelationship",
+      "source_type": "SystemSoftware",
+      "target_type": "SystemSoftware",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7INF-L-004",
+      "type": "AggregationRelationship",
+      "source_type": "SystemSoftware",
+      "target_type": "SystemSoftware",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7LOW-L-018",
+      "type": "AggregationRelationship",
+      "source_type": "ApplicationComponent",
+      "target_type": "Artifact",
+      "allowed": false
+    },
+    {
+      "id": "R8-T7LOW-L-025",
+      "type": "AggregationRelationship",
+      "source_type": "ApplicationComponent",
+      "target_type": "ApplicationComponent",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7LOW-L-026",
+      "type": "AggregationRelationship",
+      "source_type": "ApplicationComponent",
+      "target_type": "ApplicationComponent",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7LOW-L-033",
+      "type": "AggregationRelationship",
+      "source_type": "Artifact",
+      "target_type": "ApplicationComponent",
+      "allowed": false
+    },
+    {
+      "id": "R8-T7LOW-L-034",
+      "type": "AggregationRelationship",
+      "source_type": "Artifact",
+      "target_type": "ApplicationComponent",
+      "allowed": false
+    },
+    {
+      "id": "R8-T7LOW-L-035",
+      "type": "AggregationRelationship",
+      "source_type": "Artifact",
+      "target_type": "ApplicationComponent",
+      "allowed": false
+    },
+    {
+      "id": "R8-T7LOW-L-059",
+      "type": "AggregationRelationship",
+      "source_type": "ApplicationComponent",
+      "target_type": "ApplicationComponent",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7LOW-L-060",
+      "type": "AggregationRelationship",
+      "source_type": "ApplicationComponent",
+      "target_type": "ApplicationComponent",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7LOW-L-061",
+      "type": "AggregationRelationship",
+      "source_type": "ApplicationComponent",
+      "target_type": "ApplicationComponent",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7LOW-L-062",
+      "type": "AggregationRelationship",
+      "source_type": "ApplicationComponent",
+      "target_type": "ApplicationComponent",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7LOW-L-063",
+      "type": "AggregationRelationship",
+      "source_type": "ApplicationComponent",
+      "target_type": "ApplicationComponent",
+      "allowed": true
+    },
+    {
+      "id": "R8-T7LOW-L-064",
+      "type": "AggregationRelationship",
+      "source_type": "ApplicationComponent",
+      "target_type": "ApplicationComponent",
+      "allowed": true
+    },
+    {
+      "id": "R8-LINK-OSS-015",
+      "type": "AssociationRelationship",
+      "source_type": "ApplicationComponent",
+      "target_type": "ApplicationComponent",
+      "allowed": true
+    },
+    {
+      "id": "R8-LINK-OSS-018",
+      "type": "AggregationRelationship",
+      "source_type": "ApplicationFunction",
+      "target_type": "ApplicationComponent",
+      "allowed": false
+    },
+    {
+      "id": "R8-LINK-INT-002",
+      "type": "AssociationRelationship",
+      "source_type": "ApplicationComponent",
+      "target_type": "ApplicationComponent",
+      "allowed": true
+    },
+    {
+      "id": "R8-LINK-INT-003",
+      "type": "AssociationRelationship",
+      "source_type": "ApplicationComponent",
+      "target_type": "ApplicationComponent",
+      "allowed": true
+    },
+    {
+      "id": "R8-LINK-INT-004",
+      "type": "AssociationRelationship",
+      "source_type": "ApplicationComponent",
+      "target_type": "ApplicationComponent",
+      "allowed": true
+    },
+    {
+      "id": "R8-CORAX-KAFKA",
+      "type": "AggregationRelationship",
+      "source_type": "SystemSoftware",
+      "target_type": "SystemSoftware",
+      "allowed": true
+    },
+    {
+      "id": "R8-DROP-K8S",
+      "type": "AggregationRelationship",
+      "source_type": "SystemSoftware",
+      "target_type": "SystemSoftware",
+      "allowed": true
+    },
+    {
+      "id": "R8-ASSIGN-PRD-089",
+      "type": "AssignmentRelationship",
+      "source_type": "ApplicationComponent",
+      "target_type": "ApplicationFunction",
+      "allowed": true
+    },
+    {
+      "id": "R8-SVC-PRD-089",
+      "type": "RealizationRelationship",
+      "source_type": "ApplicationFunction",
+      "target_type": "ApplicationService",
+      "allowed": true
+    },
+    {
+      "id": "R8-ASSIGN-PRD-030",
+      "type": "AssignmentRelationship",
+      "source_type": "SystemSoftware",
+      "target_type": "TechnologyFunction",
+      "allowed": true
+    },
+    {
+      "id": "R8-SVC-PRD-030",
+      "type": "RealizationRelationship",
+      "source_type": "TechnologyFunction",
+      "target_type": "TechnologyService",
+      "allowed": true
+    },
+    {
+      "id": "R8-ASSIGN-PRD-001",
+      "type": "AssignmentRelationship",
+      "source_type": "SystemSoftware",
+      "target_type": "TechnologyFunction",
+      "allowed": true
+    },
+    {
+      "id": "R8-SVC-PRD-001",
+      "type": "RealizationRelationship",
+      "source_type": "TechnologyFunction",
+      "target_type": "TechnologyService",
+      "allowed": true
+    },
+    {
+      "id": "R8-ASSIGN-PRD-042",
+      "type": "AssignmentRelationship",
+      "source_type": "SystemSoftware",
+      "target_type": "TechnologyFunction",
+      "allowed": true
+    },
+    {
+      "id": "R8-SVC-PRD-042",
+      "type": "RealizationRelationship",
+      "source_type": "TechnologyFunction",
+      "target_type": "TechnologyService",
+      "allowed": true
+    },
+    {
+      "id": "R8-ASSIGN-PRD-114",
+      "type": "AssignmentRelationship",
+      "source_type": "ApplicationComponent",
+      "target_type": "ApplicationFunction",
+      "allowed": true
+    },
+    {
+      "id": "R8-SVC-PRD-114",
+      "type": "RealizationRelationship",
+      "source_type": "ApplicationFunction",
+      "target_type": "ApplicationService",
+      "allowed": true
+    },
+    {
+      "id": "R8-OFFER-PRD-001",
+      "type": "AggregationRelationship",
+      "source_type": "Product",
+      "target_type": "BusinessService",
+      "allowed": true
+    },
+    {
+      "id": "R8-OFFER-PRD-010",
+      "type": "AggregationRelationship",
+      "source_type": "Product",
+      "target_type": "BusinessService",
+      "allowed": true
+    },
+    {
+      "id": "R8-OFFER-PRD-089",
+      "type": "AggregationRelationship",
+      "source_type": "Product",
+      "target_type": "BusinessService",
+      "allowed": true
+    },
+    {
+      "id": "R8-GITVERSE-BS",
+      "type": "RealizationRelationship",
+      "source_type": "ApplicationService",
+      "target_type": "BusinessService",
+      "allowed": true
+    },
+    {
+      "id": "R8-CAP-01",
+      "type": "RealizationRelationship",
+      "source_type": "BusinessFunction",
+      "target_type": "Capability",
+      "allowed": true
+    },
+    {
+      "id": "R8-CAP-02",
+      "type": "RealizationRelationship",
+      "source_type": "BusinessFunction",
+      "target_type": "Capability",
+      "allowed": true
+    },
+    {
+      "id": "R8-CAP-03",
+      "type": "RealizationRelationship",
+      "source_type": "BusinessFunction",
+      "target_type": "Capability",
+      "allowed": true
+    },
+    {
+      "id": "R8-GITVERSE-INTEREST",
+      "type": "AssociationRelationship",
+      "source_type": "Stakeholder",
+      "target_type": "ApplicationService",
+      "allowed": true
+    }
+  ]
+}

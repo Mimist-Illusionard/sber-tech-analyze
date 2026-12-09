@@ -1,0 +1,7 @@
+{
+  "date": "2026-12-09",
+  "decision": "preserve_local_ids_reassign_incoming_url_collisions",
+  "authority": "Явный ответ пользователя в этом чате",
+  "user_answer": "Сохранить локальные ID; входящим конфликтующим источникам назначить новые ID с явным crosswalk (рекомендуется)",
+  "scope": "22 source_id с различными URL; исходные ID и строки сохраняются в provenance/history; все явные ссылки новых реестров преобразуются по crosswalk. Старые реестровые строки не изменяются."
+}

@@ -1,0 +1,11 @@
+Unique IDs and reference integrity: PASS
+Existing products: 286
+New products: 27
+Cumulative IDs: 313
+Cards: 40
+Sources in packet: 53; append 48
+Claims: 310
+Links: 47
+Source factual verification: partial (see source limitations)
+Local Archi/model: NOT RUN
+Product tests and TCO: NOT RUN

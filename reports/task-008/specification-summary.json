@@ -1,0 +1,30 @@
+{
+  "elements": 230,
+  "types": {
+    "SystemSoftware": 80,
+    "Grouping": 19,
+    "ApplicationComponent": 95,
+    "Artifact": 13,
+    "ApplicationInterface": 1,
+    "ApplicationFunction": 4,
+    "BusinessService": 4,
+    "ApplicationService": 2,
+    "TechnologyFunction": 3,
+    "TechnologyService": 3,
+    "Product": 3,
+    "Capability": 3
+  },
+  "relationships": 112,
+  "crosswalk": 430,
+  "actions": {
+    "create": 200,
+    "defer": 30,
+    "alias": 2,
+    "registry_only": 196,
+    "reuse": 1,
+    "historical": 1
+  },
+  "deferred": 226,
+  "dependencies": 16,
+  "claims": 351
+}

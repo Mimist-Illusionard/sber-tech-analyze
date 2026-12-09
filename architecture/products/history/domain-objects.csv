@@ -1,0 +1,79 @@
+﻿origin_file,origin_row,object_name,context,meaning,status,source_ids,object_id,product_id,name,note
+tasks/TASK-007-deep-synapse/domain-objects.csv,2,Система,MPSM,Поставщик/потребитель API,F,S-347,,,,
+tasks/TASK-007-deep-synapse/domain-objects.csv,3,Компонент системы,MPSM,Подсистема,F,S-347,,,,
+tasks/TASK-007-deep-synapse/domain-objects.csv,4,API,MPSM,Интерфейс и каталог,F,S-372,,,,
+tasks/TASK-007-deep-synapse/domain-objects.csv,5,Версия API,MPSM,Версионирование,F,S-372,,,,
+tasks/TASK-007-deep-synapse/domain-objects.csv,6,ApiGatewayBinding,APIO,Декларативная привязка,F,S-346,,,,
+tasks/TASK-007-deep-synapse/domain-objects.csv,7,Система,EMIP,Поставщик и потребитель событий,F,S-357,,,,
+tasks/TASK-007-deep-synapse/domain-objects.csv,8,Техсервис,EMIP,Размещение событийных ресурсов,F,S-357,,,,
+tasks/TASK-007-deep-synapse/domain-objects.csv,9,Событийный ресурс,EMIP,Управляемый объект,F,S-357,,,,
+tasks/TASK-007-deep-synapse/domain-objects.csv,10,Канал / топик Kafka,EMIP,Вид событийного ресурса,F,S-357,,,,
+tasks/TASK-007-deep-synapse/domain-objects.csv,11,Публикация,EMIP,Вариант подключения,F,S-357,,,,
+tasks/TASK-007-deep-synapse/domain-objects.csv,12,Подписка,EMIP,Вариант подключения,F,S-357,,,,
+tasks/TASK-007-deep-synapse/domain-objects.csv,13,Схема данных,EMIP,Описание версии API,F,S-357,,,,
+tasks/TASK-007-deep-synapse/domain-objects.csv,14,Запрос изменений,EMIP,Управление изменениями,F,S-357,,,,
+tasks/TASK-007-deep-synapse/domain-objects.csv,15,Почтовый ящик,ADEX,Ограничения и идентификатор,F,S-378,,,,
+tasks/TASK-007-deep-synapse/domain-objects.csv,16,Flow execution ID,MFEX,Корреляция выполнения,F,S-376,,,,
+tasks/TASK-007-deep-synapse/domain-objects.csv,17,CRDN check ID,MFEX,Корреляция проверки,F,S-376,,,,
+tasks/TASK-007-deep-infra/domain-objects.csv,2,,,,F,S-489,T7INF-D-01,PRD-109,Расчёт,Объект документации/карточки; физическая схема и кардинальности не установлены.
+tasks/TASK-007-deep-infra/domain-objects.csv,3,,,,F,S-489,T7INF-D-02,PRD-109,Компонент,Объект документации/карточки; физическая схема и кардинальности не установлены.
+tasks/TASK-007-deep-infra/domain-objects.csv,4,,,,F,S-489,T7INF-D-03,PRD-109,Стенд,Объект документации/карточки; физическая схема и кардинальности не установлены.
+tasks/TASK-007-deep-infra/domain-objects.csv,5,,,,F,S-489,T7INF-D-04,PRD-109,Нагрузка,Объект документации/карточки; физическая схема и кардинальности не установлены.
+tasks/TASK-007-deep-infra/domain-objects.csv,6,,,,F,S-489,T7INF-D-05,PRD-109,Группа нагрузок,Объект документации/карточки; физическая схема и кардинальности не установлены.
+tasks/TASK-007-deep-infra/domain-objects.csv,7,,,,F,S-492,T7INF-D-06,PRD-110,Сбойная ситуация,Объект документации/карточки; физическая схема и кардинальности не установлены.
+tasks/TASK-007-deep-infra/domain-objects.csv,8,,,,F,S-492,T7INF-D-07,PRD-110,Код ошибки,Объект документации/карточки; физическая схема и кардинальности не установлены.
+tasks/TASK-007-deep-infra/domain-objects.csv,9,,,,F,S-492,T7INF-D-08,PRD-110,Код сервиса,Объект документации/карточки; физическая схема и кардинальности не установлены.
+tasks/TASK-007-deep-infra/domain-objects.csv,10,,,,F,S-492,T7INF-D-09,PRD-110,Корректирующий сценарий,Объект документации/карточки; физическая схема и кардинальности не установлены.
+tasks/TASK-007-deep-infra/domain-objects.csv,11,,,,F,S-482,T7INF-D-10,PRD-107,Проект,Объект документации/карточки; физическая схема и кардинальности не установлены.
+tasks/TASK-007-deep-infra/domain-objects.csv,12,,,,F,S-482,T7INF-D-11,PRD-107,Подключение Flow,Объект документации/карточки; физическая схема и кардинальности не установлены.
+tasks/TASK-007-deep-infra/domain-objects.csv,13,,,,F,S-482,T7INF-D-12,PRD-107,Представление данных,Объект документации/карточки; физическая схема и кардинальности не установлены.
+tasks/TASK-007-deep-infra/domain-objects.csv,14,,,,F,S-482,T7INF-D-13,PRD-107,Политика доступа,Объект документации/карточки; физическая схема и кардинальности не установлены.
+tasks/TASK-007-deep-infra/domain-objects.csv,15,,,,F,S-091,T7INF-D-14,PRD-009,Инсталляция HA/DR,Объект документации/карточки; физическая схема и кардинальности не установлены.
+tasks/TASK-007-deep-infra/domain-objects.csv,16,,,,F,S-091,T7INF-D-15,PRD-009,Группа развертывания,Объект документации/карточки; физическая схема и кардинальности не установлены.
+tasks/TASK-007-deep-infra/domain-objects.csv,17,,,,F,S-091,T7INF-D-16,PRD-009,Набор данных,Объект документации/карточки; физическая схема и кардинальности не установлены.
+tasks/TASK-007-deep-infra/domain-objects.csv,18,,,,F,S-091,T7INF-D-17,PRD-009,Шард,Объект документации/карточки; физическая схема и кардинальности не установлены.
+tasks/TASK-007-deep-infra/domain-objects.csv,19,,,,F,S-459,T7INF-D-18,PRD-001,Компонент CRD,Объект документации/карточки; физическая схема и кардинальности не установлены.
+tasks/TASK-007-deep-infra/domain-objects.csv,20,,,,F,S-459,T7INF-D-19,PRD-001,Инструмент,Объект документации/карточки; физическая схема и кардинальности не установлены.
+tasks/TASK-007-deep-infra/domain-objects.csv,21,,,,F,S-459,T7INF-D-20,PRD-001,Кластер,Объект документации/карточки; физическая схема и кардинальности не установлены.
+tasks/TASK-007-deep-lowcode/domain-objects.csv,2,,,,F,S-520;S-517,T7LOW-D-001,PRD-090,Предметная модель,Объект документации; не физическая схема БД.
+tasks/TASK-007-deep-lowcode/domain-objects.csv,3,,,,F,S-520;S-517,T7LOW-D-002,PRD-090,JPA-класс,Объект документации; не физическая схема БД.
+tasks/TASK-007-deep-lowcode/domain-objects.csv,4,,,,F,S-520;S-517,T7LOW-D-003,PRD-090,Liquibase-скрипт,Объект документации; не физическая схема БД.
+tasks/TASK-007-deep-lowcode/domain-objects.csv,5,,,,F,S-520;S-517,T7LOW-D-004,PRD-090,SDK,Объект документации; не физическая схема БД.
+tasks/TASK-007-deep-lowcode/domain-objects.csv,6,,,,F,S-520;S-517,T7LOW-D-005,PRD-090,Статусная модель,Объект документации; не физическая схема БД.
+tasks/TASK-007-deep-lowcode/domain-objects.csv,7,,,,F,S-521;S-522,T7LOW-D-006,PRD-091,Продукт,Объект документации; не физическая схема БД.
+tasks/TASK-007-deep-lowcode/domain-objects.csv,8,,,,F,S-521;S-522,T7LOW-D-007,PRD-091,Спецификация,Объект документации; не физическая схема БД.
+tasks/TASK-007-deep-lowcode/domain-objects.csv,9,,,,F,S-521;S-522,T7LOW-D-008,PRD-091,Категория,Объект документации; не физическая схема БД.
+tasks/TASK-007-deep-lowcode/domain-objects.csv,10,,,,F,S-521;S-522,T7LOW-D-009,PRD-091,Характеристика,Объект документации; не физическая схема БД.
+tasks/TASK-007-deep-lowcode/domain-objects.csv,11,,,,F,S-521;S-522,T7LOW-D-010,PRD-091,SKU/commonID,Объект документации; не физическая схема БД.
+tasks/TASK-007-deep-lowcode/domain-objects.csv,12,,,,F,S-521;S-522,T7LOW-D-011,PRD-091,Медиаактив,Объект документации; не физическая схема БД.
+tasks/TASK-007-deep-lowcode/domain-objects.csv,13,,,,F,S-513,T7LOW-D-012,PRD-089,Модель процесса,Объект документации; не физическая схема БД.
+tasks/TASK-007-deep-lowcode/domain-objects.csv,14,,,,F,S-513,T7LOW-D-013,PRD-089,Экземпляр процесса,Объект документации; не физическая схема БД.
+tasks/TASK-007-deep-lowcode/domain-objects.csv,15,,,,F,S-513,T7LOW-D-014,PRD-089,Пользовательская задача,Объект документации; не физическая схема БД.
+tasks/TASK-007-deep-lowcode/domain-objects.csv,16,,,,F,S-513,T7LOW-D-015,PRD-089,Форма,Объект документации; не физическая схема БД.
+tasks/TASK-007-deep-lowcode/domain-objects.csv,17,,,,F,S-513,T7LOW-D-016,PRD-089,Переменная,Объект документации; не физическая схема БД.
+tasks/TASK-007-deep-lowcode/domain-objects.csv,18,,,,F,S-540,T7LOW-D-017,PRD-096,Шаблон документа,Объект документации; не физическая схема БД.
+tasks/TASK-007-deep-lowcode/domain-objects.csv,19,,,,F,S-540,T7LOW-D-018,PRD-096,Источник данных,Объект документации; не физическая схема БД.
+tasks/TASK-007-deep-lowcode/domain-objects.csv,20,,,,F,S-540,T7LOW-D-019,PRD-096,Документ,Объект документации; не физическая схема БД.
+tasks/TASK-007-deep-lowcode/domain-objects.csv,21,,,,F,S-540,T7LOW-D-020,PRD-096,Приложение,Объект документации; не физическая схема БД.
+tasks/TASK-007-deep-lowcode/domain-objects.csv,22,,,,F,S-540,T7LOW-D-021,PRD-096,Пользователь,Объект документации; не физическая схема БД.
+tasks/TASK-007-deep-lowcode/domain-objects.csv,23,,,,F,S-528;S-530,T7LOW-D-022,PRD-093,Задание,Объект документации; не физическая схема БД.
+tasks/TASK-007-deep-lowcode/domain-objects.csv,24,,,,F,S-528;S-530,T7LOW-D-023,PRD-093,Задача,Объект документации; не физическая схема БД.
+tasks/TASK-007-deep-lowcode/domain-objects.csv,25,,,,F,S-545,T7LOW-D-024,PRD-099,Адресный объект,Объект документации; не физическая схема БД.
+tasks/TASK-007-deep-lowcode/domain-objects.csv,26,,,,F,S-545,T7LOW-D-025,PRD-099,Архив ГАР,Объект документации; не физическая схема БД.
+tasks/TASK-007-deep-lowcode/domain-objects.csv,27,,,,F,S-561,T7LOW-D-026,PRD-082,Тема,Объект документации; не физическая схема БД.
+tasks/TASK-007-deep-lowcode/domain-objects.csv,28,,,,F,S-561,T7LOW-D-027,PRD-082,Роль пользователя,Объект документации; не физическая схема БД.
+tasks/TASK-007-deep-oss-distribution/domain-objects.csv,2,,,,I,S-607;S-609,DO-OSS-001,PRD-124,Экземпляр процесса,Концептуальная единица анализа; физическая схема неизвестна.
+tasks/TASK-007-deep-oss-distribution/domain-objects.csv,3,,,,F,S-607;S-609,DO-OSS-002,PRD-124,Событие/операция,Цифровой след процесса.
+tasks/TASK-007-deep-oss-distribution/domain-objects.csv,4,,,,F,S-607,DO-OSS-003,PRD-124,Эталонная модель BPMN,Сравнение с фактическим процессом.
+tasks/TASK-007-deep-oss-distribution/domain-objects.csv,5,,,,F,S-609,DO-OSS-004,PRD-124,Метрика процесса,Расчёт и визуализация.
+tasks/TASK-007-deep-oss-distribution/domain-objects.csv,6,,,,F,S-609,DO-OSS-005,PRD-124,Датасет,Блоки генерации датасетов.
+tasks/TASK-007-deep-oss-distribution/domain-objects.csv,7,,,,F,S-610,DO-OSS-006,PRD-405,Группа пользователей,Объект панели управления.
+tasks/TASK-007-deep-oss-distribution/domain-objects.csv,8,,,,F,S-610,DO-OSS-007,PRD-405,Событие действия,Предмет логирования; минимизация обязательна.
+tasks/TASK-007-deep-oss-distribution/domain-objects.csv,9,,,,F,S-612,DO-OSS-008,PRD-125,Дашборд,Конструктор визуализации.
+tasks/TASK-007-deep-oss-distribution/domain-objects.csv,10,,,,F,S-612,DO-OSS-009,PRD-125,Документ,Работа с документами.
+tasks/TASK-007-deep-oss-distribution/domain-objects.csv,11,,,,F,S-616,DO-OSS-010,PRD-126,Экономический индикатор,Временной ряд / предметный показатель.
+tasks/TASK-007-deep-oss-distribution/domain-objects.csv,12,,,,F,S-616,DO-OSS-011,PRD-126,Прогноз,Сопоставление с фактическими данными.
+tasks/TASK-007-deep-oss-distribution/domain-objects.csv,13,,,,F,S-620,DO-OSS-012,PRD-127,Датасет,Требования к данным.
+tasks/TASK-007-deep-oss-distribution/domain-objects.csv,14,,,,F,S-620,DO-OSS-013,PRD-127,ML-модель,Построение и валидация.
+tasks/TASK-007-deep-oss-distribution/domain-objects.csv,15,,,,F,S-625,DO-OSS-014,PRD-129,Лицензия,Сублицензия по договору.
+tasks/TASK-007-deep-oss-distribution/domain-objects.csv,16,,,,F,S-626,DO-OSS-015,PRD-129,Конференция,Объект видеосвязи.

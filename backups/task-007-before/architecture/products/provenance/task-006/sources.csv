@@ -1,0 +1,36 @@
+﻿source_id,title,publisher,url,published_at,accessed_at,locator,excerpt,limitations
+S-084,Документация Platform V,АО «СберТех»,https://platformv.sbertech.ru/docs/public/,,2026-12-09,"Индекс документации, названия, назначение и коды",,Открыт индекс; отдельные руководства требуют проверки
+S-085,Коммерческий каталог,АО «СберТех»,https://platformv.sbertech.ru/products,,2026-12-09,Портфели,,Не исчерпывает ПО
+S-086,Карта сайта Platform V,АО «СберТех»,https://platformv.sbertech.ru/sitemap,,2026-12-09,Продукты и кейсы,,Наличие ссылки не доказывает актуальную продажу
+S-087,Обзорные материалы,АО «СберТех»,https://platformv.sbertech.ru/education/obzornye-materialy-po-produktam-platform-v,,2026-12-09,Названия и назначение,,"Обзор, не полная спецификация"
+S-088,Другие продукты,АО «СберТех»,https://platformv.sbertech.ru/products/other,,2026-12-09,Дополнительные карточки,,Возможны старые наименования
+S-089,Открытое ПО СберТеха,АО «СберТех»,https://sbertech.ru/products/open-source,,2026-12-09,Каталог Open Source,,Лицензии нужно проверять отдельно
+S-090,Configuration,АО «СберТех»,https://platformv.sbertech.ru/products/other/configuration,,2026-12-09,Функции,,Страница с историческими сведениями
+S-091,Failover,АО «СберТех»,https://platformv.sbertech.ru/products/other/failover,,2026-12-09,Функции и RAFT,,Не проверена актуальная поставка
+S-092,One Desk,АО «СберТех»,https://platformv.sbertech.ru/products/other/one-desk,,2026-12-09,Функции и интеграции,,Не проверена актуальная поставка
+S-093,Document Generation,АО «СберТех»,https://platformv.sbertech.ru/products/other/document-generation,,2026-12-09,Функции и движки,,Соотношение с Print требует проверки
+S-094,EVOLUTION,АО «СберТех»,https://platformv.sbertech.ru/products/other/evolution,,2026-12-09,Возможности и совместное предложение,,Не считать собственным ПО целиком
+S-095,Работа с данными,АО «СберТех»,https://platformv.sbertech.ru/products/rabota-s-dannymi,,2026-12-09,Каталог направления,,Маркетинговое описание
+S-096,Дайджест продуктов для работы с данными за 2025 год,АО «СберТех»,https://platformv.sbertech.ru/blog/chto-novogo-v-produktah-sber-teha-dlya-raboty-s-dannymi-bolshoj-dajdzhest-2025-goda,,2026-12-09,Обновления продуктов,,Исторический срез 2025 года
+S-097,Pangolin DB,АО «СберТех»,https://platformv.sbertech.ru/products/rabota-s-dannymi/pangolin,,2026-12-09,"Назначение, функции и применения",,Показатели заявлены вендором
+S-098,Pangolin DB 8.3.0: основные функции,АО «СберТех»,https://platformv.sbertech.ru/docs/public/PSQ/8.3.0/common/documents/about/functions.html,,2026-12-09,Совместимость и поддержка,,Доступен поисковый фрагмент
+S-099,Как мы разработали Kintsugi,АО «СберТех»,https://platformv.sbertech.ru/blog/kak-my-razrabotali-platform-v-kintsugi-instrument-dlya-soprovozhdeniya-relyaczionnyh-subd-i-soputstvuyushhej-infrastruktury,,2026-12-09,"Функции, сценарии run/change, аналоги",,Историческая инженерная статья
+S-100,GraDeLy 2.4.3: описание применения,АО «СберТех»,https://platformv.sbertech.ru/docs/public/GDL/2.4.3/common/documents/intended_use/index.html,,2026-12-09,"Репликация, режимы развёртывания",,Доступен поисковый фрагмент
+S-101,GraDeLy 2.3.0: концептуальная модель,АО «СберТех»,https://platformv.sbertech.ru/docs/public/GDL/2.3.0/common/documents/about/conceptual-model.html,,2026-12-09,Конфигурации и модули,,Доступен поисковый фрагмент
+S-102,DataGrid,АО «СберТех»,https://platformv.sbertech.ru/products/datagrid,,2026-12-09,Основа Apache Ignite,,Доступен поисковый фрагмент
+S-103,Vector DB,АО «СберТех»,https://platformv.sbertech.ru/products/rabota-s-dannymi/vector-db,,2026-12-09,RAG и ИИ-поиск,,Доступен поисковый фрагмент
+S-104,Vector DB 2.0.0: назначение,АО «СберТех»,https://platformv.sbertech.ru/docs/public/VDB/2.0.0/common/documents/about/objective.html,,2026-12-09,Компонент Qdrant,,Доступен поисковый фрагмент
+S-105,KubeLatte CE,АО «СберТех» / GitVerse,https://gitverse.ru/sbertech/kubelatte-ce,,2026-12-09,"Репозиторий, языки, релизы",,Лицензионный текст не прочитан
+S-106,SyTester,АО «СберТех» / GitVerse,https://gitverse.ru/sbertech/sytester,,2026-12-09,"Репозиторий, языки, релизы",,Лицензионный текст не прочитан
+S-107,Ignite Go Client,АО «СберТех» / GitVerse,https://gitverse.ru/sbertech/ignite-go-client,,2026-12-09,Репозиторий,,Не проведён аудит кода
+S-108,ZAPP,АО «СберТех» / GitVerse,https://gitverse.ru/sbertech/zapp,,2026-12-09,Репозиторий и происхождение форка,,Не проведён аудит кода
+S-109,Test Monitor,АО «СберТех»,https://platformv.sbertech.ru/products/other/test-monitor,,2026-12-09,Карточка продукта,,Не проверена актуальная поставка
+S-110,API Mock & Contract Testing,АО «СберТех»,https://platformv.sbertech.ru/products/other/works-api-mock-and-contract-testing,,2026-12-09,Карточка продукта,,Соотношение с TestAPI требует проверки
+S-111,AI DevTools,Экосистема Сбера,https://aipdlc.ru/ru/ai-devtools,,2026-12-09,Экосистема ИИ-разработки,,Правообладание проверяется отдельно
+S-112,Дайджест октября 2026,АО «СберТех»,https://platformv.sbertech.ru/mediacenter/digest/dajdzhest-novostej-oktyabr-2026,,2026-12-09,GigaIDE Community/Pro и GigaStudio,,Доступен поисковый фрагмент
+S-113,Дайджест ноября 2026,АО «СберТех»,https://platformv.sbertech.ru/mediacenter/digest/dajdzhest-novostej-noyabr-2026,,2026-12-09,GigaID и BYOUI,,Доступен поисковый фрагмент
+S-114,Дайджест сентября 2026,АО «СберТех»,https://platformv.sbertech.ru/mediacenter/digest/dajdzhest-novostej-sentyabr-2026,,2026-12-09,GitVerse AI Cup,,Доступен поисковый фрагмент
+S-115,SOWA,АО «СберТех»,https://platformv.sbertech.ru/products/servisy-bezopasnosti/sowa,,2026-12-09,Защита API и AI-трафика,,Доступен поисковый фрагмент
+S-116,View 1.6.0: системные требования,АО «СберТех»,https://platformv.sbertech.ru/docs/public/PVV/1.6.0/common/documents/about/system-requirements.html,,2026-12-09,SberLinux и необязательная зависимость Service Mesh,,Доступен поисковый фрагмент
+S-117,ASOC Control Center 3.0.0: системные требования,АО «СберТех»,https://platformv.sbertech.ru/docs/public/CAP/3.0.0/common/documents/about/system-requirements.html,,2026-12-09,OneWork и DevOps Tools/CDJE,,Доступен поисковый фрагмент
+S-118,Incident Manager 4.3: установка,АО «СберТех»,https://platformv.sbertech.ru/docs/public/USS/4.3/common/documents/installation-guide/index.html,,2026-12-09,Corax и DevOps Tools,,Доступен поисковый фрагмент

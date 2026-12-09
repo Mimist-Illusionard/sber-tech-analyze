@@ -1,0 +1,65 @@
+﻿origin_file,origin_row,question_id,product_ids,question,action
+tasks/TASK-007-deep-data/identity-questions.csv,2,T7D-Q-001,PRD-018;PRD-019,Ocean DB / О.К.Е.А.Н.: тождество?,"Сверить регистрацию, код, дистрибутив; не объединять."
+tasks/TASK-007-deep-data/identity-questions.csv,3,T7D-Q-002,PRD-021;PRD-220,DMS / DTMS: тождество?,Сверить версии и SWIDTAG; не объединять.
+tasks/TASK-007-deep-data/identity-questions.csv,4,T7D-Q-003,PRD-022;PRD-231,RDH / RDSH: разные реализации или редакции?,Сверить дистрибутивы и коды; не объединять.
+tasks/TASK-007-deep-data/identity-questions.csv,5,T7D-Q-004,PRD-025;PRD-229;PRD-230,Multi Data Clusters и Data Tools: границы и состав?,"Найти прямое руководство, не утверждать связь."
+tasks/TASK-007-deep-data/identity-questions.csv,6,T7D-Q-005,PRD-010;PRD-016;PRD-221,Как переименован CopyWala CLI в Pangolin 8.3.0?,"Открыть полный документ, сверить версии."
+tasks/TASK-007-deep-data/identity-questions.csv,7,T7D-Q-006,PRD-028;PRD-232,IDXS и ETL: внутренняя декомпозиция?,Разделить при достаточных свидетельствах.
+tasks/TASK-007-deep-data/identity-questions.csv,8,T7D-Q-007,PRD-017,Distributed DB: точная upstream версия?,"Установить происхождение, патчи и редакцию."
+tasks/TASK-007-deep-data/identity-questions.csv,9,T7D-Q-008,PRD-170;PRD-171;PRD-172;PRD-173,"Ранее обнаруженные Recovery Catalog, FUSE, контейнер и помощник блокировок: актуальность?",Остаются в очереди; повторно не проверены в текущем проходе.
+tasks/TASK-007-deep-data/identity-questions.csv,10,T7D-Q-009,PRD-120;PRD-121;PRD-156;PRD-157,OSS и сторонние upstream: версии и лицензии?,Проверить в отдельном проходе; не считать собственным коммерческим ПО.
+tasks/TASK-007-deep-synapse/identity-questions.csv,2,T7S-Q-01,PRD-132;PRD-033,EDA и Event Mesh: требуется источник переименования и преемственности версий.,keep_ids; verify_version_and_distribution; no_auto_merge
+tasks/TASK-007-deep-synapse/identity-questions.csv,3,T7S-Q-02,PRD-022;PRD-231,RDH и RDSH — разная описанная технологическая основа; не объединять.,keep_ids; verify_version_and_distribution; no_auto_merge
+tasks/TASK-007-deep-synapse/identity-questions.csv,4,T7S-Q-03,PRD-118;PRD-242,CE и KBLT: точная граница редакций неизвестна.,keep_ids; verify_version_and_distribution; no_auto_merge
+tasks/TASK-007-deep-synapse/identity-questions.csv,5,T7S-Q-04,PRD-119;PRD-253,CE и SYTE: функциональный паритет неизвестен.,keep_ids; verify_version_and_distribution; no_auto_merge
+tasks/TASK-007-deep-synapse/identity-questions.csv,6,T7S-Q-05,PRD-043;PRD-116,SynGX и CE: сопоставить состав модулей и поддержку.,keep_ids; verify_version_and_distribution; no_auto_merge
+tasks/TASK-007-deep-synapse/identity-questions.csv,7,T7S-Q-06,PRD-040;PRD-036,SEDR встречается в SER/EVD; старый документ также относит его к EVP.,keep_ids; verify_version_and_distribution; no_auto_merge
+tasks/TASK-007-deep-synapse/identity-questions.csv,8,T7S-Q-07,PRD-264;PRD-263,EVPT и EVTP: не объединять по перестановке букв.,keep_ids; verify_version_and_distribution; no_auto_merge
+tasks/TASK-007-deep-synapse/identity-questions.csv,9,T7S-Q-08,PRD-273;PRD-272,"Документирована миграция, но не тождество всех версий.",keep_ids; verify_version_and_distribution; no_auto_merge
+tasks/TASK-007-deep-synapse/identity-questions.csv,10,T7S-Q-09,PRD-235;PRD-272,Отдельные коды почтовых адаптеров; область пересечения требует проверки.,keep_ids; verify_version_and_distribution; no_auto_merge
+tasks/TASK-007-deep-synapse/identity-questions.csv,11,T7S-Q-10,PRD-175;PRD-262,MirrorMaker и SEDR: класс задач сходен; точный код и происхождение неизвестны.,keep_ids; verify_version_and_distribution; no_auto_merge
+tasks/TASK-007-deep-synapse/identity-questions.csv,12,T7S-Q-11,PRD-255;PRD-034,Компонент и коммерческая поставка — не две лицензии автоматически.,keep_ids; verify_version_and_distribution; no_auto_merge
+tasks/TASK-007-deep-synapse/identity-questions.csv,13,T7S-Q-12,PRD-277;PRD-042,Компонент и продукт — отдельные уровни каталога.,keep_ids; verify_version_and_distribution; no_auto_merge
+tasks/TASK-007-deep-security/identity-questions.csv,2,T7SEC-Q-001,PRD-045;PRD-142,IAM и IAM SE — одна продуктовая идентичность?,Сопоставить юридический перечень и поставки; сохранять оба ID.
+tasks/TASK-007-deep-security/identity-questions.csv,3,T7SEC-Q-002,PRD-047;PRD-048;PRD-212,"SOWA/SOWA Pro/SOWA AI/AI Agent — редакции, сервисы или разные поставки?",SOWA Pro явно альтернативное имя; не объединять SOWA AI и AI Agent.
+tasks/TASK-007-deep-security/identity-questions.csv,4,T7SEC-Q-003,PRD-050;PRD-051,Общий код или независимые системы ASOC и MNC?,"Проверить модули, форматы находок и интеграции; не считать одинаковыми."
+tasks/TASK-007-deep-security/identity-questions.csv,5,T7SEC-Q-004,PRD-051;PRD-166;PRD-310;PRD-311,"Границы песочницы, MNC и поставки лаборатории?",Не считать все форматы одним программным продуктом.
+tasks/TASK-007-deep-security/identity-questions.csv,6,T7SEC-Q-005,PRD-167;PRD-312,Тождественны ли исторический портал и подписка?,"Проверить название, API, историю поставок."
+tasks/TASK-007-deep-security/identity-questions.csv,7,T7SEC-Q-006,PRD-052;PRD-085,Историческая принадлежность OTTS Backend и современная OTT?,Сохранять дату документа; не выводить современную вложенность.
+tasks/TASK-007-deep-security/identity-questions.csv,8,T7SEC-Q-007,PRD-050;PRD-057;PRD-070,"Границы ASOC, CodeScanner и Liblic?",Сравнить инструменты анализа и оркестрацию; пока нет доказательства интеграции.
+tasks/TASK-007-deep-security/identity-questions.csv,9,T7SEC-Q-008,PRD-031;PRD-047;PRD-048,"API Mesh, SOWA и SOWA AI — пересечение политик и gateway?","Проверить конкретные конфигурации, не считать взаимозаменяемыми."
+tasks/TASK-007-deep-infra/identity-questions.csv,2,T7INF-Q-01,PRD-001;PRD-007;PRD-319,"Соотношение исторического Platform V Kubernetes, DropApp и Plus?","Сопоставить реестровые записи, дистрибутивы; не объединять Plus."
+tasks/TASK-007-deep-infra/identity-questions.csv,3,T7INF-Q-02,PRD-111;PRD-112;PRD-354;PRD-355;PRD-084;PRD-085,CFG и CFGA/CFGE: исторические комплекты и переименования?,"Проверить юридическую идентичность CFG, хранить коды и версии."
+tasks/TASK-007-deep-infra/identity-questions.csv,4,T7INF-Q-03,PRD-108;PRD-335;PRD-316;PRD-107,"View, Indicator, HyperSight — уровень перекрытия функций?","Сравнить источники, API и версии, не считать одной кодовой базой."
+tasks/TASK-007-deep-infra/identity-questions.csv,5,T7INF-Q-04,PRD-008;PRD-113;PRD-005,"EVOLUTION, Evolution Stack, Stack OST — правообладатели и состав?",Различать совместный комплект и самостоятельную платформу.
+tasks/TASK-007-deep-infra/identity-questions.csv,6,T7INF-Q-05,PRD-009;PRD-026;PRD-012,Failover и шардирование/репликация: какие документированные интерфейсы?,Не превращать функциональное пересечение в зависимость.
+tasks/TASK-007-deep-infra/identity-questions.csv,7,T7INF-Q-06,PRD-358,Functions: текущий коммерческий статус?,Проверить первичный реестр и архивы; историческая запись.
+tasks/TASK-007-deep-infra/identity-questions.csv,8,T7INF-Q-07,PRD-109;PRD-359,Денежный веб-калькулятор и аппаратный сайзинг — различие.,Не объединять.
+tasks/TASK-007-deep-lowcode/identity-questions.csv,2,T7LOW-Q-01,PRD-089;PRD-090;PRD-181;PRD-183;PRD-184,"Состав APT 2.0 и BPM 6.5: проверить общую кодовую базу, лицензии и миграцию.","Сохранить ID, проверить официальные дистрибутивы и документацию, без автоматического слияния."
+tasks/TASK-007-deep-lowcode/identity-questions.csv,3,T7LOW-Q-02,PRD-094;PRD-095;PRD-097;PRD-377,"Print, Document Generation, Report Kit: проверить артикулы и состав дистрибутива.","Сохранить ID, проверить официальные дистрибутивы и документацию, без автоматического слияния."
+tasks/TASK-007-deep-lowcode/identity-questions.csv,4,T7LOW-Q-03,PRD-092;PRD-367,"Product Pricing / Dynamic Decisions: сильное совпадение DYP, не удалять ID.","Сохранить ID, проверить официальные дистрибутивы и документацию, без автоматического слияния."
+tasks/TASK-007-deep-lowcode/identity-questions.csv,5,T7LOW-Q-04,PRD-086;PRD-087;PRD-391,Workflow и UI Workflow: компонент или самостоятельное название?,"Сохранить ID, проверить официальные дистрибутивы и документацию, без автоматического слияния."
+tasks/TASK-007-deep-lowcode/identity-questions.csv,6,T7LOW-Q-05,PRD-080;PRD-083;PRD-084,"One Env, #FH, #FS: проверить историю и соответствие поставок.","Сохранить ID, проверить официальные дистрибутивы и документацию, без автоматического слияния."
+tasks/TASK-007-deep-lowcode/identity-questions.csv,7,T7LOW-Q-06,PRD-081;PRD-082;PRD-122,"One UI, UI Kits и открытая редакция EDS: проверить состав.","Сохранить ID, проверить официальные дистрибутивы и документацию, без автоматического слияния."
+tasks/TASK-007-deep-lowcode/identity-questions.csv,8,T7LOW-Q-07,PRD-104;PRD-105;PRD-111,One Desk — пакет; не сливать с составными продуктами.,"Сохранить ID, проверить официальные дистрибутивы и документацию, без автоматического слияния."
+tasks/TASK-007-deep-lowcode/identity-questions.csv,9,T7LOW-Q-08,PRD-213;PRD-380,ИИ-агент One Report и GCAI: проверить релизы.,"Сохранить ID, проверить официальные дистрибутивы и документацию, без автоматического слияния."
+tasks/TASK-007-deep-lowcode/identity-questions.csv,10,T7LOW-Q-09,PRD-151;PRD-362,AI Skills и DSAI: не объединять на основании функции.,"Сохранить ID, проверить официальные дистрибутивы и документацию, без автоматического слияния."
+tasks/TASK-007-deep-oss-distribution/identity-questions.csv,2,IQ-OSS-001,PRD-082;PRD-398;PRD-392,Является ли UI Kit CE исходной базой UIUF?,"Сопоставить артефакты, версии и лицензии."
+tasks/TASK-007-deep-oss-distribution/identity-questions.csv,3,IQ-OSS-002,PRD-122;PRD-393,Тождество EDS CE и ENDS?,Сверить координаты пакетов и состав коммерческого дистрибутива.
+tasks/TASK-007-deep-oss-distribution/identity-questions.csv,4,IQ-OSS-003,PRD-118;PRD-242;PRD-119;PRD-253,Паритет CE и компонентов Synapse?,"Сравнить версии и функции, сохранить отдельные ID."
+tasks/TASK-007-deep-oss-distribution/identity-questions.csv,5,IQ-OSS-004,PRD-117;PRD-090;PRD-364;PRD-402;PRD-403;PRD-404,Какие функции CE совпадают с коммерческой версией?,Проверить манифесты и release notes.
+tasks/TASK-007-deep-oss-distribution/identity-questions.csv,6,IQ-OSS-005,PRD-124;PRD-405;PRD-416,Отдельный правообладатель и номер агента?,"Первичная карточка реестра, лицензия и поставка."
+tasks/TASK-007-deep-oss-distribution/identity-questions.csv,7,IQ-OSS-006,PRD-125;PRD-126;PRD-127;PRD-128;PRD-129,Актуальность прав и каналы поставки?,Официальные карточки реестра и договоры; зеркала не единственное доказательство.
+tasks/TASK-007-deep-oss-distribution/identity-questions.csv,8,IQ-OSS-007,PRD-129;PRD-410;PRD-414;PRD-415,Редакции и лицензии Jazz?,Не считать отдельными коммерческими продуктами до проверки.
+tasks/TASK-007-deep-oss-distribution/identity-questions.csv,9,IQ-OSS-008,PRD-146;PRD-015,Идентичность Platform V Analytics и OLAP Analytics?,"Проверить код, зарегистрированное название и документацию; не делать прямой вывод."
+tasks/TASK-007-deep-oss-distribution/identity-questions.csv,10,IQ-OSS-009,PRD-401,Принятие изменений One Nio в upstream?,Сверить PR/коммиты и LICENSE; не приписывать собственность.
+tasks/TASK-007-deep-oss-distribution/identity-questions.csv,11,IQ-OSS-010,PRD-399;PRD-154,Есть ли связь it-glossary с агентом техписателей?,"Искать прямое подтверждение, пока не моделировать."
+tasks/TASK-007-deep-oss-distribution/identity-questions.csv,12,IQ-OSS-011,PRD-128,Текущая продажа Dialog?,Найти актуальную оферту и подтверждение канала.
+tasks/TASK-007-deep-internal/identity-questions.csv,2,IQ-INT-001,PRD-092;PRD-367,Product Pricing (Dynamic Decisions),preserve_ids; canonical_alias_only_if_explicit; no_auto_merge
+tasks/TASK-007-deep-internal/identity-questions.csv,3,IQ-INT-002,PRD-074;PRD-180,DevOps Pipeline Management (Works::Orchestra R),preserve_ids; canonical_alias_only_if_explicit; no_auto_merge
+tasks/TASK-007-deep-internal/identity-questions.csv,4,IQ-INT-003,PRD-082;PRD-398,"UI Kits / UI Kit: CE отдельно, не равен коммерческой редакции",preserve_ids; canonical_alias_only_if_explicit; no_auto_merge
+tasks/TASK-007-deep-internal/identity-questions.csv,5,IQ-INT-004,PRD-001;PRD-319,DropApp (DropApp Plus): семейство и вариант,preserve_ids; canonical_alias_only_if_explicit; no_auto_merge
+tasks/TASK-007-deep-internal/identity-questions.csv,6,IQ-INT-005,PRD-111;PRD-112,"CFG: общая идентичность вероятна, не доказана одним перечнем",preserve_ids; canonical_alias_only_if_explicit; no_auto_merge
+tasks/TASK-007-deep-internal/identity-questions.csv,7,IQ-INT-006,PRD-018;PRD-019,Ocean DB и О.К.Е.А.Н.: не объединять без подтверждения,preserve_ids; canonical_alias_only_if_explicit; no_auto_merge
+tasks/TASK-007-deep-internal/identity-questions.csv,8,IQ-INT-007,PRD-134;PRD-426,"Два объекта Маяк: проверить название, код и область применения",preserve_ids; canonical_alias_only_if_explicit; no_auto_merge
+tasks/TASK-007-deep-internal/identity-questions.csv,9,IQ-INT-008,PRD-167;PRD-430,Портал загрузки и портал отчетов: проверить границы,preserve_ids; canonical_alias_only_if_explicit; no_auto_merge

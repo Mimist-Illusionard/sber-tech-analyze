@@ -1,0 +1,17 @@
+﻿product_id,name,kind,parent_id,description,source_ids,claim_id,action
+PRD-198,GigaCode Desktop,клиентское приложение,PRD-077,В Desktop встроен GigaCode CLI; заявлены локальные проекты и агентные задачи.,S-215;S-112;S-259,T7C-F-055,registry_only_pending_identity_check
+PRD-199,GigaCode для VS Code,IDE-плагин,PRD-077,VS Code указан в перечне поддерживаемых клиентов.,S-213;S-221;S-222;S-259;S-262,T7C-F-058,registry_only_pending_identity_check
+PRD-200,GigaCode для GigaIDE и JetBrains,IDE-плагин,PRD-077,GigaIDE/JetBrains указан как отдельный клиент.,S-213;S-223;S-224;S-263;S-259,T7C-F-063,registry_only_pending_identity_check
+PRD-201,GigaIDE Desktop Community,редакция,PRD-155,Community поддерживает базовые аспекты Spring; Desktop ориентирована на IntelliJ/PyCharm.,S-226;S-112;S-263,T7C-F-068,registry_only_pending_identity_check
+PRD-202,GigaCode-ассистент на GitVerse,функциональность веб-чата,PRD-114,Отвечает по структуре репозитория и может запрашивать подтверждение изменения артефактов; репозиторные skills в чате не применяются.,S-231;S-230;S-257,T7C-F-071,registry_only_pending_identity_check
+PRD-203,GigaCode-агент / AI PR agent,функциональность ревью,PRD-114,Ревьюер учитывает Markdown-файлы .gitverse/pr_rules/ целевой ветки.,S-232;S-161;S-238;S-258,T7C-F-074,registry_only_pending_identity_check
+PRD-204,GigaCode-разработчик (Task2PR),агент-исполнитель задач,PRD-114,Исполнитель назначенной задачи или упоминания открывает PR.,S-230;S-160;S-238;S-239;S-260,T7C-F-078,registry_only_pending_identity_check
+PRD-205,Агентные сессии GitVerse,интерактивная облачная среда агента,PRD-114,"Рабочая облачная копия репозитория, диалог, изменение файлов, тесты, коммит и PR.",S-233;S-237;S-235;S-236;S-260,T7C-F-083,registry_only_pending_identity_check
+PRD-206,AI workflow-сценарии GitVerse,механизм автоматизации,PRD-114,"Пользовательский агентный сценарий запускается из CI/CD, событие задаётся в on; действия связываются с учётной записью.",S-234;S-236;S-160;S-259,T7C-F-088,registry_only_pending_identity_check
+PRD-207,GitVerse MCP,удалённый MCP-сервис,PRD-114,Документирован endpoint https://mcp.gitverse.ru.,S-241;S-242;S-259,T7C-F-092,registry_only_pending_identity_check
+PRD-208,Каталог MCP-серверов GitVerse,витрина маркетплейса,PRD-114,Документирован каталог серверов; витрина не подключается к серверам и не хранит конфигурации и токены подключения.,S-243;S-259,T7C-F-095,registry_only_pending_identity_check
+PRD-209,GigaCode: разбор ошибок CI/CD,функциональность,PRD-114,"После анализа CI/CD отображаются вероятная причина падения, значимые строки диагностического контекста и рекомендации.",S-240;S-230;S-257,T7C-F-097,registry_only_pending_identity_check
+PRD-210,GigaCode: генерация сообщения коммита,функциональность,PRD-114,Генерация сообщений коммитов перечислена среди встроенных инструментов GitVerse.,S-230;S-257,T7C-F-100,registry_only_pending_identity_check
+PRD-211,gitverse-llm-proxy (Bifrost),компонент/идентичность уточнить,PRD-144,В GitVerse 3.5.0 описана настройка GigaCode-разработчика при подключении модели через gitverse-llm-proxy (Bifrost).,S-160;S-198,T7C-F-102,registry_only_pending_identity_check
+PRD-212,SOWA AI Agent,встроенная функция настройки шлюза,PRD-047,В SOWA 6.1.0 описано взаимодействие с генеративной LLM по протоколу OpenAI.,S-253;S-254,T7C-F-104,registry_only_pending_identity_check
+PRD-213,One Report: ИИ-агент,встроенная функциональность,PRD-097,Компания сообщила об интеграции агента на базе GigaChat для дизайна и генерации документов и отчётов.,S-252,T7C-F-106,registry_only_pending_identity_check

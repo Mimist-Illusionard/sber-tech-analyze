@@ -1,0 +1,3 @@
+PASS: baseline 189 IDs; 8 new; 197 total before normalization.
+PASS: 19 comparison updates; 8 component cards; 116 unique claims; 22 links with valid endpoints; source references resolve.
+NOT RUN: live PoC, financial comparison, Archi metamodel, local repository merge.

@@ -1,0 +1,20 @@
+﻿product_id,name,kind,parent_id,description,source_ids,claim_id,action
+PRD-398,UI Kit CE,открытая библиотека/редакция,PRD-082,Публичный репозиторий библиотеки UI-компонентов.,S-594;S-583,F-OSS-001,add_research_record
+PRD-399,it-glossary,справочный репозиторий,,Общий справочник ИТ-терминов в Markdown.,S-598;S-584,F-OSS-002,add_research_record
+PRD-400,ossreport,исследовательский репозиторий,,Материалы исследования Open source в России 2024.,S-599,F-OSS-003,add_research_record
+PRD-401,One Nio,внешняя технология / вклад сообщества,,Java I/O и сериализация; upstream odnoklassniki.,S-600;S-601;S-602,F-OSS-004,add_research_record
+PRD-402,dataspace-builder,публикуемый пакет,PRD-117,"Пакет, перечисленный в репозитории DataSpace CE.",S-587,F-OSS-005,add_research_record
+PRD-403,dataspace-app,публикуемый пакет,PRD-117,"Пакет, перечисленный в репозитории DataSpace CE.",S-587,F-OSS-006,add_research_record
+PRD-404,ru.sbertech.dataspace.sdk:pprb-client-bom,Maven BOM,PRD-117,Опубликованный пакет SDK DataSpace CE.,S-587,F-OSS-007,add_research_record
+PRD-405,Агент логирования от Сбера (Task Mining),распространяемый продукт,PRD-124,Отдельная карточка продукта для анализа действий; интеграция с Process Mining.,S-608;S-610,F-OSS-008,add_research_record
+PRD-406,Пилотный проект Процессной аналитики,профессиональная услуга,PRD-124,Пилот по цифровым следам силами привлечённых специалистов.,S-608,F-OSS-009,add_research_record
+PRD-407,Цифровой аудит Процессной аналитики,профессиональная услуга,PRD-124,Анализ бизнес-процессов с применением платформы и ML.,S-608,F-OSS-010,add_research_record
+PRD-408,AI-агент / AI-ассистент Process Mining,встроенная функция,PRD-124,Релиз SPM 2.10.21 описывает AI-агента и учёт токенов ассистента.,S-609,F-OSS-011,add_research_record
+PRD-409,ИИ-помощник Data Tracker,анонсированная встроенная функция,PRD-126,"Мультиагентная макроаналитика на базе GigaChat, по сообщению Сбера.",S-618;S-619,F-OSS-012,add_research_record
+PRD-410,SaluteJazz SDK,SDK внешнего продукта,PRD-129,"Интеграция видео в Android, iOS, Web, Electron.",S-627;S-626,F-OSS-013,add_research_record
+PRD-411,GitVerse Go SDK,SDK,PRD-114,Официальный Go-клиент публичного API GitVerse.,S-629;S-630,F-OSS-014,add_research_record
+PRD-412,GitVerse REST API Description,репозиторий спецификаций,PRD-114,OpenAPI 2.0 описания публичного API.,S-631,F-OSS-015,add_research_record
+PRD-413,ZAPP upstream Домклик,внешний исторический проект,PRD-123,"Исходный проект, развитие перенесено в форк СберТеха.",S-597;S-596,F-OSS-016,add_research_record
+PRD-414,Jazz Вебинар,функциональное предложение внешнего продукта,PRD-129,Отдельное название в меню платформы видеокоммуникаций.,S-628,F-OSS-017,add_research_record
+PRD-415,Jazz XR,функциональное предложение внешнего продукта,PRD-129,Отдельное название в меню платформы; историческая оферта упоминает 3D-модели.,S-628;S-626,F-OSS-018,add_research_record
+PRD-416,Панель администрирования Агента логирования,компонент внешнего продукта,PRD-405,"Веб-приложение управления лицензиями, конфигурацией и группами пользователей.",S-610,F-OSS-019,add_research_record
