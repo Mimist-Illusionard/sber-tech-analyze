@@ -1,0 +1,138 @@
+// TASK-002 rev2: upsert only specified concepts/relations, preserve all legacy IDs.
+var File = Java.type('java.io.File');
+var root = new File(__DIR__, '..').getCanonicalFile();
+function path(p) { return new File(root,p).getAbsolutePath(); }
+function read(p) { return String(java.nio.file.Files.readString(new File(p).toPath(),java.nio.charset.StandardCharsets.UTF_8)); }
+var cfg = JSON.parse(read(path('.runtime/task002-build.json')));
+var m = $.model.load(cfg.input);
+var objects = {}, mapping = [], failures = [];
+function kebab(s) { return s.replace(/([a-z0-9])([A-Z])/g,'$1-$2').toLowerCase(); }
+function byKey(key) {
+    var found=[];
+    m.find('*').forEach(function(o) { if(String(o.prop('ID'))===key) found.push(o); });
+    if(found.length>1) throw new Error('Duplicate research ID '+key);
+    return found.length ? found[0] : null;
+}
+function metadata(o,r) {
+    o.prop('ID',r.id); o.prop('Статус',r.status); o.prop('Источник',r.source_ids);
+    o.prop('Дата проверки',r.as_of); o.prop('Основание',r.rationale+'; утверждения: '+r.claim_ids);
+    o.prop('Состояние архитектуры',r.architecture_state); o.prop('Охват',r.scope);
+    o.prop('Утверждения',r.claim_ids); o.prop('Проверка источников','Аналитик: 2026-12-09; Codex: research/source-verification.csv');
+}
+cfg.elements.forEach(function(r) {
+    if(r.action==='defer') return;
+    var o=byKey(r.id), created=!o;
+    if(o && String(o.type)!==kebab(r.type)) throw new Error('Type collision '+r.id);
+    if(!o) o=m.createElement(kebab(r.type),r.name);
+    if(String(o.name)!==r.name) throw new Error('Name collision '+r.id);
+    metadata(o,r); objects[r.id]=o;
+    mapping.push({research_id:r.id,xml_id:String(o.id),type:r.type,name:r.name,created:created});
+});
+cfg.relationships.forEach(function(r) {
+    if(r.action==='defer') return;
+    var s=objects[r.source_id], t=objects[r.target_id], type=kebab(r.type);
+    if(!s||!t) throw new Error('Missing endpoint '+r.id);
+    if(!$.model.isAllowedRelationship(type,s.type,t.type)) {failures.push(r.id);return;}
+    var o=byKey(r.id),created=!o;
+    if(o && (String(o.type)!==type || String(o.source.id)!==String(s.id) || String(o.target.id)!==String(t.id))) throw new Error('Relation collision '+r.id);
+    if(!o) o=m.createRelationship(type,r.name,s,t);
+    metadata(o,r); objects[r.id]=o;
+    mapping.push({research_id:r.id,xml_id:String(o.id),type:r.type,name:r.name,source:r.source_id,target:r.target_id,created:created});
+});
+if(failures.length) throw new Error('Rejected by Archi metamodel: '+failures.join(', '));
+var folder=null;
+m.find('folder').forEach(function(f){if(String(f.prop('ID'))==='TASK002-VIEWS-ENTERPRISE')folder=f;});
+if(!folder)throw new Error('Run preparation before TASK-002 build');
+function makeView(key,name) {
+    var v=byKey(key);
+    if(!v)v=m.createArchimateView(name,folder);
+    if(String(v.name)!==name)throw new Error('View name collision');
+    metadata(v,{id:key,status:'P',source_ids:'ADR-003',as_of:'2026-12-09',rationale:'Решение о представлении; не TO-BE',claim_ids:'P-001;P-002',architecture_state:'AS-IS',scope:'Предприятие'});
+    return v;
+}
+function findOccurrence(v,id) {
+    var found=[];
+    m.find('#'+v.id).find().forEach(function(o){if(o.concept && String(o.concept.id)===id)found.push(o);});
+    if(found.length>1)throw new Error('Duplicate diagram occurrence '+id);
+    return found.length?found[0]:null;
+}
+function appearance(o,size) {o.fontName='Segoe UI';o.fontSize=size||12;return o;}
+function element(v,key,x,y,w,h,parent) {
+    var o=findOccurrence(v,String(objects[key].id));
+    if(!o)o=(parent||v).add(objects[key],x,y,w,h);
+    else {o.bounds={x:x,y:y,width:w,height:h};}
+    appearance(o); o.labelExpression='${property:ID} [${property:Статус}]\n${name}';
+    return o;
+}
+function decoration(v,key,type,x,y,w,h,text,size) {
+    var saved=JSON.parse(v.prop('TASK002-layout')||'{}');
+    var o=saved[key]?m.find('#'+saved[key]).first():null;
+    if(!o)o=v.createObject(type,x,y,w,h);
+    o.bounds={x:x,y:y,width:w,height:h};appearance(o,size);
+    if(type==='diagram-model-note')o.text=text;else o.name=text;
+    saved[key]=String(o.id);v.prop('TASK002-layout',JSON.stringify(saved));
+    return o;
+}
+function connect(v,r,figures) {
+    var rel=objects[r.id];if(!rel)return;
+    var c=findOccurrence(v,String(rel.id));
+    if(!c)c=v.add(rel,figures[r.source_id],figures[r.target_id]);
+    appearance(c,10);
+    var labels={
+        'REL-EA-001':'Дочерняя компания группы Сбербанк\n(доля и цепочка владения не установлены)',
+        'REL-CH-002':'Лицензия с правом\nсублицензирования;\nраспространение услуг',
+        'REL-CH-003':'Закупка лицензий\nчерез дистрибьютора',
+        'REL-CH-004':'Сублицензии и/или\nуслуги вендора',
+        'REL-CH-005':'[I] Специализация роли',
+        'REL-CH-010':'Принадлежит вендору',
+        'REL-CH-011':'Предоставляет\nправа использования',
+        'REL-CH-012':'Учётная запись\nдля доступа'};
+    if(labels[r.id])c.labelExpression=labels[r.id];
+}
+var ea=makeView('EA-01','EA-01. Контекст и границы предприятия');
+decoration(ea,'title','diagram-model-note',350,10,1450,70,'EA-01. Контекст и границы предприятия\nAS-IS · 09.12.2026 · юридическая граница исследования',18);
+var f={};
+f['EXT-001']=element(ea,'EXT-001',940,110,300,95);
+var boundary=element(ea,'GRP-001',350,280,1450,760);boundary.fillColor='#F0F6FC';boundary.textPosition=0;boundary.sendToBack();
+f['ENT-001']=element(ea,'ENT-001',585,325,300,110,boundary);
+['BF-001','BF-002','BF-003','BF-004'].forEach(function(k,i){f[k]=element(ea,k,45,105+i*160,320,100,boundary);});
+['BF-005','BF-006','BF-008','BF-009'].forEach(function(k,i){f[k]=element(ea,k,1085,105+i*160,320,100,boundary);});
+['ROLE-001','ROLE-002','ROLE-003'].forEach(function(k,i){f[k]=element(ea,k,35,390+i*230,270,105);});
+['ROLE-004','ROLE-005','ROLE-006'].forEach(function(k,i){f[k]=element(ea,k,1845,390+i*230,270,105);});
+cfg.relationships.filter(function(r){return r.view==='EA-01'&&r.action!=='defer';}).forEach(function(r){connect(ea,r,f);});
+decoration(ea,'legend','diagram-model-note',350,1090,1450,130,'F — факт конкретного утверждения; I — аналитический вывод; P — решение модели.\nВложенность в GRP-001 показывает охват, а не административное подчинение. Внешние роли показаны без недоказанных связей.\nBF-007 (заказная разработка) отложен. Дата AS-IS не подтверждает актуальность каждого исторического утверждения.',12);
+var ch=makeView('EA-01.1','EA-01.1. Партнёрский канал распространения продуктов');
+decoration(ch,'title','diagram-model-note',35,10,2000,70,'EA-01.1. Партнёрский канал распространения продуктов\nУсловия конкретной программы S-006 · не единственный канал продаж · AS-IS 09.12.2026',18);
+var g={};
+[['ENT-001',45],['ROLE-009',390],['ROLE-004',850],['ROLE-007',1310],['ROLE-008',1770]].forEach(function(a){g[a[0]]=element(ch,a[0],a[1],300,270,110);});
+g['ROLE-005']=element(ch,'ROLE-005',1310,110,270,100);
+var contracts=decoration(ch,'contracts','diagram-model-group',350,480,1700,420,'Договоры и права',12);contracts.fillColor='#FAF7EB';contracts.sendToBack();
+g['CT-001']=element(ch,'CT-001',740,535,350,110);
+g['CT-002']=element(ch,'CT-002',1660,535,350,110);
+g['BS-001']=element(ch,'BS-001',390,760,300,100);
+var cabinet=decoration(ch,'cabinet','diagram-model-group',25,665,310,465,'Личный кабинет',12);cabinet.fillColor='#EFF6FD';cabinet.sendToBack();
+g['APP-001']=element(ch,'APP-001',45,740,270,110);
+g['DO-001']=element(ch,'DO-001',45,990,270,110);
+g['BO-001']=element(ch,'BO-001',740,1000,350,110);
+g['BO-002']=element(ch,'BO-002',1200,1000,350,110);
+g['CT-003']=element(ch,'CT-003',1660,1000,350,110);
+cfg.relationships.filter(function(r){return r.view==='EA-01.1'&&r.action!=='defer';}).forEach(function(r){connect(ch,r,g);});
+decoration(ch,'legend','diagram-model-note',350,1190,1700,130,'Association — ненаправленная юридическая/смысловая связь, не последовательность действий.\nАвторизованный партнёр — специализация интегратора; это не два последовательных посредника.\nДоговоры типовые, конкретные сделки не утверждаются. BO-001, BO-002, CT-003 показаны без недоказанных связей.',12);
+var all=[];
+m.find('relationship').forEach(function(r){all.push({id:String(r.id),research_id:String(r.prop('ID')||''),allowed:$.model.isAllowedRelationship(r.type,r.source.type,r.target.type)});});
+if(all.some(function(r){return !r.allowed;}))throw new Error('Invalid relationship in complete model');
+m.save(cfg.output);
+var reload=$.model.load(cfg.output);
+if(String(reload.id)!==String(m.id))throw new Error('Reload failed');
+var exportedFiles=[];
+[ea,ch].forEach(function(v,i){
+    var base=new File(cfg.export_dir,i===0?'EA-01':'EA-01.1').getAbsolutePath();
+    $.model.renderViewToFile(v,base+'.png','PNG',{scale:1,margin:30});
+    $.model.renderViewToSVG(v,base+'.svg',{setViewBox:true,textAsShapes:false});
+    exportedFiles.push(base+'.png',base+'.svg');
+});
+$.fs.writeFile(cfg.receipt,JSON.stringify({status:'PASS',mapping:mapping,relationships:all,
+    views:[{id:String(ea.id),research_id:'EA-01'},{id:String(ch.id),research_id:'EA-01.1'}],
+    archiVersion:String($.process.release.archiVersion),jArchiVersion:String($.process.release.jArchiVersion),
+    loaded:true,saved:true,reloaded:true,exports:exportedFiles},null,2));
+console.log('TASK002_BUILD_OK: '+mapping.length+' concepts and relationships upserted');

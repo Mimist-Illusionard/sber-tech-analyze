@@ -1,0 +1,13 @@
+﻿id,type,name,action
+BS-001,BusinessService,Предоставление прав использования ПО,reuse_required
+BS-002,BusinessService,Предоставление среды совместной разработки,reuse_required
+BS-003,BusinessService,Развёртывание программных продуктов,reuse_required
+BS-004,BusinessService,Техническая поддержка,reuse_required
+ENT-001,BusinessActor,АО «СберТех»,reuse_required
+EXT-001,BusinessActor,ПАО «Сбербанк»,reuse_required
+ROLE-001,BusinessRole,Корпоративный заказчик,reuse_required
+ROLE-002,BusinessRole,Государственный заказчик,reuse_required
+ROLE-003,BusinessRole,Пользователь GitVerse,reuse_required
+ROLE-004,BusinessRole,Дистрибьютор,reuse_required
+ROLE-005,BusinessRole,Интегратор,reuse_required
+ROLE-006,BusinessRole,Технологический партнёр,reuse_required

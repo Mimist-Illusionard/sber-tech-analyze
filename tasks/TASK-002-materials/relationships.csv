@@ -1,0 +1,23 @@
+id,source_id,type,target_id,name,status,source_ids,claim_ids,rationale,as_of,architecture_state,scope,view,action
+REL-EA-001,EXT-001,AssociationRelationship,ENT-001,Дочерняя компания группы Сбербанк,F,S-012;S-013;S-014,F-002,Не утверждать непосредственное владение или долю,2026-12-09,AS-IS,Предприятие,EA-01,create_or_reuse
+REL-EA-002,ENT-001,AssignmentRelationship,BF-001,,F,S-002,F-004,Функция нормализована из направления деятельности,2026-12-09,AS-IS,Предприятие,EA-01,create_or_reuse
+REL-EA-003,ENT-001,AssignmentRelationship,BF-002,,F,S-002;S-011,F-007,Оператор платформы,2026-12-09,AS-IS,Предприятие,EA-01,create_or_reuse
+REL-EA-004,ENT-001,AssignmentRelationship,BF-003,,F,S-002;S-009,F-008,Предложение решений группы; не все собственные,2026-12-09,AS-IS,Предприятие,EA-01,create_or_reuse
+REL-EA-005,ENT-001,AssignmentRelationship,BF-004,,F,S-007,F-010,Подтверждено развёртывание; прочие операции уточнять,2026-12-09,AS-IS,Предприятие,EA-01,create_or_reuse
+REL-EA-006,ENT-001,AssignmentRelationship,BF-005,,F,S-007,F-009,Поддержка,2026-12-09,AS-IS,Предприятие,EA-01,create_or_reuse
+REL-EA-007,ENT-001,AssignmentRelationship,BF-006,,F,S-008,F-011,Профессиональные услуги,2026-12-09,AS-IS,Предприятие,EA-01,create_or_reuse
+REL-EA-008,ENT-001,AssignmentRelationship,BF-007,,H,S-008,F-012,Не подтверждена как отдельная услуга; отложить,2026-12-09,AS-IS,Предприятие,EA-01,defer
+REL-EA-009,ENT-001,AssignmentRelationship,BF-008,,I,S-004,I-002,Аналитическая группировка функций,2026-12-09,AS-IS,Предприятие,EA-01,create_or_reuse
+REL-EA-010,ENT-001,AssignmentRelationship,BF-009,,I,S-004,I-002,Аналитическая группировка функций,2026-12-09,AS-IS,Предприятие,EA-01,create_or_reuse
+REL-CH-001,ENT-001,AssignmentRelationship,ROLE-009,,F,S-006,F-014,п. 1.3,2026-12-09,AS-IS,Партнёрская программа,EA-01.1,create_or_reuse
+REL-CH-002,ROLE-009,AssociationRelationship,ROLE-004,Лицензия с правом сублицензирования и распространение услуг,F,S-006,F-018,п. 1.5,2026-12-09,AS-IS,Партнёрская программа,EA-01.1,create_or_reuse
+REL-CH-003,ROLE-004,AssociationRelationship,ROLE-007,Партнёр закупает лицензии через дистрибьютора,F,S-006,F-015,п. 2.2.3,2026-12-09,AS-IS,Партнёрская программа,EA-01.1,create_or_reuse
+REL-CH-004,ROLE-007,AssociationRelationship,ROLE-008,Сублицензии и/или услуги вендора,F,S-006,F-019,п. 1.7,2026-12-09,AS-IS,Партнёрская программа,EA-01.1,create_or_reuse
+REL-CH-005,ROLE-007,SpecializationRelationship,ROLE-005,,I,S-006,I-004,Авторизованный партнёр — специализированная роль интегратора; п. 1.8,2026-12-09,AS-IS,Партнёрская программа,EA-01.1,create_or_reuse
+REL-CH-006,ROLE-009,AssociationRelationship,CT-001,Сторона договора,F,S-006,F-018,п. 1.5,2026-12-09,AS-IS,Партнёрская программа,EA-01.1,create_or_reuse
+REL-CH-007,ROLE-004,AssociationRelationship,CT-001,Сторона договора,F,S-006,F-018,п. 1.5,2026-12-09,AS-IS,Партнёрская программа,EA-01.1,create_or_reuse
+REL-CH-008,ROLE-007,AssociationRelationship,CT-002,Сторона договора,F,S-006,F-019,п. 1.7,2026-12-09,AS-IS,Партнёрская программа,EA-01.1,create_or_reuse
+REL-CH-009,ROLE-008,AssociationRelationship,CT-002,Сторона договора,F,S-006,F-019,п. 1.7,2026-12-09,AS-IS,Партнёрская программа,EA-01.1,create_or_reuse
+REL-CH-010,ENT-001,AssociationRelationship,APP-001,Принадлежит вендору,F,S-006,F-016,п. 1.12,2026-12-09,AS-IS,Партнёрская программа,EA-01.1,create_or_reuse
+REL-CH-011,ROLE-009,AssociationRelationship,BS-001,Предоставляет права использования,F,S-005;S-006,F-013;F-018,"Лицензирование; связь смысловая, не процесс",2026-12-09,AS-IS,Партнёрская программа,EA-01.1,create_or_reuse
+REL-CH-012,APP-001,AssociationRelationship,DO-001,Учётная запись для доступа,F,S-006,F-020,п. 1.15,2026-12-09,AS-IS,Партнёрская программа,EA-01.1,create_or_reuse

@@ -1,0 +1,1068 @@
+{
+  "checked": 118,
+  "rejected": [],
+  "relationships": [
+    {
+      "id": "REL-MOT-001",
+      "type": "InfluenceRelationship",
+      "source": "MOT-G-01",
+      "source_type": "Goal",
+      "target": "MOT-G-00",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-002",
+      "type": "AssociationRelationship",
+      "source": "ST-001",
+      "source_type": "Stakeholder",
+      "target": "MOT-D-01",
+      "target_type": "Driver",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-003",
+      "type": "AssociationRelationship",
+      "source": "ST-004",
+      "source_type": "Stakeholder",
+      "target": "MOT-D-01",
+      "target_type": "Driver",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-004",
+      "type": "AssociationRelationship",
+      "source": "ST-005",
+      "source_type": "Stakeholder",
+      "target": "MOT-D-01",
+      "target_type": "Driver",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-005",
+      "type": "AssociationRelationship",
+      "source": "MOT-D-01",
+      "source_type": "Driver",
+      "target": "MOT-A-01",
+      "target_type": "Assessment",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-006",
+      "type": "InfluenceRelationship",
+      "source": "MOT-D-01",
+      "source_type": "Driver",
+      "target": "MOT-G-01",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-007",
+      "type": "InfluenceRelationship",
+      "source": "MOT-A-01",
+      "source_type": "Assessment",
+      "target": "MOT-G-01",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-008",
+      "type": "InfluenceRelationship",
+      "source": "MOT-C-01",
+      "source_type": "CourseOfAction",
+      "target": "MOT-G-01",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-009",
+      "type": "RealizationRelationship",
+      "source": "MOT-O-01",
+      "source_type": "Outcome",
+      "target": "MOT-G-01",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-010",
+      "type": "InfluenceRelationship",
+      "source": "BF-001",
+      "source_type": "BusinessFunction",
+      "target": "MOT-G-01",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-011",
+      "type": "InfluenceRelationship",
+      "source": "BF-004",
+      "source_type": "BusinessFunction",
+      "target": "MOT-G-01",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-012",
+      "type": "InfluenceRelationship",
+      "source": "MOT-G-02",
+      "source_type": "Goal",
+      "target": "MOT-G-00",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-013",
+      "type": "AssociationRelationship",
+      "source": "ST-004",
+      "source_type": "Stakeholder",
+      "target": "MOT-D-02",
+      "target_type": "Driver",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-014",
+      "type": "AssociationRelationship",
+      "source": "ST-014",
+      "source_type": "Stakeholder",
+      "target": "MOT-D-02",
+      "target_type": "Driver",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-015",
+      "type": "AssociationRelationship",
+      "source": "ST-015",
+      "source_type": "Stakeholder",
+      "target": "MOT-D-02",
+      "target_type": "Driver",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-016",
+      "type": "AssociationRelationship",
+      "source": "MOT-D-02",
+      "source_type": "Driver",
+      "target": "MOT-A-02",
+      "target_type": "Assessment",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-017",
+      "type": "InfluenceRelationship",
+      "source": "MOT-D-02",
+      "source_type": "Driver",
+      "target": "MOT-G-02",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-018",
+      "type": "InfluenceRelationship",
+      "source": "MOT-A-02",
+      "source_type": "Assessment",
+      "target": "MOT-G-02",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-019",
+      "type": "InfluenceRelationship",
+      "source": "MOT-C-02",
+      "source_type": "CourseOfAction",
+      "target": "MOT-G-02",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-020",
+      "type": "RealizationRelationship",
+      "source": "MOT-O-02",
+      "source_type": "Outcome",
+      "target": "MOT-G-02",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-021",
+      "type": "InfluenceRelationship",
+      "source": "BF-001",
+      "source_type": "BusinessFunction",
+      "target": "MOT-G-02",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-022",
+      "type": "InfluenceRelationship",
+      "source": "BF-004",
+      "source_type": "BusinessFunction",
+      "target": "MOT-G-02",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-023",
+      "type": "InfluenceRelationship",
+      "source": "MOT-G-03",
+      "source_type": "Goal",
+      "target": "MOT-G-00",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-024",
+      "type": "AssociationRelationship",
+      "source": "ST-002",
+      "source_type": "Stakeholder",
+      "target": "MOT-D-03",
+      "target_type": "Driver",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-025",
+      "type": "AssociationRelationship",
+      "source": "ST-015",
+      "source_type": "Stakeholder",
+      "target": "MOT-D-03",
+      "target_type": "Driver",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-026",
+      "type": "AssociationRelationship",
+      "source": "ST-007",
+      "source_type": "Stakeholder",
+      "target": "MOT-D-03",
+      "target_type": "Driver",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-027",
+      "type": "AssociationRelationship",
+      "source": "ST-008",
+      "source_type": "Stakeholder",
+      "target": "MOT-D-03",
+      "target_type": "Driver",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-028",
+      "type": "AssociationRelationship",
+      "source": "MOT-D-03",
+      "source_type": "Driver",
+      "target": "MOT-A-03",
+      "target_type": "Assessment",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-029",
+      "type": "InfluenceRelationship",
+      "source": "MOT-D-03",
+      "source_type": "Driver",
+      "target": "MOT-G-03",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-030",
+      "type": "InfluenceRelationship",
+      "source": "MOT-A-03",
+      "source_type": "Assessment",
+      "target": "MOT-G-03",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-031",
+      "type": "InfluenceRelationship",
+      "source": "MOT-C-03",
+      "source_type": "CourseOfAction",
+      "target": "MOT-G-03",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-032",
+      "type": "RealizationRelationship",
+      "source": "MOT-O-03",
+      "source_type": "Outcome",
+      "target": "MOT-G-03",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-033",
+      "type": "InfluenceRelationship",
+      "source": "BF-001",
+      "source_type": "BusinessFunction",
+      "target": "MOT-G-03",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-034",
+      "type": "InfluenceRelationship",
+      "source": "BF-003",
+      "source_type": "BusinessFunction",
+      "target": "MOT-G-03",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-035",
+      "type": "InfluenceRelationship",
+      "source": "BF-005",
+      "source_type": "BusinessFunction",
+      "target": "MOT-G-03",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-036",
+      "type": "InfluenceRelationship",
+      "source": "MOT-G-04",
+      "source_type": "Goal",
+      "target": "MOT-G-00",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-037",
+      "type": "AssociationRelationship",
+      "source": "ST-001",
+      "source_type": "Stakeholder",
+      "target": "MOT-D-04",
+      "target_type": "Driver",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-038",
+      "type": "AssociationRelationship",
+      "source": "ST-004",
+      "source_type": "Stakeholder",
+      "target": "MOT-D-04",
+      "target_type": "Driver",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-039",
+      "type": "AssociationRelationship",
+      "source": "ST-017",
+      "source_type": "Stakeholder",
+      "target": "MOT-D-04",
+      "target_type": "Driver",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-040",
+      "type": "AssociationRelationship",
+      "source": "ST-020",
+      "source_type": "Stakeholder",
+      "target": "MOT-D-04",
+      "target_type": "Driver",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-041",
+      "type": "AssociationRelationship",
+      "source": "MOT-D-04",
+      "source_type": "Driver",
+      "target": "MOT-A-04",
+      "target_type": "Assessment",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-042",
+      "type": "InfluenceRelationship",
+      "source": "MOT-D-04",
+      "source_type": "Driver",
+      "target": "MOT-G-04",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-043",
+      "type": "InfluenceRelationship",
+      "source": "MOT-A-04",
+      "source_type": "Assessment",
+      "target": "MOT-G-04",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-044",
+      "type": "InfluenceRelationship",
+      "source": "MOT-C-04",
+      "source_type": "CourseOfAction",
+      "target": "MOT-G-04",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-045",
+      "type": "RealizationRelationship",
+      "source": "MOT-O-04",
+      "source_type": "Outcome",
+      "target": "MOT-G-04",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-046",
+      "type": "InfluenceRelationship",
+      "source": "BF-001",
+      "source_type": "BusinessFunction",
+      "target": "MOT-G-04",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-047",
+      "type": "InfluenceRelationship",
+      "source": "BF-005",
+      "source_type": "BusinessFunction",
+      "target": "MOT-G-04",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-048",
+      "type": "InfluenceRelationship",
+      "source": "MOT-G-05",
+      "source_type": "Goal",
+      "target": "MOT-G-00",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-049",
+      "type": "AssociationRelationship",
+      "source": "ST-018",
+      "source_type": "Stakeholder",
+      "target": "MOT-D-05",
+      "target_type": "Driver",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-050",
+      "type": "AssociationRelationship",
+      "source": "ST-004",
+      "source_type": "Stakeholder",
+      "target": "MOT-D-05",
+      "target_type": "Driver",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-051",
+      "type": "AssociationRelationship",
+      "source": "ST-010",
+      "source_type": "Stakeholder",
+      "target": "MOT-D-05",
+      "target_type": "Driver",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-052",
+      "type": "AssociationRelationship",
+      "source": "MOT-D-05",
+      "source_type": "Driver",
+      "target": "MOT-A-05",
+      "target_type": "Assessment",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-053",
+      "type": "InfluenceRelationship",
+      "source": "MOT-D-05",
+      "source_type": "Driver",
+      "target": "MOT-G-05",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-054",
+      "type": "InfluenceRelationship",
+      "source": "MOT-A-05",
+      "source_type": "Assessment",
+      "target": "MOT-G-05",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-055",
+      "type": "InfluenceRelationship",
+      "source": "MOT-C-05",
+      "source_type": "CourseOfAction",
+      "target": "MOT-G-05",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-056",
+      "type": "RealizationRelationship",
+      "source": "MOT-O-05",
+      "source_type": "Outcome",
+      "target": "MOT-G-05",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-057",
+      "type": "InfluenceRelationship",
+      "source": "BF-001",
+      "source_type": "BusinessFunction",
+      "target": "MOT-G-05",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-058",
+      "type": "InfluenceRelationship",
+      "source": "BF-005",
+      "source_type": "BusinessFunction",
+      "target": "MOT-G-05",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-059",
+      "type": "InfluenceRelationship",
+      "source": "MOT-G-06",
+      "source_type": "Goal",
+      "target": "MOT-G-00",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-060",
+      "type": "AssociationRelationship",
+      "source": "ST-003",
+      "source_type": "Stakeholder",
+      "target": "MOT-D-06",
+      "target_type": "Driver",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-061",
+      "type": "AssociationRelationship",
+      "source": "ST-014",
+      "source_type": "Stakeholder",
+      "target": "MOT-D-06",
+      "target_type": "Driver",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-062",
+      "type": "AssociationRelationship",
+      "source": "ST-019",
+      "source_type": "Stakeholder",
+      "target": "MOT-D-06",
+      "target_type": "Driver",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-063",
+      "type": "AssociationRelationship",
+      "source": "ST-004",
+      "source_type": "Stakeholder",
+      "target": "MOT-D-06",
+      "target_type": "Driver",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-064",
+      "type": "AssociationRelationship",
+      "source": "MOT-D-06",
+      "source_type": "Driver",
+      "target": "MOT-A-06",
+      "target_type": "Assessment",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-065",
+      "type": "InfluenceRelationship",
+      "source": "MOT-D-06",
+      "source_type": "Driver",
+      "target": "MOT-G-06",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-066",
+      "type": "InfluenceRelationship",
+      "source": "MOT-A-06",
+      "source_type": "Assessment",
+      "target": "MOT-G-06",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-067",
+      "type": "InfluenceRelationship",
+      "source": "MOT-C-06",
+      "source_type": "CourseOfAction",
+      "target": "MOT-G-06",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-068",
+      "type": "RealizationRelationship",
+      "source": "MOT-O-06",
+      "source_type": "Outcome",
+      "target": "MOT-G-06",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-069",
+      "type": "InfluenceRelationship",
+      "source": "BF-001",
+      "source_type": "BusinessFunction",
+      "target": "MOT-G-06",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-070",
+      "type": "InfluenceRelationship",
+      "source": "BF-002",
+      "source_type": "BusinessFunction",
+      "target": "MOT-G-06",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-071",
+      "type": "InfluenceRelationship",
+      "source": "MOT-G-07",
+      "source_type": "Goal",
+      "target": "MOT-G-00",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-072",
+      "type": "AssociationRelationship",
+      "source": "ST-006",
+      "source_type": "Stakeholder",
+      "target": "MOT-D-07",
+      "target_type": "Driver",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-073",
+      "type": "AssociationRelationship",
+      "source": "ST-012",
+      "source_type": "Stakeholder",
+      "target": "MOT-D-07",
+      "target_type": "Driver",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-074",
+      "type": "AssociationRelationship",
+      "source": "ST-003",
+      "source_type": "Stakeholder",
+      "target": "MOT-D-07",
+      "target_type": "Driver",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-075",
+      "type": "AssociationRelationship",
+      "source": "MOT-D-07",
+      "source_type": "Driver",
+      "target": "MOT-A-07",
+      "target_type": "Assessment",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-076",
+      "type": "InfluenceRelationship",
+      "source": "MOT-D-07",
+      "source_type": "Driver",
+      "target": "MOT-G-07",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-077",
+      "type": "InfluenceRelationship",
+      "source": "MOT-A-07",
+      "source_type": "Assessment",
+      "target": "MOT-G-07",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-078",
+      "type": "InfluenceRelationship",
+      "source": "MOT-C-07",
+      "source_type": "CourseOfAction",
+      "target": "MOT-G-07",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-079",
+      "type": "RealizationRelationship",
+      "source": "MOT-O-07",
+      "source_type": "Outcome",
+      "target": "MOT-G-07",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-080",
+      "type": "InfluenceRelationship",
+      "source": "BF-002",
+      "source_type": "BusinessFunction",
+      "target": "MOT-G-07",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-081",
+      "type": "InfluenceRelationship",
+      "source": "MOT-G-08",
+      "source_type": "Goal",
+      "target": "MOT-G-00",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-082",
+      "type": "AssociationRelationship",
+      "source": "ST-008",
+      "source_type": "Stakeholder",
+      "target": "MOT-D-08",
+      "target_type": "Driver",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-083",
+      "type": "AssociationRelationship",
+      "source": "ST-009",
+      "source_type": "Stakeholder",
+      "target": "MOT-D-08",
+      "target_type": "Driver",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-084",
+      "type": "AssociationRelationship",
+      "source": "ST-007",
+      "source_type": "Stakeholder",
+      "target": "MOT-D-08",
+      "target_type": "Driver",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-085",
+      "type": "AssociationRelationship",
+      "source": "ST-015",
+      "source_type": "Stakeholder",
+      "target": "MOT-D-08",
+      "target_type": "Driver",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-086",
+      "type": "AssociationRelationship",
+      "source": "MOT-D-08",
+      "source_type": "Driver",
+      "target": "MOT-A-08",
+      "target_type": "Assessment",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-087",
+      "type": "InfluenceRelationship",
+      "source": "MOT-D-08",
+      "source_type": "Driver",
+      "target": "MOT-G-08",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-088",
+      "type": "InfluenceRelationship",
+      "source": "MOT-A-08",
+      "source_type": "Assessment",
+      "target": "MOT-G-08",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-089",
+      "type": "InfluenceRelationship",
+      "source": "MOT-C-08",
+      "source_type": "CourseOfAction",
+      "target": "MOT-G-08",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-090",
+      "type": "RealizationRelationship",
+      "source": "MOT-O-08",
+      "source_type": "Outcome",
+      "target": "MOT-G-08",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-091",
+      "type": "InfluenceRelationship",
+      "source": "BF-003",
+      "source_type": "BusinessFunction",
+      "target": "MOT-G-08",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-092",
+      "type": "InfluenceRelationship",
+      "source": "BF-004",
+      "source_type": "BusinessFunction",
+      "target": "MOT-G-08",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-093",
+      "type": "InfluenceRelationship",
+      "source": "BF-006",
+      "source_type": "BusinessFunction",
+      "target": "MOT-G-08",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-094",
+      "type": "InfluenceRelationship",
+      "source": "MOT-G-09",
+      "source_type": "Goal",
+      "target": "MOT-G-00",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-095",
+      "type": "AssociationRelationship",
+      "source": "ST-011",
+      "source_type": "Stakeholder",
+      "target": "MOT-D-09",
+      "target_type": "Driver",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-096",
+      "type": "AssociationRelationship",
+      "source": "ST-022",
+      "source_type": "Stakeholder",
+      "target": "MOT-D-09",
+      "target_type": "Driver",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-097",
+      "type": "AssociationRelationship",
+      "source": "ST-003",
+      "source_type": "Stakeholder",
+      "target": "MOT-D-09",
+      "target_type": "Driver",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-098",
+      "type": "AssociationRelationship",
+      "source": "MOT-D-09",
+      "source_type": "Driver",
+      "target": "MOT-A-09",
+      "target_type": "Assessment",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-099",
+      "type": "InfluenceRelationship",
+      "source": "MOT-D-09",
+      "source_type": "Driver",
+      "target": "MOT-G-09",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-100",
+      "type": "InfluenceRelationship",
+      "source": "MOT-A-09",
+      "source_type": "Assessment",
+      "target": "MOT-G-09",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-101",
+      "type": "InfluenceRelationship",
+      "source": "MOT-C-09",
+      "source_type": "CourseOfAction",
+      "target": "MOT-G-09",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-102",
+      "type": "RealizationRelationship",
+      "source": "MOT-O-09",
+      "source_type": "Outcome",
+      "target": "MOT-G-09",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-103",
+      "type": "InfluenceRelationship",
+      "source": "MOT-PR-01",
+      "source_type": "Principle",
+      "target": "MOT-G-03",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-104",
+      "type": "InfluenceRelationship",
+      "source": "MOT-PR-02",
+      "source_type": "Principle",
+      "target": "MOT-G-07",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-105",
+      "type": "InfluenceRelationship",
+      "source": "MOT-PR-03",
+      "source_type": "Principle",
+      "target": "MOT-G-04",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-106",
+      "type": "InfluenceRelationship",
+      "source": "MOT-PR-04",
+      "source_type": "Principle",
+      "target": "MOT-G-05",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-107",
+      "type": "InfluenceRelationship",
+      "source": "MOT-PR-05",
+      "source_type": "Principle",
+      "target": "MOT-G-02",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-108",
+      "type": "InfluenceRelationship",
+      "source": "MOT-RQ-01",
+      "source_type": "Requirement",
+      "target": "MOT-G-01",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-109",
+      "type": "InfluenceRelationship",
+      "source": "MOT-RQ-02",
+      "source_type": "Requirement",
+      "target": "MOT-G-02",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-110",
+      "type": "InfluenceRelationship",
+      "source": "MOT-RQ-03",
+      "source_type": "Requirement",
+      "target": "MOT-G-04",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-111",
+      "type": "InfluenceRelationship",
+      "source": "MOT-RQ-04",
+      "source_type": "Requirement",
+      "target": "MOT-G-05",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-112",
+      "type": "InfluenceRelationship",
+      "source": "MOT-RQ-05",
+      "source_type": "Requirement",
+      "target": "MOT-G-06",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-113",
+      "type": "InfluenceRelationship",
+      "source": "MOT-RQ-06",
+      "source_type": "Requirement",
+      "target": "MOT-G-07",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-114",
+      "type": "InfluenceRelationship",
+      "source": "MOT-CT-01",
+      "source_type": "Constraint",
+      "target": "MOT-G-05",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-115",
+      "type": "InfluenceRelationship",
+      "source": "MOT-CT-02",
+      "source_type": "Constraint",
+      "target": "MOT-G-05",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-116",
+      "type": "InfluenceRelationship",
+      "source": "MOT-OBS-01",
+      "source_type": "Outcome",
+      "target": "MOT-G-02",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-117",
+      "type": "InfluenceRelationship",
+      "source": "MOT-OBS-02",
+      "source_type": "Outcome",
+      "target": "MOT-G-03",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-118",
+      "type": "InfluenceRelationship",
+      "source": "MOT-OBS-03",
+      "source_type": "Outcome",
+      "target": "MOT-G-05",
+      "target_type": "Goal",
+      "allowed": true
+    }
+  ]
+}

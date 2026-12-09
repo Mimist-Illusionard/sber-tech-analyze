@@ -1,0 +1,4511 @@
+{
+  "status": "PASS",
+  "working_sha256": "a62d42b0214b4f114a00dd4b37d6c7074901cd8a4c33d0461461c00d0af0eaee",
+  "baseline_sha256": "f062620653376db8c32ed75df88fd7850baa99d969773cfc5ca546037ca1e765",
+  "checkpoint_sha256": "8b80959f4604de11f4c2768c983c5e6d8c42d721157ec0ee0743a65b97cdc259",
+  "backup": {
+    "source": "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\models\\sbertech.archimate",
+    "sha256": "a62d42b0214b4f114a00dd4b37d6c7074901cd8a4c33d0461461c00d0af0eaee",
+    "bytes": 964005,
+    "backup": "backups\\a62d42b0214b4f114a00dd4b37d6c7074901cd8a4c33d0461461c00d0af0eaee.archimate"
+  },
+  "counts": {
+    "elements": 284,
+    "relationships": 379,
+    "views": 31
+  },
+  "previous_objects_preserved": 502,
+  "previous_views_preserved": 19,
+  "dependencies": [
+    {
+      "id": "BF-001",
+      "type": "BusinessFunction",
+      "name": "Разработка и развитие Platform V",
+      "action": "reuse_required",
+      "xml_id": "id-901ae910ec604693b87a97a20c5bcc03"
+    },
+    {
+      "id": "BF-002",
+      "type": "BusinessFunction",
+      "name": "Эксплуатация GitVerse",
+      "action": "reuse_required",
+      "xml_id": "id-e2a5d8d0bbc04cac958d39d89d0ebdbb"
+    },
+    {
+      "id": "BF-003",
+      "type": "BusinessFunction",
+      "name": "Дистрибуция решений группы Сбер",
+      "action": "reuse_required",
+      "xml_id": "id-23b794bb16ff446e9907687cf98d312b"
+    },
+    {
+      "id": "BF-004",
+      "type": "BusinessFunction",
+      "name": "Внедрение программных продуктов",
+      "action": "reuse_required",
+      "xml_id": "id-18f602fe5dc44836b82a731acd8af73f"
+    },
+    {
+      "id": "BF-005",
+      "type": "BusinessFunction",
+      "name": "Техническое сопровождение",
+      "action": "reuse_required",
+      "xml_id": "id-fa77f23160ae4b08b0f5030436d30fc8"
+    },
+    {
+      "id": "BF-006",
+      "type": "BusinessFunction",
+      "name": "Архитектурный консалтинг",
+      "action": "reuse_required",
+      "xml_id": "id-415320104c6e41b0ba1e72de4fe476da"
+    },
+    {
+      "id": "ST-001",
+      "type": "Stakeholder",
+      "name": "ПАО «Сбербанк» — материнская организация",
+      "action": "reuse_required",
+      "xml_id": "id-771d7ceb2c73474b9a8ee80d23eabe05"
+    },
+    {
+      "id": "ST-002",
+      "type": "Stakeholder",
+      "name": "Руководство СберТеха",
+      "action": "reuse_required",
+      "xml_id": "id-c4a5c55ccbb44f49ae6e38ed5cbe5501"
+    },
+    {
+      "id": "ST-003",
+      "type": "Stakeholder",
+      "name": "Инженерные и продуктовые команды",
+      "action": "reuse_required",
+      "xml_id": "id-a522ec7309d24af98604fdb45e72fe46"
+    },
+    {
+      "id": "ST-004",
+      "type": "Stakeholder",
+      "name": "Корпоративные заказчики",
+      "action": "reuse_required",
+      "xml_id": "id-77713fcff7b644ceb6e872180e344428"
+    },
+    {
+      "id": "ST-005",
+      "type": "Stakeholder",
+      "name": "Государственные заказчики",
+      "action": "reuse_required",
+      "xml_id": "id-ef1f96ae7fc54daba902da2da52585bb"
+    },
+    {
+      "id": "ST-006",
+      "type": "Stakeholder",
+      "name": "Пользователи GitVerse",
+      "action": "reuse_required",
+      "xml_id": "id-174f03bd55434b4a89a958200051ff0b"
+    },
+    {
+      "id": "ST-007",
+      "type": "Stakeholder",
+      "name": "Дистрибьюторы",
+      "action": "reuse_required",
+      "xml_id": "id-5541b730606649fe874532f70272f5a2"
+    },
+    {
+      "id": "ST-008",
+      "type": "Stakeholder",
+      "name": "Интеграторы и авторизованные партнёры",
+      "action": "reuse_required",
+      "xml_id": "id-94e975605cc144f49d68152be08a8886"
+    },
+    {
+      "id": "ST-009",
+      "type": "Stakeholder",
+      "name": "Технологические партнёры",
+      "action": "reuse_required",
+      "xml_id": "id-c79871d11ca2456084b28a0ee49c8737"
+    },
+    {
+      "id": "ST-010",
+      "type": "Stakeholder",
+      "name": "Органы регулирования и сертификации",
+      "action": "reuse_required",
+      "xml_id": "id-b05b8b3fae2845609ae4c9b0461b3776"
+    },
+    {
+      "id": "ST-011",
+      "type": "Stakeholder",
+      "name": "Вузы и обучающиеся",
+      "action": "reuse_required",
+      "xml_id": "id-8ab543d3efdb49a0abf74886c3633d2d"
+    },
+    {
+      "id": "ST-012",
+      "type": "Stakeholder",
+      "name": "Open Source разработчики",
+      "action": "reuse_required",
+      "xml_id": "id-8a03ef1423864366a54a5e7c3e060292"
+    },
+    {
+      "id": "ST-014",
+      "type": "Stakeholder",
+      "name": "Директор производства Platform V",
+      "action": "reuse_required",
+      "xml_id": "id-bc0a8e995867487f964d92402a8d2255"
+    },
+    {
+      "id": "ST-015",
+      "type": "Stakeholder",
+      "name": "Директор по развитию Platform V",
+      "action": "reuse_required",
+      "xml_id": "id-89c0ed541396433eadf4f9ccb7ecf9f8"
+    },
+    {
+      "id": "ST-017",
+      "type": "Stakeholder",
+      "name": "Директор центра архитектуры платформы",
+      "action": "reuse_required",
+      "xml_id": "id-2c35f5e1ffd446ac9a33a90b25ee4a32"
+    },
+    {
+      "id": "ST-018",
+      "type": "Stakeholder",
+      "name": "Директор по кибербезопасности",
+      "action": "reuse_required",
+      "xml_id": "id-70027118e2d549679689300c65dea460"
+    },
+    {
+      "id": "ST-019",
+      "type": "Stakeholder",
+      "name": "Лидер направления GitVerse",
+      "action": "reuse_required",
+      "xml_id": "id-46cc29a8fb7a4f6abee9349e753c024d"
+    },
+    {
+      "id": "ST-020",
+      "type": "Stakeholder",
+      "name": "CTO",
+      "action": "reuse_required",
+      "xml_id": "id-4227a1e90b6b4da1b76ba2805c1becb1"
+    },
+    {
+      "id": "ST-022",
+      "type": "Stakeholder",
+      "name": "Бизнес-партнёр по развитию команд",
+      "action": "reuse_required",
+      "xml_id": "id-7dbac099717e4126ac87b0b0fc00d1fc"
+    }
+  ],
+  "blocked": [],
+  "source_conflicts": [],
+  "claim_conflicts": [],
+  "new_violations": [],
+  "overall_validation": "FAIL",
+  "historical_errors": 21,
+  "historical_warnings": 284,
+  "registry_counts": {
+    "sources": 57,
+    "claims": 395
+  },
+  "accumulative_counts": {
+    "product-discovery.csv": 52,
+    "organization-discovery.csv": 4
+  },
+  "accumulative_mapping": {
+    "product-discovery.csv": {
+      "DISC-004-001": "DISC-004-001",
+      "DISC-004-002": "DISC-004-002",
+      "DISC-004-003": "DISC-004-003",
+      "DISC-004-004": "DISC-004-004",
+      "DISC-004-005": "DISC-004-005",
+      "DISC-004-006": "DISC-004-006",
+      "DISC-004-007": "DISC-004-007",
+      "DISC-004-008": "DISC-004-008",
+      "DISC-004-009": "DISC-004-009",
+      "DISC-004-010": "DISC-004-010",
+      "DISC-004-011": "DISC-004-011",
+      "DISC-004-012": "DISC-004-012",
+      "DISC-004-013": "DISC-004-013"
+    },
+    "organization-discovery.csv": {
+      "ORG-DISC-004-001": "ORG-DISC-004-001",
+      "ORG-DISC-004-002": "ORG-DISC-004-002",
+      "ORG-DISC-004-003": "ORG-DISC-004-003",
+      "ORG-DISC-004-004": "ORG-DISC-004-004"
+    }
+  },
+  "byte_identical_to_previous_run": true,
+  "view_plans": [
+    {
+      "id": "EA-03",
+      "title": "Миссия и стратегические цели",
+      "width": 2920,
+      "footer": 1820,
+      "notes": [
+        {
+          "slot": "values",
+          "text": "Публичные корпоративные установки (F-083, S-002): «Всё для клиента», «Стремление к совершенству», «Взгляд в будущее».\nЭто не новые Value ArchiMate. Девять целей ниже — аналитическое разбиение, не утверждённая корпоративная карта.",
+          "rect": [
+            30,
+            145,
+            2800,
+            105
+          ],
+          "size": 13
+        }
+      ],
+      "cards": [
+        {
+          "slot": "root",
+          "key": "MOT-G-00",
+          "rect": [
+            1160,
+            300,
+            520,
+            170
+          ]
+        },
+        {
+          "slot": "goal:MOT-G-01",
+          "key": "MOT-G-01",
+          "rect": [
+            60,
+            650,
+            520,
+            170
+          ]
+        },
+        {
+          "slot": "goal:MOT-G-02",
+          "key": "MOT-G-02",
+          "rect": [
+            1090,
+            650,
+            520,
+            170
+          ]
+        },
+        {
+          "slot": "goal:MOT-G-03",
+          "key": "MOT-G-03",
+          "rect": [
+            2120,
+            650,
+            520,
+            170
+          ]
+        },
+        {
+          "slot": "goal:MOT-G-04",
+          "key": "MOT-G-04",
+          "rect": [
+            60,
+            1000,
+            520,
+            170
+          ]
+        },
+        {
+          "slot": "goal:MOT-G-05",
+          "key": "MOT-G-05",
+          "rect": [
+            1090,
+            1000,
+            520,
+            170
+          ]
+        },
+        {
+          "slot": "goal:MOT-G-06",
+          "key": "MOT-G-06",
+          "rect": [
+            2120,
+            1000,
+            520,
+            170
+          ]
+        },
+        {
+          "slot": "goal:MOT-G-07",
+          "key": "MOT-G-07",
+          "rect": [
+            60,
+            1350,
+            520,
+            170
+          ]
+        },
+        {
+          "slot": "goal:MOT-G-08",
+          "key": "MOT-G-08",
+          "rect": [
+            1090,
+            1350,
+            520,
+            170
+          ]
+        },
+        {
+          "slot": "goal:MOT-G-09",
+          "key": "MOT-G-09",
+          "rect": [
+            2120,
+            1350,
+            520,
+            170
+          ]
+        }
+      ],
+      "links": [
+        {
+          "id": "REL-MOT-001",
+          "source_slot": "goal:MOT-G-01",
+          "target_slot": "root",
+          "route": [
+            [
+              670,
+              735
+            ],
+            [
+              670,
+              520
+            ],
+            [
+              1420,
+              520
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-012",
+          "source_slot": "goal:MOT-G-02",
+          "target_slot": "root",
+          "route": [
+            [
+              1700,
+              735
+            ],
+            [
+              1700,
+              520
+            ],
+            [
+              1420,
+              520
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-023",
+          "source_slot": "goal:MOT-G-03",
+          "target_slot": "root",
+          "route": [
+            [
+              2730,
+              735
+            ],
+            [
+              2730,
+              520
+            ],
+            [
+              1420,
+              520
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-036",
+          "source_slot": "goal:MOT-G-04",
+          "target_slot": "root",
+          "route": [
+            [
+              705,
+              1085
+            ],
+            [
+              705,
+              550
+            ],
+            [
+              1420,
+              550
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-048",
+          "source_slot": "goal:MOT-G-05",
+          "target_slot": "root",
+          "route": [
+            [
+              1735,
+              1085
+            ],
+            [
+              1735,
+              550
+            ],
+            [
+              1420,
+              550
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-059",
+          "source_slot": "goal:MOT-G-06",
+          "target_slot": "root",
+          "route": [
+            [
+              2765,
+              1085
+            ],
+            [
+              2765,
+              550
+            ],
+            [
+              1420,
+              550
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-071",
+          "source_slot": "goal:MOT-G-07",
+          "target_slot": "root",
+          "route": [
+            [
+              740,
+              1435
+            ],
+            [
+              740,
+              580
+            ],
+            [
+              1420,
+              580
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-081",
+          "source_slot": "goal:MOT-G-08",
+          "target_slot": "root",
+          "route": [
+            [
+              1770,
+              1435
+            ],
+            [
+              1770,
+              580
+            ],
+            [
+              1420,
+              580
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-094",
+          "source_slot": "goal:MOT-G-09",
+          "target_slot": "root",
+          "route": [
+            [
+              2800,
+              1435
+            ],
+            [
+              2800,
+              580
+            ],
+            [
+              1420,
+              580
+            ]
+          ]
+        }
+      ],
+      "warning": "Повторные карточки с одним ID ссылаются на один семантический объект."
+    },
+    {
+      "id": "EA-03.1",
+      "title": "Стейкхолдеры и драйверы",
+      "width": 3750,
+      "footer": 2200,
+      "notes": [
+        {
+          "slot": "theme:01",
+          "text": "01. Технологическая независимость",
+          "rect": [
+            40,
+            160,
+            1190,
+            55
+          ],
+          "size": 13
+        },
+        {
+          "slot": "theme:02",
+          "text": "02. Клиентская эффективность",
+          "rect": [
+            1290,
+            160,
+            1190,
+            55
+          ],
+          "size": 13
+        },
+        {
+          "slot": "theme:03",
+          "text": "03. Коммерциализация",
+          "rect": [
+            2540,
+            160,
+            1190,
+            55
+          ],
+          "size": 13
+        },
+        {
+          "slot": "theme:04",
+          "text": "04. Надёжность",
+          "rect": [
+            40,
+            810,
+            1190,
+            55
+          ],
+          "size": 13
+        },
+        {
+          "slot": "theme:05",
+          "text": "05. Безопасность",
+          "rect": [
+            1290,
+            810,
+            1190,
+            55
+          ],
+          "size": 13
+        },
+        {
+          "slot": "theme:06",
+          "text": "06. Искусственный интеллект",
+          "rect": [
+            2540,
+            810,
+            1190,
+            55
+          ],
+          "size": 13
+        },
+        {
+          "slot": "theme:07",
+          "text": "07. Open source и сообщество",
+          "rect": [
+            40,
+            1460,
+            1190,
+            55
+          ],
+          "size": 13
+        },
+        {
+          "slot": "theme:08",
+          "text": "08. Партнёрская экосистема",
+          "rect": [
+            1290,
+            1460,
+            1190,
+            55
+          ],
+          "size": 13
+        },
+        {
+          "slot": "theme:09",
+          "text": "09. Компетенции",
+          "rect": [
+            2540,
+            1460,
+            1190,
+            55
+          ],
+          "size": 13
+        }
+      ],
+      "cards": [
+        {
+          "slot": "driver:MOT-D-01",
+          "key": "MOT-D-01",
+          "rect": [
+            760,
+            400,
+            440,
+            170
+          ]
+        },
+        {
+          "slot": "REL-MOT-002:source",
+          "key": "ST-001",
+          "rect": [
+            40,
+            250,
+            380,
+            110
+          ]
+        },
+        {
+          "slot": "REL-MOT-003:source",
+          "key": "ST-004",
+          "rect": [
+            40,
+            380,
+            380,
+            110
+          ]
+        },
+        {
+          "slot": "REL-MOT-004:source",
+          "key": "ST-005",
+          "rect": [
+            40,
+            510,
+            380,
+            110
+          ]
+        },
+        {
+          "slot": "driver:MOT-D-02",
+          "key": "MOT-D-02",
+          "rect": [
+            2010,
+            400,
+            440,
+            170
+          ]
+        },
+        {
+          "slot": "REL-MOT-013:source",
+          "key": "ST-004",
+          "rect": [
+            1290,
+            250,
+            380,
+            110
+          ]
+        },
+        {
+          "slot": "REL-MOT-014:source",
+          "key": "ST-014",
+          "rect": [
+            1290,
+            380,
+            380,
+            110
+          ]
+        },
+        {
+          "slot": "REL-MOT-015:source",
+          "key": "ST-015",
+          "rect": [
+            1290,
+            510,
+            380,
+            110
+          ]
+        },
+        {
+          "slot": "driver:MOT-D-03",
+          "key": "MOT-D-03",
+          "rect": [
+            3260,
+            400,
+            440,
+            170
+          ]
+        },
+        {
+          "slot": "REL-MOT-024:source",
+          "key": "ST-002",
+          "rect": [
+            2540,
+            250,
+            380,
+            110
+          ]
+        },
+        {
+          "slot": "REL-MOT-025:source",
+          "key": "ST-015",
+          "rect": [
+            2540,
+            380,
+            380,
+            110
+          ]
+        },
+        {
+          "slot": "REL-MOT-026:source",
+          "key": "ST-007",
+          "rect": [
+            2540,
+            510,
+            380,
+            110
+          ]
+        },
+        {
+          "slot": "REL-MOT-027:source",
+          "key": "ST-008",
+          "rect": [
+            2540,
+            640,
+            380,
+            110
+          ]
+        },
+        {
+          "slot": "driver:MOT-D-04",
+          "key": "MOT-D-04",
+          "rect": [
+            760,
+            1050,
+            440,
+            170
+          ]
+        },
+        {
+          "slot": "REL-MOT-037:source",
+          "key": "ST-001",
+          "rect": [
+            40,
+            900,
+            380,
+            110
+          ]
+        },
+        {
+          "slot": "REL-MOT-038:source",
+          "key": "ST-004",
+          "rect": [
+            40,
+            1030,
+            380,
+            110
+          ]
+        },
+        {
+          "slot": "REL-MOT-039:source",
+          "key": "ST-017",
+          "rect": [
+            40,
+            1160,
+            380,
+            110
+          ]
+        },
+        {
+          "slot": "REL-MOT-040:source",
+          "key": "ST-020",
+          "rect": [
+            40,
+            1290,
+            380,
+            110
+          ]
+        },
+        {
+          "slot": "driver:MOT-D-05",
+          "key": "MOT-D-05",
+          "rect": [
+            2010,
+            1050,
+            440,
+            170
+          ]
+        },
+        {
+          "slot": "REL-MOT-049:source",
+          "key": "ST-018",
+          "rect": [
+            1290,
+            900,
+            380,
+            110
+          ]
+        },
+        {
+          "slot": "REL-MOT-050:source",
+          "key": "ST-004",
+          "rect": [
+            1290,
+            1030,
+            380,
+            110
+          ]
+        },
+        {
+          "slot": "REL-MOT-051:source",
+          "key": "ST-010",
+          "rect": [
+            1290,
+            1160,
+            380,
+            110
+          ]
+        },
+        {
+          "slot": "driver:MOT-D-06",
+          "key": "MOT-D-06",
+          "rect": [
+            3260,
+            1050,
+            440,
+            170
+          ]
+        },
+        {
+          "slot": "REL-MOT-060:source",
+          "key": "ST-003",
+          "rect": [
+            2540,
+            900,
+            380,
+            110
+          ]
+        },
+        {
+          "slot": "REL-MOT-061:source",
+          "key": "ST-014",
+          "rect": [
+            2540,
+            1030,
+            380,
+            110
+          ]
+        },
+        {
+          "slot": "REL-MOT-062:source",
+          "key": "ST-019",
+          "rect": [
+            2540,
+            1160,
+            380,
+            110
+          ]
+        },
+        {
+          "slot": "REL-MOT-063:source",
+          "key": "ST-004",
+          "rect": [
+            2540,
+            1290,
+            380,
+            110
+          ]
+        },
+        {
+          "slot": "driver:MOT-D-07",
+          "key": "MOT-D-07",
+          "rect": [
+            760,
+            1700,
+            440,
+            170
+          ]
+        },
+        {
+          "slot": "REL-MOT-072:source",
+          "key": "ST-006",
+          "rect": [
+            40,
+            1550,
+            380,
+            110
+          ]
+        },
+        {
+          "slot": "REL-MOT-073:source",
+          "key": "ST-012",
+          "rect": [
+            40,
+            1680,
+            380,
+            110
+          ]
+        },
+        {
+          "slot": "REL-MOT-074:source",
+          "key": "ST-003",
+          "rect": [
+            40,
+            1810,
+            380,
+            110
+          ]
+        },
+        {
+          "slot": "driver:MOT-D-08",
+          "key": "MOT-D-08",
+          "rect": [
+            2010,
+            1700,
+            440,
+            170
+          ]
+        },
+        {
+          "slot": "REL-MOT-082:source",
+          "key": "ST-008",
+          "rect": [
+            1290,
+            1550,
+            380,
+            110
+          ]
+        },
+        {
+          "slot": "REL-MOT-083:source",
+          "key": "ST-009",
+          "rect": [
+            1290,
+            1680,
+            380,
+            110
+          ]
+        },
+        {
+          "slot": "REL-MOT-084:source",
+          "key": "ST-007",
+          "rect": [
+            1290,
+            1810,
+            380,
+            110
+          ]
+        },
+        {
+          "slot": "REL-MOT-085:source",
+          "key": "ST-015",
+          "rect": [
+            1290,
+            1940,
+            380,
+            110
+          ]
+        },
+        {
+          "slot": "driver:MOT-D-09",
+          "key": "MOT-D-09",
+          "rect": [
+            3260,
+            1700,
+            440,
+            170
+          ]
+        },
+        {
+          "slot": "REL-MOT-095:source",
+          "key": "ST-011",
+          "rect": [
+            2540,
+            1550,
+            380,
+            110
+          ]
+        },
+        {
+          "slot": "REL-MOT-096:source",
+          "key": "ST-022",
+          "rect": [
+            2540,
+            1680,
+            380,
+            110
+          ]
+        },
+        {
+          "slot": "REL-MOT-097:source",
+          "key": "ST-003",
+          "rect": [
+            2540,
+            1810,
+            380,
+            110
+          ]
+        }
+      ],
+      "links": [
+        {
+          "id": "REL-MOT-002",
+          "source_slot": "REL-MOT-002:source",
+          "target_slot": "driver:MOT-D-01",
+          "route": [
+            [
+              576,
+              305
+            ],
+            [
+              576,
+              485
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-003",
+          "source_slot": "REL-MOT-003:source",
+          "target_slot": "driver:MOT-D-01",
+          "route": [
+            [
+              550,
+              435
+            ],
+            [
+              550,
+              485
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-004",
+          "source_slot": "REL-MOT-004:source",
+          "target_slot": "driver:MOT-D-01",
+          "route": [
+            [
+              556,
+              565
+            ],
+            [
+              556,
+              485
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-013",
+          "source_slot": "REL-MOT-013:source",
+          "target_slot": "driver:MOT-D-02",
+          "route": [
+            [
+              1826,
+              305
+            ],
+            [
+              1826,
+              485
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-014",
+          "source_slot": "REL-MOT-014:source",
+          "target_slot": "driver:MOT-D-02",
+          "route": [
+            [
+              1800,
+              435
+            ],
+            [
+              1800,
+              485
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-015",
+          "source_slot": "REL-MOT-015:source",
+          "target_slot": "driver:MOT-D-02",
+          "route": [
+            [
+              1806,
+              565
+            ],
+            [
+              1806,
+              485
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-024",
+          "source_slot": "REL-MOT-024:source",
+          "target_slot": "driver:MOT-D-03",
+          "route": [
+            [
+              3076,
+              305
+            ],
+            [
+              3076,
+              485
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-025",
+          "source_slot": "REL-MOT-025:source",
+          "target_slot": "driver:MOT-D-03",
+          "route": [
+            [
+              3050,
+              435
+            ],
+            [
+              3050,
+              485
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-026",
+          "source_slot": "REL-MOT-026:source",
+          "target_slot": "driver:MOT-D-03",
+          "route": [
+            [
+              3056,
+              565
+            ],
+            [
+              3056,
+              485
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-027",
+          "source_slot": "REL-MOT-027:source",
+          "target_slot": "driver:MOT-D-03",
+          "route": [
+            [
+              3082,
+              695
+            ],
+            [
+              3082,
+              485
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-037",
+          "source_slot": "REL-MOT-037:source",
+          "target_slot": "driver:MOT-D-04",
+          "route": [
+            [
+              576,
+              955
+            ],
+            [
+              576,
+              1135
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-038",
+          "source_slot": "REL-MOT-038:source",
+          "target_slot": "driver:MOT-D-04",
+          "route": [
+            [
+              550,
+              1085
+            ],
+            [
+              550,
+              1135
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-039",
+          "source_slot": "REL-MOT-039:source",
+          "target_slot": "driver:MOT-D-04",
+          "route": [
+            [
+              556,
+              1215
+            ],
+            [
+              556,
+              1135
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-040",
+          "source_slot": "REL-MOT-040:source",
+          "target_slot": "driver:MOT-D-04",
+          "route": [
+            [
+              582,
+              1345
+            ],
+            [
+              582,
+              1135
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-049",
+          "source_slot": "REL-MOT-049:source",
+          "target_slot": "driver:MOT-D-05",
+          "route": [
+            [
+              1826,
+              955
+            ],
+            [
+              1826,
+              1135
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-050",
+          "source_slot": "REL-MOT-050:source",
+          "target_slot": "driver:MOT-D-05",
+          "route": [
+            [
+              1800,
+              1085
+            ],
+            [
+              1800,
+              1135
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-051",
+          "source_slot": "REL-MOT-051:source",
+          "target_slot": "driver:MOT-D-05",
+          "route": [
+            [
+              1806,
+              1215
+            ],
+            [
+              1806,
+              1135
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-060",
+          "source_slot": "REL-MOT-060:source",
+          "target_slot": "driver:MOT-D-06",
+          "route": [
+            [
+              3076,
+              955
+            ],
+            [
+              3076,
+              1135
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-061",
+          "source_slot": "REL-MOT-061:source",
+          "target_slot": "driver:MOT-D-06",
+          "route": [
+            [
+              3050,
+              1085
+            ],
+            [
+              3050,
+              1135
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-062",
+          "source_slot": "REL-MOT-062:source",
+          "target_slot": "driver:MOT-D-06",
+          "route": [
+            [
+              3056,
+              1215
+            ],
+            [
+              3056,
+              1135
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-063",
+          "source_slot": "REL-MOT-063:source",
+          "target_slot": "driver:MOT-D-06",
+          "route": [
+            [
+              3082,
+              1345
+            ],
+            [
+              3082,
+              1135
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-072",
+          "source_slot": "REL-MOT-072:source",
+          "target_slot": "driver:MOT-D-07",
+          "route": [
+            [
+              576,
+              1605
+            ],
+            [
+              576,
+              1785
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-073",
+          "source_slot": "REL-MOT-073:source",
+          "target_slot": "driver:MOT-D-07",
+          "route": [
+            [
+              550,
+              1735
+            ],
+            [
+              550,
+              1785
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-074",
+          "source_slot": "REL-MOT-074:source",
+          "target_slot": "driver:MOT-D-07",
+          "route": [
+            [
+              556,
+              1865
+            ],
+            [
+              556,
+              1785
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-082",
+          "source_slot": "REL-MOT-082:source",
+          "target_slot": "driver:MOT-D-08",
+          "route": [
+            [
+              1826,
+              1605
+            ],
+            [
+              1826,
+              1785
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-083",
+          "source_slot": "REL-MOT-083:source",
+          "target_slot": "driver:MOT-D-08",
+          "route": [
+            [
+              1800,
+              1735
+            ],
+            [
+              1800,
+              1785
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-084",
+          "source_slot": "REL-MOT-084:source",
+          "target_slot": "driver:MOT-D-08",
+          "route": [
+            [
+              1806,
+              1865
+            ],
+            [
+              1806,
+              1785
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-085",
+          "source_slot": "REL-MOT-085:source",
+          "target_slot": "driver:MOT-D-08",
+          "route": [
+            [
+              1832,
+              1995
+            ],
+            [
+              1832,
+              1785
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-095",
+          "source_slot": "REL-MOT-095:source",
+          "target_slot": "driver:MOT-D-09",
+          "route": [
+            [
+              3076,
+              1605
+            ],
+            [
+              3076,
+              1785
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-096",
+          "source_slot": "REL-MOT-096:source",
+          "target_slot": "driver:MOT-D-09",
+          "route": [
+            [
+              3050,
+              1735
+            ],
+            [
+              3050,
+              1785
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-097",
+          "source_slot": "REL-MOT-097:source",
+          "target_slot": "driver:MOT-D-09",
+          "route": [
+            [
+              3056,
+              1865
+            ],
+            [
+              3056,
+              1785
+            ]
+          ]
+        }
+      ],
+      "warning": "Повторные карточки с одним ID ссылаются на один семантический объект."
+    },
+    {
+      "id": "EA-03.2a",
+      "title": "Мотивация: рынок, клиенты и надёжность",
+      "width": 2470,
+      "footer": 2860,
+      "notes": [
+        {
+          "slot": "theme:01",
+          "text": "01. Технологическая независимость",
+          "rect": [
+            30,
+            160,
+            2380,
+            55
+          ],
+          "size": 13
+        },
+        {
+          "slot": "theme:02",
+          "text": "02. Клиентская эффективность",
+          "rect": [
+            30,
+            820,
+            2380,
+            55
+          ],
+          "size": 13
+        },
+        {
+          "slot": "theme:03",
+          "text": "03. Коммерциализация",
+          "rect": [
+            30,
+            1480,
+            2380,
+            55
+          ],
+          "size": 13
+        },
+        {
+          "slot": "theme:04",
+          "text": "04. Надёжность",
+          "rect": [
+            30,
+            2140,
+            2380,
+            55
+          ],
+          "size": 13
+        }
+      ],
+      "cards": [
+        {
+          "slot": "driver:01",
+          "key": "MOT-D-01",
+          "rect": [
+            650,
+            390,
+            440,
+            180
+          ]
+        },
+        {
+          "slot": "assessment:01",
+          "key": "MOT-A-01",
+          "rect": [
+            1320,
+            390,
+            440,
+            180
+          ]
+        },
+        {
+          "slot": "goal:01",
+          "key": "MOT-G-01",
+          "rect": [
+            2000,
+            390,
+            440,
+            180
+          ]
+        },
+        {
+          "slot": "REL-MOT-002:st",
+          "key": "ST-001",
+          "rect": [
+            30,
+            260,
+            370,
+            110
+          ]
+        },
+        {
+          "slot": "REL-MOT-003:st",
+          "key": "ST-004",
+          "rect": [
+            30,
+            390,
+            370,
+            110
+          ]
+        },
+        {
+          "slot": "REL-MOT-004:st",
+          "key": "ST-005",
+          "rect": [
+            30,
+            520,
+            370,
+            110
+          ]
+        },
+        {
+          "slot": "driver:02",
+          "key": "MOT-D-02",
+          "rect": [
+            650,
+            1050,
+            440,
+            180
+          ]
+        },
+        {
+          "slot": "assessment:02",
+          "key": "MOT-A-02",
+          "rect": [
+            1320,
+            1050,
+            440,
+            180
+          ]
+        },
+        {
+          "slot": "goal:02",
+          "key": "MOT-G-02",
+          "rect": [
+            2000,
+            1050,
+            440,
+            180
+          ]
+        },
+        {
+          "slot": "REL-MOT-013:st",
+          "key": "ST-004",
+          "rect": [
+            30,
+            920,
+            370,
+            110
+          ]
+        },
+        {
+          "slot": "REL-MOT-014:st",
+          "key": "ST-014",
+          "rect": [
+            30,
+            1050,
+            370,
+            110
+          ]
+        },
+        {
+          "slot": "REL-MOT-015:st",
+          "key": "ST-015",
+          "rect": [
+            30,
+            1180,
+            370,
+            110
+          ]
+        },
+        {
+          "slot": "driver:03",
+          "key": "MOT-D-03",
+          "rect": [
+            650,
+            1710,
+            440,
+            180
+          ]
+        },
+        {
+          "slot": "assessment:03",
+          "key": "MOT-A-03",
+          "rect": [
+            1320,
+            1710,
+            440,
+            180
+          ]
+        },
+        {
+          "slot": "goal:03",
+          "key": "MOT-G-03",
+          "rect": [
+            2000,
+            1710,
+            440,
+            180
+          ]
+        },
+        {
+          "slot": "REL-MOT-024:st",
+          "key": "ST-002",
+          "rect": [
+            30,
+            1580,
+            370,
+            110
+          ]
+        },
+        {
+          "slot": "REL-MOT-025:st",
+          "key": "ST-015",
+          "rect": [
+            30,
+            1710,
+            370,
+            110
+          ]
+        },
+        {
+          "slot": "REL-MOT-026:st",
+          "key": "ST-007",
+          "rect": [
+            30,
+            1840,
+            370,
+            110
+          ]
+        },
+        {
+          "slot": "REL-MOT-027:st",
+          "key": "ST-008",
+          "rect": [
+            30,
+            1970,
+            370,
+            110
+          ]
+        },
+        {
+          "slot": "driver:04",
+          "key": "MOT-D-04",
+          "rect": [
+            650,
+            2370,
+            440,
+            180
+          ]
+        },
+        {
+          "slot": "assessment:04",
+          "key": "MOT-A-04",
+          "rect": [
+            1320,
+            2370,
+            440,
+            180
+          ]
+        },
+        {
+          "slot": "goal:04",
+          "key": "MOT-G-04",
+          "rect": [
+            2000,
+            2370,
+            440,
+            180
+          ]
+        },
+        {
+          "slot": "REL-MOT-037:st",
+          "key": "ST-001",
+          "rect": [
+            30,
+            2240,
+            370,
+            110
+          ]
+        },
+        {
+          "slot": "REL-MOT-038:st",
+          "key": "ST-004",
+          "rect": [
+            30,
+            2370,
+            370,
+            110
+          ]
+        },
+        {
+          "slot": "REL-MOT-039:st",
+          "key": "ST-017",
+          "rect": [
+            30,
+            2500,
+            370,
+            110
+          ]
+        },
+        {
+          "slot": "REL-MOT-040:st",
+          "key": "ST-020",
+          "rect": [
+            30,
+            2630,
+            370,
+            110
+          ]
+        }
+      ],
+      "links": [
+        {
+          "id": "REL-MOT-002",
+          "source_slot": "REL-MOT-002:st",
+          "target_slot": "driver:01",
+          "route": [
+            [
+              490,
+              315
+            ],
+            [
+              490,
+              480
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-003",
+          "source_slot": "REL-MOT-003:st",
+          "target_slot": "driver:01",
+          "route": [
+            [
+              474,
+              445
+            ],
+            [
+              474,
+              480
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-004",
+          "source_slot": "REL-MOT-004:st",
+          "target_slot": "driver:01",
+          "route": [
+            [
+              481,
+              575
+            ],
+            [
+              481,
+              480
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-005",
+          "source_slot": "driver:01",
+          "target_slot": "assessment:01"
+        },
+        {
+          "id": "REL-MOT-007",
+          "source_slot": "assessment:01",
+          "target_slot": "goal:01"
+        },
+        {
+          "id": "REL-MOT-006",
+          "source_slot": "driver:01",
+          "target_slot": "goal:01",
+          "route": [
+            [
+              870,
+              260
+            ],
+            [
+              2220,
+              260
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-013",
+          "source_slot": "REL-MOT-013:st",
+          "target_slot": "driver:02",
+          "route": [
+            [
+              490,
+              975
+            ],
+            [
+              490,
+              1140
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-014",
+          "source_slot": "REL-MOT-014:st",
+          "target_slot": "driver:02",
+          "route": [
+            [
+              474,
+              1105
+            ],
+            [
+              474,
+              1140
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-015",
+          "source_slot": "REL-MOT-015:st",
+          "target_slot": "driver:02",
+          "route": [
+            [
+              481,
+              1235
+            ],
+            [
+              481,
+              1140
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-016",
+          "source_slot": "driver:02",
+          "target_slot": "assessment:02"
+        },
+        {
+          "id": "REL-MOT-018",
+          "source_slot": "assessment:02",
+          "target_slot": "goal:02"
+        },
+        {
+          "id": "REL-MOT-017",
+          "source_slot": "driver:02",
+          "target_slot": "goal:02",
+          "route": [
+            [
+              870,
+              920
+            ],
+            [
+              2220,
+              920
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-024",
+          "source_slot": "REL-MOT-024:st",
+          "target_slot": "driver:03",
+          "route": [
+            [
+              490,
+              1635
+            ],
+            [
+              490,
+              1800
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-025",
+          "source_slot": "REL-MOT-025:st",
+          "target_slot": "driver:03",
+          "route": [
+            [
+              474,
+              1765
+            ],
+            [
+              474,
+              1800
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-026",
+          "source_slot": "REL-MOT-026:st",
+          "target_slot": "driver:03",
+          "route": [
+            [
+              481,
+              1895
+            ],
+            [
+              481,
+              1800
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-027",
+          "source_slot": "REL-MOT-027:st",
+          "target_slot": "driver:03",
+          "route": [
+            [
+              498,
+              2025
+            ],
+            [
+              498,
+              1800
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-028",
+          "source_slot": "driver:03",
+          "target_slot": "assessment:03"
+        },
+        {
+          "id": "REL-MOT-030",
+          "source_slot": "assessment:03",
+          "target_slot": "goal:03"
+        },
+        {
+          "id": "REL-MOT-029",
+          "source_slot": "driver:03",
+          "target_slot": "goal:03",
+          "route": [
+            [
+              870,
+              1580
+            ],
+            [
+              2220,
+              1580
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-037",
+          "source_slot": "REL-MOT-037:st",
+          "target_slot": "driver:04",
+          "route": [
+            [
+              490,
+              2295
+            ],
+            [
+              490,
+              2460
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-038",
+          "source_slot": "REL-MOT-038:st",
+          "target_slot": "driver:04",
+          "route": [
+            [
+              474,
+              2425
+            ],
+            [
+              474,
+              2460
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-039",
+          "source_slot": "REL-MOT-039:st",
+          "target_slot": "driver:04",
+          "route": [
+            [
+              481,
+              2555
+            ],
+            [
+              481,
+              2460
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-040",
+          "source_slot": "REL-MOT-040:st",
+          "target_slot": "driver:04",
+          "route": [
+            [
+              498,
+              2685
+            ],
+            [
+              498,
+              2460
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-041",
+          "source_slot": "driver:04",
+          "target_slot": "assessment:04"
+        },
+        {
+          "id": "REL-MOT-043",
+          "source_slot": "assessment:04",
+          "target_slot": "goal:04"
+        },
+        {
+          "id": "REL-MOT-042",
+          "source_slot": "driver:04",
+          "target_slot": "goal:04",
+          "route": [
+            [
+              870,
+              2240
+            ],
+            [
+              2220,
+              2240
+            ]
+          ]
+        }
+      ],
+      "warning": "Повторные карточки с одним ID ссылаются на один семантический объект."
+    },
+    {
+      "id": "EA-03.2b",
+      "title": "Мотивация: безопасность и ИИ",
+      "width": 2470,
+      "footer": 1540,
+      "notes": [
+        {
+          "slot": "theme:05",
+          "text": "05. Безопасность",
+          "rect": [
+            30,
+            160,
+            2380,
+            55
+          ],
+          "size": 13
+        },
+        {
+          "slot": "theme:06",
+          "text": "06. Искусственный интеллект",
+          "rect": [
+            30,
+            820,
+            2380,
+            55
+          ],
+          "size": 13
+        }
+      ],
+      "cards": [
+        {
+          "slot": "driver:05",
+          "key": "MOT-D-05",
+          "rect": [
+            650,
+            390,
+            440,
+            180
+          ]
+        },
+        {
+          "slot": "assessment:05",
+          "key": "MOT-A-05",
+          "rect": [
+            1320,
+            390,
+            440,
+            180
+          ]
+        },
+        {
+          "slot": "goal:05",
+          "key": "MOT-G-05",
+          "rect": [
+            2000,
+            390,
+            440,
+            180
+          ]
+        },
+        {
+          "slot": "REL-MOT-049:st",
+          "key": "ST-018",
+          "rect": [
+            30,
+            260,
+            370,
+            110
+          ]
+        },
+        {
+          "slot": "REL-MOT-050:st",
+          "key": "ST-004",
+          "rect": [
+            30,
+            390,
+            370,
+            110
+          ]
+        },
+        {
+          "slot": "REL-MOT-051:st",
+          "key": "ST-010",
+          "rect": [
+            30,
+            520,
+            370,
+            110
+          ]
+        },
+        {
+          "slot": "driver:06",
+          "key": "MOT-D-06",
+          "rect": [
+            650,
+            1050,
+            440,
+            180
+          ]
+        },
+        {
+          "slot": "assessment:06",
+          "key": "MOT-A-06",
+          "rect": [
+            1320,
+            1050,
+            440,
+            180
+          ]
+        },
+        {
+          "slot": "goal:06",
+          "key": "MOT-G-06",
+          "rect": [
+            2000,
+            1050,
+            440,
+            180
+          ]
+        },
+        {
+          "slot": "REL-MOT-060:st",
+          "key": "ST-003",
+          "rect": [
+            30,
+            920,
+            370,
+            110
+          ]
+        },
+        {
+          "slot": "REL-MOT-061:st",
+          "key": "ST-014",
+          "rect": [
+            30,
+            1050,
+            370,
+            110
+          ]
+        },
+        {
+          "slot": "REL-MOT-062:st",
+          "key": "ST-019",
+          "rect": [
+            30,
+            1180,
+            370,
+            110
+          ]
+        },
+        {
+          "slot": "REL-MOT-063:st",
+          "key": "ST-004",
+          "rect": [
+            30,
+            1310,
+            370,
+            110
+          ]
+        }
+      ],
+      "links": [
+        {
+          "id": "REL-MOT-049",
+          "source_slot": "REL-MOT-049:st",
+          "target_slot": "driver:05",
+          "route": [
+            [
+              490,
+              315
+            ],
+            [
+              490,
+              480
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-050",
+          "source_slot": "REL-MOT-050:st",
+          "target_slot": "driver:05",
+          "route": [
+            [
+              474,
+              445
+            ],
+            [
+              474,
+              480
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-051",
+          "source_slot": "REL-MOT-051:st",
+          "target_slot": "driver:05",
+          "route": [
+            [
+              481,
+              575
+            ],
+            [
+              481,
+              480
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-052",
+          "source_slot": "driver:05",
+          "target_slot": "assessment:05"
+        },
+        {
+          "id": "REL-MOT-054",
+          "source_slot": "assessment:05",
+          "target_slot": "goal:05"
+        },
+        {
+          "id": "REL-MOT-053",
+          "source_slot": "driver:05",
+          "target_slot": "goal:05",
+          "route": [
+            [
+              870,
+              260
+            ],
+            [
+              2220,
+              260
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-060",
+          "source_slot": "REL-MOT-060:st",
+          "target_slot": "driver:06",
+          "route": [
+            [
+              490,
+              975
+            ],
+            [
+              490,
+              1140
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-061",
+          "source_slot": "REL-MOT-061:st",
+          "target_slot": "driver:06",
+          "route": [
+            [
+              474,
+              1105
+            ],
+            [
+              474,
+              1140
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-062",
+          "source_slot": "REL-MOT-062:st",
+          "target_slot": "driver:06",
+          "route": [
+            [
+              481,
+              1235
+            ],
+            [
+              481,
+              1140
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-063",
+          "source_slot": "REL-MOT-063:st",
+          "target_slot": "driver:06",
+          "route": [
+            [
+              498,
+              1365
+            ],
+            [
+              498,
+              1140
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-064",
+          "source_slot": "driver:06",
+          "target_slot": "assessment:06"
+        },
+        {
+          "id": "REL-MOT-066",
+          "source_slot": "assessment:06",
+          "target_slot": "goal:06"
+        },
+        {
+          "id": "REL-MOT-065",
+          "source_slot": "driver:06",
+          "target_slot": "goal:06",
+          "route": [
+            [
+              870,
+              920
+            ],
+            [
+              2220,
+              920
+            ]
+          ]
+        }
+      ],
+      "warning": "Повторные карточки с одним ID ссылаются на один семантический объект."
+    },
+    {
+      "id": "EA-03.2c",
+      "title": "Мотивация: сообщество, партнёрства и компетенции",
+      "width": 2470,
+      "footer": 2200,
+      "notes": [
+        {
+          "slot": "theme:07",
+          "text": "07. Open source и сообщество",
+          "rect": [
+            30,
+            160,
+            2380,
+            55
+          ],
+          "size": 13
+        },
+        {
+          "slot": "theme:08",
+          "text": "08. Партнёрская экосистема",
+          "rect": [
+            30,
+            820,
+            2380,
+            55
+          ],
+          "size": 13
+        },
+        {
+          "slot": "theme:09",
+          "text": "09. Компетенции",
+          "rect": [
+            30,
+            1480,
+            2380,
+            55
+          ],
+          "size": 13
+        }
+      ],
+      "cards": [
+        {
+          "slot": "driver:07",
+          "key": "MOT-D-07",
+          "rect": [
+            650,
+            390,
+            440,
+            180
+          ]
+        },
+        {
+          "slot": "assessment:07",
+          "key": "MOT-A-07",
+          "rect": [
+            1320,
+            390,
+            440,
+            180
+          ]
+        },
+        {
+          "slot": "goal:07",
+          "key": "MOT-G-07",
+          "rect": [
+            2000,
+            390,
+            440,
+            180
+          ]
+        },
+        {
+          "slot": "REL-MOT-072:st",
+          "key": "ST-006",
+          "rect": [
+            30,
+            260,
+            370,
+            110
+          ]
+        },
+        {
+          "slot": "REL-MOT-073:st",
+          "key": "ST-012",
+          "rect": [
+            30,
+            390,
+            370,
+            110
+          ]
+        },
+        {
+          "slot": "REL-MOT-074:st",
+          "key": "ST-003",
+          "rect": [
+            30,
+            520,
+            370,
+            110
+          ]
+        },
+        {
+          "slot": "driver:08",
+          "key": "MOT-D-08",
+          "rect": [
+            650,
+            1050,
+            440,
+            180
+          ]
+        },
+        {
+          "slot": "assessment:08",
+          "key": "MOT-A-08",
+          "rect": [
+            1320,
+            1050,
+            440,
+            180
+          ]
+        },
+        {
+          "slot": "goal:08",
+          "key": "MOT-G-08",
+          "rect": [
+            2000,
+            1050,
+            440,
+            180
+          ]
+        },
+        {
+          "slot": "REL-MOT-082:st",
+          "key": "ST-008",
+          "rect": [
+            30,
+            920,
+            370,
+            110
+          ]
+        },
+        {
+          "slot": "REL-MOT-083:st",
+          "key": "ST-009",
+          "rect": [
+            30,
+            1050,
+            370,
+            110
+          ]
+        },
+        {
+          "slot": "REL-MOT-084:st",
+          "key": "ST-007",
+          "rect": [
+            30,
+            1180,
+            370,
+            110
+          ]
+        },
+        {
+          "slot": "REL-MOT-085:st",
+          "key": "ST-015",
+          "rect": [
+            30,
+            1310,
+            370,
+            110
+          ]
+        },
+        {
+          "slot": "driver:09",
+          "key": "MOT-D-09",
+          "rect": [
+            650,
+            1710,
+            440,
+            180
+          ]
+        },
+        {
+          "slot": "assessment:09",
+          "key": "MOT-A-09",
+          "rect": [
+            1320,
+            1710,
+            440,
+            180
+          ]
+        },
+        {
+          "slot": "goal:09",
+          "key": "MOT-G-09",
+          "rect": [
+            2000,
+            1710,
+            440,
+            180
+          ]
+        },
+        {
+          "slot": "REL-MOT-095:st",
+          "key": "ST-011",
+          "rect": [
+            30,
+            1580,
+            370,
+            110
+          ]
+        },
+        {
+          "slot": "REL-MOT-096:st",
+          "key": "ST-022",
+          "rect": [
+            30,
+            1710,
+            370,
+            110
+          ]
+        },
+        {
+          "slot": "REL-MOT-097:st",
+          "key": "ST-003",
+          "rect": [
+            30,
+            1840,
+            370,
+            110
+          ]
+        }
+      ],
+      "links": [
+        {
+          "id": "REL-MOT-072",
+          "source_slot": "REL-MOT-072:st",
+          "target_slot": "driver:07",
+          "route": [
+            [
+              490,
+              315
+            ],
+            [
+              490,
+              480
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-073",
+          "source_slot": "REL-MOT-073:st",
+          "target_slot": "driver:07",
+          "route": [
+            [
+              474,
+              445
+            ],
+            [
+              474,
+              480
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-074",
+          "source_slot": "REL-MOT-074:st",
+          "target_slot": "driver:07",
+          "route": [
+            [
+              481,
+              575
+            ],
+            [
+              481,
+              480
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-075",
+          "source_slot": "driver:07",
+          "target_slot": "assessment:07"
+        },
+        {
+          "id": "REL-MOT-077",
+          "source_slot": "assessment:07",
+          "target_slot": "goal:07"
+        },
+        {
+          "id": "REL-MOT-076",
+          "source_slot": "driver:07",
+          "target_slot": "goal:07",
+          "route": [
+            [
+              870,
+              260
+            ],
+            [
+              2220,
+              260
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-082",
+          "source_slot": "REL-MOT-082:st",
+          "target_slot": "driver:08",
+          "route": [
+            [
+              490,
+              975
+            ],
+            [
+              490,
+              1140
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-083",
+          "source_slot": "REL-MOT-083:st",
+          "target_slot": "driver:08",
+          "route": [
+            [
+              474,
+              1105
+            ],
+            [
+              474,
+              1140
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-084",
+          "source_slot": "REL-MOT-084:st",
+          "target_slot": "driver:08",
+          "route": [
+            [
+              481,
+              1235
+            ],
+            [
+              481,
+              1140
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-085",
+          "source_slot": "REL-MOT-085:st",
+          "target_slot": "driver:08",
+          "route": [
+            [
+              498,
+              1365
+            ],
+            [
+              498,
+              1140
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-086",
+          "source_slot": "driver:08",
+          "target_slot": "assessment:08"
+        },
+        {
+          "id": "REL-MOT-088",
+          "source_slot": "assessment:08",
+          "target_slot": "goal:08"
+        },
+        {
+          "id": "REL-MOT-087",
+          "source_slot": "driver:08",
+          "target_slot": "goal:08",
+          "route": [
+            [
+              870,
+              920
+            ],
+            [
+              2220,
+              920
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-095",
+          "source_slot": "REL-MOT-095:st",
+          "target_slot": "driver:09",
+          "route": [
+            [
+              490,
+              1635
+            ],
+            [
+              490,
+              1800
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-096",
+          "source_slot": "REL-MOT-096:st",
+          "target_slot": "driver:09",
+          "route": [
+            [
+              474,
+              1765
+            ],
+            [
+              474,
+              1800
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-097",
+          "source_slot": "REL-MOT-097:st",
+          "target_slot": "driver:09",
+          "route": [
+            [
+              481,
+              1895
+            ],
+            [
+              481,
+              1800
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-098",
+          "source_slot": "driver:09",
+          "target_slot": "assessment:09"
+        },
+        {
+          "id": "REL-MOT-100",
+          "source_slot": "assessment:09",
+          "target_slot": "goal:09"
+        },
+        {
+          "id": "REL-MOT-099",
+          "source_slot": "driver:09",
+          "target_slot": "goal:09",
+          "route": [
+            [
+              870,
+              1580
+            ],
+            [
+              2220,
+              1580
+            ]
+          ]
+        }
+      ],
+      "warning": "Повторные карточки с одним ID ссылаются на один семантический объект."
+    },
+    {
+      "id": "EA-03.3a",
+      "title": "Стратегия: рынок, клиенты и надёжность",
+      "width": 2390,
+      "footer": 1420,
+      "notes": [
+        {
+          "slot": "column:course",
+          "text": "Course of Action [I]",
+          "rect": [
+            30,
+            145,
+            550,
+            55
+          ],
+          "size": 13
+        },
+        {
+          "slot": "column:goal",
+          "text": "Goal [I]",
+          "rect": [
+            900,
+            145,
+            550,
+            55
+          ],
+          "size": 13
+        },
+        {
+          "slot": "column:outcome",
+          "text": "Outcome [I] — ОЖИДАЕМЫЙ",
+          "rect": [
+            1770,
+            145,
+            550,
+            55
+          ],
+          "size": 13
+        }
+      ],
+      "cards": [
+        {
+          "slot": "course:01",
+          "key": "MOT-C-01",
+          "rect": [
+            30,
+            255,
+            550,
+            180
+          ]
+        },
+        {
+          "slot": "goal:01",
+          "key": "MOT-G-01",
+          "rect": [
+            900,
+            255,
+            550,
+            180
+          ]
+        },
+        {
+          "slot": "outcome:01",
+          "key": "MOT-O-01",
+          "rect": [
+            1770,
+            255,
+            550,
+            180
+          ]
+        },
+        {
+          "slot": "course:02",
+          "key": "MOT-C-02",
+          "rect": [
+            30,
+            535,
+            550,
+            180
+          ]
+        },
+        {
+          "slot": "goal:02",
+          "key": "MOT-G-02",
+          "rect": [
+            900,
+            535,
+            550,
+            180
+          ]
+        },
+        {
+          "slot": "outcome:02",
+          "key": "MOT-O-02",
+          "rect": [
+            1770,
+            535,
+            550,
+            180
+          ]
+        },
+        {
+          "slot": "course:03",
+          "key": "MOT-C-03",
+          "rect": [
+            30,
+            815,
+            550,
+            180
+          ]
+        },
+        {
+          "slot": "goal:03",
+          "key": "MOT-G-03",
+          "rect": [
+            900,
+            815,
+            550,
+            180
+          ]
+        },
+        {
+          "slot": "outcome:03",
+          "key": "MOT-O-03",
+          "rect": [
+            1770,
+            815,
+            550,
+            180
+          ]
+        },
+        {
+          "slot": "course:04",
+          "key": "MOT-C-04",
+          "rect": [
+            30,
+            1095,
+            550,
+            180
+          ]
+        },
+        {
+          "slot": "goal:04",
+          "key": "MOT-G-04",
+          "rect": [
+            900,
+            1095,
+            550,
+            180
+          ]
+        },
+        {
+          "slot": "outcome:04",
+          "key": "MOT-O-04",
+          "rect": [
+            1770,
+            1095,
+            550,
+            180
+          ]
+        }
+      ],
+      "links": [
+        {
+          "id": "REL-MOT-008",
+          "source_slot": "course:01",
+          "target_slot": "goal:01"
+        },
+        {
+          "id": "REL-MOT-009",
+          "source_slot": "outcome:01",
+          "target_slot": "goal:01"
+        },
+        {
+          "id": "REL-MOT-019",
+          "source_slot": "course:02",
+          "target_slot": "goal:02"
+        },
+        {
+          "id": "REL-MOT-020",
+          "source_slot": "outcome:02",
+          "target_slot": "goal:02"
+        },
+        {
+          "id": "REL-MOT-031",
+          "source_slot": "course:03",
+          "target_slot": "goal:03"
+        },
+        {
+          "id": "REL-MOT-032",
+          "source_slot": "outcome:03",
+          "target_slot": "goal:03"
+        },
+        {
+          "id": "REL-MOT-044",
+          "source_slot": "course:04",
+          "target_slot": "goal:04"
+        },
+        {
+          "id": "REL-MOT-045",
+          "source_slot": "outcome:04",
+          "target_slot": "goal:04"
+        }
+      ],
+      "warning": "Повторные карточки с одним ID ссылаются на один семантический объект."
+    },
+    {
+      "id": "EA-03.3b",
+      "title": "Стратегия: безопасность и ИИ",
+      "width": 2390,
+      "footer": 860,
+      "notes": [
+        {
+          "slot": "column:course",
+          "text": "Course of Action [I]",
+          "rect": [
+            30,
+            145,
+            550,
+            55
+          ],
+          "size": 13
+        },
+        {
+          "slot": "column:goal",
+          "text": "Goal [I]",
+          "rect": [
+            900,
+            145,
+            550,
+            55
+          ],
+          "size": 13
+        },
+        {
+          "slot": "column:outcome",
+          "text": "Outcome [I] — ОЖИДАЕМЫЙ",
+          "rect": [
+            1770,
+            145,
+            550,
+            55
+          ],
+          "size": 13
+        }
+      ],
+      "cards": [
+        {
+          "slot": "course:05",
+          "key": "MOT-C-05",
+          "rect": [
+            30,
+            255,
+            550,
+            180
+          ]
+        },
+        {
+          "slot": "goal:05",
+          "key": "MOT-G-05",
+          "rect": [
+            900,
+            255,
+            550,
+            180
+          ]
+        },
+        {
+          "slot": "outcome:05",
+          "key": "MOT-O-05",
+          "rect": [
+            1770,
+            255,
+            550,
+            180
+          ]
+        },
+        {
+          "slot": "course:06",
+          "key": "MOT-C-06",
+          "rect": [
+            30,
+            535,
+            550,
+            180
+          ]
+        },
+        {
+          "slot": "goal:06",
+          "key": "MOT-G-06",
+          "rect": [
+            900,
+            535,
+            550,
+            180
+          ]
+        },
+        {
+          "slot": "outcome:06",
+          "key": "MOT-O-06",
+          "rect": [
+            1770,
+            535,
+            550,
+            180
+          ]
+        }
+      ],
+      "links": [
+        {
+          "id": "REL-MOT-055",
+          "source_slot": "course:05",
+          "target_slot": "goal:05"
+        },
+        {
+          "id": "REL-MOT-056",
+          "source_slot": "outcome:05",
+          "target_slot": "goal:05"
+        },
+        {
+          "id": "REL-MOT-067",
+          "source_slot": "course:06",
+          "target_slot": "goal:06"
+        },
+        {
+          "id": "REL-MOT-068",
+          "source_slot": "outcome:06",
+          "target_slot": "goal:06"
+        }
+      ],
+      "warning": "Повторные карточки с одним ID ссылаются на один семантический объект."
+    },
+    {
+      "id": "EA-03.3c",
+      "title": "Стратегия: сообщество, партнёрства и компетенции",
+      "width": 2390,
+      "footer": 1140,
+      "notes": [
+        {
+          "slot": "column:course",
+          "text": "Course of Action [I]",
+          "rect": [
+            30,
+            145,
+            550,
+            55
+          ],
+          "size": 13
+        },
+        {
+          "slot": "column:goal",
+          "text": "Goal [I]",
+          "rect": [
+            900,
+            145,
+            550,
+            55
+          ],
+          "size": 13
+        },
+        {
+          "slot": "column:outcome",
+          "text": "Outcome [I] — ОЖИДАЕМЫЙ",
+          "rect": [
+            1770,
+            145,
+            550,
+            55
+          ],
+          "size": 13
+        }
+      ],
+      "cards": [
+        {
+          "slot": "course:07",
+          "key": "MOT-C-07",
+          "rect": [
+            30,
+            255,
+            550,
+            180
+          ]
+        },
+        {
+          "slot": "goal:07",
+          "key": "MOT-G-07",
+          "rect": [
+            900,
+            255,
+            550,
+            180
+          ]
+        },
+        {
+          "slot": "outcome:07",
+          "key": "MOT-O-07",
+          "rect": [
+            1770,
+            255,
+            550,
+            180
+          ]
+        },
+        {
+          "slot": "course:08",
+          "key": "MOT-C-08",
+          "rect": [
+            30,
+            535,
+            550,
+            180
+          ]
+        },
+        {
+          "slot": "goal:08",
+          "key": "MOT-G-08",
+          "rect": [
+            900,
+            535,
+            550,
+            180
+          ]
+        },
+        {
+          "slot": "outcome:08",
+          "key": "MOT-O-08",
+          "rect": [
+            1770,
+            535,
+            550,
+            180
+          ]
+        },
+        {
+          "slot": "course:09",
+          "key": "MOT-C-09",
+          "rect": [
+            30,
+            815,
+            550,
+            180
+          ]
+        },
+        {
+          "slot": "goal:09",
+          "key": "MOT-G-09",
+          "rect": [
+            900,
+            815,
+            550,
+            180
+          ]
+        },
+        {
+          "slot": "outcome:09",
+          "key": "MOT-O-09",
+          "rect": [
+            1770,
+            815,
+            550,
+            180
+          ]
+        }
+      ],
+      "links": [
+        {
+          "id": "REL-MOT-078",
+          "source_slot": "course:07",
+          "target_slot": "goal:07"
+        },
+        {
+          "id": "REL-MOT-079",
+          "source_slot": "outcome:07",
+          "target_slot": "goal:07"
+        },
+        {
+          "id": "REL-MOT-089",
+          "source_slot": "course:08",
+          "target_slot": "goal:08"
+        },
+        {
+          "id": "REL-MOT-090",
+          "source_slot": "outcome:08",
+          "target_slot": "goal:08"
+        },
+        {
+          "id": "REL-MOT-101",
+          "source_slot": "course:09",
+          "target_slot": "goal:09"
+        },
+        {
+          "id": "REL-MOT-102",
+          "source_slot": "outcome:09",
+          "target_slot": "goal:09"
+        }
+      ],
+      "warning": "Повторные карточки с одним ID ссылаются на один семантический объект."
+    },
+    {
+      "id": "EA-03.4",
+      "title": "Принципы и цели",
+      "width": 1505,
+      "footer": 1550,
+      "notes": [
+        {
+          "slot": "explanation",
+          "text": "Аналитически нормализованные принципы — не утверждённый внутренний регламент",
+          "rect": [
+            30,
+            145,
+            1470,
+            65
+          ],
+          "size": 13
+        }
+      ],
+      "cards": [
+        {
+          "slot": "REL-MOT-103:source",
+          "key": "MOT-PR-01",
+          "rect": [
+            40,
+            250,
+            550,
+            180
+          ]
+        },
+        {
+          "slot": "REL-MOT-103:target",
+          "key": "MOT-G-03",
+          "rect": [
+            940,
+            250,
+            550,
+            180
+          ]
+        },
+        {
+          "slot": "REL-MOT-104:source",
+          "key": "MOT-PR-02",
+          "rect": [
+            40,
+            510,
+            550,
+            180
+          ]
+        },
+        {
+          "slot": "REL-MOT-104:target",
+          "key": "MOT-G-07",
+          "rect": [
+            940,
+            510,
+            550,
+            180
+          ]
+        },
+        {
+          "slot": "REL-MOT-105:source",
+          "key": "MOT-PR-03",
+          "rect": [
+            40,
+            770,
+            550,
+            180
+          ]
+        },
+        {
+          "slot": "REL-MOT-105:target",
+          "key": "MOT-G-04",
+          "rect": [
+            940,
+            770,
+            550,
+            180
+          ]
+        },
+        {
+          "slot": "REL-MOT-106:source",
+          "key": "MOT-PR-04",
+          "rect": [
+            40,
+            1030,
+            550,
+            180
+          ]
+        },
+        {
+          "slot": "REL-MOT-106:target",
+          "key": "MOT-G-05",
+          "rect": [
+            940,
+            1030,
+            550,
+            180
+          ]
+        },
+        {
+          "slot": "REL-MOT-107:source",
+          "key": "MOT-PR-05",
+          "rect": [
+            40,
+            1290,
+            550,
+            180
+          ]
+        },
+        {
+          "slot": "REL-MOT-107:target",
+          "key": "MOT-G-02",
+          "rect": [
+            940,
+            1290,
+            550,
+            180
+          ]
+        }
+      ],
+      "links": [
+        {
+          "id": "REL-MOT-103",
+          "source_slot": "REL-MOT-103:source",
+          "target_slot": "REL-MOT-103:target"
+        },
+        {
+          "id": "REL-MOT-104",
+          "source_slot": "REL-MOT-104:source",
+          "target_slot": "REL-MOT-104:target"
+        },
+        {
+          "id": "REL-MOT-105",
+          "source_slot": "REL-MOT-105:source",
+          "target_slot": "REL-MOT-105:target"
+        },
+        {
+          "id": "REL-MOT-106",
+          "source_slot": "REL-MOT-106:source",
+          "target_slot": "REL-MOT-106:target"
+        },
+        {
+          "id": "REL-MOT-107",
+          "source_slot": "REL-MOT-107:source",
+          "target_slot": "REL-MOT-107:target"
+        }
+      ],
+      "warning": "Повторные карточки с одним ID ссылаются на один семантический объект."
+    },
+    {
+      "id": "EA-03.5",
+      "title": "Выведенные требования и ограничения",
+      "width": 3035,
+      "footer": 1290,
+      "notes": [
+        {
+          "slot": "explanation",
+          "text": "Выведенные ожидания и применимые ограничения — не единые обязательные SLA",
+          "rect": [
+            30,
+            145,
+            3000,
+            65
+          ],
+          "size": 13
+        }
+      ],
+      "cards": [
+        {
+          "slot": "REL-MOT-108:source",
+          "key": "MOT-RQ-01",
+          "rect": [
+            40,
+            250,
+            550,
+            180
+          ]
+        },
+        {
+          "slot": "REL-MOT-108:target",
+          "key": "MOT-G-01",
+          "rect": [
+            940,
+            250,
+            550,
+            180
+          ]
+        },
+        {
+          "slot": "REL-MOT-109:source",
+          "key": "MOT-RQ-02",
+          "rect": [
+            40,
+            510,
+            550,
+            180
+          ]
+        },
+        {
+          "slot": "REL-MOT-109:target",
+          "key": "MOT-G-02",
+          "rect": [
+            940,
+            510,
+            550,
+            180
+          ]
+        },
+        {
+          "slot": "REL-MOT-110:source",
+          "key": "MOT-RQ-03",
+          "rect": [
+            40,
+            770,
+            550,
+            180
+          ]
+        },
+        {
+          "slot": "REL-MOT-110:target",
+          "key": "MOT-G-04",
+          "rect": [
+            940,
+            770,
+            550,
+            180
+          ]
+        },
+        {
+          "slot": "REL-MOT-111:source",
+          "key": "MOT-RQ-04",
+          "rect": [
+            40,
+            1030,
+            550,
+            180
+          ]
+        },
+        {
+          "slot": "REL-MOT-111:target",
+          "key": "MOT-G-05",
+          "rect": [
+            940,
+            1030,
+            550,
+            180
+          ]
+        },
+        {
+          "slot": "REL-MOT-112:source",
+          "key": "MOT-RQ-05",
+          "rect": [
+            1570,
+            250,
+            550,
+            180
+          ]
+        },
+        {
+          "slot": "REL-MOT-112:target",
+          "key": "MOT-G-06",
+          "rect": [
+            2470,
+            250,
+            550,
+            180
+          ]
+        },
+        {
+          "slot": "REL-MOT-113:source",
+          "key": "MOT-RQ-06",
+          "rect": [
+            1570,
+            510,
+            550,
+            180
+          ]
+        },
+        {
+          "slot": "REL-MOT-113:target",
+          "key": "MOT-G-07",
+          "rect": [
+            2470,
+            510,
+            550,
+            180
+          ]
+        },
+        {
+          "slot": "REL-MOT-114:source",
+          "key": "MOT-CT-01",
+          "rect": [
+            1570,
+            770,
+            550,
+            180
+          ]
+        },
+        {
+          "slot": "REL-MOT-114:target",
+          "key": "MOT-G-05",
+          "rect": [
+            2470,
+            770,
+            550,
+            180
+          ]
+        },
+        {
+          "slot": "REL-MOT-115:source",
+          "key": "MOT-CT-02",
+          "rect": [
+            1570,
+            1030,
+            550,
+            180
+          ]
+        },
+        {
+          "slot": "REL-MOT-115:target",
+          "key": "MOT-G-05",
+          "rect": [
+            2470,
+            1030,
+            550,
+            180
+          ]
+        }
+      ],
+      "links": [
+        {
+          "id": "REL-MOT-108",
+          "source_slot": "REL-MOT-108:source",
+          "target_slot": "REL-MOT-108:target"
+        },
+        {
+          "id": "REL-MOT-109",
+          "source_slot": "REL-MOT-109:source",
+          "target_slot": "REL-MOT-109:target"
+        },
+        {
+          "id": "REL-MOT-110",
+          "source_slot": "REL-MOT-110:source",
+          "target_slot": "REL-MOT-110:target"
+        },
+        {
+          "id": "REL-MOT-111",
+          "source_slot": "REL-MOT-111:source",
+          "target_slot": "REL-MOT-111:target"
+        },
+        {
+          "id": "REL-MOT-112",
+          "source_slot": "REL-MOT-112:source",
+          "target_slot": "REL-MOT-112:target"
+        },
+        {
+          "id": "REL-MOT-113",
+          "source_slot": "REL-MOT-113:source",
+          "target_slot": "REL-MOT-113:target"
+        },
+        {
+          "id": "REL-MOT-114",
+          "source_slot": "REL-MOT-114:source",
+          "target_slot": "REL-MOT-114:target"
+        },
+        {
+          "id": "REL-MOT-115",
+          "source_slot": "REL-MOT-115:source",
+          "target_slot": "REL-MOT-115:target"
+        }
+      ],
+      "warning": "Повторные карточки с одним ID ссылаются на один семантический объект."
+    },
+    {
+      "id": "EA-03.6",
+      "title": "Цели и существующие бизнес-функции",
+      "width": 3750,
+      "footer": 2120,
+      "notes": [
+        {
+          "slot": "theme:1",
+          "text": "01. Технологическая независимость · предполагаемый вклад, не RACI",
+          "rect": [
+            40,
+            160,
+            1190,
+            60
+          ],
+          "size": 13
+        },
+        {
+          "slot": "theme:2",
+          "text": "02. Клиентская эффективность · предполагаемый вклад, не RACI",
+          "rect": [
+            1290,
+            160,
+            1190,
+            60
+          ],
+          "size": 13
+        },
+        {
+          "slot": "theme:3",
+          "text": "03. Коммерциализация · предполагаемый вклад, не RACI",
+          "rect": [
+            2540,
+            160,
+            1190,
+            60
+          ],
+          "size": 13
+        },
+        {
+          "slot": "theme:4",
+          "text": "04. Надёжность · предполагаемый вклад, не RACI",
+          "rect": [
+            40,
+            780,
+            1190,
+            60
+          ],
+          "size": 13
+        },
+        {
+          "slot": "theme:5",
+          "text": "05. Безопасность · предполагаемый вклад, не RACI",
+          "rect": [
+            1290,
+            780,
+            1190,
+            60
+          ],
+          "size": 13
+        },
+        {
+          "slot": "theme:6",
+          "text": "06. Искусственный интеллект · предполагаемый вклад, не RACI",
+          "rect": [
+            2540,
+            780,
+            1190,
+            60
+          ],
+          "size": 13
+        },
+        {
+          "slot": "theme:7",
+          "text": "07. Open source и сообщество · предполагаемый вклад, не RACI",
+          "rect": [
+            40,
+            1400,
+            1190,
+            60
+          ],
+          "size": 13
+        },
+        {
+          "slot": "theme:8",
+          "text": "08. Партнёрская экосистема · предполагаемый вклад, не RACI",
+          "rect": [
+            1290,
+            1400,
+            1190,
+            60
+          ],
+          "size": 13
+        }
+      ],
+      "cards": [
+        {
+          "slot": "goal:MOT-G-01",
+          "key": "MOT-G-01",
+          "rect": [
+            760,
+            400,
+            440,
+            170
+          ]
+        },
+        {
+          "slot": "REL-MOT-010:fn",
+          "key": "BF-001",
+          "rect": [
+            40,
+            260,
+            380,
+            120
+          ]
+        },
+        {
+          "slot": "REL-MOT-011:fn",
+          "key": "BF-004",
+          "rect": [
+            40,
+            405,
+            380,
+            120
+          ]
+        },
+        {
+          "slot": "goal:MOT-G-02",
+          "key": "MOT-G-02",
+          "rect": [
+            2010,
+            400,
+            440,
+            170
+          ]
+        },
+        {
+          "slot": "REL-MOT-021:fn",
+          "key": "BF-001",
+          "rect": [
+            1290,
+            260,
+            380,
+            120
+          ]
+        },
+        {
+          "slot": "REL-MOT-022:fn",
+          "key": "BF-004",
+          "rect": [
+            1290,
+            405,
+            380,
+            120
+          ]
+        },
+        {
+          "slot": "goal:MOT-G-03",
+          "key": "MOT-G-03",
+          "rect": [
+            3260,
+            400,
+            440,
+            170
+          ]
+        },
+        {
+          "slot": "REL-MOT-033:fn",
+          "key": "BF-001",
+          "rect": [
+            2540,
+            260,
+            380,
+            120
+          ]
+        },
+        {
+          "slot": "REL-MOT-034:fn",
+          "key": "BF-003",
+          "rect": [
+            2540,
+            405,
+            380,
+            120
+          ]
+        },
+        {
+          "slot": "REL-MOT-035:fn",
+          "key": "BF-005",
+          "rect": [
+            2540,
+            550,
+            380,
+            120
+          ]
+        },
+        {
+          "slot": "goal:MOT-G-04",
+          "key": "MOT-G-04",
+          "rect": [
+            760,
+            1020,
+            440,
+            170
+          ]
+        },
+        {
+          "slot": "REL-MOT-046:fn",
+          "key": "BF-001",
+          "rect": [
+            40,
+            880,
+            380,
+            120
+          ]
+        },
+        {
+          "slot": "REL-MOT-047:fn",
+          "key": "BF-005",
+          "rect": [
+            40,
+            1025,
+            380,
+            120
+          ]
+        },
+        {
+          "slot": "goal:MOT-G-05",
+          "key": "MOT-G-05",
+          "rect": [
+            2010,
+            1020,
+            440,
+            170
+          ]
+        },
+        {
+          "slot": "REL-MOT-057:fn",
+          "key": "BF-001",
+          "rect": [
+            1290,
+            880,
+            380,
+            120
+          ]
+        },
+        {
+          "slot": "REL-MOT-058:fn",
+          "key": "BF-005",
+          "rect": [
+            1290,
+            1025,
+            380,
+            120
+          ]
+        },
+        {
+          "slot": "goal:MOT-G-06",
+          "key": "MOT-G-06",
+          "rect": [
+            3260,
+            1020,
+            440,
+            170
+          ]
+        },
+        {
+          "slot": "REL-MOT-069:fn",
+          "key": "BF-001",
+          "rect": [
+            2540,
+            880,
+            380,
+            120
+          ]
+        },
+        {
+          "slot": "REL-MOT-070:fn",
+          "key": "BF-002",
+          "rect": [
+            2540,
+            1025,
+            380,
+            120
+          ]
+        },
+        {
+          "slot": "goal:MOT-G-07",
+          "key": "MOT-G-07",
+          "rect": [
+            760,
+            1640,
+            440,
+            170
+          ]
+        },
+        {
+          "slot": "REL-MOT-080:fn",
+          "key": "BF-002",
+          "rect": [
+            40,
+            1500,
+            380,
+            120
+          ]
+        },
+        {
+          "slot": "goal:MOT-G-08",
+          "key": "MOT-G-08",
+          "rect": [
+            2010,
+            1640,
+            440,
+            170
+          ]
+        },
+        {
+          "slot": "REL-MOT-091:fn",
+          "key": "BF-003",
+          "rect": [
+            1290,
+            1500,
+            380,
+            120
+          ]
+        },
+        {
+          "slot": "REL-MOT-092:fn",
+          "key": "BF-004",
+          "rect": [
+            1290,
+            1645,
+            380,
+            120
+          ]
+        },
+        {
+          "slot": "REL-MOT-093:fn",
+          "key": "BF-006",
+          "rect": [
+            1290,
+            1790,
+            380,
+            120
+          ]
+        }
+      ],
+      "links": [
+        {
+          "id": "REL-MOT-010",
+          "source_slot": "REL-MOT-010:fn",
+          "target_slot": "goal:MOT-G-01",
+          "route": [
+            [
+              573,
+              320
+            ],
+            [
+              573,
+              485
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-011",
+          "source_slot": "REL-MOT-011:fn",
+          "target_slot": "goal:MOT-G-01",
+          "route": [
+            [
+              544,
+              465
+            ],
+            [
+              544,
+              485
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-021",
+          "source_slot": "REL-MOT-021:fn",
+          "target_slot": "goal:MOT-G-02",
+          "route": [
+            [
+              1823,
+              320
+            ],
+            [
+              1823,
+              485
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-022",
+          "source_slot": "REL-MOT-022:fn",
+          "target_slot": "goal:MOT-G-02",
+          "route": [
+            [
+              1794,
+              465
+            ],
+            [
+              1794,
+              485
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-033",
+          "source_slot": "REL-MOT-033:fn",
+          "target_slot": "goal:MOT-G-03",
+          "route": [
+            [
+              3073,
+              320
+            ],
+            [
+              3073,
+              485
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-034",
+          "source_slot": "REL-MOT-034:fn",
+          "target_slot": "goal:MOT-G-03",
+          "route": [
+            [
+              3044,
+              465
+            ],
+            [
+              3044,
+              485
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-035",
+          "source_slot": "REL-MOT-035:fn",
+          "target_slot": "goal:MOT-G-03",
+          "route": [
+            [
+              3065,
+              610
+            ],
+            [
+              3065,
+              485
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-046",
+          "source_slot": "REL-MOT-046:fn",
+          "target_slot": "goal:MOT-G-04",
+          "route": [
+            [
+              573,
+              940
+            ],
+            [
+              573,
+              1105
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-047",
+          "source_slot": "REL-MOT-047:fn",
+          "target_slot": "goal:MOT-G-04",
+          "route": [
+            [
+              544,
+              1085
+            ],
+            [
+              544,
+              1105
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-057",
+          "source_slot": "REL-MOT-057:fn",
+          "target_slot": "goal:MOT-G-05",
+          "route": [
+            [
+              1823,
+              940
+            ],
+            [
+              1823,
+              1105
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-058",
+          "source_slot": "REL-MOT-058:fn",
+          "target_slot": "goal:MOT-G-05",
+          "route": [
+            [
+              1794,
+              1085
+            ],
+            [
+              1794,
+              1105
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-069",
+          "source_slot": "REL-MOT-069:fn",
+          "target_slot": "goal:MOT-G-06",
+          "route": [
+            [
+              3073,
+              940
+            ],
+            [
+              3073,
+              1105
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-070",
+          "source_slot": "REL-MOT-070:fn",
+          "target_slot": "goal:MOT-G-06",
+          "route": [
+            [
+              3044,
+              1085
+            ],
+            [
+              3044,
+              1105
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-080",
+          "source_slot": "REL-MOT-080:fn",
+          "target_slot": "goal:MOT-G-07",
+          "route": [
+            [
+              573,
+              1560
+            ],
+            [
+              573,
+              1725
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-091",
+          "source_slot": "REL-MOT-091:fn",
+          "target_slot": "goal:MOT-G-08",
+          "route": [
+            [
+              1823,
+              1560
+            ],
+            [
+              1823,
+              1725
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-092",
+          "source_slot": "REL-MOT-092:fn",
+          "target_slot": "goal:MOT-G-08",
+          "route": [
+            [
+              1794,
+              1705
+            ],
+            [
+              1794,
+              1725
+            ]
+          ]
+        },
+        {
+          "id": "REL-MOT-093",
+          "source_slot": "REL-MOT-093:fn",
+          "target_slot": "goal:MOT-G-08",
+          "route": [
+            [
+              1815,
+              1850
+            ],
+            [
+              1815,
+              1725
+            ]
+          ]
+        }
+      ],
+      "warning": "Повторные карточки с одним ID ссылаются на один семантический объект."
+    },
+    {
+      "id": "EA-03.7",
+      "title": "Публично сообщённые результаты и цели",
+      "width": 1505,
+      "footer": 1030,
+      "notes": [
+        {
+          "slot": "explanation",
+          "text": "F фиксирует публичное сообщение; Influence [I] не означает полного достижения цели",
+          "rect": [
+            30,
+            145,
+            1470,
+            65
+          ],
+          "size": 13
+        }
+      ],
+      "cards": [
+        {
+          "slot": "REL-MOT-116:source",
+          "key": "MOT-OBS-01",
+          "rect": [
+            40,
+            250,
+            550,
+            180
+          ]
+        },
+        {
+          "slot": "REL-MOT-116:target",
+          "key": "MOT-G-02",
+          "rect": [
+            940,
+            250,
+            550,
+            180
+          ]
+        },
+        {
+          "slot": "REL-MOT-117:source",
+          "key": "MOT-OBS-02",
+          "rect": [
+            40,
+            510,
+            550,
+            180
+          ]
+        },
+        {
+          "slot": "REL-MOT-117:target",
+          "key": "MOT-G-03",
+          "rect": [
+            940,
+            510,
+            550,
+            180
+          ]
+        },
+        {
+          "slot": "REL-MOT-118:source",
+          "key": "MOT-OBS-03",
+          "rect": [
+            40,
+            770,
+            550,
+            180
+          ]
+        },
+        {
+          "slot": "REL-MOT-118:target",
+          "key": "MOT-G-05",
+          "rect": [
+            940,
+            770,
+            550,
+            180
+          ]
+        }
+      ],
+      "links": [
+        {
+          "id": "REL-MOT-116",
+          "source_slot": "REL-MOT-116:source",
+          "target_slot": "REL-MOT-116:target"
+        },
+        {
+          "id": "REL-MOT-117",
+          "source_slot": "REL-MOT-117:source",
+          "target_slot": "REL-MOT-117:target"
+        },
+        {
+          "id": "REL-MOT-118",
+          "source_slot": "REL-MOT-118:source",
+          "target_slot": "REL-MOT-118:target"
+        }
+      ],
+      "warning": "Повторные карточки с одним ID ссылаются на один семантический объект."
+    }
+  ],
+  "material_sha256": {
+    "claims.csv": "d4f4fa96ab03f9f9a0c77275e77deb3d82119866bc69d13c2b588ff8637813f0",
+    "dependencies.csv": "f8759953835fb9371b62a41e0e7b720f67741dcb5af95575135711c801edb7a4",
+    "elements.csv": "fb1c7440d4d8194d6bc81af832493589a60b23169d74b9fe82bdc71fbb045d1f",
+    "organization-discovery.csv": "91570e30613d27a9d1ede5409c40fe9f339434f00ae80f37a1455841d7402581",
+    "product-discovery.csv": "ea6359e2510de599dbc1ab5839129fa02f9b735976bbf1e9ff5c09861957a490",
+    "proposed-metrics.csv": "7a439d72f62546af3236aa175a0b56ef262133265e5a216a7e36054003b1998d",
+    "README.md": "2b582b06fdaf2b78d6e9d187201c623e30e156b050f5a58d65699e4400519917",
+    "relationships.csv": "fa69f1944652f9138d86c39b6cb82849b85eb63f6fb53ac09540b426ff260061",
+    "research.md": "32f55ccbac740512e7d0f82f310864eb6491a6e4f937881a40a2b34026ae811e",
+    "sources.csv": "bd5b90b74ea8b8caef75f6a7b0b0141743d860e0c36d4f482e4322960538bce3",
+    "TASK-004.md": "7727204fa3353597fc47fe8d745dd7690a04d881c3964b7c177fb083711f5eb2",
+    "themes.csv": "ab98bfe181dabfb4b53ac8bce7c9d80d9f768c80494abfddcd078b973616b19c",
+    "validation.txt": "bf2bf94b4c51a3dd752c7d975146a84c409ed694e498722fb3ec7ae8ffd4032c",
+    "view-elements.csv": "94d2d898aace9f9301a6a1dffa40d48249899a986d7aeb344320826b7aa0e66c",
+    "view-relationships.csv": "aa845bffb878e7fea62433ee76c847971c1a5e81a04be9e04930b086fb33395b",
+    "views.md": "abfbb6a8f4d97033920e15c73fc95ec38e23876b9fe4a6a92a713f538ac5f439"
+  }
+}

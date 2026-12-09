@@ -1,0 +1,1346 @@
+{
+  "status": "PASS",
+  "mapping": [
+    {
+      "research_id": "ENT-001",
+      "xml_id": "id-8510789f661b4d83b6c85dc535bda322",
+      "type": "BusinessActor",
+      "name": "АО «СберТех»",
+      "created": false
+    },
+    {
+      "research_id": "EXT-001",
+      "xml_id": "id-9e788255bfda4b51a956e51a449f7a63",
+      "type": "BusinessActor",
+      "name": "ПАО «Сбербанк»",
+      "created": false
+    },
+    {
+      "research_id": "GRP-001",
+      "xml_id": "id-571f7743fd7f44f0b2a91bad9daacb1d",
+      "type": "Grouping",
+      "name": "Границы АО «СберТех»",
+      "created": false
+    },
+    {
+      "research_id": "BF-001",
+      "xml_id": "id-901ae910ec604693b87a97a20c5bcc03",
+      "type": "BusinessFunction",
+      "name": "Разработка и развитие Platform V",
+      "created": false
+    },
+    {
+      "research_id": "BF-002",
+      "xml_id": "id-e2a5d8d0bbc04cac958d39d89d0ebdbb",
+      "type": "BusinessFunction",
+      "name": "Эксплуатация GitVerse",
+      "created": false
+    },
+    {
+      "research_id": "BF-003",
+      "xml_id": "id-23b794bb16ff446e9907687cf98d312b",
+      "type": "BusinessFunction",
+      "name": "Дистрибуция решений группы Сбер",
+      "created": false
+    },
+    {
+      "research_id": "BF-004",
+      "xml_id": "id-18f602fe5dc44836b82a731acd8af73f",
+      "type": "BusinessFunction",
+      "name": "Внедрение программных продуктов",
+      "created": false
+    },
+    {
+      "research_id": "BF-005",
+      "xml_id": "id-fa77f23160ae4b08b0f5030436d30fc8",
+      "type": "BusinessFunction",
+      "name": "Техническое сопровождение",
+      "created": false
+    },
+    {
+      "research_id": "BF-006",
+      "xml_id": "id-415320104c6e41b0ba1e72de4fe476da",
+      "type": "BusinessFunction",
+      "name": "Архитектурный консалтинг",
+      "created": false
+    },
+    {
+      "research_id": "BF-008",
+      "xml_id": "id-93ea688816ff406e8ae0b781569c2783",
+      "type": "BusinessFunction",
+      "name": "Управление предприятием",
+      "created": false
+    },
+    {
+      "research_id": "BF-009",
+      "xml_id": "id-1a325d9503f44908a768d70428effb7b",
+      "type": "BusinessFunction",
+      "name": "Обеспечение деятельности предприятия",
+      "created": false
+    },
+    {
+      "research_id": "ROLE-001",
+      "xml_id": "id-81b1cde294c346e8bffe75c0ac486bd9",
+      "type": "BusinessRole",
+      "name": "Корпоративный заказчик",
+      "created": false
+    },
+    {
+      "research_id": "ROLE-002",
+      "xml_id": "id-0b51e75bf10a499990723fbedcc1a810",
+      "type": "BusinessRole",
+      "name": "Государственный заказчик",
+      "created": false
+    },
+    {
+      "research_id": "ROLE-003",
+      "xml_id": "id-ac40638a86f84bfdba9a4870b3522803",
+      "type": "BusinessRole",
+      "name": "Пользователь GitVerse",
+      "created": false
+    },
+    {
+      "research_id": "ROLE-004",
+      "xml_id": "id-b89fe47553a94b27a82d4bb9adfe686b",
+      "type": "BusinessRole",
+      "name": "Дистрибьютор",
+      "created": false
+    },
+    {
+      "research_id": "ROLE-005",
+      "xml_id": "id-4ed43790f1fb48a18ffccc118bb75452",
+      "type": "BusinessRole",
+      "name": "Интегратор",
+      "created": false
+    },
+    {
+      "research_id": "ROLE-006",
+      "xml_id": "id-007b03415ebf44c09aedf84d15b378e1",
+      "type": "BusinessRole",
+      "name": "Технологический партнёр",
+      "created": false
+    },
+    {
+      "research_id": "ROLE-007",
+      "xml_id": "id-4f0c3eb09a824c90bc68eb757f1c400d",
+      "type": "BusinessRole",
+      "name": "Авторизованный партнёр",
+      "created": false
+    },
+    {
+      "research_id": "ROLE-008",
+      "xml_id": "id-40f8fa88ba464bfd910cff81ce461989",
+      "type": "BusinessRole",
+      "name": "Конечный заказчик (клиент программы)",
+      "created": false
+    },
+    {
+      "research_id": "ROLE-009",
+      "xml_id": "id-c2f7b91e48f745bcaafe3b6250e8feed",
+      "type": "BusinessRole",
+      "name": "Вендор",
+      "created": false
+    },
+    {
+      "research_id": "BO-001",
+      "xml_id": "id-67ef4058d9ca4821abe27dd93625f85e",
+      "type": "BusinessObject",
+      "name": "Заявка на присоединение к партнёрской программе",
+      "created": false
+    },
+    {
+      "research_id": "BO-002",
+      "xml_id": "id-5f8a91f499f34ae8b71aad3a0f212767",
+      "type": "BusinessObject",
+      "name": "Дистрибутив программного продукта (договорное понятие)",
+      "created": false
+    },
+    {
+      "research_id": "CT-001",
+      "xml_id": "id-c2e40820b5e8409991b15d2ca923f95f",
+      "type": "Contract",
+      "name": "Лицензионный договор вендора с дистрибьютором",
+      "created": false
+    },
+    {
+      "research_id": "CT-002",
+      "xml_id": "id-ac75dad7be2d44ad99debb8f607e7b63",
+      "type": "Contract",
+      "name": "Сублицензионный договор с клиентом",
+      "created": false
+    },
+    {
+      "research_id": "CT-003",
+      "xml_id": "id-f691b062cd3c4d7199b5367c204dc283",
+      "type": "Contract",
+      "name": "Соглашение о конфиденциальности",
+      "created": false
+    },
+    {
+      "research_id": "APP-001",
+      "xml_id": "id-6cef181b84eb4abaab21de81846b62cf",
+      "type": "ApplicationComponent",
+      "name": "АС «Личный кабинет клиента»",
+      "created": false
+    },
+    {
+      "research_id": "DO-001",
+      "xml_id": "id-bdc9d82083fe4ab8ac977fe8d6400a41",
+      "type": "DataObject",
+      "name": "Учётная запись пользователя личного кабинета",
+      "created": false
+    },
+    {
+      "research_id": "BS-001",
+      "xml_id": "id-76d9b567bf3548bd9b05a1e24e1a565e",
+      "type": "BusinessService",
+      "name": "Предоставление прав использования ПО",
+      "created": false
+    },
+    {
+      "research_id": "BS-002",
+      "xml_id": "id-f038453511804ae6b0ba13742486c64d",
+      "type": "BusinessService",
+      "name": "Предоставление среды совместной разработки",
+      "created": false
+    },
+    {
+      "research_id": "BS-003",
+      "xml_id": "id-baca6e81762c4ba3b39b6cd6fe726cd4",
+      "type": "BusinessService",
+      "name": "Развёртывание программных продуктов",
+      "created": false
+    },
+    {
+      "research_id": "BS-004",
+      "xml_id": "id-d11d4c508b2c4f728b38bd1afbfa5d90",
+      "type": "BusinessService",
+      "name": "Техническая поддержка",
+      "created": false
+    },
+    {
+      "research_id": "BS-005",
+      "xml_id": "id-683fc2a906e0400a9cc9aa78e25b94e3",
+      "type": "BusinessService",
+      "name": "Архитектурный консалтинг и ИТ-аудит",
+      "created": false
+    },
+    {
+      "research_id": "REL-EA-001",
+      "xml_id": "id-6d25d70f8fb040c49157ff3a06310336",
+      "type": "AssociationRelationship",
+      "name": "Дочерняя компания группы Сбербанк",
+      "source": "EXT-001",
+      "target": "ENT-001",
+      "created": false
+    },
+    {
+      "research_id": "REL-EA-002",
+      "xml_id": "id-11f790222d2245bea2306703cddf2ff4",
+      "type": "AssignmentRelationship",
+      "name": "",
+      "source": "ENT-001",
+      "target": "BF-001",
+      "created": false
+    },
+    {
+      "research_id": "REL-EA-003",
+      "xml_id": "id-eb1352f6c1674cf79c0e1b3721069026",
+      "type": "AssignmentRelationship",
+      "name": "",
+      "source": "ENT-001",
+      "target": "BF-002",
+      "created": false
+    },
+    {
+      "research_id": "REL-EA-004",
+      "xml_id": "id-88f9adec790149b388808a079c0359cd",
+      "type": "AssignmentRelationship",
+      "name": "",
+      "source": "ENT-001",
+      "target": "BF-003",
+      "created": false
+    },
+    {
+      "research_id": "REL-EA-005",
+      "xml_id": "id-1f87a1fa6fd04fdc8cbb9ee93ffd4a80",
+      "type": "AssignmentRelationship",
+      "name": "",
+      "source": "ENT-001",
+      "target": "BF-004",
+      "created": false
+    },
+    {
+      "research_id": "REL-EA-006",
+      "xml_id": "id-30e6423a5e514a4aa3c27a900f9883ac",
+      "type": "AssignmentRelationship",
+      "name": "",
+      "source": "ENT-001",
+      "target": "BF-005",
+      "created": false
+    },
+    {
+      "research_id": "REL-EA-007",
+      "xml_id": "id-aa1f8798c6d445afa7257eda1409b8e4",
+      "type": "AssignmentRelationship",
+      "name": "",
+      "source": "ENT-001",
+      "target": "BF-006",
+      "created": false
+    },
+    {
+      "research_id": "REL-EA-009",
+      "xml_id": "id-7f5e54a0f01944ec895d4ec34c98a82a",
+      "type": "AssignmentRelationship",
+      "name": "",
+      "source": "ENT-001",
+      "target": "BF-008",
+      "created": false
+    },
+    {
+      "research_id": "REL-EA-010",
+      "xml_id": "id-4ca85ed848604a768d10bcb4c49c6dcb",
+      "type": "AssignmentRelationship",
+      "name": "",
+      "source": "ENT-001",
+      "target": "BF-009",
+      "created": false
+    },
+    {
+      "research_id": "REL-CH-001",
+      "xml_id": "id-ef1b818e92d74468acbacd130704a317",
+      "type": "AssignmentRelationship",
+      "name": "",
+      "source": "ENT-001",
+      "target": "ROLE-009",
+      "created": false
+    },
+    {
+      "research_id": "REL-CH-002",
+      "xml_id": "id-acd0192154e244f29f842706375ec304",
+      "type": "AssociationRelationship",
+      "name": "Лицензия с правом сублицензирования и распространение услуг",
+      "source": "ROLE-009",
+      "target": "ROLE-004",
+      "created": false
+    },
+    {
+      "research_id": "REL-CH-003",
+      "xml_id": "id-947630056c87404f86cae4d2e17d70e6",
+      "type": "AssociationRelationship",
+      "name": "Партнёр закупает лицензии через дистрибьютора",
+      "source": "ROLE-004",
+      "target": "ROLE-007",
+      "created": false
+    },
+    {
+      "research_id": "REL-CH-004",
+      "xml_id": "id-c70af291bf164ad5b5134bc3e449d657",
+      "type": "AssociationRelationship",
+      "name": "Сублицензии и/или услуги вендора",
+      "source": "ROLE-007",
+      "target": "ROLE-008",
+      "created": false
+    },
+    {
+      "research_id": "REL-CH-005",
+      "xml_id": "id-c32944c85e6542a5aac06febf136f78b",
+      "type": "SpecializationRelationship",
+      "name": "",
+      "source": "ROLE-007",
+      "target": "ROLE-005",
+      "created": false
+    },
+    {
+      "research_id": "REL-CH-006",
+      "xml_id": "id-d8d1e049abfa45ab899e01208adb881e",
+      "type": "AssociationRelationship",
+      "name": "Сторона договора",
+      "source": "ROLE-009",
+      "target": "CT-001",
+      "created": false
+    },
+    {
+      "research_id": "REL-CH-007",
+      "xml_id": "id-1131294700fb405ea25e939e4aff9719",
+      "type": "AssociationRelationship",
+      "name": "Сторона договора",
+      "source": "ROLE-004",
+      "target": "CT-001",
+      "created": false
+    },
+    {
+      "research_id": "REL-CH-008",
+      "xml_id": "id-4fe1c14b8a69406bacc4cddcb2bd8a30",
+      "type": "AssociationRelationship",
+      "name": "Сторона договора",
+      "source": "ROLE-007",
+      "target": "CT-002",
+      "created": false
+    },
+    {
+      "research_id": "REL-CH-009",
+      "xml_id": "id-325c707b10e0442891b26dd3f0def407",
+      "type": "AssociationRelationship",
+      "name": "Сторона договора",
+      "source": "ROLE-008",
+      "target": "CT-002",
+      "created": false
+    },
+    {
+      "research_id": "REL-CH-010",
+      "xml_id": "id-31358dad2f28415497ffae7c7dde83cf",
+      "type": "AssociationRelationship",
+      "name": "Принадлежит вендору",
+      "source": "ENT-001",
+      "target": "APP-001",
+      "created": false
+    },
+    {
+      "research_id": "REL-CH-011",
+      "xml_id": "id-9fc7a06f89f24be9b7e29263222419ce",
+      "type": "AssociationRelationship",
+      "name": "Предоставляет права использования",
+      "source": "ROLE-009",
+      "target": "BS-001",
+      "created": false
+    },
+    {
+      "research_id": "REL-CH-012",
+      "xml_id": "id-c08f73dc279d4c43a53cb7e8720cae92",
+      "type": "AssociationRelationship",
+      "name": "Учётная запись для доступа",
+      "source": "APP-001",
+      "target": "DO-001",
+      "created": false
+    }
+  ],
+  "relationships": [
+    {
+      "id": "id-eee2c0a956275ae08131a52b34707a01",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-5d393eb684a455a5b250d8aee0dcd847",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-9d332db6d0775529b6f56d522791f6c9",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-aff73942a3c851c796b3ca044ec29ffd",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-39152ae497f95be4adcf81dae97b8026",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-fd105652b4005a10b623510a6f6b4ec0",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-093fc6062b615fb29fc2ec56e68143d6",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-aac810b9a4f7568a989175dbeec19afe",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-b1d94f419bfd5708bf447da9e9a1dbd4",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-db69175fd7485ef8942de3c4cddad728",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-5ba990e9e722540aa54364452bbc2614",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-1a8508c38db850e799d7ff94815efd3a",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-37fef8aa3b985487a1f273de859d75a3",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-cbb1fcc06ff358b7a5144be1213c3fe1",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-ea8d3e9709c95ef3837207d658ae2323",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-3982b1f61cc2505c9aa48ecbca49e027",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-0ec7c5d3ceb05aa2821f92c35e59ad4b",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-e77d8e1f23285337b4fb0d178d11f601",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-bab38469e4c75b05890a648ee6097778",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-63a2ef20d7af5b52bd68173ba1f2730e",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-55e51b78983d59318a1bdc6d9f725bb5",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-8f207ba63bfd5cdbad5011f96e4889c7",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-5a7e953b6db859bd87556902a45cf15d",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-ec418984ca025bc990253dfdb87eb9a9",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-be7a50c46a2d5337bf89df076320d31e",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-152a4b249d1f548cbe7f9a411d72de3a",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-5c623c4a0e0d5d3fa8c43aeec817daf7",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-813b16589f8f59ea897fb206832defff",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-fbb7f92890bf5a87991f1e8ca10c27fb",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-13d9db0ca3f5518187d3c40ffa786686",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-05c34721b1355ffd9f3d7ad14cc3b672",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-4e5e366d855154b6adcef33adcb347ea",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-b6d6d6db4a015c72a145841e4cea53ec",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-a81e001b74485fdbb58691d2f0fa3439",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-10907b6c159d5f788b890064b2c63064",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-fb3007fd838551a393f4bb4366370f3a",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-e4d32a6abcf9588baca7834011fec4d6",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-062a2350523a5c318dcbb5d404918ba3",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-57bd255b10bc5e6a9ac0306ce4ac077e",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-a23b1ab8185f5a3396e194670f10d46e",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-eae7200920b85bd6a94ad720e7be3c03",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-dee19eeb05205e7bb81429d2f85fd9f2",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-a858ef8def725215b781cbcd4ad65a37",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-1b7bec2095c15d0bb41346b2bfb7aa6f",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-9c6fca8129aa541a899c3168f5c71b3e",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-4c59bdd27f7958d09cda6d5629dfd413",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-947db01eda2e51fea84dc58ce4f248a6",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-3efb5e5ab9895ded9f4722134273211f",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-59d1f5678d2f56ee9f2351fa9cdae049",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-b0c5d7cbd3d15f59a293763d6b7740f0",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-f74af9a2f4c7546c930f567c98012333",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-9392d249f784556abef2e276c7a50e6b",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-a0d1f3634ba7571abb4ab30fc82fdec1",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-60d4d4ce4a865167b611b72b2bf7a69e",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-63d78987904a593a9111bebaffe8afa8",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-afcc3f61019858278b175157c0864f59",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-c6cfe7aa7bac5003b1d3912d889af3ee",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-f2501d7abc2b53a28b694cda9ac22610",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-3da0d542986f5011abe2008bbf873249",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-4940bc3a3c4f5fa5a9192afc200c0c7f",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-ce6e0ab659825311ba159c5b1f6ff166",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-0283673addb45ecc805bffa9758111cf",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-e85e7b2f7b395f3db7de054f59869aa3",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-4615bafae9a95669a3b9ba98b7228628",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-7dd6c579220956c2a86187ac20fce959",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-53c5de86ff225cb6b0ddb072060388f3",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-c7bfcaa827405210b8be76ef87bf37f7",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-f6ae8cd169af5a53b97aadf81cc149bf",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-63fb72627346552c99342a556d7f6d54",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-bbc317a82f725800b6a9e6c7f9b48b40",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-ac62a1016e4e55a08a799e0175fb15f8",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-7dcdb6cc8e8a572dafb2da66f24846a4",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-23a42298d630532db831726d3452691e",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-3253f6313087573992ee303cad385411",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-f1e2b791aa4b514784969e60a20dbb74",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-fc188b8f155c5b8c9bbdecd0500ffdfd",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-5e84614ff0d15a6e99b204e8d3c2b07d",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-8e529ccc288d53539db28304b112f4c9",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-8742dbc6158e57bba9fea44f3c0db274",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-bf2f0ab7f5be5c24a639fa70099b9569",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-dfac76a86c7657ae920b3c70885e0adf",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-4b3d8e6dcf485704a7e21d3c840ba8bd",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-af6256863ef95e269a448c9fbda2c3c2",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-40dbc9e265de5bb9828b2164560965b8",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-2213c819d1d35aeaa9a4a475cce07caf",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-23f89607e032538caf318cfd1876cc20",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-829060b69def5d98a3c2fe6672c2eada",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-ba8aaf524daa5d6394f286afb566821c",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-9f87f923e0b95d69b99c5dd1678c9d81",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-6aafdac6c4c2551083535140dea6380a",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-e74062af444854b792178b0d24a9d868",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-d0d8cc01190c5be3ab1755bcae33be31",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-6e65edac5fc150aeae93a0d1b84ed5e7",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-84b6fb6c774e59e090a34590864b1a54",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-a44dff5528415df8a5327110098c4d97",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-09f8e0d13a4b5665916ce93484612ec0",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-2682d877f8fa56e38abd8d022ff17e08",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-3d72a86c8b8f5ceab0d60b97a5bfe443",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-c6faa54f146b5e2a9801a9fff5507aa4",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-3aebde80fb4655c19d5a0ff8c4b8d76d",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-d64395b7563f5fd0a06adffe3c70067f",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-70031ddb39685fd69626d583a84610f2",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-10361adee4fd5ee4a0fc02057dffdcfd",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-fee3573f8796582aa5fac08dfba20b9f",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-0e641c07f2c65484bf491ec561ef0d1e",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-0a86ff28c67858a3be01d71e88dc37cb",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-513be8650937545ba546d81453fc3c3d",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-bbcb646b15fb51e8aff8506e6646e7eb",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-405394a0ddf45a94a773ea4469fab6f0",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-17f2ef7e7cc45d3eb36dc8b30ac76850",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-5674796d423557d59d4e9d424cba6b5f",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-fd7e90419ba8579f8991893e92d24cf8",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-e4a0788bfff15edaa2f1fa9624db94a1",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-72a03bb2536451c6b6935c9482b71fa9",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-cfc644fa80a858e9ad250e39afbea32a",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-6bc459ac83165275b48c00779235778c",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-b3904531e08a5f9c9d03f1545dc6a9e2",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-6b94a15798f9576ba9d8b7aec163bf57",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-74bd34ee8db750afb27fdd4c0b5df08a",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-c80a34acba245d64afc683a54bff91ef",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-4fcd285062635fbb9417f83f49a17659",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-0715051a49b15dfca3e1d96ebe6f5411",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-08cbfe52aecf54188ba5a84873545996",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-b206b54489c5526fa771e2f2e075852c",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-019391336e4a5859a1cd93bb0d93d5cc",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-732538aba8705c58bf029af27adccf65",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-dbeaea4aa9b754d48e7c0150d33879d3",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-2fa73f538f1a5c67acfadc7102e02183",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-88c419b3f8715e7ab7ab0f1fb2eb16a5",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-57e5371b900c5826863631c541de70c7",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-b9f09f39f48a562fad604e80cdf5ab11",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-6c05916dc4445c01aae3d6a89122b999",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-4f0aa321e5a05c8a865894b87522098f",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-fb6041349e825163bafa1469b04e8cb5",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-7e6eabd376bf5f179e2ec68d701dcb4b",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-f3507969a07d5b3d90dc89844020f5bd",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-699a52f932f55a8690c83057dfd3fe3a",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-863def77211f51f49307fa6a8cb0f46b",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-7091a4fb89bb5921ab885d37425aa000",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-3530847e209551948f8df93da8cbd3e1",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-aae51328d15a56e490191c506945f707",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-9d235fdc09d6569981944d1016e87bc9",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-ee3371a0d60156959e4e206ff066cae8",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-a7aece76cfa65f47be4e6878225b117a",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-a6cb924be12451e2b14afdc4f6f9ad3a",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-91d2cf2a02b75163b58aeab940b88aec",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-dd41b052355c5ec89840eaddb618b164",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-5230ba6148605bca8f573a86c27ec62c",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-47ce9fbf97a758ba94bd84e663050aa9",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-545b78fb69815c0a87499ddfd724f773",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-58ba0a23bef352339c7df3ca6a141a11",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-78ae85d3479c5bac96ec7591360e14a5",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-00393a7900a95ad38092eee7d8f739af",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-b553d31d1d095fd0b07b824d572b3367",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-f14c0780ead450119b9c631bffb0c478",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-fbb065ea6f275b3cb4f6e9c0835097de",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-d8b26bc491a65553ab3a1ef9cab440da",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-822b75770adf5441b56a9be4750531bf",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-c648e35444b95b63ba0c97438ea182f6",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-443fcaa66e035335bcfe975e0594598f",
+      "research_id": "",
+      "allowed": true
+    },
+    {
+      "id": "id-6d25d70f8fb040c49157ff3a06310336",
+      "research_id": "REL-EA-001",
+      "allowed": true
+    },
+    {
+      "id": "id-11f790222d2245bea2306703cddf2ff4",
+      "research_id": "REL-EA-002",
+      "allowed": true
+    },
+    {
+      "id": "id-eb1352f6c1674cf79c0e1b3721069026",
+      "research_id": "REL-EA-003",
+      "allowed": true
+    },
+    {
+      "id": "id-88f9adec790149b388808a079c0359cd",
+      "research_id": "REL-EA-004",
+      "allowed": true
+    },
+    {
+      "id": "id-1f87a1fa6fd04fdc8cbb9ee93ffd4a80",
+      "research_id": "REL-EA-005",
+      "allowed": true
+    },
+    {
+      "id": "id-30e6423a5e514a4aa3c27a900f9883ac",
+      "research_id": "REL-EA-006",
+      "allowed": true
+    },
+    {
+      "id": "id-aa1f8798c6d445afa7257eda1409b8e4",
+      "research_id": "REL-EA-007",
+      "allowed": true
+    },
+    {
+      "id": "id-7f5e54a0f01944ec895d4ec34c98a82a",
+      "research_id": "REL-EA-009",
+      "allowed": true
+    },
+    {
+      "id": "id-4ca85ed848604a768d10bcb4c49c6dcb",
+      "research_id": "REL-EA-010",
+      "allowed": true
+    },
+    {
+      "id": "id-ef1b818e92d74468acbacd130704a317",
+      "research_id": "REL-CH-001",
+      "allowed": true
+    },
+    {
+      "id": "id-acd0192154e244f29f842706375ec304",
+      "research_id": "REL-CH-002",
+      "allowed": true
+    },
+    {
+      "id": "id-947630056c87404f86cae4d2e17d70e6",
+      "research_id": "REL-CH-003",
+      "allowed": true
+    },
+    {
+      "id": "id-c70af291bf164ad5b5134bc3e449d657",
+      "research_id": "REL-CH-004",
+      "allowed": true
+    },
+    {
+      "id": "id-c32944c85e6542a5aac06febf136f78b",
+      "research_id": "REL-CH-005",
+      "allowed": true
+    },
+    {
+      "id": "id-d8d1e049abfa45ab899e01208adb881e",
+      "research_id": "REL-CH-006",
+      "allowed": true
+    },
+    {
+      "id": "id-1131294700fb405ea25e939e4aff9719",
+      "research_id": "REL-CH-007",
+      "allowed": true
+    },
+    {
+      "id": "id-4fe1c14b8a69406bacc4cddcb2bd8a30",
+      "research_id": "REL-CH-008",
+      "allowed": true
+    },
+    {
+      "id": "id-325c707b10e0442891b26dd3f0def407",
+      "research_id": "REL-CH-009",
+      "allowed": true
+    },
+    {
+      "id": "id-31358dad2f28415497ffae7c7dde83cf",
+      "research_id": "REL-CH-010",
+      "allowed": true
+    },
+    {
+      "id": "id-9fc7a06f89f24be9b7e29263222419ce",
+      "research_id": "REL-CH-011",
+      "allowed": true
+    },
+    {
+      "id": "id-c08f73dc279d4c43a53cb7e8720cae92",
+      "research_id": "REL-CH-012",
+      "allowed": true
+    }
+  ],
+  "views": [
+    {
+      "id": "id-766a2df691494c9fab8aab03ce766c60",
+      "research_id": "EA-01"
+    },
+    {
+      "id": "id-b895249c7ddc4b45824d5f78db0ff51e",
+      "research_id": "EA-01.1"
+    }
+  ],
+  "archiVersion": "5.10.0.202608252016",
+  "jArchiVersion": "1.12.0.local",
+  "loaded": true,
+  "saved": true,
+  "reloaded": true,
+  "exports": [
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\.runtime\\task002-52f2485e7ad648edb4c15235c7d25ebc\\EA-01.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\.runtime\\task002-52f2485e7ad648edb4c15235c7d25ebc\\EA-01.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\.runtime\\task002-52f2485e7ad648edb4c15235c7d25ebc\\EA-01.1.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\.runtime\\task002-52f2485e7ad648edb4c15235c7d25ebc\\EA-01.1.svg"
+  ]
+}

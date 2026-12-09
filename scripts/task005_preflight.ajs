@@ -1,0 +1,10 @@
+// Read-only compatibility check for the exact TASK-005 relationship types.
+var File=Java.type('java.io.File'),root=new File(__DIR__,'..').getCanonicalFile();
+function read(p){return String(java.nio.file.Files.readString(new File(root,p).toPath(),java.nio.charset.StandardCharsets.UTF_8));}
+function kebab(s){return s.replace(/([a-z0-9])([A-Z])/g,'$1-$2').toLowerCase();}
+var entries=JSON.parse(read('.runtime/task005-preflight.json'));
+var results=entries.map(function(r){return {id:r.id,type:r.type,source:r.source_id,source_type:r.source_type,target:r.target_id,target_type:r.target_type,
+    allowed:$.model.isAllowedRelationship(kebab(r.type),kebab(r.source_type),kebab(r.target_type))};});
+var rejected=results.filter(function(r){return !r.allowed;});
+$.fs.writeFile(new File(root,'reports/task-005-metamodel-preflight.json').getAbsolutePath(),JSON.stringify({checked:results.length,rejected:rejected,relationships:results},null,2));
+console.log('TASK005_PREFLIGHT: checked='+results.length+', rejected='+rejected.length);

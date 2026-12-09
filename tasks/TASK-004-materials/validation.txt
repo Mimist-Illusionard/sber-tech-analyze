@@ -1,0 +1,3 @@
+PASS: уникальность ID относительно TASK-002 и TASK-003; наличие source/claim/premise ID; ссылки на концы отношений; точный состав видов; отсутствие defer-элементов в видах.
+NOT RUN: локальная модель Codex, Archi metamodel, визуальная проверка, фактическая реализация и merge.
+{'sources': 15, 'claims': 209, 'elements': 62, 'relationships': 118, 'product-discovery': 13}

@@ -1,0 +1,11 @@
+﻿id,type,name,source,target,folder,properties
+id-82fe3798b4ff52f586f5421ecc5237e9,ArchimateDiagramModel,V1. Контекст предприятия,,,Views,[]
+id-09b556ce5a985dd5ac702adb20acd9b5,ArchimateDiagramModel,V2. Мотивация: миссия и цели,,,Views,[]
+id-2273dec6378d523a8a307d53aac6964e,ArchimateDiagramModel,V3. Карта процессов,,,Views,[]
+id-772f0ef033515341a2734b54107ac836,ArchimateDiagramModel,V4. Основные и поддерживающие процессы,,,Views,[]
+id-9cac7a97ad5451abb69b8b5539f10078,ArchimateDiagramModel,V5. Общая схема архитектуры,,,Views,[]
+id-2857fafbdad45c069b63c288522c0cd5,ArchimateDiagramModel,V6. Автоматизация функциональных областей,,,Views,[]
+id-73fb70ce4e4055379b4d5b6851f8d8c3,ArchimateDiagramModel,V7. Классы систем,,,Views,[]
+id-688404a4335c5f6aaf1ab80e1abcfb33,ArchimateDiagramModel,V8. Приложения и данные,,,Views,[]
+id-6ba7586a25a65cf4bfac6ba7ec470f47,ArchimateDiagramModel,V9. Технологическая архитектура,,,Views,[]
+id-c058aa37abd15362b88f888af8869719,ArchimateDiagramModel,V10. Модель ИТ-управления,,,Views,[]

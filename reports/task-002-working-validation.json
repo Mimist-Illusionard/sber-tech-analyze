@@ -1,0 +1,4076 @@
+{
+  "model_sha256": "0d934b5fa1da7d97f98897571e79221691973c901debef72c1ef5453593be1c7",
+  "structural_status": "PASS",
+  "validation_status": "FAIL",
+  "errors": 21,
+  "warnings": 285,
+  "codes": {
+    "MISSING_EVIDENCE_PROPERTIES": 285,
+    "INVALID_EVIDENCE_STATUS": 21
+  },
+  "baseline": {
+    "status": "PASS",
+    "missing_ids": [],
+    "missing_views": []
+  },
+  "metamodel": {
+    "status": "NOT RUN",
+    "reason": "Run check_archi.ajs with installed Archi; XML syntax is insufficient"
+  },
+  "source_truth_verification": "NOT RUN",
+  "visual_review": "NOT RUN",
+  "issues": [
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-a00c12a315b156a3a80e4c3a0474f4e7",
+      "detail": [
+        "ID",
+        "Статус",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-a373361032525311a02b247496f02b04",
+      "detail": [
+        "ID",
+        "Статус",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-6696bc6f42ab5ee083d4e2bb3a22a19b",
+      "detail": [
+        "ID",
+        "Статус",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-b7a96bb43d175c1e994827abd75910fd",
+      "detail": [
+        "ID",
+        "Статус",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-d5d75f1b07d25c37ab0eb95337d52b22",
+      "detail": [
+        "ID",
+        "Статус",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-dc1cac37bf845b739a718bd36262e980",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-8c0469b199325ff9885788fec8a9948e",
+      "detail": [
+        "ID",
+        "Статус",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-36237002c632528ba2f3ca909d1f6098",
+      "detail": [
+        "ID",
+        "Статус",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-6a382885588c5db69c56c117b8aaec86",
+      "detail": [
+        "ID",
+        "Статус",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-0ba72e81db515cd7ba6f2e804fad5dac",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-b575aeee57c252eba8807a741b262cca",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-b25699831b7e56dd9f9f04955fb45b88",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-b10f4876df7157739b8b2837ba69885c",
+      "detail": [
+        "ID",
+        "Статус",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-d33e1fbab3fc5920b1b160ad366af1bb",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-feb25833574a5e68bb9e3f3a1a5802f7",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-400ba17f9f865d82847ccf3b7c462213",
+      "detail": [
+        "ID",
+        "Статус",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-20d34d309452532498627d82b8d3a18d",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-50762ac9ac785c689860ea2081172a7a",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-6905b327a4a250bba3dbca3ff61d1a54",
+      "detail": [
+        "ID",
+        "Статус",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-c53d2338370754c899c74e3f49a0f109",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-97702389557559f2a3c66f4e8925e97f",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-b81dac78cc2a508eb52dfbdf9f8dfa27",
+      "detail": [
+        "ID",
+        "Статус",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-2fe7ade3d5fb5650b40c66f2a9b9a507",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-9d3cfb4f967f503799f4f81df06e22cf",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-75d38a9c07335feca61435a10302db6f",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-62e55351f78f5f7397b3d2585ccc9185",
+      "detail": [
+        "ID",
+        "Статус",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-e1bf853daaf95fe8beaf6b86594e7e25",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-58fa8608c88d5ccaa755067d1ddb591a",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-f950eee470705127b20ef0a166745764",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-9035fc23eb72500f8a582f08737aee4f",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-64ee726ef6ec5b8b8b4617c205677ae0",
+      "detail": [
+        "ID",
+        "Статус",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-a7bd56ed267857b1b66d3ed233717fe2",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-78ce7680379152379f4b92b5f7ba89ec",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-9545df1d5a6c5675b94b557997e5abef",
+      "detail": [
+        "ID",
+        "Статус",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-59d982cd3b5b56d6a0d6df8230f87d55",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-e297bcd17866538f951cd2c5e1c365ce",
+      "detail": [
+        "ID",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "ERROR",
+      "code": "INVALID_EVIDENCE_STATUS",
+      "id": "id-e297bcd17866538f951cd2c5e1c365ce",
+      "detail": "[требуется уточнение]"
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-a37eedd9b7bb5f88baf6d8be8ec78153",
+      "detail": [
+        "ID",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "ERROR",
+      "code": "INVALID_EVIDENCE_STATUS",
+      "id": "id-a37eedd9b7bb5f88baf6d8be8ec78153",
+      "detail": "[требуется уточнение]"
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-c0d6ec314f8e5b238ab72d14f481d30c",
+      "detail": [
+        "ID",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "ERROR",
+      "code": "INVALID_EVIDENCE_STATUS",
+      "id": "id-c0d6ec314f8e5b238ab72d14f481d30c",
+      "detail": "да"
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-73df6bcec8dd570abe2bcc63d94f4daa",
+      "detail": [
+        "ID",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "ERROR",
+      "code": "INVALID_EVIDENCE_STATUS",
+      "id": "id-73df6bcec8dd570abe2bcc63d94f4daa",
+      "detail": "да"
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-888f25a0f342508f850076d4b5b9964c",
+      "detail": [
+        "ID",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "ERROR",
+      "code": "INVALID_EVIDENCE_STATUS",
+      "id": "id-888f25a0f342508f850076d4b5b9964c",
+      "detail": "да"
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-f3ec4438f3005f45b78dc034716df8ca",
+      "detail": [
+        "ID",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "ERROR",
+      "code": "INVALID_EVIDENCE_STATUS",
+      "id": "id-f3ec4438f3005f45b78dc034716df8ca",
+      "detail": "да"
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-57d2cd2f8d2f5f4c9a50f80097d1e5f0",
+      "detail": [
+        "ID",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "ERROR",
+      "code": "INVALID_EVIDENCE_STATUS",
+      "id": "id-57d2cd2f8d2f5f4c9a50f80097d1e5f0",
+      "detail": "[требуется уточнение]"
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-d8753f99f4ea537ca83875882a66600f",
+      "detail": [
+        "ID",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "ERROR",
+      "code": "INVALID_EVIDENCE_STATUS",
+      "id": "id-d8753f99f4ea537ca83875882a66600f",
+      "detail": "[требуется уточнение]"
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-25744a4c30695cd280755b5ad050a405",
+      "detail": [
+        "ID",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "ERROR",
+      "code": "INVALID_EVIDENCE_STATUS",
+      "id": "id-25744a4c30695cd280755b5ad050a405",
+      "detail": "[требуется уточнение]"
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-934de725ce945fd5961d1fd3a83fac55",
+      "detail": [
+        "ID",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "ERROR",
+      "code": "INVALID_EVIDENCE_STATUS",
+      "id": "id-934de725ce945fd5961d1fd3a83fac55",
+      "detail": "предложение команды"
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-2f39bddf5ec95ea68404266e8010694b",
+      "detail": [
+        "ID",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "ERROR",
+      "code": "INVALID_EVIDENCE_STATUS",
+      "id": "id-2f39bddf5ec95ea68404266e8010694b",
+      "detail": "предложение команды"
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-e45c300e7c7d5a519891418a84300be6",
+      "detail": [
+        "ID",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "ERROR",
+      "code": "INVALID_EVIDENCE_STATUS",
+      "id": "id-e45c300e7c7d5a519891418a84300be6",
+      "detail": "предложение команды"
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-fc1a3921ad2c5a2dabfb95b2e9613c90",
+      "detail": [
+        "ID",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "ERROR",
+      "code": "INVALID_EVIDENCE_STATUS",
+      "id": "id-fc1a3921ad2c5a2dabfb95b2e9613c90",
+      "detail": "предложение команды"
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-997cbb49ad0e5ff8a6fd2aa1510684d0",
+      "detail": [
+        "ID",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "ERROR",
+      "code": "INVALID_EVIDENCE_STATUS",
+      "id": "id-997cbb49ad0e5ff8a6fd2aa1510684d0",
+      "detail": "предложение команды"
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-debe87e6f0165d4e96943477834e0786",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-a7a7b6c273d35def8ee5983fc1fb6d2b",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-5f3c2dbf5c99500884b3e5366f3cefa1",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-fe920337285959e09ee19660845736c8",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-fc3218b3fa0457698e9e075d989809b3",
+      "detail": [
+        "ID",
+        "Статус",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-7c0805a703845a069db4caf7292633fe",
+      "detail": [
+        "ID",
+        "Статус",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-5504f59bee565df382f2fec0b4f5d14b",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-064fb2742e7851c39e344cfcee110016",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-8137ef90e47e573a99041ee7c089c6c4",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-e211c3c4a1835cfcb32567e4be836306",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-80ad2e700c5053988a71d8534b4c3649",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-49a03609c7f557958804af44949f3e81",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-e67ff06b94665c56abca30747cbdbdb3",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-468643198cb65b2dac2bc1ce7bab63f4",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-ce5bb0d607f85814831d0b691cd9c8cd",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-4c0741d01a0b5310884049e4622cbec7",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-f948aae0916f50a4b75b51e7b1c5865d",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-ae86b0024898524ebd4cf3139b3a53a1",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-69607d9df9225f9d92700cc810d3dccb",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-4c9f8de155e355a4afdcbf56dd3f71c5",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-3effa747e0dc5d619d3daef182c06e19",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-1a5616305bd650569c86c2d3834033a7",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-4e61a5d1a58e5772a0893346033d0930",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-13ed38bff32359e199951618c10868e6",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-b7537e7b017853f4b1345a323ff00efc",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-1799ee6cf75a5573b423efe95fa54407",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-002df3afd07d597fb992e2cb3b08f47a",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-4319f12351e85a168cfb34016e8c35e0",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-c0c2c1d00f165d8590d3c7d5c827f3aa",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-a251bba23d6e553c8a16b276ee59b5e8",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-c193ab9804c85b8b9f79a69bf93f057f",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-aeb885448adc5d7aae7d3d14c8e8b67e",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-d19cd26213f850acbdab6420e69b106a",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-f0b934ff0f065c6181cc52965eec65bf",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-1d9e0245770553d59fcce2a5ec5523c6",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-8ba5ff00e9af58f68f9ba2aa533ce6dc",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-72699c526e495f9580d3f3e3b5f49c24",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-18053eab1abb55ed9161daf7eacb024e",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-706217bec7cb5d239ecc676b1a602b30",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-88d0d7afe8b85d13a86ea2aabae0af6b",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-b9c3f5770a205d0da4e25eae40112cf0",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-3759c45c80125610b52f7b8fc114c626",
+      "detail": [
+        "ID",
+        "Статус",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-6e80179bebc655aba74b75840e7e07d0",
+      "detail": [
+        "ID",
+        "Статус",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-cdfe3b5bcc3058ef9d217c5071adc4f1",
+      "detail": [
+        "ID",
+        "Статус",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-f84aba9e28aa543ba7bde0b0b56c2cd0",
+      "detail": [
+        "ID",
+        "Статус",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-94e9f7f5dfd5582b9f3e053a405d5475",
+      "detail": [
+        "ID",
+        "Статус",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-b038a737f4845c14b581e819b863f31a",
+      "detail": [
+        "ID",
+        "Статус",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-a9f6bee0a79b5012a07566fe3c9fe0d5",
+      "detail": [
+        "ID",
+        "Статус",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-e16b582e50b75a25891db735c7b79f8c",
+      "detail": [
+        "ID",
+        "Статус",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-b2cb70081091579e8095676029e56074",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-2b681483b4be5f3c9990d5733c98bfce",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-95cbadcb1ee156caa1e401d7158537c2",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-70b4cc7a695b55a799cc68e94cf18708",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-67b5e3c91172535d9214484ca9c4def9",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-5fd4100975405762a83740d55318b105",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-54118e8c6b24516eb2f1fddc456cfc4e",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-dbd659c40cbd5aedb5013b98df95c7d4",
+      "detail": [
+        "ID",
+        "Статус",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-9bbbb3f45e2a58009236d0394c595cca",
+      "detail": [
+        "ID",
+        "Статус",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-bc5c1ced0a555a7d931ae105939a9951",
+      "detail": [
+        "ID",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "ERROR",
+      "code": "INVALID_EVIDENCE_STATUS",
+      "id": "id-bc5c1ced0a555a7d931ae105939a9951",
+      "detail": "слоган (подтверждено)"
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-79f1899323625ade9b2337e195c7a302",
+      "detail": [
+        "ID",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "ERROR",
+      "code": "INVALID_EVIDENCE_STATUS",
+      "id": "id-79f1899323625ade9b2337e195c7a302",
+      "detail": "подтверждено"
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-7c3c2f29c3295ae5b5662a4d094dee7b",
+      "detail": [
+        "ID",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "ERROR",
+      "code": "INVALID_EVIDENCE_STATUS",
+      "id": "id-7c3c2f29c3295ae5b5662a4d094dee7b",
+      "detail": "подтверждено"
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-eb22b613ac9a5a9896610e17f11557ba",
+      "detail": [
+        "ID",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "ERROR",
+      "code": "INVALID_EVIDENCE_STATUS",
+      "id": "id-eb22b613ac9a5a9896610e17f11557ba",
+      "detail": "предложение команды"
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-d11819ac12e553d9ae4ee6b895d20c4f",
+      "detail": [
+        "ID",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "ERROR",
+      "code": "INVALID_EVIDENCE_STATUS",
+      "id": "id-d11819ac12e553d9ae4ee6b895d20c4f",
+      "detail": "предложение команды"
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-ff2eaee919b05baea2721dcfa26ef13a",
+      "detail": [
+        "ID",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "ERROR",
+      "code": "INVALID_EVIDENCE_STATUS",
+      "id": "id-ff2eaee919b05baea2721dcfa26ef13a",
+      "detail": "предложение команды"
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-79ce8a0b1116522dbf0bcbd20135de34",
+      "detail": [
+        "ID",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "ERROR",
+      "code": "INVALID_EVIDENCE_STATUS",
+      "id": "id-79ce8a0b1116522dbf0bcbd20135de34",
+      "detail": "предложение команды"
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-a631ab9890365151aa5c79b646a0b412",
+      "detail": [
+        "ID",
+        "Статус",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-2583f1b2d6e758049723c278dad70c30",
+      "detail": [
+        "ID",
+        "Статус",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-cf7d78e7140e555a8a62d4b2542ebf8c",
+      "detail": [
+        "ID",
+        "Статус",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-f918f013ea4f5633b669ddb01c417e47",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-25a73cda46865ba38826a8733d422dec",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-b0720eeac59653118d9386a370ff098e",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-1d3fbf56854b589394f6a1bba5f8292b",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-0bb76d05224b55a29688a2941746bbae",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-5c60ebcfd7315ebc9d0631e2ed65e521",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-fd0524b8b2345b7ebfab1bdbbc9c2b44",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-95241277bc055907abd218976c1e5d60",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-eee2c0a956275ae08131a52b34707a01",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-5d393eb684a455a5b250d8aee0dcd847",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-9d332db6d0775529b6f56d522791f6c9",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-aff73942a3c851c796b3ca044ec29ffd",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-39152ae497f95be4adcf81dae97b8026",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-fd105652b4005a10b623510a6f6b4ec0",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-093fc6062b615fb29fc2ec56e68143d6",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-aac810b9a4f7568a989175dbeec19afe",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-b1d94f419bfd5708bf447da9e9a1dbd4",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-db69175fd7485ef8942de3c4cddad728",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-5ba990e9e722540aa54364452bbc2614",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-1a8508c38db850e799d7ff94815efd3a",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-37fef8aa3b985487a1f273de859d75a3",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-cbb1fcc06ff358b7a5144be1213c3fe1",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-ea8d3e9709c95ef3837207d658ae2323",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-3982b1f61cc2505c9aa48ecbca49e027",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-0ec7c5d3ceb05aa2821f92c35e59ad4b",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-e77d8e1f23285337b4fb0d178d11f601",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-bab38469e4c75b05890a648ee6097778",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-63a2ef20d7af5b52bd68173ba1f2730e",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-55e51b78983d59318a1bdc6d9f725bb5",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-8f207ba63bfd5cdbad5011f96e4889c7",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-5a7e953b6db859bd87556902a45cf15d",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-ec418984ca025bc990253dfdb87eb9a9",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-be7a50c46a2d5337bf89df076320d31e",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-152a4b249d1f548cbe7f9a411d72de3a",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-5c623c4a0e0d5d3fa8c43aeec817daf7",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-813b16589f8f59ea897fb206832defff",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-fbb7f92890bf5a87991f1e8ca10c27fb",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-13d9db0ca3f5518187d3c40ffa786686",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-05c34721b1355ffd9f3d7ad14cc3b672",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-4e5e366d855154b6adcef33adcb347ea",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-b6d6d6db4a015c72a145841e4cea53ec",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-a81e001b74485fdbb58691d2f0fa3439",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-10907b6c159d5f788b890064b2c63064",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-fb3007fd838551a393f4bb4366370f3a",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-e4d32a6abcf9588baca7834011fec4d6",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-062a2350523a5c318dcbb5d404918ba3",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-57bd255b10bc5e6a9ac0306ce4ac077e",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-a23b1ab8185f5a3396e194670f10d46e",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-eae7200920b85bd6a94ad720e7be3c03",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-dee19eeb05205e7bb81429d2f85fd9f2",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-a858ef8def725215b781cbcd4ad65a37",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-1b7bec2095c15d0bb41346b2bfb7aa6f",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-9c6fca8129aa541a899c3168f5c71b3e",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-4c59bdd27f7958d09cda6d5629dfd413",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-947db01eda2e51fea84dc58ce4f248a6",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-3efb5e5ab9895ded9f4722134273211f",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-59d1f5678d2f56ee9f2351fa9cdae049",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-b0c5d7cbd3d15f59a293763d6b7740f0",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-f74af9a2f4c7546c930f567c98012333",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-9392d249f784556abef2e276c7a50e6b",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-a0d1f3634ba7571abb4ab30fc82fdec1",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-60d4d4ce4a865167b611b72b2bf7a69e",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-63d78987904a593a9111bebaffe8afa8",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-afcc3f61019858278b175157c0864f59",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-c6cfe7aa7bac5003b1d3912d889af3ee",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-f2501d7abc2b53a28b694cda9ac22610",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-3da0d542986f5011abe2008bbf873249",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-4940bc3a3c4f5fa5a9192afc200c0c7f",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-ce6e0ab659825311ba159c5b1f6ff166",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-0283673addb45ecc805bffa9758111cf",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-e85e7b2f7b395f3db7de054f59869aa3",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-4615bafae9a95669a3b9ba98b7228628",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-7dd6c579220956c2a86187ac20fce959",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-53c5de86ff225cb6b0ddb072060388f3",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-c7bfcaa827405210b8be76ef87bf37f7",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-f6ae8cd169af5a53b97aadf81cc149bf",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-63fb72627346552c99342a556d7f6d54",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-bbc317a82f725800b6a9e6c7f9b48b40",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-ac62a1016e4e55a08a799e0175fb15f8",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-7dcdb6cc8e8a572dafb2da66f24846a4",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-23a42298d630532db831726d3452691e",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-3253f6313087573992ee303cad385411",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-f1e2b791aa4b514784969e60a20dbb74",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-fc188b8f155c5b8c9bbdecd0500ffdfd",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-5e84614ff0d15a6e99b204e8d3c2b07d",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-8e529ccc288d53539db28304b112f4c9",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-8742dbc6158e57bba9fea44f3c0db274",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-bf2f0ab7f5be5c24a639fa70099b9569",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-dfac76a86c7657ae920b3c70885e0adf",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-4b3d8e6dcf485704a7e21d3c840ba8bd",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-af6256863ef95e269a448c9fbda2c3c2",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-40dbc9e265de5bb9828b2164560965b8",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-2213c819d1d35aeaa9a4a475cce07caf",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-23f89607e032538caf318cfd1876cc20",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-829060b69def5d98a3c2fe6672c2eada",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-ba8aaf524daa5d6394f286afb566821c",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-9f87f923e0b95d69b99c5dd1678c9d81",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-6aafdac6c4c2551083535140dea6380a",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-e74062af444854b792178b0d24a9d868",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-d0d8cc01190c5be3ab1755bcae33be31",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-6e65edac5fc150aeae93a0d1b84ed5e7",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-84b6fb6c774e59e090a34590864b1a54",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-a44dff5528415df8a5327110098c4d97",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-09f8e0d13a4b5665916ce93484612ec0",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-2682d877f8fa56e38abd8d022ff17e08",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-3d72a86c8b8f5ceab0d60b97a5bfe443",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-c6faa54f146b5e2a9801a9fff5507aa4",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-3aebde80fb4655c19d5a0ff8c4b8d76d",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-d64395b7563f5fd0a06adffe3c70067f",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-70031ddb39685fd69626d583a84610f2",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-10361adee4fd5ee4a0fc02057dffdcfd",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-fee3573f8796582aa5fac08dfba20b9f",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-0e641c07f2c65484bf491ec561ef0d1e",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-0a86ff28c67858a3be01d71e88dc37cb",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-513be8650937545ba546d81453fc3c3d",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-bbcb646b15fb51e8aff8506e6646e7eb",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-405394a0ddf45a94a773ea4469fab6f0",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-17f2ef7e7cc45d3eb36dc8b30ac76850",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-5674796d423557d59d4e9d424cba6b5f",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-fd7e90419ba8579f8991893e92d24cf8",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-e4a0788bfff15edaa2f1fa9624db94a1",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-72a03bb2536451c6b6935c9482b71fa9",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-cfc644fa80a858e9ad250e39afbea32a",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-6bc459ac83165275b48c00779235778c",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-b3904531e08a5f9c9d03f1545dc6a9e2",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-6b94a15798f9576ba9d8b7aec163bf57",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-74bd34ee8db750afb27fdd4c0b5df08a",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-c80a34acba245d64afc683a54bff91ef",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-4fcd285062635fbb9417f83f49a17659",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-0715051a49b15dfca3e1d96ebe6f5411",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-08cbfe52aecf54188ba5a84873545996",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-b206b54489c5526fa771e2f2e075852c",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-019391336e4a5859a1cd93bb0d93d5cc",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-732538aba8705c58bf029af27adccf65",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-dbeaea4aa9b754d48e7c0150d33879d3",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-2fa73f538f1a5c67acfadc7102e02183",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-88c419b3f8715e7ab7ab0f1fb2eb16a5",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-57e5371b900c5826863631c541de70c7",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-b9f09f39f48a562fad604e80cdf5ab11",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-6c05916dc4445c01aae3d6a89122b999",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-4f0aa321e5a05c8a865894b87522098f",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-fb6041349e825163bafa1469b04e8cb5",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-7e6eabd376bf5f179e2ec68d701dcb4b",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-f3507969a07d5b3d90dc89844020f5bd",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-699a52f932f55a8690c83057dfd3fe3a",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-863def77211f51f49307fa6a8cb0f46b",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-7091a4fb89bb5921ab885d37425aa000",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-3530847e209551948f8df93da8cbd3e1",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-aae51328d15a56e490191c506945f707",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-9d235fdc09d6569981944d1016e87bc9",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-ee3371a0d60156959e4e206ff066cae8",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-a7aece76cfa65f47be4e6878225b117a",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-a6cb924be12451e2b14afdc4f6f9ad3a",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-91d2cf2a02b75163b58aeab940b88aec",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-dd41b052355c5ec89840eaddb618b164",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-5230ba6148605bca8f573a86c27ec62c",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-47ce9fbf97a758ba94bd84e663050aa9",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-545b78fb69815c0a87499ddfd724f773",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-58ba0a23bef352339c7df3ca6a141a11",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-78ae85d3479c5bac96ec7591360e14a5",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-00393a7900a95ad38092eee7d8f739af",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-b553d31d1d095fd0b07b824d572b3367",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-f14c0780ead450119b9c631bffb0c478",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-fbb065ea6f275b3cb4f6e9c0835097de",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-d8b26bc491a65553ab3a1ef9cab440da",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-822b75770adf5441b56a9be4750531bf",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-c648e35444b95b63ba0c97438ea182f6",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_EVIDENCE_PROPERTIES",
+      "id": "id-443fcaa66e035335bcfe975e0594598f",
+      "detail": [
+        "ID",
+        "Статус",
+        "Источник",
+        "Дата проверки",
+        "Основание",
+        "Состояние архитектуры",
+        "Охват"
+      ]
+    }
+  ]
+}

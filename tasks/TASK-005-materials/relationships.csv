@@ -1,0 +1,99 @@
+﻿id,source_id,type,target_id,name,status,source_ids,claim_ids,rationale,as_of,architecture_state,scope,view,action
+REL-ORG-001,ENT-001,AssignmentRelationship,OROLE-001,Организационная роль,I,S-004,I-ORG-036,Организация исполняет роль через сотрудников; не отношение подчинения,2026-12-09,AS-IS,Организация,EA-04.1,create_or_reuse
+REL-ORG-002,OROLE-001,AssociationRelationship,ST-013,Мотивационный аспект,I,S-004,I-ORG-037,Не идентичность типов,2026-12-09,AS-IS,Организация,EA-04.6,create_or_reuse
+REL-ORG-003,ENT-001,AssignmentRelationship,OROLE-002,Организационная роль,I,S-004,I-ORG-039,Организация исполняет роль через сотрудников; не отношение подчинения,2026-12-09,AS-IS,Организация,EA-04.1,create_or_reuse
+REL-ORG-004,OROLE-002,AssociationRelationship,ST-014,Мотивационный аспект,I,S-004,I-ORG-040,Не идентичность типов,2026-12-09,AS-IS,Организация,EA-04.6,create_or_reuse
+REL-ORG-005,ENT-001,AssignmentRelationship,OROLE-003,Организационная роль,I,S-004,I-ORG-042,Организация исполняет роль через сотрудников; не отношение подчинения,2026-12-09,AS-IS,Организация,EA-04.1,create_or_reuse
+REL-ORG-006,OROLE-003,AssociationRelationship,ST-016,Мотивационный аспект,I,S-004,I-ORG-043,Не идентичность типов,2026-12-09,AS-IS,Организация,EA-04.6,create_or_reuse
+REL-ORG-007,OROLE-003,AssociationRelationship,ORG-001,Роль в подразделении,F,S-004,F-ORG-044,Публичная должность,2026-12-09,AS-IS,Организация,EA-04.1,create_or_reuse
+REL-ORG-008,ENT-001,AssignmentRelationship,OROLE-004,Организационная роль,I,S-004,I-ORG-046,Организация исполняет роль через сотрудников; не отношение подчинения,2026-12-09,AS-IS,Организация,EA-04.1,create_or_reuse
+REL-ORG-009,OROLE-004,AssociationRelationship,ST-015,Мотивационный аспект,I,S-004,I-ORG-047,Не идентичность типов,2026-12-09,AS-IS,Организация,EA-04.6,create_or_reuse
+REL-ORG-010,ENT-001,AssignmentRelationship,OROLE-005,Организационная роль,I,S-004,I-ORG-049,Организация исполняет роль через сотрудников; не отношение подчинения,2026-12-09,AS-IS,Организация,EA-04.1,create_or_reuse
+REL-ORG-011,OROLE-005,AssociationRelationship,ST-017,Мотивационный аспект,I,S-004,I-ORG-050,Не идентичность типов,2026-12-09,AS-IS,Организация,EA-04.6,create_or_reuse
+REL-ORG-012,OROLE-005,AssociationRelationship,ORG-002,Роль в подразделении,F,S-004,F-ORG-051,Публичная должность,2026-12-09,AS-IS,Организация,EA-04.1,create_or_reuse
+REL-ORG-013,ENT-001,AssignmentRelationship,OROLE-006,Организационная роль,I,S-004,I-ORG-053,Организация исполняет роль через сотрудников; не отношение подчинения,2026-12-09,AS-IS,Организация,EA-04.1,create_or_reuse
+REL-ORG-014,OROLE-006,AssociationRelationship,ST-018,Мотивационный аспект,I,S-004,I-ORG-054,Не идентичность типов,2026-12-09,AS-IS,Организация,EA-04.6,create_or_reuse
+REL-ORG-015,ENT-001,AssignmentRelationship,OROLE-007,Организационная роль,I,S-004,I-ORG-056,Организация исполняет роль через сотрудников; не отношение подчинения,2026-12-09,AS-IS,Организация,EA-04.1,create_or_reuse
+REL-ORG-016,OROLE-007,AssociationRelationship,ST-019,Мотивационный аспект,I,S-004,I-ORG-057,Не идентичность типов,2026-12-09,AS-IS,Организация,EA-04.6,create_or_reuse
+REL-ORG-017,OROLE-007,AssociationRelationship,ORG-004,Роль в подразделении,F,S-004,F-ORG-058,Публичная должность,2026-12-09,AS-IS,Организация,EA-04.1,create_or_reuse
+REL-ORG-018,ENT-001,AssignmentRelationship,OROLE-008,Организационная роль,I,S-004,I-ORG-060,Организация исполняет роль через сотрудников; не отношение подчинения,2026-12-09,AS-IS,Организация,EA-04.1,create_or_reuse
+REL-ORG-019,OROLE-008,AssociationRelationship,ST-020,Мотивационный аспект,I,S-004,I-ORG-061,Не идентичность типов,2026-12-09,AS-IS,Организация,EA-04.6,create_or_reuse
+REL-ORG-020,ENT-001,AssignmentRelationship,OROLE-009,Организационная роль,I,S-004,I-ORG-063,Организация исполняет роль через сотрудников; не отношение подчинения,2026-12-09,AS-IS,Организация,EA-04.1,create_or_reuse
+REL-ORG-021,OROLE-009,AssociationRelationship,ST-022,Мотивационный аспект,I,S-004,I-ORG-064,Не идентичность типов,2026-12-09,AS-IS,Организация,EA-04.6,create_or_reuse
+REL-ORG-022,ENT-001,AssignmentRelationship,OROLE-010,Организационная роль,I,S-004,I-ORG-066,Организация исполняет роль через сотрудников; не отношение подчинения,2026-12-09,AS-IS,Организация,EA-04.1,create_or_reuse
+REL-ORG-023,ENT-001,AssignmentRelationship,OROLE-011,Организационная роль,I,S-004,I-ORG-068,Организация исполняет роль через сотрудников; не отношение подчинения,2026-12-09,AS-IS,Организация,EA-04.1,create_or_reuse
+REL-ORG-024,OROLE-011,AssociationRelationship,ST-021,Мотивационный аспект,I,S-004,I-ORG-069,Не идентичность типов,2026-12-09,AS-IS,Организация,EA-04.6,create_or_reuse
+REL-ORG-025,OROLE-011,AssociationRelationship,ORG-003,Роль в подразделении,F,S-004,F-ORG-070,Публичная должность,2026-12-09,AS-IS,Организация,EA-04.1,create_or_reuse
+REL-ORG-026,ENT-001,AssignmentRelationship,OROLE-012,Организационная роль,I,S-004,I-ORG-072,Организация исполняет роль через сотрудников; не отношение подчинения,2026-12-09,AS-IS,Организация,EA-04.2,create_or_reuse
+REL-ORG-027,OROLE-012,AssociationRelationship,ORG-005,Роль в подразделении,F,S-004,F-ORG-073,Публичная должность,2026-12-09,AS-IS,Организация,EA-04.2,create_or_reuse
+REL-ORG-028,ENT-001,AssignmentRelationship,OROLE-013,Организационная роль,I,S-004,I-ORG-075,Организация исполняет роль через сотрудников; не отношение подчинения,2026-12-09,AS-IS,Организация,EA-04.2,create_or_reuse
+REL-ORG-029,OROLE-013,AssociationRelationship,ORG-006,Роль в подразделении,F,S-004,F-ORG-076,Публичная должность,2026-12-09,AS-IS,Организация,EA-04.2,create_or_reuse
+REL-ORG-030,ENT-001,AssignmentRelationship,OROLE-014,Организационная роль,I,S-004,I-ORG-078,Организация исполняет роль через сотрудников; не отношение подчинения,2026-12-09,AS-IS,Организация,EA-04.2,create_or_reuse
+REL-ORG-031,OROLE-014,AssociationRelationship,ORG-007,Роль в подразделении,F,S-004,F-ORG-079,Публичная должность,2026-12-09,AS-IS,Организация,EA-04.2,create_or_reuse
+REL-ORG-032,ENT-001,AssignmentRelationship,OROLE-015,Организационная роль,I,S-004,I-ORG-081,Организация исполняет роль через сотрудников; не отношение подчинения,2026-12-09,AS-IS,Организация,EA-04.2,create_or_reuse
+REL-ORG-033,OROLE-015,AssociationRelationship,ORG-008,Роль в подразделении,F,S-004,F-ORG-082,Публичная должность,2026-12-09,AS-IS,Организация,EA-04.2,create_or_reuse
+REL-ORG-034,ENT-001,AssignmentRelationship,OROLE-016,Организационная роль,I,S-004,I-ORG-084,Организация исполняет роль через сотрудников; не отношение подчинения,2026-12-09,AS-IS,Организация,EA-04.2,create_or_reuse
+REL-ORG-035,OROLE-016,AssociationRelationship,ORG-009,Роль в подразделении,F,S-004,F-ORG-085,Публичная должность,2026-12-09,AS-IS,Организация,EA-04.2,create_or_reuse
+REL-ORG-036,ENT-001,AssignmentRelationship,OROLE-017,Организационная роль,I,S-004,I-ORG-087,Организация исполняет роль через сотрудников; не отношение подчинения,2026-12-09,AS-IS,Организация,EA-04.2,create_or_reuse
+REL-ORG-037,OROLE-017,AssociationRelationship,ORG-010,Роль в подразделении,F,S-004,F-ORG-088,Публичная должность,2026-12-09,AS-IS,Организация,EA-04.2,create_or_reuse
+REL-ORG-038,ENT-001,AssignmentRelationship,OROLE-018,Организационная роль,I,S-004,I-ORG-090,Организация исполняет роль через сотрудников; не отношение подчинения,2026-12-09,AS-IS,Организация,EA-04.2,create_or_reuse
+REL-ORG-039,OROLE-018,AssociationRelationship,ORG-011,Роль в подразделении,F,S-004,F-ORG-091,Публичная должность,2026-12-09,AS-IS,Организация,EA-04.2,create_or_reuse
+REL-ORG-040,ENT-001,AssignmentRelationship,OROLE-019,Организационная роль,I,S-004,I-ORG-093,Организация исполняет роль через сотрудников; не отношение подчинения,2026-12-09,AS-IS,Организация,EA-04.2,create_or_reuse
+REL-ORG-041,OROLE-019,AssociationRelationship,ORG-012,Роль в подразделении,F,S-004,F-ORG-094,Публичная должность,2026-12-09,AS-IS,Организация,EA-04.2,create_or_reuse
+REL-ORG-042,ENT-001,AssignmentRelationship,OROLE-020,Организационная роль,I,S-058,I-ORG-096,Организация исполняет роль через сотрудников; не отношение подчинения,2026-12-09,AS-IS,Организация,EA-04.3,create_or_reuse
+REL-ORG-043,OROLE-020,AssociationRelationship,ORG-013,Роль в подразделении,F,S-058,F-ORG-097,Публичная должность,2026-12-09,AS-IS,Организация,EA-04.3,create_or_reuse
+REL-ORG-044,ENT-001,AssignmentRelationship,OROLE-022,Организационная роль,I,S-062,I-ORG-100,Организация исполняет роль через сотрудников; не отношение подчинения,2026-12-09,AS-IS,Организация,EA-04.4,create_or_reuse
+REL-ORG-045,OROLE-022,AssociationRelationship,ORG-015,Роль в подразделении,F,S-062,F-ORG-101,Публичная должность,2026-12-09,AS-IS,Организация,EA-04.4,create_or_reuse
+REL-ORG-046,ENT-001,AssignmentRelationship,OROLE-023,Организационная роль,I,S-063,I-ORG-103,Организация исполняет роль через сотрудников; не отношение подчинения,2026-12-09,AS-IS,Организация,EA-04.4,create_or_reuse
+REL-ORG-047,OROLE-023,AssociationRelationship,ORG-016,Роль в подразделении,F,S-063,F-ORG-104,Публичная должность,2026-12-09,AS-IS,Организация,EA-04.4,create_or_reuse
+REL-ORG-048,ENT-001,AssignmentRelationship,OROLE-024,Организационная роль,I,S-066,I-ORG-106,Организация исполняет роль через сотрудников; не отношение подчинения,2026-12-09,AS-IS,Организация,EA-04.4,create_or_reuse
+REL-ORG-049,OROLE-024,AssociationRelationship,ORG-022,Роль в подразделении,F,S-066,F-ORG-107,Публичная должность,2026-12-09,AS-IS,Организация,EA-04.4,create_or_reuse
+REL-ORG-050,ENT-001,AssignmentRelationship,OROLE-025,Организационная роль,I,S-060;S-044,I-ORG-109,Организация исполняет роль через сотрудников; не отношение подчинения,2026-12-09,AS-IS,Организация,EA-04.3,create_or_reuse
+REL-ORG-051,ENT-001,AggregationRelationship,ORG-001,В составе исследуемого предприятия,I,S-004,I-ORG-110,Не непосредственное подчинение,2026-12-09,AS-IS,Организация,EA-04,create_or_reuse
+REL-ORG-052,ENT-001,AggregationRelationship,ORG-002,В составе исследуемого предприятия,I,S-004,I-ORG-111,Не непосредственное подчинение,2026-12-09,AS-IS,Организация,EA-04,create_or_reuse
+REL-ORG-053,ENT-001,AggregationRelationship,ORG-003,В составе исследуемого предприятия,I,S-004,I-ORG-112,Не непосредственное подчинение,2026-12-09,AS-IS,Организация,EA-04,create_or_reuse
+REL-ORG-054,ENT-001,AggregationRelationship,ORG-004,В составе исследуемого предприятия,I,S-004,I-ORG-113,Не непосредственное подчинение,2026-12-09,AS-IS,Организация,EA-04,create_or_reuse
+REL-ORG-055,ENT-001,AggregationRelationship,ORG-005,В составе исследуемого предприятия,I,S-004,I-ORG-114,Не непосредственное подчинение,2026-12-09,AS-IS,Организация,EA-04.2,create_or_reuse
+REL-ORG-056,ENT-001,AggregationRelationship,ORG-006,В составе исследуемого предприятия,I,S-004,I-ORG-115,Не непосредственное подчинение,2026-12-09,AS-IS,Организация,EA-04.2,create_or_reuse
+REL-ORG-057,ENT-001,AggregationRelationship,ORG-007,В составе исследуемого предприятия,I,S-004,I-ORG-116,Не непосредственное подчинение,2026-12-09,AS-IS,Организация,EA-04.2,create_or_reuse
+REL-ORG-058,ENT-001,AggregationRelationship,ORG-008,В составе исследуемого предприятия,I,S-004,I-ORG-117,Не непосредственное подчинение,2026-12-09,AS-IS,Организация,EA-04.2,create_or_reuse
+REL-ORG-059,ENT-001,AggregationRelationship,ORG-009,В составе исследуемого предприятия,I,S-004,I-ORG-118,Не непосредственное подчинение,2026-12-09,AS-IS,Организация,EA-04.2,create_or_reuse
+REL-ORG-060,ENT-001,AggregationRelationship,ORG-010,В составе исследуемого предприятия,I,S-004,I-ORG-119,Не непосредственное подчинение,2026-12-09,AS-IS,Организация,EA-04.2,create_or_reuse
+REL-ORG-061,ENT-001,AggregationRelationship,ORG-011,В составе исследуемого предприятия,I,S-004,I-ORG-120,Не непосредственное подчинение,2026-12-09,AS-IS,Организация,EA-04.2,create_or_reuse
+REL-ORG-062,ENT-001,AggregationRelationship,ORG-012,В составе исследуемого предприятия,I,S-004,I-ORG-121,Не непосредственное подчинение,2026-12-09,AS-IS,Организация,EA-04.2,create_or_reuse
+REL-ORG-063,ENT-001,AggregationRelationship,ORG-013,В составе исследуемого предприятия,I,S-058,I-ORG-122,Не непосредственное подчинение,2026-12-09,AS-IS,Организация,EA-04,create_or_reuse
+REL-ORG-064,ENT-001,AggregationRelationship,ORG-014,В составе исследуемого предприятия,I,S-059,I-ORG-123,Не непосредственное подчинение,2026-12-09,AS-IS,Организация,EA-04,create_or_reuse
+REL-ORG-065,ENT-001,AggregationRelationship,ORG-015,В составе исследуемого предприятия,I,S-062,I-ORG-124,Не непосредственное подчинение,2026-12-09,AS-IS,Организация,EA-04.4,create_or_reuse
+REL-ORG-066,ENT-001,AggregationRelationship,ORG-016,В составе исследуемого предприятия,I,S-063,I-ORG-125,Не непосредственное подчинение,2026-12-09,AS-IS,Организация,EA-04.4,create_or_reuse
+REL-ORG-067,ENT-001,AggregationRelationship,ORG-017,В составе исследуемого предприятия,I,S-067;S-032,I-ORG-126,Не непосредственное подчинение,2026-12-09,AS-IS,Организация,EA-04,create_or_reuse
+REL-ORG-068,ENT-001,AggregationRelationship,ORG-018,В составе исследуемого предприятия,I,S-067,I-ORG-127,Не непосредственное подчинение,2026-12-09,AS-IS,Организация,EA-04.5,create_or_reuse
+REL-ORG-069,ENT-001,AggregationRelationship,ORG-019,В составе исследуемого предприятия,I,S-045,I-ORG-128,Не непосредственное подчинение,2026-12-09,AS-IS,Организация,EA-04,create_or_reuse
+REL-ORG-070,ENT-001,AggregationRelationship,ORG-020,В составе исследуемого предприятия,I,S-046,I-ORG-129,Не непосредственное подчинение,2026-12-09,AS-IS,Организация,EA-04,create_or_reuse
+REL-ORG-071,ENT-001,AggregationRelationship,ORG-022,В составе исследуемого предприятия,I,S-066,I-ORG-130,Не непосредственное подчинение,2026-12-09,AS-IS,Организация,EA-04.4,create_or_reuse
+REL-ORG-072,OROLE-004,AssociationRelationship,ORG-014,Вероятная зона ответственности,I,S-004;S-059,I-ORG-131,Не подтверждённая штатная должность,2026-12-09,AS-IS,Организация,EA-04.3,create_or_reuse
+REL-ORG-073,ORG-001,AssociationRelationship,BF-003,Предполагаемая функциональная связь,I,S-004;S-002,I-ORG-132,Не RACI и не назначение ответственности,2026-12-09,AS-IS,Организация,EA-04.6,create_or_reuse
+REL-ORG-074,ORG-004,AssociationRelationship,BF-002,Предполагаемая функциональная связь,I,S-004;S-011,I-ORG-133,Не RACI и не назначение ответственности,2026-12-09,AS-IS,Организация,EA-04.6,create_or_reuse
+REL-ORG-075,ORG-007,AssociationRelationship,BF-004,Предполагаемая функциональная связь,I,S-004;S-007,I-ORG-134,Не RACI и не назначение ответственности,2026-12-09,AS-IS,Организация,EA-04.6,create_or_reuse
+REL-ORG-076,ORG-007,AssociationRelationship,BF-005,Предполагаемая функциональная связь,I,S-004;S-007,I-ORG-135,Не RACI и не назначение ответственности,2026-12-09,AS-IS,Организация,EA-04.6,create_or_reuse
+REL-ORG-077,ORG-002,AssociationRelationship,BF-006,Предполагаемая функциональная связь,I,S-004;S-008,I-ORG-136,Не RACI и не назначение ответственности,2026-12-09,AS-IS,Организация,EA-04.6,create_or_reuse
+REL-ORG-078,ORG-003,AssociationRelationship,BF-009,Предполагаемая функциональная связь,I,S-004,I-ORG-137,Не RACI и не назначение ответственности,2026-12-09,AS-IS,Организация,EA-04.6,create_or_reuse
+REL-ORG-079,ORG-013,AssociationRelationship,BS-001,Предполагаемая функциональная связь,I,S-058;S-005,I-ORG-138,Не RACI и не назначение ответственности,2026-12-09,AS-IS,Организация,EA-04.6,create_or_reuse
+REL-ORG-080,OROLE-002,AssociationRelationship,ORG-005,Гипотеза координации [H],H,S-004,H-ORG-139,Интеграционное производство,2026-12-09,AS-IS,Организация,EA-04.7,create_or_reuse
+REL-ORG-081,OROLE-002,AssociationRelationship,ORG-006,Гипотеза координации [H],H,S-004,H-ORG-140,Производство СУБД,2026-12-09,AS-IS,Организация,EA-04.7,create_or_reuse
+REL-ORG-082,OROLE-002,AssociationRelationship,ORG-008,Гипотеза координации [H],H,S-004,H-ORG-141,Системное ПО,2026-12-09,AS-IS,Организация,EA-04.7,create_or_reuse
+REL-ORG-083,OROLE-002,AssociationRelationship,ORG-009,Гипотеза координации [H],H,S-004,H-ORG-142,Low-code,2026-12-09,AS-IS,Организация,EA-04.7,create_or_reuse
+REL-ORG-084,OROLE-002,AssociationRelationship,ORG-010,Гипотеза координации [H],H,S-004,H-ORG-143,Сервисы безопасности,2026-12-09,AS-IS,Организация,EA-04.7,create_or_reuse
+REL-ORG-085,OROLE-002,AssociationRelationship,ORG-011,Гипотеза координации [H],H,S-004,H-ORG-144,Надёжность,2026-12-09,AS-IS,Организация,EA-04.7,create_or_reuse
+REL-ORG-086,OROLE-002,AssociationRelationship,ORG-012,Гипотеза координации [H],H,S-004,H-ORG-145,Телеметрия,2026-12-09,AS-IS,Организация,EA-04.7,create_or_reuse
+REL-ORG-087,ORG-006,AssociationRelationship,ORG-015,Гипотеза координации [H],H,S-004;S-062,H-ORG-146,Профиль СУБД,2026-12-09,AS-IS,Организация,EA-04.7,create_or_reuse
+REL-ORG-088,ORG-015,AssociationRelationship,ORG-016,Гипотеза координации [H],H,S-062;S-063,H-ORG-147,"Один продукт, структура не установлена",2026-12-09,AS-IS,Организация,EA-04.7,create_or_reuse
+REL-ORG-089,ORG-005,AssociationRelationship,ORG-022,Гипотеза координации [H],H,S-004;S-066,H-ORG-148,Общий трайб Synapse; дивизион и трайб не доказаны как тождественные,2026-12-09,AS-IS,Организация,EA-04.7,create_or_reuse
+REL-ORG-090,ORG-018,AssociationRelationship,ORG-017,Гипотеза координации [H],H,S-067,H-ORG-149,"Функционально связаны, штатная иерархия неизвестна",2026-12-09,AS-IS,Организация,EA-04.7,create_or_reuse
+REL-ORG-091,OROLE-002,AssociationRelationship,ORG-020,Гипотеза координации [H],H,S-046,H-ORG-150,Атоян рассказывает об ИИ-хабе; не доказано подчинение,2026-12-09,AS-IS,Организация,EA-04.7,create_or_reuse
+REL-ORG-092,ORG-002,AssociationRelationship,MOT-G-04,Вклад (аналитическое сопоставление),I,S-004,I-ORG-151,Не доказательство KPI или ответственности,2026-12-09,AS-IS,Организация,EA-04.6,create_or_reuse
+REL-ORG-093,ORG-017,AssociationRelationship,MOT-G-05,Вклад (аналитическое сопоставление),I,S-067,I-ORG-152,Не доказательство KPI или ответственности,2026-12-09,AS-IS,Организация,EA-04.6,create_or_reuse
+REL-ORG-094,ORG-020,AssociationRelationship,MOT-G-06,Вклад (аналитическое сопоставление),I,S-046,I-ORG-153,Не доказательство KPI или ответственности,2026-12-09,AS-IS,Организация,EA-04.6,create_or_reuse
+REL-ORG-095,ORG-019,AssociationRelationship,MOT-G-07,Вклад (аналитическое сопоставление),I,S-045,I-ORG-154,Не доказательство KPI или ответственности,2026-12-09,AS-IS,Организация,EA-04.6,create_or_reuse
+REL-ORG-096,ORG-013,AssociationRelationship,MOT-G-03,Вклад (аналитическое сопоставление),I,S-058,I-ORG-155,Не доказательство KPI или ответственности,2026-12-09,AS-IS,Организация,EA-04.6,create_or_reuse
+REL-ORG-097,ORG-014,AssociationRelationship,MOT-G-03,Вклад (аналитическое сопоставление),I,S-059,I-ORG-156,Не доказательство KPI или ответственности,2026-12-09,AS-IS,Организация,EA-04.6,create_or_reuse
+REL-ORG-098,ORG-004,AssociationRelationship,MOT-G-07,Вклад (аналитическое сопоставление),I,S-004;S-043,I-ORG-157,Не доказательство KPI или ответственности,2026-12-09,AS-IS,Организация,EA-04.6,create_or_reuse

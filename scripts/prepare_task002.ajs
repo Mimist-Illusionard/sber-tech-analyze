@@ -1,0 +1,45 @@
+// Organizational preparation only. No enterprise concepts or EA relations are invented.
+var File = Java.type('java.io.File');
+var root = new File(__DIR__, '..').getCanonicalFile();
+function file(path) { return new File(root, path).getAbsolutePath(); }
+function read(path) { return String(java.nio.file.Files.readString(new File(path).toPath(), java.nio.charset.StandardCharsets.UTF_8)); }
+var config = JSON.parse(read(file('.runtime/task002-prepare.json')));
+var m = $.model.load(config.input);
+var before = JSON.parse(read(file('reports/task-002-before.json')));
+m.name = 'АО СберТех — архитектура предприятия';
+if (!m.prop('Исходное назначение (TASK-001)')) m.prop('Исходное назначение (TASK-001)', before.model.purpose);
+m.purpose = 'Охват исследования: всё юридическое лицо АО «СберТех». AS-IS: 2026-12-09. ПАО «Сбербанк» — внешняя организация. Platform V и GitVerse включены. Сторонние продукты — в части распространения и использования. Основание границ: ADR-001; историческое содержание V1–V10 не перепроверено.';
+var viewFolderId = before.folders.filter(function(f) { return f.type === 'diagrams'; })[0].id;
+var views = m.find('#' + viewFolderId).first();
+if (!views) throw new Error('Baseline Views folder missing');
+function folder(name, key) {
+    var matches = [];
+    m.find('folder').forEach(function(f) {
+        if (String(f.name) === name || String(f.prop('ID')) === key) matches.push(f);
+    });
+    if (matches.length > 1) throw new Error('Ambiguous folder: ' + name);
+    var f = matches.length ? matches[0] : views.createFolder(name);
+    if (String(f.name) !== name) throw new Error('Unexpected folder name');
+    f.prop('ID', key);
+    return f;
+}
+var legacy = folder('Направление интеграции и внедрения', 'TASK002-VIEWS-LEGACY');
+folder('Архитектура предприятия AS-IS', 'TASK002-VIEWS-ENTERPRISE');
+before.objects.filter(function(o) { return o.category === 'views'; }).forEach(function(o) {
+    var v = m.find('#' + o.id).first();
+    if (!v) throw new Error('Baseline view missing: ' + o.id);
+    legacy.add(v);
+});
+var relations = [];
+m.find('relationship').forEach(function(r) {
+    relations.push({id:String(r.id), type:String(r.type), source:String(r.source.id), target:String(r.target.id),
+        allowed:$.model.isAllowedRelationship(r.type, r.source.type, r.target.type)});
+});
+if (relations.some(function(r) { return !r.allowed; })) throw new Error('Forbidden relationship');
+m.save(config.output);
+var reloaded = $.model.load(config.output);
+if (String(reloaded.id) !== String(m.id)) throw new Error('Reload model ID differs');
+$.fs.writeFile(file('reports/task-002-prepare-archi.json'), JSON.stringify({loaded:true,reloaded:true,
+    archiVersion:String($.process.release.archiVersion),jArchiVersion:String($.process.release.jArchiVersion),
+    relationships:relations,status:'PASS'}, null, 2));
+console.log('TASK002_PREPARATION_OK: legacy views moved; no semantic concepts added');

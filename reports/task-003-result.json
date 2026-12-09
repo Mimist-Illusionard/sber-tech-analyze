@@ -1,0 +1,2826 @@
+{
+  "status": "PASS",
+  "working_sha256": "8b80959f4604de11f4c2768c983c5e6d8c42d721157ec0ee0743a65b97cdc259",
+  "baseline_sha256": "f062620653376db8c32ed75df88fd7850baa99d969773cfc5ca546037ca1e765",
+  "checkpoint_sha256": "0d934b5fa1da7d97f98897571e79221691973c901debef72c1ef5453593be1c7",
+  "backup": {
+    "source": "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\models\\sbertech.archimate",
+    "sha256": "8b80959f4604de11f4c2768c983c5e6d8c42d721157ec0ee0743a65b97cdc259",
+    "bytes": 543722,
+    "backup": "backups\\8b80959f4604de11f4c2768c983c5e6d8c42d721157ec0ee0743a65b97cdc259.archimate"
+  },
+  "counts": {
+    "elements": 222,
+    "relationships": 261,
+    "views": 19
+  },
+  "previous_objects_preserved": 350,
+  "dependencies": [
+    {
+      "id": "BS-001",
+      "type": "BusinessService",
+      "name": "Предоставление прав использования ПО",
+      "action": "reuse_required",
+      "xml_id": "id-76d9b567bf3548bd9b05a1e24e1a565e"
+    },
+    {
+      "id": "BS-002",
+      "type": "BusinessService",
+      "name": "Предоставление среды совместной разработки",
+      "action": "reuse_required",
+      "xml_id": "id-f038453511804ae6b0ba13742486c64d"
+    },
+    {
+      "id": "BS-003",
+      "type": "BusinessService",
+      "name": "Развёртывание программных продуктов",
+      "action": "reuse_required",
+      "xml_id": "id-baca6e81762c4ba3b39b6cd6fe726cd4"
+    },
+    {
+      "id": "BS-004",
+      "type": "BusinessService",
+      "name": "Техническая поддержка",
+      "action": "reuse_required",
+      "xml_id": "id-d11d4c508b2c4f728b38bd1afbfa5d90"
+    },
+    {
+      "id": "ENT-001",
+      "type": "BusinessActor",
+      "name": "АО «СберТех»",
+      "action": "reuse_required",
+      "xml_id": "id-8510789f661b4d83b6c85dc535bda322"
+    },
+    {
+      "id": "EXT-001",
+      "type": "BusinessActor",
+      "name": "ПАО «Сбербанк»",
+      "action": "reuse_required",
+      "xml_id": "id-9e788255bfda4b51a956e51a449f7a63"
+    },
+    {
+      "id": "ROLE-001",
+      "type": "BusinessRole",
+      "name": "Корпоративный заказчик",
+      "action": "reuse_required",
+      "xml_id": "id-81b1cde294c346e8bffe75c0ac486bd9"
+    },
+    {
+      "id": "ROLE-002",
+      "type": "BusinessRole",
+      "name": "Государственный заказчик",
+      "action": "reuse_required",
+      "xml_id": "id-0b51e75bf10a499990723fbedcc1a810"
+    },
+    {
+      "id": "ROLE-003",
+      "type": "BusinessRole",
+      "name": "Пользователь GitVerse",
+      "action": "reuse_required",
+      "xml_id": "id-ac40638a86f84bfdba9a4870b3522803"
+    },
+    {
+      "id": "ROLE-004",
+      "type": "BusinessRole",
+      "name": "Дистрибьютор",
+      "action": "reuse_required",
+      "xml_id": "id-b89fe47553a94b27a82d4bb9adfe686b"
+    },
+    {
+      "id": "ROLE-005",
+      "type": "BusinessRole",
+      "name": "Интегратор",
+      "action": "reuse_required",
+      "xml_id": "id-4ed43790f1fb48a18ffccc118bb75452"
+    },
+    {
+      "id": "ROLE-006",
+      "type": "BusinessRole",
+      "name": "Технологический партнёр",
+      "action": "reuse_required",
+      "xml_id": "id-007b03415ebf44c09aedf84d15b378e1"
+    }
+  ],
+  "blocked": [],
+  "new_violations": [],
+  "overall_validation": "FAIL",
+  "historical_errors": 21,
+  "historical_warnings": 284,
+  "byte_identical_to_previous_run": true,
+  "source_mapping": {
+    "S-015": "S-015",
+    "S-016": "S-016",
+    "S-017": "S-017",
+    "S-018": "S-018",
+    "S-019": "S-019",
+    "S-020": "S-020",
+    "S-021": "S-021",
+    "S-022": "S-022",
+    "S-023": "S-023",
+    "S-024": "S-024",
+    "S-025": "S-025",
+    "S-026": "S-026",
+    "S-027": "S-027",
+    "S-028": "S-028",
+    "S-029": "S-029",
+    "S-030": "S-030",
+    "S-031": "S-031",
+    "S-032": "S-032",
+    "S-033": "S-033",
+    "S-034": "S-034",
+    "S-035": "S-035",
+    "S-036": "S-036",
+    "S-037": "S-037",
+    "S-038": "S-038",
+    "S-039": "S-039",
+    "S-040": "S-040",
+    "S-041": "S-041",
+    "S-042": "S-042"
+  },
+  "claim_mapping": {
+    "F-024": "F-024",
+    "F-025": "F-025",
+    "F-026": "F-026",
+    "F-027": "F-027",
+    "F-028": "F-028",
+    "F-029": "F-029",
+    "F-030": "F-030",
+    "F-031": "F-031",
+    "F-032": "F-032",
+    "F-033": "F-033",
+    "F-034": "F-034",
+    "F-035": "F-035",
+    "F-036": "F-036",
+    "F-037": "F-037",
+    "F-038": "F-038",
+    "F-039": "F-039",
+    "F-040": "F-040",
+    "F-041": "F-041",
+    "F-042": "F-042",
+    "F-043": "F-043",
+    "P-003": "P-003",
+    "I-005": "I-005",
+    "I-006": "I-006",
+    "I-007": "I-007",
+    "I-008": "I-008",
+    "I-009": "I-009",
+    "I-010": "I-010",
+    "I-011": "I-011",
+    "I-012": "I-012",
+    "I-013": "I-013",
+    "I-014": "I-014",
+    "I-015": "I-015",
+    "I-016": "I-016",
+    "I-017": "I-017",
+    "I-018": "I-018",
+    "I-019": "I-019",
+    "I-020": "I-020",
+    "I-021": "I-021",
+    "I-022": "I-022",
+    "I-023": "I-023",
+    "I-024": "I-024",
+    "I-025": "I-025",
+    "I-026": "I-026",
+    "I-027": "I-027",
+    "I-028": "I-028",
+    "I-029": "I-029",
+    "I-030": "I-030",
+    "I-031": "I-031",
+    "I-032": "I-032",
+    "I-033": "I-033",
+    "I-034": "I-034",
+    "I-035": "I-035",
+    "I-036": "I-036",
+    "I-037": "I-037",
+    "I-038": "I-038",
+    "I-039": "I-039",
+    "I-040": "I-040",
+    "I-041": "I-041",
+    "I-042": "I-042",
+    "I-043": "I-043",
+    "I-044": "I-044",
+    "I-045": "I-045",
+    "I-046": "I-046",
+    "I-047": "I-047",
+    "I-048": "I-048",
+    "I-049": "I-049",
+    "I-050": "I-050",
+    "I-051": "I-051",
+    "I-052": "I-052",
+    "I-053": "I-053",
+    "I-054": "I-054",
+    "I-055": "I-055",
+    "I-056": "I-056",
+    "I-057": "I-057",
+    "I-058": "I-058",
+    "I-059": "I-059",
+    "I-060": "I-060",
+    "I-061": "I-061",
+    "I-062": "I-062",
+    "I-063": "I-063",
+    "I-064": "I-064",
+    "I-065": "I-065",
+    "I-066": "I-066",
+    "I-067": "I-067",
+    "I-068": "I-068",
+    "I-069": "I-069",
+    "I-070": "I-070",
+    "I-071": "I-071",
+    "I-072": "I-072",
+    "I-073": "I-073",
+    "I-074": "I-074",
+    "I-075": "I-075",
+    "I-076": "I-076",
+    "I-077": "I-077",
+    "I-078": "I-078",
+    "I-079": "I-079",
+    "I-080": "I-080",
+    "I-081": "I-081",
+    "I-082": "I-082",
+    "I-083": "I-083",
+    "F-044": "F-044",
+    "I-084": "I-084",
+    "I-085": "I-085",
+    "F-045": "F-045",
+    "I-086": "I-086",
+    "I-087": "I-087",
+    "F-046": "F-046",
+    "I-088": "I-088",
+    "I-089": "I-089",
+    "F-047": "F-047",
+    "I-090": "I-090",
+    "I-091": "I-091",
+    "F-048": "F-048",
+    "I-092": "I-092",
+    "I-093": "I-093",
+    "F-049": "F-049",
+    "I-094": "I-094",
+    "I-095": "I-095",
+    "F-050": "F-050",
+    "I-096": "I-096",
+    "I-097": "I-097",
+    "F-051": "F-051",
+    "I-098": "I-098",
+    "I-099": "I-099",
+    "F-052": "F-052",
+    "I-100": "I-100",
+    "I-101": "I-101",
+    "F-053": "F-053",
+    "I-102": "I-102",
+    "I-103": "I-103",
+    "F-054": "F-054",
+    "I-104": "I-104",
+    "I-105": "I-105",
+    "F-055": "F-055",
+    "I-106": "I-106",
+    "I-107": "I-107",
+    "F-056": "F-056",
+    "I-108": "I-108",
+    "I-109": "I-109",
+    "I-110": "I-110",
+    "I-111": "I-111",
+    "I-112": "I-112",
+    "I-113": "I-113",
+    "I-114": "I-114",
+    "I-115": "I-115",
+    "I-116": "I-116",
+    "I-117": "I-117",
+    "I-118": "I-118",
+    "I-119": "I-119",
+    "I-120": "I-120",
+    "I-121": "I-121",
+    "H-002": "H-002",
+    "I-122": "I-122",
+    "I-123": "I-123"
+  },
+  "accumulative_mapping": {
+    "product-discovery.csv": {
+      "DISC-003-001": "DISC-003-001",
+      "DISC-003-002": "DISC-003-002",
+      "DISC-003-003": "DISC-003-003",
+      "DISC-003-004": "DISC-003-004",
+      "DISC-003-005": "DISC-003-005",
+      "DISC-003-006": "DISC-003-006",
+      "DISC-003-007": "DISC-003-007",
+      "DISC-003-008": "DISC-003-008",
+      "DISC-003-009": "DISC-003-009",
+      "DISC-003-010": "DISC-003-010",
+      "DISC-003-011": "DISC-003-011",
+      "DISC-003-012": "DISC-003-012",
+      "DISC-003-013": "DISC-003-013",
+      "DISC-003-014": "DISC-003-014",
+      "DISC-003-015": "DISC-003-015",
+      "DISC-003-016": "DISC-003-016",
+      "DISC-003-017": "DISC-003-017",
+      "DISC-003-018": "DISC-003-018",
+      "DISC-003-019": "DISC-003-019",
+      "DISC-003-020": "DISC-003-020",
+      "DISC-003-021": "DISC-003-021",
+      "DISC-003-022": "DISC-003-022",
+      "DISC-003-023": "DISC-003-023",
+      "DISC-003-024": "DISC-003-024",
+      "DISC-003-025": "DISC-003-025",
+      "DISC-003-026": "DISC-003-026",
+      "DISC-003-027": "DISC-003-027",
+      "DISC-003-028": "DISC-003-028",
+      "DISC-003-029": "DISC-003-029",
+      "DISC-003-030": "DISC-003-030",
+      "DISC-003-031": "DISC-003-031",
+      "DISC-003-032": "DISC-003-032",
+      "DISC-003-033": "DISC-003-033",
+      "DISC-003-034": "DISC-003-034",
+      "DISC-003-035": "DISC-003-035",
+      "DISC-003-036": "DISC-003-036",
+      "DISC-003-037": "DISC-003-037",
+      "DISC-003-038": "DISC-003-038",
+      "DISC-003-039": "DISC-003-039"
+    },
+    "cases.csv": {
+      "CASE-003-001": "CASE-003-001",
+      "CASE-003-002": "CASE-003-002",
+      "CASE-003-003": "CASE-003-003",
+      "CASE-003-004": "CASE-003-004",
+      "CASE-003-005": "CASE-003-005",
+      "CASE-003-006": "CASE-003-006",
+      "CASE-003-007": "CASE-003-007",
+      "CASE-003-008": "CASE-003-008",
+      "CASE-003-009": "CASE-003-009",
+      "CASE-003-010": "CASE-003-010",
+      "CASE-003-011": "CASE-003-011"
+    }
+  },
+  "registry_counts": {
+    "sources": 42,
+    "claims": 186
+  },
+  "accumulative_counts": {
+    "product-discovery.csv": 39,
+    "cases.csv": 11
+  },
+  "view_plans": [
+    {
+      "id": "EA-02",
+      "origin": "EA-02",
+      "title": "EA-02. Общая карта заинтересованных сторон",
+      "subtitle": "Единый объект предприятия в центре · роли и организации рядом со Stakeholder",
+      "width": 2620,
+      "footer": 1710,
+      "notes": [
+        {
+          "slot": "heading:left",
+          "rect": [
+            40,
+            140,
+            820,
+            70
+          ],
+          "text": "Внутренние стороны; регулирование, образование и сообщество"
+        },
+        {
+          "slot": "heading:right",
+          "rect": [
+            1470,
+            140,
+            1130,
+            70
+          ],
+          "text": "Собственник, заказчики и партнёры — Stakeholder ↔ существующий контекст"
+        }
+      ],
+      "cards": [
+        {
+          "slot": "center",
+          "key": "ENT-001",
+          "rect": [
+            960,
+            760,
+            330,
+            150
+          ]
+        },
+        {
+          "slot": "st:ST-002",
+          "key": "ST-002",
+          "rect": [
+            120,
+            260,
+            360,
+            140
+          ]
+        },
+        {
+          "slot": "st:ST-003",
+          "key": "ST-003",
+          "rect": [
+            120,
+            530,
+            360,
+            140
+          ]
+        },
+        {
+          "slot": "st:ST-010",
+          "key": "ST-010",
+          "rect": [
+            120,
+            800,
+            360,
+            140
+          ]
+        },
+        {
+          "slot": "st:ST-011",
+          "key": "ST-011",
+          "rect": [
+            120,
+            1070,
+            360,
+            140
+          ]
+        },
+        {
+          "slot": "st:ST-012",
+          "key": "ST-012",
+          "rect": [
+            120,
+            1340,
+            360,
+            140
+          ]
+        },
+        {
+          "slot": "st:ST-001",
+          "key": "ST-001",
+          "rect": [
+            1470,
+            245,
+            360,
+            140
+          ]
+        },
+        {
+          "slot": "context:ST-001",
+          "key": "EXT-001",
+          "rect": [
+            2250,
+            245,
+            330,
+            140
+          ]
+        },
+        {
+          "slot": "st:ST-004",
+          "key": "ST-004",
+          "rect": [
+            1470,
+            440,
+            360,
+            140
+          ]
+        },
+        {
+          "slot": "context:ST-004",
+          "key": "ROLE-001",
+          "rect": [
+            2250,
+            440,
+            330,
+            140
+          ]
+        },
+        {
+          "slot": "st:ST-005",
+          "key": "ST-005",
+          "rect": [
+            1470,
+            635,
+            360,
+            140
+          ]
+        },
+        {
+          "slot": "context:ST-005",
+          "key": "ROLE-002",
+          "rect": [
+            2250,
+            635,
+            330,
+            140
+          ]
+        },
+        {
+          "slot": "st:ST-006",
+          "key": "ST-006",
+          "rect": [
+            1470,
+            830,
+            360,
+            140
+          ]
+        },
+        {
+          "slot": "context:ST-006",
+          "key": "ROLE-003",
+          "rect": [
+            2250,
+            830,
+            330,
+            140
+          ]
+        },
+        {
+          "slot": "st:ST-007",
+          "key": "ST-007",
+          "rect": [
+            1470,
+            1025,
+            360,
+            140
+          ]
+        },
+        {
+          "slot": "context:ST-007",
+          "key": "ROLE-004",
+          "rect": [
+            2250,
+            1025,
+            330,
+            140
+          ]
+        },
+        {
+          "slot": "st:ST-008",
+          "key": "ST-008",
+          "rect": [
+            1470,
+            1220,
+            360,
+            140
+          ]
+        },
+        {
+          "slot": "context:ST-008",
+          "key": "ROLE-005",
+          "rect": [
+            2250,
+            1220,
+            330,
+            140
+          ]
+        },
+        {
+          "slot": "st:ST-009",
+          "key": "ST-009",
+          "rect": [
+            1470,
+            1415,
+            360,
+            140
+          ]
+        },
+        {
+          "slot": "context:ST-009",
+          "key": "ROLE-006",
+          "rect": [
+            2250,
+            1415,
+            330,
+            140
+          ]
+        }
+      ],
+      "links": [
+        {
+          "id": "REL-ST-002",
+          "source_slot": "st:ST-002",
+          "target_slot": "center",
+          "route": [
+            [
+              850,
+              330
+            ],
+            [
+              850,
+              835
+            ]
+          ]
+        },
+        {
+          "id": "REL-ST-003",
+          "source_slot": "st:ST-003",
+          "target_slot": "center",
+          "route": [
+            [
+              780,
+              600
+            ],
+            [
+              780,
+              835
+            ]
+          ]
+        },
+        {
+          "id": "REL-ST-010",
+          "source_slot": "st:ST-010",
+          "target_slot": "center",
+          "route": [
+            [
+              710,
+              870
+            ],
+            [
+              710,
+              835
+            ]
+          ]
+        },
+        {
+          "id": "REL-ST-011",
+          "source_slot": "st:ST-011",
+          "target_slot": "center",
+          "route": [
+            [
+              780,
+              1140
+            ],
+            [
+              780,
+              835
+            ]
+          ]
+        },
+        {
+          "id": "REL-ST-012",
+          "source_slot": "st:ST-012",
+          "target_slot": "center",
+          "route": [
+            [
+              850,
+              1410
+            ],
+            [
+              850,
+              835
+            ]
+          ]
+        },
+        {
+          "id": "REL-ST-001",
+          "source_slot": "st:ST-001",
+          "target_slot": "context:ST-001"
+        },
+        {
+          "id": "REL-ST-004",
+          "source_slot": "st:ST-004",
+          "target_slot": "context:ST-004"
+        },
+        {
+          "id": "REL-ST-005",
+          "source_slot": "st:ST-005",
+          "target_slot": "context:ST-005"
+        },
+        {
+          "id": "REL-ST-006",
+          "source_slot": "st:ST-006",
+          "target_slot": "context:ST-006"
+        },
+        {
+          "id": "REL-ST-007",
+          "source_slot": "st:ST-007",
+          "target_slot": "context:ST-007"
+        },
+        {
+          "id": "REL-ST-008",
+          "source_slot": "st:ST-008",
+          "target_slot": "context:ST-008"
+        },
+        {
+          "id": "REL-ST-009",
+          "source_slot": "st:ST-009",
+          "target_slot": "context:ST-009"
+        }
+      ],
+      "warning": "Историческое сообщение не гарантирует активности на дату среза. Меморандум не означает внедрение."
+    },
+    {
+      "id": "EA-02.1",
+      "origin": "EA-02.1",
+      "title": "EA-02.1. Внутренние заинтересованные стороны",
+      "subtitle": "Stakeholder и Actor/Role — разные аспекты; контекстные карточки переиспользуются",
+      "width": 2920,
+      "footer": 1570,
+      "notes": [
+        {
+          "slot": "heading:0",
+          "rect": [
+            40,
+            140,
+            930,
+            70
+          ],
+          "text": "Руководство и производство"
+        },
+        {
+          "slot": "heading:1",
+          "rect": [
+            1020,
+            140,
+            930,
+            70
+          ],
+          "text": "Архитектура и безопасность"
+        },
+        {
+          "slot": "heading:2",
+          "rect": [
+            2000,
+            140,
+            930,
+            70
+          ],
+          "text": "Операционное управление и команды"
+        }
+      ],
+      "cards": [
+        {
+          "slot": "st:ST-002",
+          "key": "ST-002",
+          "rect": [
+            40,
+            235,
+            350,
+            140
+          ]
+        },
+        {
+          "slot": "context:ST-002",
+          "key": "ENT-001",
+          "rect": [
+            640,
+            235,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "st:ST-013",
+          "key": "ST-013",
+          "rect": [
+            40,
+            425,
+            350,
+            140
+          ]
+        },
+        {
+          "slot": "context:ST-013",
+          "key": "ENT-001",
+          "rect": [
+            640,
+            425,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "st:ST-014",
+          "key": "ST-014",
+          "rect": [
+            40,
+            615,
+            350,
+            140
+          ]
+        },
+        {
+          "slot": "context:ST-014",
+          "key": "ENT-001",
+          "rect": [
+            640,
+            615,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "st:ST-015",
+          "key": "ST-015",
+          "rect": [
+            40,
+            805,
+            350,
+            140
+          ]
+        },
+        {
+          "slot": "context:ST-015",
+          "key": "ENT-001",
+          "rect": [
+            640,
+            805,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "st:ST-016",
+          "key": "ST-016",
+          "rect": [
+            40,
+            995,
+            350,
+            140
+          ]
+        },
+        {
+          "slot": "context:ST-016",
+          "key": "ENT-001",
+          "rect": [
+            640,
+            995,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "st:ST-019",
+          "key": "ST-019",
+          "rect": [
+            40,
+            1185,
+            350,
+            140
+          ]
+        },
+        {
+          "slot": "context:ST-019",
+          "key": "ENT-001",
+          "rect": [
+            640,
+            1185,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "st:ST-023",
+          "key": "ST-023",
+          "rect": [
+            40,
+            1375,
+            350,
+            140
+          ]
+        },
+        {
+          "slot": "context:ST-023",
+          "key": "ENT-001",
+          "rect": [
+            640,
+            1375,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "st:ST-017",
+          "key": "ST-017",
+          "rect": [
+            1020,
+            235,
+            350,
+            140
+          ]
+        },
+        {
+          "slot": "context:ST-017",
+          "key": "ENT-001",
+          "rect": [
+            1620,
+            235,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "st:ST-018",
+          "key": "ST-018",
+          "rect": [
+            1020,
+            425,
+            350,
+            140
+          ]
+        },
+        {
+          "slot": "context:ST-018",
+          "key": "ENT-001",
+          "rect": [
+            1620,
+            425,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "st:ST-020",
+          "key": "ST-020",
+          "rect": [
+            1020,
+            615,
+            350,
+            140
+          ]
+        },
+        {
+          "slot": "context:ST-020",
+          "key": "ENT-001",
+          "rect": [
+            1620,
+            615,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "st:ST-003",
+          "key": "ST-003",
+          "rect": [
+            2000,
+            235,
+            350,
+            140
+          ]
+        },
+        {
+          "slot": "context:ST-003",
+          "key": "ENT-001",
+          "rect": [
+            2600,
+            235,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "st:ST-021",
+          "key": "ST-021",
+          "rect": [
+            2000,
+            425,
+            350,
+            140
+          ]
+        },
+        {
+          "slot": "context:ST-021",
+          "key": "ENT-001",
+          "rect": [
+            2600,
+            425,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "st:ST-022",
+          "key": "ST-022",
+          "rect": [
+            2000,
+            615,
+            350,
+            140
+          ]
+        },
+        {
+          "slot": "context:ST-022",
+          "key": "ENT-001",
+          "rect": [
+            2600,
+            615,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "st:ST-024",
+          "key": "ST-024",
+          "rect": [
+            2000,
+            805,
+            350,
+            140
+          ]
+        },
+        {
+          "slot": "context:ST-024",
+          "key": "ENT-001",
+          "rect": [
+            2600,
+            805,
+            310,
+            140
+          ]
+        }
+      ],
+      "links": [
+        {
+          "id": "REL-ST-002",
+          "source_slot": "st:ST-002",
+          "target_slot": "context:ST-002"
+        },
+        {
+          "id": "REL-ST-013",
+          "source_slot": "st:ST-013",
+          "target_slot": "context:ST-013"
+        },
+        {
+          "id": "REL-ST-014",
+          "source_slot": "st:ST-014",
+          "target_slot": "context:ST-014"
+        },
+        {
+          "id": "REL-ST-015",
+          "source_slot": "st:ST-015",
+          "target_slot": "context:ST-015"
+        },
+        {
+          "id": "REL-ST-016",
+          "source_slot": "st:ST-016",
+          "target_slot": "context:ST-016"
+        },
+        {
+          "id": "REL-ST-019",
+          "source_slot": "st:ST-019",
+          "target_slot": "context:ST-019"
+        },
+        {
+          "id": "REL-ST-023",
+          "source_slot": "st:ST-023",
+          "target_slot": "context:ST-023"
+        },
+        {
+          "id": "REL-ST-017",
+          "source_slot": "st:ST-017",
+          "target_slot": "context:ST-017"
+        },
+        {
+          "id": "REL-ST-018",
+          "source_slot": "st:ST-018",
+          "target_slot": "context:ST-018"
+        },
+        {
+          "id": "REL-ST-020",
+          "source_slot": "st:ST-020",
+          "target_slot": "context:ST-020"
+        },
+        {
+          "id": "REL-ST-003",
+          "source_slot": "st:ST-003",
+          "target_slot": "context:ST-003"
+        },
+        {
+          "id": "REL-ST-021",
+          "source_slot": "st:ST-021",
+          "target_slot": "context:ST-021"
+        },
+        {
+          "id": "REL-ST-022",
+          "source_slot": "st:ST-022",
+          "target_slot": "context:ST-022"
+        },
+        {
+          "id": "REL-ST-024",
+          "source_slot": "st:ST-024",
+          "target_slot": "context:ST-024"
+        }
+      ],
+      "warning": "Историческое сообщение не гарантирует активности на дату среза. Меморандум не означает внедрение."
+    },
+    {
+      "id": "EA-02.2",
+      "origin": "EA-02.2",
+      "title": "EA-02.2. Внешние заинтересованные стороны — категории",
+      "subtitle": "Stakeholder и Actor/Role — разные аспекты; контекстные карточки переиспользуются",
+      "width": 2920,
+      "footer": 1000,
+      "notes": [
+        {
+          "slot": "heading:0",
+          "rect": [
+            40,
+            140,
+            930,
+            70
+          ],
+          "text": "Собственник, клиенты и пользователи"
+        },
+        {
+          "slot": "heading:1",
+          "rect": [
+            1020,
+            140,
+            930,
+            70
+          ],
+          "text": "Партнёры"
+        },
+        {
+          "slot": "heading:2",
+          "rect": [
+            2000,
+            140,
+            930,
+            70
+          ],
+          "text": "Регуляторы, образование и сообщество"
+        }
+      ],
+      "cards": [
+        {
+          "slot": "st:ST-001",
+          "key": "ST-001",
+          "rect": [
+            40,
+            235,
+            350,
+            140
+          ]
+        },
+        {
+          "slot": "context:ST-001",
+          "key": "EXT-001",
+          "rect": [
+            640,
+            235,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "st:ST-004",
+          "key": "ST-004",
+          "rect": [
+            40,
+            425,
+            350,
+            140
+          ]
+        },
+        {
+          "slot": "context:ST-004",
+          "key": "ROLE-001",
+          "rect": [
+            640,
+            425,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "st:ST-005",
+          "key": "ST-005",
+          "rect": [
+            40,
+            615,
+            350,
+            140
+          ]
+        },
+        {
+          "slot": "context:ST-005",
+          "key": "ROLE-002",
+          "rect": [
+            640,
+            615,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "st:ST-006",
+          "key": "ST-006",
+          "rect": [
+            40,
+            805,
+            350,
+            140
+          ]
+        },
+        {
+          "slot": "context:ST-006",
+          "key": "ROLE-003",
+          "rect": [
+            640,
+            805,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "st:ST-007",
+          "key": "ST-007",
+          "rect": [
+            1020,
+            235,
+            350,
+            140
+          ]
+        },
+        {
+          "slot": "context:ST-007",
+          "key": "ROLE-004",
+          "rect": [
+            1620,
+            235,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "st:ST-008",
+          "key": "ST-008",
+          "rect": [
+            1020,
+            425,
+            350,
+            140
+          ]
+        },
+        {
+          "slot": "context:ST-008",
+          "key": "ROLE-005",
+          "rect": [
+            1620,
+            425,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "st:ST-009",
+          "key": "ST-009",
+          "rect": [
+            1020,
+            615,
+            350,
+            140
+          ]
+        },
+        {
+          "slot": "context:ST-009",
+          "key": "ROLE-006",
+          "rect": [
+            1620,
+            615,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "st:ST-010",
+          "key": "ST-010",
+          "rect": [
+            2000,
+            235,
+            350,
+            140
+          ]
+        },
+        {
+          "slot": "context:ST-010",
+          "key": "ENT-001",
+          "rect": [
+            2600,
+            235,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "st:ST-011",
+          "key": "ST-011",
+          "rect": [
+            2000,
+            425,
+            350,
+            140
+          ]
+        },
+        {
+          "slot": "context:ST-011",
+          "key": "ENT-001",
+          "rect": [
+            2600,
+            425,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "st:ST-012",
+          "key": "ST-012",
+          "rect": [
+            2000,
+            615,
+            350,
+            140
+          ]
+        },
+        {
+          "slot": "context:ST-012",
+          "key": "ENT-001",
+          "rect": [
+            2600,
+            615,
+            310,
+            140
+          ]
+        }
+      ],
+      "links": [
+        {
+          "id": "REL-ST-001",
+          "source_slot": "st:ST-001",
+          "target_slot": "context:ST-001"
+        },
+        {
+          "id": "REL-ST-004",
+          "source_slot": "st:ST-004",
+          "target_slot": "context:ST-004"
+        },
+        {
+          "id": "REL-ST-005",
+          "source_slot": "st:ST-005",
+          "target_slot": "context:ST-005"
+        },
+        {
+          "id": "REL-ST-006",
+          "source_slot": "st:ST-006",
+          "target_slot": "context:ST-006"
+        },
+        {
+          "id": "REL-ST-007",
+          "source_slot": "st:ST-007",
+          "target_slot": "context:ST-007"
+        },
+        {
+          "id": "REL-ST-008",
+          "source_slot": "st:ST-008",
+          "target_slot": "context:ST-008"
+        },
+        {
+          "id": "REL-ST-009",
+          "source_slot": "st:ST-009",
+          "target_slot": "context:ST-009"
+        },
+        {
+          "id": "REL-ST-010",
+          "source_slot": "st:ST-010",
+          "target_slot": "context:ST-010"
+        },
+        {
+          "id": "REL-ST-011",
+          "source_slot": "st:ST-011",
+          "target_slot": "context:ST-011"
+        },
+        {
+          "id": "REL-ST-012",
+          "source_slot": "st:ST-012",
+          "target_slot": "context:ST-012"
+        }
+      ],
+      "warning": "Историческое сообщение не гарантирует активности на дату среза. Меморандум не означает внедрение."
+    },
+    {
+      "id": "EA-02.2a",
+      "origin": "EA-02.2a",
+      "title": "EA-02.2a. Конкретные организации и сообщества",
+      "subtitle": "Stakeholder и Actor/Role — разные аспекты; контекстные карточки переиспользуются",
+      "width": 2920,
+      "footer": 1380,
+      "notes": [
+        {
+          "slot": "heading:0",
+          "rect": [
+            40,
+            140,
+            930,
+            70
+          ],
+          "text": "Внедрения и исполнители"
+        },
+        {
+          "slot": "heading:1",
+          "rect": [
+            1020,
+            140,
+            930,
+            70
+          ],
+          "text": "Дистрибуция, использование и испытания"
+        },
+        {
+          "slot": "heading:2",
+          "rect": [
+            2000,
+            140,
+            930,
+            70
+          ],
+          "text": "Обучение, гранты и регуляторные роли"
+        }
+      ],
+      "cards": [
+        {
+          "slot": "st:ST-025",
+          "key": "ST-025",
+          "rect": [
+            40,
+            235,
+            350,
+            140
+          ]
+        },
+        {
+          "slot": "context:ST-025",
+          "key": "ENT-001",
+          "rect": [
+            640,
+            235,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "st:ST-026",
+          "key": "ST-026",
+          "rect": [
+            40,
+            425,
+            350,
+            140
+          ]
+        },
+        {
+          "slot": "context:ST-026",
+          "key": "ENT-001",
+          "rect": [
+            640,
+            425,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "st:ST-027",
+          "key": "ST-027",
+          "rect": [
+            40,
+            615,
+            350,
+            140
+          ]
+        },
+        {
+          "slot": "context:ST-027",
+          "key": "ENT-001",
+          "rect": [
+            640,
+            615,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "st:ST-028",
+          "key": "ST-028",
+          "rect": [
+            40,
+            805,
+            350,
+            140
+          ]
+        },
+        {
+          "slot": "context:ST-028",
+          "key": "ENT-001",
+          "rect": [
+            640,
+            805,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "st:ST-029",
+          "key": "ST-029",
+          "rect": [
+            1020,
+            235,
+            350,
+            140
+          ]
+        },
+        {
+          "slot": "context:ST-029",
+          "key": "ENT-001",
+          "rect": [
+            1620,
+            235,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "st:ST-030",
+          "key": "ST-030",
+          "rect": [
+            1020,
+            425,
+            350,
+            140
+          ]
+        },
+        {
+          "slot": "context:ST-030",
+          "key": "ENT-001",
+          "rect": [
+            1620,
+            425,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "st:ST-037",
+          "key": "ST-037",
+          "rect": [
+            1020,
+            615,
+            350,
+            140
+          ]
+        },
+        {
+          "slot": "context:ST-037",
+          "key": "ENT-001",
+          "rect": [
+            1620,
+            615,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "st:ST-038",
+          "key": "ST-038",
+          "rect": [
+            1020,
+            805,
+            350,
+            140
+          ]
+        },
+        {
+          "slot": "context:ST-038",
+          "key": "ENT-001",
+          "rect": [
+            1620,
+            805,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "st:ST-039",
+          "key": "ST-039",
+          "rect": [
+            1020,
+            995,
+            350,
+            140
+          ]
+        },
+        {
+          "slot": "context:ST-039",
+          "key": "ENT-001",
+          "rect": [
+            1620,
+            995,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "st:ST-031",
+          "key": "ST-031",
+          "rect": [
+            2000,
+            235,
+            350,
+            140
+          ]
+        },
+        {
+          "slot": "context:ST-031",
+          "key": "ENT-001",
+          "rect": [
+            2600,
+            235,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "st:ST-032",
+          "key": "ST-032",
+          "rect": [
+            2000,
+            425,
+            350,
+            140
+          ]
+        },
+        {
+          "slot": "context:ST-032",
+          "key": "ENT-001",
+          "rect": [
+            2600,
+            425,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "st:ST-033",
+          "key": "ST-033",
+          "rect": [
+            2000,
+            615,
+            350,
+            140
+          ]
+        },
+        {
+          "slot": "context:ST-033",
+          "key": "ENT-001",
+          "rect": [
+            2600,
+            615,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "st:ST-034",
+          "key": "ST-034",
+          "rect": [
+            2000,
+            805,
+            350,
+            140
+          ]
+        },
+        {
+          "slot": "context:ST-034",
+          "key": "ENT-001",
+          "rect": [
+            2600,
+            805,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "st:ST-035",
+          "key": "ST-035",
+          "rect": [
+            2000,
+            995,
+            350,
+            140
+          ]
+        },
+        {
+          "slot": "context:ST-035",
+          "key": "ENT-001",
+          "rect": [
+            2600,
+            995,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "st:ST-036",
+          "key": "ST-036",
+          "rect": [
+            2000,
+            1185,
+            350,
+            140
+          ]
+        },
+        {
+          "slot": "context:ST-036",
+          "key": "ENT-001",
+          "rect": [
+            2600,
+            1185,
+            310,
+            140
+          ]
+        }
+      ],
+      "links": [
+        {
+          "id": "REL-ST-025",
+          "source_slot": "st:ST-025",
+          "target_slot": "context:ST-025"
+        },
+        {
+          "id": "REL-ST-026",
+          "source_slot": "st:ST-026",
+          "target_slot": "context:ST-026"
+        },
+        {
+          "id": "REL-ST-027",
+          "source_slot": "st:ST-027",
+          "target_slot": "context:ST-027"
+        },
+        {
+          "id": "REL-ST-028",
+          "source_slot": "st:ST-028",
+          "target_slot": "context:ST-028"
+        },
+        {
+          "id": "REL-ST-029",
+          "source_slot": "st:ST-029",
+          "target_slot": "context:ST-029"
+        },
+        {
+          "id": "REL-ST-030",
+          "source_slot": "st:ST-030",
+          "target_slot": "context:ST-030"
+        },
+        {
+          "id": "REL-ST-037",
+          "source_slot": "st:ST-037",
+          "target_slot": "context:ST-037"
+        },
+        {
+          "id": "REL-ST-038",
+          "source_slot": "st:ST-038",
+          "target_slot": "context:ST-038"
+        },
+        {
+          "id": "REL-ST-039",
+          "source_slot": "st:ST-039",
+          "target_slot": "context:ST-039"
+        },
+        {
+          "id": "REL-ST-031",
+          "source_slot": "st:ST-031",
+          "target_slot": "context:ST-031"
+        },
+        {
+          "id": "REL-ST-032",
+          "source_slot": "st:ST-032",
+          "target_slot": "context:ST-032"
+        },
+        {
+          "id": "REL-ST-033",
+          "source_slot": "st:ST-033",
+          "target_slot": "context:ST-033"
+        },
+        {
+          "id": "REL-ST-034",
+          "source_slot": "st:ST-034",
+          "target_slot": "context:ST-034"
+        },
+        {
+          "id": "REL-ST-035",
+          "source_slot": "st:ST-035",
+          "target_slot": "context:ST-035"
+        },
+        {
+          "id": "REL-ST-036",
+          "source_slot": "st:ST-036",
+          "target_slot": "context:ST-036"
+        }
+      ],
+      "warning": "Историческое сообщение не гарантирует активности на дату среза. Меморандум не означает внедрение."
+    },
+    {
+      "id": "EA-02.2b",
+      "origin": "EA-02.2b",
+      "title": "EA-02.2b. ЦИПР-2026 — объявленные сотрудничества и комплекс ENTERPRISE",
+      "subtitle": "Stakeholder и Actor/Role — разные аспекты; контекстные карточки переиспользуются",
+      "width": 2920,
+      "footer": 1380,
+      "notes": [
+        {
+          "slot": "heading:0",
+          "rect": [
+            40,
+            140,
+            930,
+            70
+          ],
+          "text": "Меморандум и планы сотрудничества"
+        },
+        {
+          "slot": "heading:1",
+          "rect": [
+            1020,
+            140,
+            930,
+            70
+          ],
+          "text": "Объявленное сотрудничество"
+        },
+        {
+          "slot": "heading:2",
+          "rect": [
+            2000,
+            140,
+            930,
+            70
+          ],
+          "text": "Технологическое партнёрство и представленный ПАК"
+        }
+      ],
+      "cards": [
+        {
+          "slot": "st:ST-040",
+          "key": "ST-040",
+          "rect": [
+            40,
+            235,
+            350,
+            140
+          ]
+        },
+        {
+          "slot": "context:ST-040",
+          "key": "ENT-001",
+          "rect": [
+            640,
+            235,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "st:ST-041",
+          "key": "ST-041",
+          "rect": [
+            40,
+            425,
+            350,
+            140
+          ]
+        },
+        {
+          "slot": "context:ST-041",
+          "key": "ENT-001",
+          "rect": [
+            640,
+            425,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "st:ST-042",
+          "key": "ST-042",
+          "rect": [
+            40,
+            615,
+            350,
+            140
+          ]
+        },
+        {
+          "slot": "context:ST-042",
+          "key": "ENT-001",
+          "rect": [
+            640,
+            615,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "st:ST-043",
+          "key": "ST-043",
+          "rect": [
+            40,
+            805,
+            350,
+            140
+          ]
+        },
+        {
+          "slot": "context:ST-043",
+          "key": "ENT-001",
+          "rect": [
+            640,
+            805,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "st:ST-048",
+          "key": "ST-048",
+          "rect": [
+            40,
+            995,
+            350,
+            140
+          ]
+        },
+        {
+          "slot": "context:ST-048",
+          "key": "ENT-001",
+          "rect": [
+            640,
+            995,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "st:ST-049",
+          "key": "ST-049",
+          "rect": [
+            40,
+            1185,
+            350,
+            140
+          ]
+        },
+        {
+          "slot": "context:ST-049",
+          "key": "ENT-001",
+          "rect": [
+            640,
+            1185,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "st:ST-044",
+          "key": "ST-044",
+          "rect": [
+            1020,
+            235,
+            350,
+            140
+          ]
+        },
+        {
+          "slot": "context:ST-044",
+          "key": "ENT-001",
+          "rect": [
+            1620,
+            235,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "st:ST-045",
+          "key": "ST-045",
+          "rect": [
+            1020,
+            425,
+            350,
+            140
+          ]
+        },
+        {
+          "slot": "context:ST-045",
+          "key": "ENT-001",
+          "rect": [
+            1620,
+            425,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "st:ST-046",
+          "key": "ST-046",
+          "rect": [
+            1020,
+            615,
+            350,
+            140
+          ]
+        },
+        {
+          "slot": "context:ST-046",
+          "key": "ENT-001",
+          "rect": [
+            1620,
+            615,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "st:ST-047",
+          "key": "ST-047",
+          "rect": [
+            1020,
+            805,
+            350,
+            140
+          ]
+        },
+        {
+          "slot": "context:ST-047",
+          "key": "ENT-001",
+          "rect": [
+            1620,
+            805,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "st:ST-051",
+          "key": "ST-051",
+          "rect": [
+            1020,
+            995,
+            350,
+            140
+          ]
+        },
+        {
+          "slot": "context:ST-051",
+          "key": "ENT-001",
+          "rect": [
+            1620,
+            995,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "st:ST-050",
+          "key": "ST-050",
+          "rect": [
+            2000,
+            235,
+            350,
+            140
+          ]
+        },
+        {
+          "slot": "context:ST-050",
+          "key": "ENT-001",
+          "rect": [
+            2600,
+            235,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "st:ST-052",
+          "key": "ST-052",
+          "rect": [
+            2000,
+            425,
+            350,
+            140
+          ]
+        },
+        {
+          "slot": "context:ST-052",
+          "key": "ENT-001",
+          "rect": [
+            2600,
+            425,
+            310,
+            140
+          ]
+        }
+      ],
+      "links": [
+        {
+          "id": "REL-ST-040",
+          "source_slot": "st:ST-040",
+          "target_slot": "context:ST-040"
+        },
+        {
+          "id": "REL-ST-041",
+          "source_slot": "st:ST-041",
+          "target_slot": "context:ST-041"
+        },
+        {
+          "id": "REL-ST-042",
+          "source_slot": "st:ST-042",
+          "target_slot": "context:ST-042"
+        },
+        {
+          "id": "REL-ST-043",
+          "source_slot": "st:ST-043",
+          "target_slot": "context:ST-043"
+        },
+        {
+          "id": "REL-ST-048",
+          "source_slot": "st:ST-048",
+          "target_slot": "context:ST-048"
+        },
+        {
+          "id": "REL-ST-049",
+          "source_slot": "st:ST-049",
+          "target_slot": "context:ST-049"
+        },
+        {
+          "id": "REL-ST-044",
+          "source_slot": "st:ST-044",
+          "target_slot": "context:ST-044"
+        },
+        {
+          "id": "REL-ST-045",
+          "source_slot": "st:ST-045",
+          "target_slot": "context:ST-045"
+        },
+        {
+          "id": "REL-ST-046",
+          "source_slot": "st:ST-046",
+          "target_slot": "context:ST-046"
+        },
+        {
+          "id": "REL-ST-047",
+          "source_slot": "st:ST-047",
+          "target_slot": "context:ST-047"
+        },
+        {
+          "id": "REL-ST-051",
+          "source_slot": "st:ST-051",
+          "target_slot": "context:ST-051"
+        },
+        {
+          "id": "REL-ST-050",
+          "source_slot": "st:ST-050",
+          "target_slot": "context:ST-050"
+        },
+        {
+          "id": "REL-ST-052",
+          "source_slot": "st:ST-052",
+          "target_slot": "context:ST-052"
+        }
+      ],
+      "warning": "Историческое сообщение не гарантирует активности на дату среза. Меморандум не означает внедрение."
+    },
+    {
+      "id": "EA-02.3a",
+      "origin": "EA-02.3",
+      "title": "EA-02.3a. Предоставляемые ценности",
+      "subtitle": "Предоставляемая ценность — аналитическая интерпретация предложения",
+      "width": 2780,
+      "footer": 1200,
+      "notes": [
+        {
+          "slot": "heading:0",
+          "rect": [
+            40,
+            140,
+            1320,
+            60
+          ],
+          "text": "Сервис / контекст        Value [I]        Заинтересованная сторона"
+        },
+        {
+          "slot": "heading:1",
+          "rect": [
+            1440,
+            140,
+            1320,
+            60
+          ],
+          "text": "Сервис / контекст        Value [I]        Заинтересованная сторона"
+        }
+      ],
+      "cards": [
+        {
+          "slot": "value:VAL-ST-001",
+          "key": "VAL-ST-001",
+          "rect": [
+            525,
+            235,
+            340,
+            140
+          ]
+        },
+        {
+          "slot": "left:VAL-ST-001",
+          "key": "BS-001",
+          "rect": [
+            40,
+            235,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "right:VAL-ST-001",
+          "key": "ST-004",
+          "rect": [
+            1040,
+            235,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "value:VAL-ST-002",
+          "key": "VAL-ST-002",
+          "rect": [
+            525,
+            425,
+            340,
+            140
+          ]
+        },
+        {
+          "slot": "left:VAL-ST-002",
+          "key": "BS-003",
+          "rect": [
+            40,
+            425,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "right:VAL-ST-002",
+          "key": "ST-004",
+          "rect": [
+            1040,
+            425,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "value:VAL-ST-003",
+          "key": "VAL-ST-003",
+          "rect": [
+            525,
+            615,
+            340,
+            140
+          ]
+        },
+        {
+          "slot": "left:VAL-ST-003",
+          "key": "BS-004",
+          "rect": [
+            40,
+            615,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "right:VAL-ST-003",
+          "key": "ST-004",
+          "rect": [
+            1040,
+            615,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "value:VAL-ST-004",
+          "key": "VAL-ST-004",
+          "rect": [
+            525,
+            805,
+            340,
+            140
+          ]
+        },
+        {
+          "slot": "left:VAL-ST-004",
+          "key": "BS-002",
+          "rect": [
+            40,
+            805,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "right:VAL-ST-004",
+          "key": "ST-006",
+          "rect": [
+            1040,
+            805,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "value:VAL-ST-005",
+          "key": "VAL-ST-005",
+          "rect": [
+            525,
+            995,
+            340,
+            140
+          ]
+        },
+        {
+          "slot": "left:VAL-ST-005",
+          "key": "BS-001",
+          "rect": [
+            40,
+            995,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "right:VAL-ST-005",
+          "key": "ST-007",
+          "rect": [
+            1040,
+            995,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "value:VAL-ST-006",
+          "key": "VAL-ST-006",
+          "rect": [
+            1925,
+            235,
+            340,
+            140
+          ]
+        },
+        {
+          "slot": "left:VAL-ST-006",
+          "key": "BS-001",
+          "rect": [
+            1440,
+            235,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "right:VAL-ST-006",
+          "key": "ST-008",
+          "rect": [
+            2440,
+            235,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "value:VAL-ST-007",
+          "key": "VAL-ST-007",
+          "rect": [
+            1925,
+            425,
+            340,
+            140
+          ]
+        },
+        {
+          "slot": "left:VAL-ST-007",
+          "key": "ENT-001",
+          "rect": [
+            1440,
+            425,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "right:VAL-ST-007",
+          "key": "ST-001",
+          "rect": [
+            2440,
+            425,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "value:VAL-ST-008",
+          "key": "VAL-ST-008",
+          "rect": [
+            1925,
+            615,
+            340,
+            140
+          ]
+        },
+        {
+          "slot": "left:VAL-ST-008",
+          "key": "ENT-001",
+          "rect": [
+            1440,
+            615,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "right:VAL-ST-008",
+          "key": "ST-011",
+          "rect": [
+            2440,
+            615,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "value:VAL-ST-009",
+          "key": "VAL-ST-009",
+          "rect": [
+            1925,
+            805,
+            340,
+            140
+          ]
+        },
+        {
+          "slot": "left:VAL-ST-009",
+          "key": "ENT-001",
+          "rect": [
+            1440,
+            805,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "right:VAL-ST-009",
+          "key": "ST-012",
+          "rect": [
+            2440,
+            805,
+            310,
+            140
+          ]
+        }
+      ],
+      "links": [
+        {
+          "id": "REL-ST-054",
+          "source_slot": "value:VAL-ST-001",
+          "target_slot": "left:VAL-ST-001"
+        },
+        {
+          "id": "REL-ST-053",
+          "source_slot": "value:VAL-ST-001",
+          "target_slot": "right:VAL-ST-001"
+        },
+        {
+          "id": "REL-ST-056",
+          "source_slot": "value:VAL-ST-002",
+          "target_slot": "left:VAL-ST-002"
+        },
+        {
+          "id": "REL-ST-055",
+          "source_slot": "value:VAL-ST-002",
+          "target_slot": "right:VAL-ST-002"
+        },
+        {
+          "id": "REL-ST-058",
+          "source_slot": "value:VAL-ST-003",
+          "target_slot": "left:VAL-ST-003"
+        },
+        {
+          "id": "REL-ST-057",
+          "source_slot": "value:VAL-ST-003",
+          "target_slot": "right:VAL-ST-003"
+        },
+        {
+          "id": "REL-ST-060",
+          "source_slot": "value:VAL-ST-004",
+          "target_slot": "left:VAL-ST-004"
+        },
+        {
+          "id": "REL-ST-059",
+          "source_slot": "value:VAL-ST-004",
+          "target_slot": "right:VAL-ST-004"
+        },
+        {
+          "id": "REL-ST-062",
+          "source_slot": "value:VAL-ST-005",
+          "target_slot": "left:VAL-ST-005"
+        },
+        {
+          "id": "REL-ST-061",
+          "source_slot": "value:VAL-ST-005",
+          "target_slot": "right:VAL-ST-005"
+        },
+        {
+          "id": "REL-ST-064",
+          "source_slot": "value:VAL-ST-006",
+          "target_slot": "left:VAL-ST-006"
+        },
+        {
+          "id": "REL-ST-063",
+          "source_slot": "value:VAL-ST-006",
+          "target_slot": "right:VAL-ST-006"
+        },
+        {
+          "id": "REL-ST-066",
+          "source_slot": "value:VAL-ST-007",
+          "target_slot": "left:VAL-ST-007"
+        },
+        {
+          "id": "REL-ST-065",
+          "source_slot": "value:VAL-ST-007",
+          "target_slot": "right:VAL-ST-007"
+        },
+        {
+          "id": "REL-ST-068",
+          "source_slot": "value:VAL-ST-008",
+          "target_slot": "left:VAL-ST-008"
+        },
+        {
+          "id": "REL-ST-067",
+          "source_slot": "value:VAL-ST-008",
+          "target_slot": "right:VAL-ST-008"
+        },
+        {
+          "id": "REL-ST-070",
+          "source_slot": "value:VAL-ST-009",
+          "target_slot": "left:VAL-ST-009"
+        },
+        {
+          "id": "REL-ST-069",
+          "source_slot": "value:VAL-ST-009",
+          "target_slot": "right:VAL-ST-009"
+        }
+      ],
+      "warning": "Association ненаправленные. H-002 / VAL-ST-013 отложены; денежные и информационные потоки не утверждаются."
+    },
+    {
+      "id": "EA-02.3b",
+      "origin": "EA-02.3",
+      "title": "EA-02.3b. Потенциальные встречные ценности",
+      "subtitle": "Потенциальная встречная ценность, а не подтверждённые транзакции",
+      "width": 1380,
+      "footer": 1200,
+      "notes": [
+        {
+          "slot": "heading:0",
+          "rect": [
+            40,
+            140,
+            1320,
+            60
+          ],
+          "text": "Потенциальный источник        Value [I]        Предприятие"
+        }
+      ],
+      "cards": [
+        {
+          "slot": "value:VAL-ST-010",
+          "key": "VAL-ST-010",
+          "rect": [
+            525,
+            235,
+            340,
+            140
+          ]
+        },
+        {
+          "slot": "left:VAL-ST-010",
+          "key": "ST-004",
+          "rect": [
+            40,
+            235,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "right:VAL-ST-010",
+          "key": "ENT-001",
+          "rect": [
+            1040,
+            235,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "value:VAL-ST-011",
+          "key": "VAL-ST-011",
+          "rect": [
+            525,
+            425,
+            340,
+            140
+          ]
+        },
+        {
+          "slot": "left:VAL-ST-011",
+          "key": "ST-007",
+          "rect": [
+            40,
+            425,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "right:VAL-ST-011",
+          "key": "ENT-001",
+          "rect": [
+            1040,
+            425,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "value:VAL-ST-012",
+          "key": "VAL-ST-012",
+          "rect": [
+            525,
+            615,
+            340,
+            140
+          ]
+        },
+        {
+          "slot": "left:VAL-ST-012",
+          "key": "ST-008",
+          "rect": [
+            40,
+            615,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "right:VAL-ST-012",
+          "key": "ENT-001",
+          "rect": [
+            1040,
+            615,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "value:VAL-ST-014",
+          "key": "VAL-ST-014",
+          "rect": [
+            525,
+            805,
+            340,
+            140
+          ]
+        },
+        {
+          "slot": "left:VAL-ST-014",
+          "key": "ST-011",
+          "rect": [
+            40,
+            805,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "right:VAL-ST-014",
+          "key": "ENT-001",
+          "rect": [
+            1040,
+            805,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "value:VAL-ST-015",
+          "key": "VAL-ST-015",
+          "rect": [
+            525,
+            995,
+            340,
+            140
+          ]
+        },
+        {
+          "slot": "left:VAL-ST-015",
+          "key": "ST-012",
+          "rect": [
+            40,
+            995,
+            310,
+            140
+          ]
+        },
+        {
+          "slot": "right:VAL-ST-015",
+          "key": "ENT-001",
+          "rect": [
+            1040,
+            995,
+            310,
+            140
+          ]
+        }
+      ],
+      "links": [
+        {
+          "id": "REL-ST-071",
+          "source_slot": "value:VAL-ST-010",
+          "target_slot": "left:VAL-ST-010"
+        },
+        {
+          "id": "REL-ST-072",
+          "source_slot": "value:VAL-ST-010",
+          "target_slot": "right:VAL-ST-010"
+        },
+        {
+          "id": "REL-ST-073",
+          "source_slot": "value:VAL-ST-011",
+          "target_slot": "left:VAL-ST-011"
+        },
+        {
+          "id": "REL-ST-074",
+          "source_slot": "value:VAL-ST-011",
+          "target_slot": "right:VAL-ST-011"
+        },
+        {
+          "id": "REL-ST-075",
+          "source_slot": "value:VAL-ST-012",
+          "target_slot": "left:VAL-ST-012"
+        },
+        {
+          "id": "REL-ST-076",
+          "source_slot": "value:VAL-ST-012",
+          "target_slot": "right:VAL-ST-012"
+        },
+        {
+          "id": "REL-ST-077",
+          "source_slot": "value:VAL-ST-014",
+          "target_slot": "left:VAL-ST-014"
+        },
+        {
+          "id": "REL-ST-078",
+          "source_slot": "value:VAL-ST-014",
+          "target_slot": "right:VAL-ST-014"
+        },
+        {
+          "id": "REL-ST-079",
+          "source_slot": "value:VAL-ST-015",
+          "target_slot": "left:VAL-ST-015"
+        },
+        {
+          "id": "REL-ST-080",
+          "source_slot": "value:VAL-ST-015",
+          "target_slot": "right:VAL-ST-015"
+        }
+      ],
+      "warning": "Association ненаправленные. H-002 / VAL-ST-013 отложены; денежные и информационные потоки не утверждаются."
+    }
+  ],
+  "material_sha256": {
+    "cases.csv": "9586fa8cfad5ba7910b0c8cd6a3125816821d94f7232c839906e9719ef6e8c8e",
+    "claims.csv": "7ed79442e5ad4edfe97213106be0d01a17db748e44fa254fc9b5720e1fbd4cb7",
+    "dependencies.csv": "0b96feccd7cfbc5e641ecbfcf244b94adff338c17358db5bb798b42f0e6cdb3b",
+    "elements.csv": "ba14a3369adca7b759e307f919cf01135d99e78f8daef4b4457f12d8aaf1819c",
+    "product-discovery.csv": "aaab11e05c189e4a143116e67661acc92393ab949b015a6bdbdd635c6da94d07",
+    "README.md": "451244e1ef9bf7b5a2908e04f88204036bfc3ce773b2a588d2b7aef94ba10d58",
+    "relationships.csv": "e5cb454ea7870273b1d896966dc0cafcc0919e78b8178d411d391fa5855c9997",
+    "research.md": "e7a28f5e95102838da1e0c03ebdd03290b0f557eaa1e324b58d6bcfee3112df3",
+    "sources.csv": "8fa93b7d3cca57f59410cc294abdeb42cefb5f37e90d2cbfe50b192de8909288",
+    "stakeholder-interests.csv": "c5432d7aab3abe4e9a4679749122d4b7566b048825aef84c44ad5a03f5af05ca",
+    "stakeholder-matrix.csv": "515ee0871706c641e5cdf3632a1dc1a6fd4cd652101d0ba34b08b2209390f240",
+    "stakeholders.csv": "535854ed516837ee1563462a474e9f82b992faff042dc2aa65efc5dafd3f7552",
+    "TASK-003.md": "17548451076ef5f8d300f1397d5e0e529b34139fe1e77f8c3702348c3c8d1827",
+    "validation.txt": "7b2a1b96be1358d46a472ea2c4c0c03e4f18debc6be0b5c7d91b2192d40ff6fe",
+    "view-elements.csv": "a9d1adaa94cea974421063f2af7653d8b567f2d0aff3dc2fa22c9624f073dc3c",
+    "view-relationships.csv": "3058cf51f7b7b65d4349c04c488cb9db28bb9cbcde62d97130b1f3c2154a3883",
+    "views.md": "fa607e262f963b39778174bdfdbbdf1708b7b2fb885a192adee1e782770a822c"
+  }
+}

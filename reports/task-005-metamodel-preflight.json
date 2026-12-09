@@ -1,0 +1,888 @@
+{
+  "checked": 98,
+  "rejected": [],
+  "relationships": [
+    {
+      "id": "REL-ORG-001",
+      "type": "AssignmentRelationship",
+      "source": "ENT-001",
+      "source_type": "BusinessActor",
+      "target": "OROLE-001",
+      "target_type": "BusinessRole",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-002",
+      "type": "AssociationRelationship",
+      "source": "OROLE-001",
+      "source_type": "BusinessRole",
+      "target": "ST-013",
+      "target_type": "Stakeholder",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-003",
+      "type": "AssignmentRelationship",
+      "source": "ENT-001",
+      "source_type": "BusinessActor",
+      "target": "OROLE-002",
+      "target_type": "BusinessRole",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-004",
+      "type": "AssociationRelationship",
+      "source": "OROLE-002",
+      "source_type": "BusinessRole",
+      "target": "ST-014",
+      "target_type": "Stakeholder",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-005",
+      "type": "AssignmentRelationship",
+      "source": "ENT-001",
+      "source_type": "BusinessActor",
+      "target": "OROLE-003",
+      "target_type": "BusinessRole",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-006",
+      "type": "AssociationRelationship",
+      "source": "OROLE-003",
+      "source_type": "BusinessRole",
+      "target": "ST-016",
+      "target_type": "Stakeholder",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-007",
+      "type": "AssociationRelationship",
+      "source": "OROLE-003",
+      "source_type": "BusinessRole",
+      "target": "ORG-001",
+      "target_type": "BusinessActor",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-008",
+      "type": "AssignmentRelationship",
+      "source": "ENT-001",
+      "source_type": "BusinessActor",
+      "target": "OROLE-004",
+      "target_type": "BusinessRole",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-009",
+      "type": "AssociationRelationship",
+      "source": "OROLE-004",
+      "source_type": "BusinessRole",
+      "target": "ST-015",
+      "target_type": "Stakeholder",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-010",
+      "type": "AssignmentRelationship",
+      "source": "ENT-001",
+      "source_type": "BusinessActor",
+      "target": "OROLE-005",
+      "target_type": "BusinessRole",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-011",
+      "type": "AssociationRelationship",
+      "source": "OROLE-005",
+      "source_type": "BusinessRole",
+      "target": "ST-017",
+      "target_type": "Stakeholder",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-012",
+      "type": "AssociationRelationship",
+      "source": "OROLE-005",
+      "source_type": "BusinessRole",
+      "target": "ORG-002",
+      "target_type": "BusinessActor",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-013",
+      "type": "AssignmentRelationship",
+      "source": "ENT-001",
+      "source_type": "BusinessActor",
+      "target": "OROLE-006",
+      "target_type": "BusinessRole",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-014",
+      "type": "AssociationRelationship",
+      "source": "OROLE-006",
+      "source_type": "BusinessRole",
+      "target": "ST-018",
+      "target_type": "Stakeholder",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-015",
+      "type": "AssignmentRelationship",
+      "source": "ENT-001",
+      "source_type": "BusinessActor",
+      "target": "OROLE-007",
+      "target_type": "BusinessRole",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-016",
+      "type": "AssociationRelationship",
+      "source": "OROLE-007",
+      "source_type": "BusinessRole",
+      "target": "ST-019",
+      "target_type": "Stakeholder",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-017",
+      "type": "AssociationRelationship",
+      "source": "OROLE-007",
+      "source_type": "BusinessRole",
+      "target": "ORG-004",
+      "target_type": "BusinessActor",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-018",
+      "type": "AssignmentRelationship",
+      "source": "ENT-001",
+      "source_type": "BusinessActor",
+      "target": "OROLE-008",
+      "target_type": "BusinessRole",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-019",
+      "type": "AssociationRelationship",
+      "source": "OROLE-008",
+      "source_type": "BusinessRole",
+      "target": "ST-020",
+      "target_type": "Stakeholder",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-020",
+      "type": "AssignmentRelationship",
+      "source": "ENT-001",
+      "source_type": "BusinessActor",
+      "target": "OROLE-009",
+      "target_type": "BusinessRole",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-021",
+      "type": "AssociationRelationship",
+      "source": "OROLE-009",
+      "source_type": "BusinessRole",
+      "target": "ST-022",
+      "target_type": "Stakeholder",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-022",
+      "type": "AssignmentRelationship",
+      "source": "ENT-001",
+      "source_type": "BusinessActor",
+      "target": "OROLE-010",
+      "target_type": "BusinessRole",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-023",
+      "type": "AssignmentRelationship",
+      "source": "ENT-001",
+      "source_type": "BusinessActor",
+      "target": "OROLE-011",
+      "target_type": "BusinessRole",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-024",
+      "type": "AssociationRelationship",
+      "source": "OROLE-011",
+      "source_type": "BusinessRole",
+      "target": "ST-021",
+      "target_type": "Stakeholder",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-025",
+      "type": "AssociationRelationship",
+      "source": "OROLE-011",
+      "source_type": "BusinessRole",
+      "target": "ORG-003",
+      "target_type": "BusinessActor",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-026",
+      "type": "AssignmentRelationship",
+      "source": "ENT-001",
+      "source_type": "BusinessActor",
+      "target": "OROLE-012",
+      "target_type": "BusinessRole",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-027",
+      "type": "AssociationRelationship",
+      "source": "OROLE-012",
+      "source_type": "BusinessRole",
+      "target": "ORG-005",
+      "target_type": "BusinessActor",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-028",
+      "type": "AssignmentRelationship",
+      "source": "ENT-001",
+      "source_type": "BusinessActor",
+      "target": "OROLE-013",
+      "target_type": "BusinessRole",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-029",
+      "type": "AssociationRelationship",
+      "source": "OROLE-013",
+      "source_type": "BusinessRole",
+      "target": "ORG-006",
+      "target_type": "BusinessActor",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-030",
+      "type": "AssignmentRelationship",
+      "source": "ENT-001",
+      "source_type": "BusinessActor",
+      "target": "OROLE-014",
+      "target_type": "BusinessRole",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-031",
+      "type": "AssociationRelationship",
+      "source": "OROLE-014",
+      "source_type": "BusinessRole",
+      "target": "ORG-007",
+      "target_type": "BusinessActor",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-032",
+      "type": "AssignmentRelationship",
+      "source": "ENT-001",
+      "source_type": "BusinessActor",
+      "target": "OROLE-015",
+      "target_type": "BusinessRole",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-033",
+      "type": "AssociationRelationship",
+      "source": "OROLE-015",
+      "source_type": "BusinessRole",
+      "target": "ORG-008",
+      "target_type": "BusinessActor",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-034",
+      "type": "AssignmentRelationship",
+      "source": "ENT-001",
+      "source_type": "BusinessActor",
+      "target": "OROLE-016",
+      "target_type": "BusinessRole",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-035",
+      "type": "AssociationRelationship",
+      "source": "OROLE-016",
+      "source_type": "BusinessRole",
+      "target": "ORG-009",
+      "target_type": "BusinessActor",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-036",
+      "type": "AssignmentRelationship",
+      "source": "ENT-001",
+      "source_type": "BusinessActor",
+      "target": "OROLE-017",
+      "target_type": "BusinessRole",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-037",
+      "type": "AssociationRelationship",
+      "source": "OROLE-017",
+      "source_type": "BusinessRole",
+      "target": "ORG-010",
+      "target_type": "BusinessActor",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-038",
+      "type": "AssignmentRelationship",
+      "source": "ENT-001",
+      "source_type": "BusinessActor",
+      "target": "OROLE-018",
+      "target_type": "BusinessRole",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-039",
+      "type": "AssociationRelationship",
+      "source": "OROLE-018",
+      "source_type": "BusinessRole",
+      "target": "ORG-011",
+      "target_type": "BusinessActor",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-040",
+      "type": "AssignmentRelationship",
+      "source": "ENT-001",
+      "source_type": "BusinessActor",
+      "target": "OROLE-019",
+      "target_type": "BusinessRole",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-041",
+      "type": "AssociationRelationship",
+      "source": "OROLE-019",
+      "source_type": "BusinessRole",
+      "target": "ORG-012",
+      "target_type": "BusinessActor",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-042",
+      "type": "AssignmentRelationship",
+      "source": "ENT-001",
+      "source_type": "BusinessActor",
+      "target": "OROLE-020",
+      "target_type": "BusinessRole",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-043",
+      "type": "AssociationRelationship",
+      "source": "OROLE-020",
+      "source_type": "BusinessRole",
+      "target": "ORG-013",
+      "target_type": "BusinessActor",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-044",
+      "type": "AssignmentRelationship",
+      "source": "ENT-001",
+      "source_type": "BusinessActor",
+      "target": "OROLE-022",
+      "target_type": "BusinessRole",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-045",
+      "type": "AssociationRelationship",
+      "source": "OROLE-022",
+      "source_type": "BusinessRole",
+      "target": "ORG-015",
+      "target_type": "BusinessActor",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-046",
+      "type": "AssignmentRelationship",
+      "source": "ENT-001",
+      "source_type": "BusinessActor",
+      "target": "OROLE-023",
+      "target_type": "BusinessRole",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-047",
+      "type": "AssociationRelationship",
+      "source": "OROLE-023",
+      "source_type": "BusinessRole",
+      "target": "ORG-016",
+      "target_type": "BusinessActor",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-048",
+      "type": "AssignmentRelationship",
+      "source": "ENT-001",
+      "source_type": "BusinessActor",
+      "target": "OROLE-024",
+      "target_type": "BusinessRole",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-049",
+      "type": "AssociationRelationship",
+      "source": "OROLE-024",
+      "source_type": "BusinessRole",
+      "target": "ORG-022",
+      "target_type": "BusinessActor",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-050",
+      "type": "AssignmentRelationship",
+      "source": "ENT-001",
+      "source_type": "BusinessActor",
+      "target": "OROLE-025",
+      "target_type": "BusinessRole",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-051",
+      "type": "AggregationRelationship",
+      "source": "ENT-001",
+      "source_type": "BusinessActor",
+      "target": "ORG-001",
+      "target_type": "BusinessActor",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-052",
+      "type": "AggregationRelationship",
+      "source": "ENT-001",
+      "source_type": "BusinessActor",
+      "target": "ORG-002",
+      "target_type": "BusinessActor",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-053",
+      "type": "AggregationRelationship",
+      "source": "ENT-001",
+      "source_type": "BusinessActor",
+      "target": "ORG-003",
+      "target_type": "BusinessActor",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-054",
+      "type": "AggregationRelationship",
+      "source": "ENT-001",
+      "source_type": "BusinessActor",
+      "target": "ORG-004",
+      "target_type": "BusinessActor",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-055",
+      "type": "AggregationRelationship",
+      "source": "ENT-001",
+      "source_type": "BusinessActor",
+      "target": "ORG-005",
+      "target_type": "BusinessActor",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-056",
+      "type": "AggregationRelationship",
+      "source": "ENT-001",
+      "source_type": "BusinessActor",
+      "target": "ORG-006",
+      "target_type": "BusinessActor",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-057",
+      "type": "AggregationRelationship",
+      "source": "ENT-001",
+      "source_type": "BusinessActor",
+      "target": "ORG-007",
+      "target_type": "BusinessActor",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-058",
+      "type": "AggregationRelationship",
+      "source": "ENT-001",
+      "source_type": "BusinessActor",
+      "target": "ORG-008",
+      "target_type": "BusinessActor",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-059",
+      "type": "AggregationRelationship",
+      "source": "ENT-001",
+      "source_type": "BusinessActor",
+      "target": "ORG-009",
+      "target_type": "BusinessActor",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-060",
+      "type": "AggregationRelationship",
+      "source": "ENT-001",
+      "source_type": "BusinessActor",
+      "target": "ORG-010",
+      "target_type": "BusinessActor",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-061",
+      "type": "AggregationRelationship",
+      "source": "ENT-001",
+      "source_type": "BusinessActor",
+      "target": "ORG-011",
+      "target_type": "BusinessActor",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-062",
+      "type": "AggregationRelationship",
+      "source": "ENT-001",
+      "source_type": "BusinessActor",
+      "target": "ORG-012",
+      "target_type": "BusinessActor",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-063",
+      "type": "AggregationRelationship",
+      "source": "ENT-001",
+      "source_type": "BusinessActor",
+      "target": "ORG-013",
+      "target_type": "BusinessActor",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-064",
+      "type": "AggregationRelationship",
+      "source": "ENT-001",
+      "source_type": "BusinessActor",
+      "target": "ORG-014",
+      "target_type": "BusinessActor",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-065",
+      "type": "AggregationRelationship",
+      "source": "ENT-001",
+      "source_type": "BusinessActor",
+      "target": "ORG-015",
+      "target_type": "BusinessActor",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-066",
+      "type": "AggregationRelationship",
+      "source": "ENT-001",
+      "source_type": "BusinessActor",
+      "target": "ORG-016",
+      "target_type": "BusinessActor",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-067",
+      "type": "AggregationRelationship",
+      "source": "ENT-001",
+      "source_type": "BusinessActor",
+      "target": "ORG-017",
+      "target_type": "BusinessActor",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-068",
+      "type": "AggregationRelationship",
+      "source": "ENT-001",
+      "source_type": "BusinessActor",
+      "target": "ORG-018",
+      "target_type": "BusinessActor",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-069",
+      "type": "AggregationRelationship",
+      "source": "ENT-001",
+      "source_type": "BusinessActor",
+      "target": "ORG-019",
+      "target_type": "BusinessActor",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-070",
+      "type": "AggregationRelationship",
+      "source": "ENT-001",
+      "source_type": "BusinessActor",
+      "target": "ORG-020",
+      "target_type": "BusinessActor",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-071",
+      "type": "AggregationRelationship",
+      "source": "ENT-001",
+      "source_type": "BusinessActor",
+      "target": "ORG-022",
+      "target_type": "BusinessActor",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-072",
+      "type": "AssociationRelationship",
+      "source": "OROLE-004",
+      "source_type": "BusinessRole",
+      "target": "ORG-014",
+      "target_type": "BusinessActor",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-073",
+      "type": "AssociationRelationship",
+      "source": "ORG-001",
+      "source_type": "BusinessActor",
+      "target": "BF-003",
+      "target_type": "BusinessFunction",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-074",
+      "type": "AssociationRelationship",
+      "source": "ORG-004",
+      "source_type": "BusinessActor",
+      "target": "BF-002",
+      "target_type": "BusinessFunction",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-075",
+      "type": "AssociationRelationship",
+      "source": "ORG-007",
+      "source_type": "BusinessActor",
+      "target": "BF-004",
+      "target_type": "BusinessFunction",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-076",
+      "type": "AssociationRelationship",
+      "source": "ORG-007",
+      "source_type": "BusinessActor",
+      "target": "BF-005",
+      "target_type": "BusinessFunction",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-077",
+      "type": "AssociationRelationship",
+      "source": "ORG-002",
+      "source_type": "BusinessActor",
+      "target": "BF-006",
+      "target_type": "BusinessFunction",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-078",
+      "type": "AssociationRelationship",
+      "source": "ORG-003",
+      "source_type": "BusinessActor",
+      "target": "BF-009",
+      "target_type": "BusinessFunction",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-079",
+      "type": "AssociationRelationship",
+      "source": "ORG-013",
+      "source_type": "BusinessActor",
+      "target": "BS-001",
+      "target_type": "BusinessService",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-080",
+      "type": "AssociationRelationship",
+      "source": "OROLE-002",
+      "source_type": "BusinessRole",
+      "target": "ORG-005",
+      "target_type": "BusinessActor",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-081",
+      "type": "AssociationRelationship",
+      "source": "OROLE-002",
+      "source_type": "BusinessRole",
+      "target": "ORG-006",
+      "target_type": "BusinessActor",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-082",
+      "type": "AssociationRelationship",
+      "source": "OROLE-002",
+      "source_type": "BusinessRole",
+      "target": "ORG-008",
+      "target_type": "BusinessActor",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-083",
+      "type": "AssociationRelationship",
+      "source": "OROLE-002",
+      "source_type": "BusinessRole",
+      "target": "ORG-009",
+      "target_type": "BusinessActor",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-084",
+      "type": "AssociationRelationship",
+      "source": "OROLE-002",
+      "source_type": "BusinessRole",
+      "target": "ORG-010",
+      "target_type": "BusinessActor",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-085",
+      "type": "AssociationRelationship",
+      "source": "OROLE-002",
+      "source_type": "BusinessRole",
+      "target": "ORG-011",
+      "target_type": "BusinessActor",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-086",
+      "type": "AssociationRelationship",
+      "source": "OROLE-002",
+      "source_type": "BusinessRole",
+      "target": "ORG-012",
+      "target_type": "BusinessActor",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-087",
+      "type": "AssociationRelationship",
+      "source": "ORG-006",
+      "source_type": "BusinessActor",
+      "target": "ORG-015",
+      "target_type": "BusinessActor",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-088",
+      "type": "AssociationRelationship",
+      "source": "ORG-015",
+      "source_type": "BusinessActor",
+      "target": "ORG-016",
+      "target_type": "BusinessActor",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-089",
+      "type": "AssociationRelationship",
+      "source": "ORG-005",
+      "source_type": "BusinessActor",
+      "target": "ORG-022",
+      "target_type": "BusinessActor",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-090",
+      "type": "AssociationRelationship",
+      "source": "ORG-018",
+      "source_type": "BusinessActor",
+      "target": "ORG-017",
+      "target_type": "BusinessActor",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-091",
+      "type": "AssociationRelationship",
+      "source": "OROLE-002",
+      "source_type": "BusinessRole",
+      "target": "ORG-020",
+      "target_type": "BusinessActor",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-092",
+      "type": "AssociationRelationship",
+      "source": "ORG-002",
+      "source_type": "BusinessActor",
+      "target": "MOT-G-04",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-093",
+      "type": "AssociationRelationship",
+      "source": "ORG-017",
+      "source_type": "BusinessActor",
+      "target": "MOT-G-05",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-094",
+      "type": "AssociationRelationship",
+      "source": "ORG-020",
+      "source_type": "BusinessActor",
+      "target": "MOT-G-06",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-095",
+      "type": "AssociationRelationship",
+      "source": "ORG-019",
+      "source_type": "BusinessActor",
+      "target": "MOT-G-07",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-096",
+      "type": "AssociationRelationship",
+      "source": "ORG-013",
+      "source_type": "BusinessActor",
+      "target": "MOT-G-03",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-097",
+      "type": "AssociationRelationship",
+      "source": "ORG-014",
+      "source_type": "BusinessActor",
+      "target": "MOT-G-03",
+      "target_type": "Goal",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-098",
+      "type": "AssociationRelationship",
+      "source": "ORG-004",
+      "source_type": "BusinessActor",
+      "target": "MOT-G-07",
+      "target_type": "Goal",
+      "allowed": true
+    }
+  ]
+}

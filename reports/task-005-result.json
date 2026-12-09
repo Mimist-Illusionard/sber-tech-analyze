@@ -1,0 +1,3171 @@
+{
+  "status": "PASS",
+  "working_sha256": "e46740207db2273e986d5f5aa5f23d758198cbf9268e5663b00b8c04b83193c4",
+  "baseline_sha256": "f062620653376db8c32ed75df88fd7850baa99d969773cfc5ca546037ca1e765",
+  "checkpoint_sha256": "a62d42b0214b4f114a00dd4b37d6c7074901cd8a4c33d0461461c00d0af0eaee",
+  "backup": {
+    "source": "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\models\\sbertech.archimate",
+    "sha256": "e46740207db2273e986d5f5aa5f23d758198cbf9268e5663b00b8c04b83193c4",
+    "bytes": 1308265,
+    "backup": "backups\\e46740207db2273e986d5f5aa5f23d758198cbf9268e5663b00b8c04b83193c4.archimate"
+  },
+  "counts": {
+    "elements": 329,
+    "relationships": 477,
+    "views": 39
+  },
+  "previous_objects_preserved": 694,
+  "previous_views_preserved": 31,
+  "dependencies": [
+    {
+      "id": "ENT-001",
+      "type": "BusinessActor",
+      "name": "АО «СберТех»",
+      "action": "reuse_required",
+      "xml_id": "id-8510789f661b4d83b6c85dc535bda322"
+    },
+    {
+      "id": "ST-013",
+      "type": "Stakeholder",
+      "name": "Генеральный директор",
+      "action": "reuse_required",
+      "xml_id": "id-514ca41cf7a54993991db0ea8f1ac7e8"
+    },
+    {
+      "id": "ST-014",
+      "type": "Stakeholder",
+      "name": "Директор производства Platform V",
+      "action": "reuse_required",
+      "xml_id": "id-bc0a8e995867487f964d92402a8d2255"
+    },
+    {
+      "id": "ST-016",
+      "type": "Stakeholder",
+      "name": "Директор управления ТехноХаб",
+      "action": "reuse_required",
+      "xml_id": "id-624c68e2a72b4a94a35756ba2f01c9f7"
+    },
+    {
+      "id": "ST-015",
+      "type": "Stakeholder",
+      "name": "Директор по развитию Platform V",
+      "action": "reuse_required",
+      "xml_id": "id-89c0ed541396433eadf4f9ccb7ecf9f8"
+    },
+    {
+      "id": "ST-017",
+      "type": "Stakeholder",
+      "name": "Директор центра архитектуры платформы",
+      "action": "reuse_required",
+      "xml_id": "id-2c35f5e1ffd446ac9a33a90b25ee4a32"
+    },
+    {
+      "id": "ST-018",
+      "type": "Stakeholder",
+      "name": "Директор по кибербезопасности",
+      "action": "reuse_required",
+      "xml_id": "id-70027118e2d549679689300c65dea460"
+    },
+    {
+      "id": "ST-019",
+      "type": "Stakeholder",
+      "name": "Лидер направления GitVerse",
+      "action": "reuse_required",
+      "xml_id": "id-46cc29a8fb7a4f6abee9349e753c024d"
+    },
+    {
+      "id": "ST-020",
+      "type": "Stakeholder",
+      "name": "CTO",
+      "action": "reuse_required",
+      "xml_id": "id-4227a1e90b6b4da1b76ba2805c1becb1"
+    },
+    {
+      "id": "ST-022",
+      "type": "Stakeholder",
+      "name": "Бизнес-партнёр по развитию команд",
+      "action": "reuse_required",
+      "xml_id": "id-7dbac099717e4126ac87b0b0fc00d1fc"
+    },
+    {
+      "id": "ST-021",
+      "type": "Stakeholder",
+      "name": "Директор операционного департамента",
+      "action": "reuse_required",
+      "xml_id": "id-a9507aef61c34f68bdec753f2eab43a6"
+    },
+    {
+      "id": "BF-003",
+      "type": "BusinessFunction",
+      "name": "Дистрибуция решений группы Сбер",
+      "action": "reuse_required",
+      "xml_id": "id-23b794bb16ff446e9907687cf98d312b"
+    },
+    {
+      "id": "BF-002",
+      "type": "BusinessFunction",
+      "name": "Эксплуатация GitVerse",
+      "action": "reuse_required",
+      "xml_id": "id-e2a5d8d0bbc04cac958d39d89d0ebdbb"
+    },
+    {
+      "id": "BF-004",
+      "type": "BusinessFunction",
+      "name": "Внедрение программных продуктов",
+      "action": "reuse_required",
+      "xml_id": "id-18f602fe5dc44836b82a731acd8af73f"
+    },
+    {
+      "id": "BF-005",
+      "type": "BusinessFunction",
+      "name": "Техническое сопровождение",
+      "action": "reuse_required",
+      "xml_id": "id-fa77f23160ae4b08b0f5030436d30fc8"
+    },
+    {
+      "id": "BF-006",
+      "type": "BusinessFunction",
+      "name": "Архитектурный консалтинг",
+      "action": "reuse_required",
+      "xml_id": "id-415320104c6e41b0ba1e72de4fe476da"
+    },
+    {
+      "id": "BF-009",
+      "type": "BusinessFunction",
+      "name": "Обеспечение деятельности предприятия",
+      "action": "reuse_required",
+      "xml_id": "id-1a325d9503f44908a768d70428effb7b"
+    },
+    {
+      "id": "BS-001",
+      "type": "BusinessService",
+      "name": "Предоставление прав использования ПО",
+      "action": "reuse_required",
+      "xml_id": "id-76d9b567bf3548bd9b05a1e24e1a565e"
+    },
+    {
+      "id": "MOT-G-04",
+      "type": "Goal",
+      "name": "Обеспечивать надёжность и производительность корпоративного ПО",
+      "action": "reuse_required",
+      "xml_id": "id-874d62b04ff04d68a9be688c99c851ef"
+    },
+    {
+      "id": "MOT-G-05",
+      "type": "Goal",
+      "name": "Повышать защищённость продуктов и процессов",
+      "action": "reuse_required",
+      "xml_id": "id-29314ff390fc4daaa538c1f1fa7168cb"
+    },
+    {
+      "id": "MOT-G-06",
+      "type": "Goal",
+      "name": "Развивать инновации и продуктивность с использованием ИИ",
+      "action": "reuse_required",
+      "xml_id": "id-01598d8e031f4710a7efbcc6d5bb2423"
+    },
+    {
+      "id": "MOT-G-07",
+      "type": "Goal",
+      "name": "Объединять российских разработчиков и поддерживать открытые инновации",
+      "action": "reuse_required",
+      "xml_id": "id-f1dad400787f4c448b8b0fc460d6af68"
+    },
+    {
+      "id": "MOT-G-03",
+      "type": "Goal",
+      "name": "Развивать коммерциализацию Platform V и GitVerse",
+      "action": "reuse_required",
+      "xml_id": "id-be16a59ed02b4498b07e11d48ad5d21d"
+    }
+  ],
+  "source_conflicts": [],
+  "claim_conflicts": [],
+  "new_violations": [],
+  "overall_validation": "FAIL",
+  "historical_errors": 21,
+  "historical_warnings": 284,
+  "registry_counts": {
+    "sources": 83,
+    "claims": 590
+  },
+  "accumulative_counts": {
+    "product-discovery.csv": 66,
+    "organization-units.csv": 34,
+    "leadership.csv": 39,
+    "tribes.csv": 8,
+    "open-questions.csv": 10
+  },
+  "product_mapping": {
+    "DISC-005-001": "DISC-005-001",
+    "DISC-005-002": "DISC-005-002",
+    "DISC-005-003": "DISC-005-003",
+    "DISC-005-004": "DISC-005-004",
+    "DISC-005-005": "DISC-005-005",
+    "DISC-005-006": "DISC-005-006",
+    "DISC-005-007": "DISC-005-007",
+    "DISC-005-008": "DISC-005-008",
+    "DISC-005-009": "DISC-005-009",
+    "DISC-005-010": "DISC-005-010",
+    "DISC-005-011": "DISC-005-011",
+    "DISC-005-012": "DISC-005-012",
+    "DISC-005-013": "DISC-005-013",
+    "DISC-005-014": "DISC-005-014"
+  },
+  "byte_identical_to_previous_run": true,
+  "view_plans": [
+    {
+      "id": "EA-04",
+      "title": "Контур предприятия и опубликованные подразделения",
+      "width": 4700,
+      "footer": 2950,
+      "cards": [
+        {
+          "slot": "root",
+          "key": "ENT-001",
+          "rect": [
+            1800,
+            160,
+            650,
+            160
+          ]
+        },
+        {
+          "slot": "ORG-005",
+          "key": "ORG-005",
+          "rect": [
+            40,
+            550,
+            850,
+            170
+          ]
+        },
+        {
+          "slot": "ORG-006",
+          "key": "ORG-006",
+          "rect": [
+            1090,
+            550,
+            850,
+            170
+          ]
+        },
+        {
+          "slot": "ORG-007",
+          "key": "ORG-007",
+          "rect": [
+            2140,
+            550,
+            850,
+            170
+          ]
+        },
+        {
+          "slot": "ORG-008",
+          "key": "ORG-008",
+          "rect": [
+            3190,
+            550,
+            850,
+            170
+          ]
+        },
+        {
+          "slot": "ORG-009",
+          "key": "ORG-009",
+          "rect": [
+            40,
+            970,
+            850,
+            170
+          ]
+        },
+        {
+          "slot": "ORG-010",
+          "key": "ORG-010",
+          "rect": [
+            1090,
+            970,
+            850,
+            170
+          ]
+        },
+        {
+          "slot": "ORG-011",
+          "key": "ORG-011",
+          "rect": [
+            2140,
+            970,
+            850,
+            170
+          ]
+        },
+        {
+          "slot": "ORG-012",
+          "key": "ORG-012",
+          "rect": [
+            3190,
+            970,
+            850,
+            170
+          ]
+        },
+        {
+          "slot": "ORG-001",
+          "key": "ORG-001",
+          "rect": [
+            40,
+            1500,
+            850,
+            170
+          ]
+        },
+        {
+          "slot": "ORG-003",
+          "key": "ORG-003",
+          "rect": [
+            1090,
+            1500,
+            850,
+            170
+          ]
+        },
+        {
+          "slot": "ORG-004",
+          "key": "ORG-004",
+          "rect": [
+            2140,
+            1500,
+            850,
+            170
+          ]
+        },
+        {
+          "slot": "ORG-013",
+          "key": "ORG-013",
+          "rect": [
+            3190,
+            1500,
+            850,
+            170
+          ]
+        },
+        {
+          "slot": "ORG-014",
+          "key": "ORG-014",
+          "rect": [
+            40,
+            1920,
+            850,
+            170
+          ]
+        },
+        {
+          "slot": "ORG-002",
+          "key": "ORG-002",
+          "rect": [
+            40,
+            2450,
+            850,
+            170
+          ]
+        },
+        {
+          "slot": "ORG-017",
+          "key": "ORG-017",
+          "rect": [
+            1090,
+            2450,
+            850,
+            170
+          ]
+        },
+        {
+          "slot": "ORG-019",
+          "key": "ORG-019",
+          "rect": [
+            2140,
+            2450,
+            850,
+            170
+          ]
+        },
+        {
+          "slot": "ORG-020",
+          "key": "ORG-020",
+          "rect": [
+            3190,
+            2450,
+            850,
+            170
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "slot": "explanation",
+          "text": "Опубликованные названия включены в исследуемый контур. Принадлежность предприятию не означает прямой отчётности гендиректору.",
+          "rect": [
+            30,
+            350,
+            4000,
+            65
+          ],
+          "size": 13
+        },
+        {
+          "slot": "group:Производство",
+          "text": "Производство",
+          "rect": [
+            30,
+            440,
+            780,
+            55
+          ],
+          "size": 13
+        },
+        {
+          "slot": "group:Клиентская и коммерческая деятельность",
+          "text": "Клиентская и коммерческая деятельность",
+          "rect": [
+            30,
+            1390,
+            780,
+            55
+          ],
+          "size": 13
+        },
+        {
+          "slot": "group:Обеспечивающие направления",
+          "text": "Обеспечивающие направления",
+          "rect": [
+            30,
+            2340,
+            780,
+            55
+          ],
+          "size": 13
+        }
+      ],
+      "links": [
+        {
+          "id": "REL-ORG-055",
+          "source_slot": "root",
+          "target_slot": "ORG-005",
+          "route": [
+            [
+              4300,
+              240
+            ],
+            [
+              4300,
+              515
+            ],
+            [
+              465,
+              515
+            ]
+          ]
+        },
+        {
+          "id": "REL-ORG-056",
+          "source_slot": "root",
+          "target_slot": "ORG-006",
+          "route": [
+            [
+              4318,
+              240
+            ],
+            [
+              4318,
+              515
+            ],
+            [
+              1515,
+              515
+            ]
+          ]
+        },
+        {
+          "id": "REL-ORG-057",
+          "source_slot": "root",
+          "target_slot": "ORG-007",
+          "route": [
+            [
+              4336,
+              240
+            ],
+            [
+              4336,
+              515
+            ],
+            [
+              2565,
+              515
+            ]
+          ]
+        },
+        {
+          "id": "REL-ORG-058",
+          "source_slot": "root",
+          "target_slot": "ORG-008",
+          "route": [
+            [
+              4354,
+              240
+            ],
+            [
+              4354,
+              515
+            ],
+            [
+              3615,
+              515
+            ]
+          ]
+        },
+        {
+          "id": "REL-ORG-059",
+          "source_slot": "root",
+          "target_slot": "ORG-009",
+          "route": [
+            [
+              4372,
+              240
+            ],
+            [
+              4372,
+              935
+            ],
+            [
+              465,
+              935
+            ]
+          ]
+        },
+        {
+          "id": "REL-ORG-060",
+          "source_slot": "root",
+          "target_slot": "ORG-010",
+          "route": [
+            [
+              4390,
+              240
+            ],
+            [
+              4390,
+              935
+            ],
+            [
+              1515,
+              935
+            ]
+          ]
+        },
+        {
+          "id": "REL-ORG-061",
+          "source_slot": "root",
+          "target_slot": "ORG-011",
+          "route": [
+            [
+              4408,
+              240
+            ],
+            [
+              4408,
+              935
+            ],
+            [
+              2565,
+              935
+            ]
+          ]
+        },
+        {
+          "id": "REL-ORG-062",
+          "source_slot": "root",
+          "target_slot": "ORG-012",
+          "route": [
+            [
+              4426,
+              240
+            ],
+            [
+              4426,
+              935
+            ],
+            [
+              3615,
+              935
+            ]
+          ]
+        },
+        {
+          "id": "REL-ORG-051",
+          "source_slot": "root",
+          "target_slot": "ORG-001",
+          "route": [
+            [
+              4444,
+              240
+            ],
+            [
+              4444,
+              1465
+            ],
+            [
+              465,
+              1465
+            ]
+          ]
+        },
+        {
+          "id": "REL-ORG-053",
+          "source_slot": "root",
+          "target_slot": "ORG-003",
+          "route": [
+            [
+              4462,
+              240
+            ],
+            [
+              4462,
+              1465
+            ],
+            [
+              1515,
+              1465
+            ]
+          ]
+        },
+        {
+          "id": "REL-ORG-054",
+          "source_slot": "root",
+          "target_slot": "ORG-004",
+          "route": [
+            [
+              4480,
+              240
+            ],
+            [
+              4480,
+              1465
+            ],
+            [
+              2565,
+              1465
+            ]
+          ]
+        },
+        {
+          "id": "REL-ORG-063",
+          "source_slot": "root",
+          "target_slot": "ORG-013",
+          "route": [
+            [
+              4498,
+              240
+            ],
+            [
+              4498,
+              1465
+            ],
+            [
+              3615,
+              1465
+            ]
+          ]
+        },
+        {
+          "id": "REL-ORG-064",
+          "source_slot": "root",
+          "target_slot": "ORG-014",
+          "route": [
+            [
+              4516,
+              240
+            ],
+            [
+              4516,
+              1885
+            ],
+            [
+              465,
+              1885
+            ]
+          ]
+        },
+        {
+          "id": "REL-ORG-052",
+          "source_slot": "root",
+          "target_slot": "ORG-002",
+          "route": [
+            [
+              4534,
+              240
+            ],
+            [
+              4534,
+              2415
+            ],
+            [
+              465,
+              2415
+            ]
+          ]
+        },
+        {
+          "id": "REL-ORG-067",
+          "source_slot": "root",
+          "target_slot": "ORG-017",
+          "route": [
+            [
+              4552,
+              240
+            ],
+            [
+              4552,
+              2415
+            ],
+            [
+              1515,
+              2415
+            ]
+          ]
+        },
+        {
+          "id": "REL-ORG-069",
+          "source_slot": "root",
+          "target_slot": "ORG-019",
+          "route": [
+            [
+              4570,
+              240
+            ],
+            [
+              4570,
+              2415
+            ],
+            [
+              2565,
+              2415
+            ]
+          ]
+        },
+        {
+          "id": "REL-ORG-070",
+          "source_slot": "root",
+          "target_slot": "ORG-020",
+          "route": [
+            [
+              4588,
+              240
+            ],
+            [
+              4588,
+              2415
+            ],
+            [
+              3615,
+              2415
+            ]
+          ]
+        }
+      ],
+      "warning": "Повторные карточки с одним ID — один объект. Функциональные и мотивационные связи I не являются RACI."
+    },
+    {
+      "id": "EA-04.1",
+      "title": "Высшее руководство",
+      "width": 4650,
+      "footer": 2600,
+      "cards": [
+        {
+          "slot": "OROLE-001:ent",
+          "key": "ENT-001",
+          "rect": [
+            40,
+            260,
+            350,
+            130
+          ]
+        },
+        {
+          "slot": "OROLE-001",
+          "key": "OROLE-001",
+          "rect": [
+            660,
+            230,
+            650,
+            190
+          ]
+        },
+        {
+          "slot": "OROLE-002:ent",
+          "key": "ENT-001",
+          "rect": [
+            40,
+            630,
+            350,
+            130
+          ]
+        },
+        {
+          "slot": "OROLE-002",
+          "key": "OROLE-002",
+          "rect": [
+            660,
+            600,
+            650,
+            190
+          ]
+        },
+        {
+          "slot": "OROLE-003:ent",
+          "key": "ENT-001",
+          "rect": [
+            40,
+            1000,
+            350,
+            130
+          ]
+        },
+        {
+          "slot": "OROLE-003",
+          "key": "OROLE-003",
+          "rect": [
+            660,
+            970,
+            650,
+            190
+          ]
+        },
+        {
+          "slot": "OROLE-003:unit",
+          "key": "ORG-001",
+          "rect": [
+            1670,
+            970,
+            620,
+            190
+          ]
+        },
+        {
+          "slot": "OROLE-004:ent",
+          "key": "ENT-001",
+          "rect": [
+            40,
+            1370,
+            350,
+            130
+          ]
+        },
+        {
+          "slot": "OROLE-004",
+          "key": "OROLE-004",
+          "rect": [
+            660,
+            1340,
+            650,
+            190
+          ]
+        },
+        {
+          "slot": "OROLE-005:ent",
+          "key": "ENT-001",
+          "rect": [
+            40,
+            1740,
+            350,
+            130
+          ]
+        },
+        {
+          "slot": "OROLE-005",
+          "key": "OROLE-005",
+          "rect": [
+            660,
+            1710,
+            650,
+            190
+          ]
+        },
+        {
+          "slot": "OROLE-005:unit",
+          "key": "ORG-002",
+          "rect": [
+            1670,
+            1710,
+            620,
+            190
+          ]
+        },
+        {
+          "slot": "OROLE-006:ent",
+          "key": "ENT-001",
+          "rect": [
+            40,
+            2110,
+            350,
+            130
+          ]
+        },
+        {
+          "slot": "OROLE-006",
+          "key": "OROLE-006",
+          "rect": [
+            660,
+            2080,
+            650,
+            190
+          ]
+        },
+        {
+          "slot": "OROLE-007:ent",
+          "key": "ENT-001",
+          "rect": [
+            2370,
+            260,
+            350,
+            130
+          ]
+        },
+        {
+          "slot": "OROLE-007",
+          "key": "OROLE-007",
+          "rect": [
+            2990,
+            230,
+            650,
+            190
+          ]
+        },
+        {
+          "slot": "OROLE-007:unit",
+          "key": "ORG-004",
+          "rect": [
+            4000,
+            230,
+            620,
+            190
+          ]
+        },
+        {
+          "slot": "OROLE-008:ent",
+          "key": "ENT-001",
+          "rect": [
+            2370,
+            630,
+            350,
+            130
+          ]
+        },
+        {
+          "slot": "OROLE-008",
+          "key": "OROLE-008",
+          "rect": [
+            2990,
+            600,
+            650,
+            190
+          ]
+        },
+        {
+          "slot": "OROLE-009:ent",
+          "key": "ENT-001",
+          "rect": [
+            2370,
+            1000,
+            350,
+            130
+          ]
+        },
+        {
+          "slot": "OROLE-009",
+          "key": "OROLE-009",
+          "rect": [
+            2990,
+            970,
+            650,
+            190
+          ]
+        },
+        {
+          "slot": "OROLE-010:ent",
+          "key": "ENT-001",
+          "rect": [
+            2370,
+            1370,
+            350,
+            130
+          ]
+        },
+        {
+          "slot": "OROLE-010",
+          "key": "OROLE-010",
+          "rect": [
+            2990,
+            1340,
+            650,
+            190
+          ]
+        },
+        {
+          "slot": "OROLE-011:ent",
+          "key": "ENT-001",
+          "rect": [
+            2370,
+            1740,
+            350,
+            130
+          ]
+        },
+        {
+          "slot": "OROLE-011",
+          "key": "OROLE-011",
+          "rect": [
+            2990,
+            1710,
+            650,
+            190
+          ]
+        },
+        {
+          "slot": "OROLE-011:unit",
+          "key": "ORG-003",
+          "rect": [
+            4000,
+            1710,
+            620,
+            190
+          ]
+        }
+      ],
+      "notes": [],
+      "links": [
+        {
+          "id": "REL-ORG-001",
+          "source_slot": "OROLE-001:ent",
+          "target_slot": "OROLE-001"
+        },
+        {
+          "id": "REL-ORG-003",
+          "source_slot": "OROLE-002:ent",
+          "target_slot": "OROLE-002"
+        },
+        {
+          "id": "REL-ORG-005",
+          "source_slot": "OROLE-003:ent",
+          "target_slot": "OROLE-003"
+        },
+        {
+          "id": "REL-ORG-007",
+          "source_slot": "OROLE-003",
+          "target_slot": "OROLE-003:unit"
+        },
+        {
+          "id": "REL-ORG-008",
+          "source_slot": "OROLE-004:ent",
+          "target_slot": "OROLE-004"
+        },
+        {
+          "id": "REL-ORG-010",
+          "source_slot": "OROLE-005:ent",
+          "target_slot": "OROLE-005"
+        },
+        {
+          "id": "REL-ORG-012",
+          "source_slot": "OROLE-005",
+          "target_slot": "OROLE-005:unit"
+        },
+        {
+          "id": "REL-ORG-013",
+          "source_slot": "OROLE-006:ent",
+          "target_slot": "OROLE-006"
+        },
+        {
+          "id": "REL-ORG-015",
+          "source_slot": "OROLE-007:ent",
+          "target_slot": "OROLE-007"
+        },
+        {
+          "id": "REL-ORG-017",
+          "source_slot": "OROLE-007",
+          "target_slot": "OROLE-007:unit"
+        },
+        {
+          "id": "REL-ORG-018",
+          "source_slot": "OROLE-008:ent",
+          "target_slot": "OROLE-008"
+        },
+        {
+          "id": "REL-ORG-020",
+          "source_slot": "OROLE-009:ent",
+          "target_slot": "OROLE-009"
+        },
+        {
+          "id": "REL-ORG-022",
+          "source_slot": "OROLE-010:ent",
+          "target_slot": "OROLE-010"
+        },
+        {
+          "id": "REL-ORG-023",
+          "source_slot": "OROLE-011:ent",
+          "target_slot": "OROLE-011"
+        },
+        {
+          "id": "REL-ORG-025",
+          "source_slot": "OROLE-011",
+          "target_slot": "OROLE-011:unit"
+        }
+      ],
+      "warning": "Повторные карточки с одним ID — один объект. Функциональные и мотивационные связи I не являются RACI."
+    },
+    {
+      "id": "EA-04.2",
+      "title": "Производственные дивизионы и управления",
+      "width": 4690,
+      "footer": 1930,
+      "cards": [
+        {
+          "slot": "OROLE-012:ent",
+          "key": "ENT-001",
+          "rect": [
+            40,
+            330,
+            350,
+            130
+          ]
+        },
+        {
+          "slot": "OROLE-012",
+          "key": "OROLE-012",
+          "rect": [
+            690,
+            300,
+            650,
+            190
+          ]
+        },
+        {
+          "slot": "ORG-005",
+          "key": "ORG-005",
+          "rect": [
+            1670,
+            300,
+            650,
+            190
+          ]
+        },
+        {
+          "slot": "OROLE-013:ent",
+          "key": "ENT-001",
+          "rect": [
+            40,
+            720,
+            350,
+            130
+          ]
+        },
+        {
+          "slot": "OROLE-013",
+          "key": "OROLE-013",
+          "rect": [
+            690,
+            690,
+            650,
+            190
+          ]
+        },
+        {
+          "slot": "ORG-006",
+          "key": "ORG-006",
+          "rect": [
+            1670,
+            690,
+            650,
+            190
+          ]
+        },
+        {
+          "slot": "OROLE-014:ent",
+          "key": "ENT-001",
+          "rect": [
+            40,
+            1110,
+            350,
+            130
+          ]
+        },
+        {
+          "slot": "OROLE-014",
+          "key": "OROLE-014",
+          "rect": [
+            690,
+            1080,
+            650,
+            190
+          ]
+        },
+        {
+          "slot": "ORG-007",
+          "key": "ORG-007",
+          "rect": [
+            1670,
+            1080,
+            650,
+            190
+          ]
+        },
+        {
+          "slot": "OROLE-015:ent",
+          "key": "ENT-001",
+          "rect": [
+            40,
+            1500,
+            350,
+            130
+          ]
+        },
+        {
+          "slot": "OROLE-015",
+          "key": "OROLE-015",
+          "rect": [
+            690,
+            1470,
+            650,
+            190
+          ]
+        },
+        {
+          "slot": "ORG-008",
+          "key": "ORG-008",
+          "rect": [
+            1670,
+            1470,
+            650,
+            190
+          ]
+        },
+        {
+          "slot": "OROLE-016:ent",
+          "key": "ENT-001",
+          "rect": [
+            2390,
+            330,
+            350,
+            130
+          ]
+        },
+        {
+          "slot": "OROLE-016",
+          "key": "OROLE-016",
+          "rect": [
+            3040,
+            300,
+            650,
+            190
+          ]
+        },
+        {
+          "slot": "ORG-009",
+          "key": "ORG-009",
+          "rect": [
+            4020,
+            300,
+            650,
+            190
+          ]
+        },
+        {
+          "slot": "OROLE-017:ent",
+          "key": "ENT-001",
+          "rect": [
+            2390,
+            720,
+            350,
+            130
+          ]
+        },
+        {
+          "slot": "OROLE-017",
+          "key": "OROLE-017",
+          "rect": [
+            3040,
+            690,
+            650,
+            190
+          ]
+        },
+        {
+          "slot": "ORG-010",
+          "key": "ORG-010",
+          "rect": [
+            4020,
+            690,
+            650,
+            190
+          ]
+        },
+        {
+          "slot": "OROLE-018:ent",
+          "key": "ENT-001",
+          "rect": [
+            2390,
+            1110,
+            350,
+            130
+          ]
+        },
+        {
+          "slot": "OROLE-018",
+          "key": "OROLE-018",
+          "rect": [
+            3040,
+            1080,
+            650,
+            190
+          ]
+        },
+        {
+          "slot": "ORG-011",
+          "key": "ORG-011",
+          "rect": [
+            4020,
+            1080,
+            650,
+            190
+          ]
+        },
+        {
+          "slot": "OROLE-019:ent",
+          "key": "ENT-001",
+          "rect": [
+            2390,
+            1500,
+            350,
+            130
+          ]
+        },
+        {
+          "slot": "OROLE-019",
+          "key": "OROLE-019",
+          "rect": [
+            3040,
+            1470,
+            650,
+            190
+          ]
+        },
+        {
+          "slot": "ORG-012",
+          "key": "ORG-012",
+          "rect": [
+            4020,
+            1470,
+            650,
+            190
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "slot": "context",
+          "text": "Трайбы указаны в документации подразделений. Совпадение руководителя не доказывает тождество состава трайба и управления.",
+          "rect": [
+            30,
+            145,
+            4550,
+            55
+          ],
+          "size": 13
+        }
+      ],
+      "links": [
+        {
+          "id": "REL-ORG-026",
+          "source_slot": "OROLE-012:ent",
+          "target_slot": "OROLE-012"
+        },
+        {
+          "id": "REL-ORG-027",
+          "source_slot": "OROLE-012",
+          "target_slot": "ORG-005"
+        },
+        {
+          "id": "REL-ORG-055",
+          "source_slot": "OROLE-012:ent",
+          "target_slot": "ORG-005",
+          "route": [
+            [
+              215,
+              235
+            ],
+            [
+              1995,
+              235
+            ]
+          ]
+        },
+        {
+          "id": "REL-ORG-028",
+          "source_slot": "OROLE-013:ent",
+          "target_slot": "OROLE-013"
+        },
+        {
+          "id": "REL-ORG-029",
+          "source_slot": "OROLE-013",
+          "target_slot": "ORG-006"
+        },
+        {
+          "id": "REL-ORG-056",
+          "source_slot": "OROLE-013:ent",
+          "target_slot": "ORG-006",
+          "route": [
+            [
+              215,
+              625
+            ],
+            [
+              1995,
+              625
+            ]
+          ]
+        },
+        {
+          "id": "REL-ORG-030",
+          "source_slot": "OROLE-014:ent",
+          "target_slot": "OROLE-014"
+        },
+        {
+          "id": "REL-ORG-031",
+          "source_slot": "OROLE-014",
+          "target_slot": "ORG-007"
+        },
+        {
+          "id": "REL-ORG-057",
+          "source_slot": "OROLE-014:ent",
+          "target_slot": "ORG-007",
+          "route": [
+            [
+              215,
+              1015
+            ],
+            [
+              1995,
+              1015
+            ]
+          ]
+        },
+        {
+          "id": "REL-ORG-032",
+          "source_slot": "OROLE-015:ent",
+          "target_slot": "OROLE-015"
+        },
+        {
+          "id": "REL-ORG-033",
+          "source_slot": "OROLE-015",
+          "target_slot": "ORG-008"
+        },
+        {
+          "id": "REL-ORG-058",
+          "source_slot": "OROLE-015:ent",
+          "target_slot": "ORG-008",
+          "route": [
+            [
+              215,
+              1405
+            ],
+            [
+              1995,
+              1405
+            ]
+          ]
+        },
+        {
+          "id": "REL-ORG-034",
+          "source_slot": "OROLE-016:ent",
+          "target_slot": "OROLE-016"
+        },
+        {
+          "id": "REL-ORG-035",
+          "source_slot": "OROLE-016",
+          "target_slot": "ORG-009"
+        },
+        {
+          "id": "REL-ORG-059",
+          "source_slot": "OROLE-016:ent",
+          "target_slot": "ORG-009",
+          "route": [
+            [
+              2565,
+              235
+            ],
+            [
+              4345,
+              235
+            ]
+          ]
+        },
+        {
+          "id": "REL-ORG-036",
+          "source_slot": "OROLE-017:ent",
+          "target_slot": "OROLE-017"
+        },
+        {
+          "id": "REL-ORG-037",
+          "source_slot": "OROLE-017",
+          "target_slot": "ORG-010"
+        },
+        {
+          "id": "REL-ORG-060",
+          "source_slot": "OROLE-017:ent",
+          "target_slot": "ORG-010",
+          "route": [
+            [
+              2565,
+              625
+            ],
+            [
+              4345,
+              625
+            ]
+          ]
+        },
+        {
+          "id": "REL-ORG-038",
+          "source_slot": "OROLE-018:ent",
+          "target_slot": "OROLE-018"
+        },
+        {
+          "id": "REL-ORG-039",
+          "source_slot": "OROLE-018",
+          "target_slot": "ORG-011"
+        },
+        {
+          "id": "REL-ORG-061",
+          "source_slot": "OROLE-018:ent",
+          "target_slot": "ORG-011",
+          "route": [
+            [
+              2565,
+              1015
+            ],
+            [
+              4345,
+              1015
+            ]
+          ]
+        },
+        {
+          "id": "REL-ORG-040",
+          "source_slot": "OROLE-019:ent",
+          "target_slot": "OROLE-019"
+        },
+        {
+          "id": "REL-ORG-041",
+          "source_slot": "OROLE-019",
+          "target_slot": "ORG-012"
+        },
+        {
+          "id": "REL-ORG-062",
+          "source_slot": "OROLE-019:ent",
+          "target_slot": "ORG-012",
+          "route": [
+            [
+              2565,
+              1405
+            ],
+            [
+              4345,
+              1405
+            ]
+          ]
+        }
+      ],
+      "warning": "Повторные карточки с одним ID — один объект. Функциональные и мотивационные связи I не являются RACI."
+    },
+    {
+      "id": "EA-04.3",
+      "title": "Коммерческое и операционное управление",
+      "width": 2400,
+      "footer": 1430,
+      "cards": [
+        {
+          "slot": "OROLE-020:ent",
+          "key": "ENT-001",
+          "rect": [
+            40,
+            360,
+            350,
+            130
+          ]
+        },
+        {
+          "slot": "OROLE-020",
+          "key": "OROLE-020",
+          "rect": [
+            690,
+            330,
+            650,
+            190
+          ]
+        },
+        {
+          "slot": "ORG-013",
+          "key": "ORG-013",
+          "rect": [
+            1670,
+            330,
+            650,
+            190
+          ]
+        },
+        {
+          "slot": "samsonova:ent",
+          "key": "ENT-001",
+          "rect": [
+            40,
+            730,
+            350,
+            130
+          ]
+        },
+        {
+          "slot": "samsonova",
+          "key": "OROLE-025",
+          "rect": [
+            690,
+            700,
+            650,
+            190
+          ]
+        },
+        {
+          "slot": "development:role",
+          "key": "OROLE-004",
+          "rect": [
+            690,
+            1060,
+            650,
+            190
+          ]
+        },
+        {
+          "slot": "development:unit",
+          "key": "ORG-014",
+          "rect": [
+            1670,
+            1060,
+            650,
+            190
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "slot": "alias",
+          "text": "OROLE-021 — только alias в реестре. Должности Матвея Ульянычева и Полины Самсоновой не отождествлены; полномочия не выведены из рейтингов.",
+          "rect": [
+            30,
+            145,
+            2300,
+            85
+          ],
+          "size": 13
+        }
+      ],
+      "links": [
+        {
+          "id": "REL-ORG-042",
+          "source_slot": "OROLE-020:ent",
+          "target_slot": "OROLE-020"
+        },
+        {
+          "id": "REL-ORG-043",
+          "source_slot": "OROLE-020",
+          "target_slot": "ORG-013"
+        },
+        {
+          "id": "REL-ORG-050",
+          "source_slot": "samsonova:ent",
+          "target_slot": "samsonova"
+        },
+        {
+          "id": "REL-ORG-072",
+          "source_slot": "development:role",
+          "target_slot": "development:unit"
+        }
+      ],
+      "warning": "Повторные карточки с одним ID — один объект. Функциональные и мотивационные связи I не являются RACI."
+    },
+    {
+      "id": "EA-04.4",
+      "title": "Продуктовые центры и команды",
+      "width": 2400,
+      "footer": 1560,
+      "cards": [
+        {
+          "slot": "OROLE-022:ent",
+          "key": "ENT-001",
+          "rect": [
+            40,
+            350,
+            350,
+            130
+          ]
+        },
+        {
+          "slot": "OROLE-022",
+          "key": "OROLE-022",
+          "rect": [
+            690,
+            320,
+            650,
+            190
+          ]
+        },
+        {
+          "slot": "ORG-015",
+          "key": "ORG-015",
+          "rect": [
+            1670,
+            320,
+            650,
+            190
+          ]
+        },
+        {
+          "slot": "OROLE-023:ent",
+          "key": "ENT-001",
+          "rect": [
+            40,
+            740,
+            350,
+            130
+          ]
+        },
+        {
+          "slot": "OROLE-023",
+          "key": "OROLE-023",
+          "rect": [
+            690,
+            710,
+            650,
+            190
+          ]
+        },
+        {
+          "slot": "ORG-016",
+          "key": "ORG-016",
+          "rect": [
+            1670,
+            710,
+            650,
+            190
+          ]
+        },
+        {
+          "slot": "OROLE-024:ent",
+          "key": "ENT-001",
+          "rect": [
+            40,
+            1130,
+            350,
+            130
+          ]
+        },
+        {
+          "slot": "OROLE-024",
+          "key": "OROLE-024",
+          "rect": [
+            690,
+            1100,
+            650,
+            190
+          ]
+        },
+        {
+          "slot": "ORG-022",
+          "key": "ORG-022",
+          "rect": [
+            1670,
+            1100,
+            650,
+            190
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "slot": "context",
+          "text": "Центры и команды — Business Actor, должности — Business Role. Исторические и отложенные объекты остаются только в реестрах.",
+          "rect": [
+            30,
+            145,
+            2300,
+            65
+          ],
+          "size": 13
+        }
+      ],
+      "links": [
+        {
+          "id": "REL-ORG-044",
+          "source_slot": "OROLE-022:ent",
+          "target_slot": "OROLE-022"
+        },
+        {
+          "id": "REL-ORG-045",
+          "source_slot": "OROLE-022",
+          "target_slot": "ORG-015"
+        },
+        {
+          "id": "REL-ORG-065",
+          "source_slot": "OROLE-022:ent",
+          "target_slot": "ORG-015",
+          "route": [
+            [
+              215,
+              255
+            ],
+            [
+              1995,
+              255
+            ]
+          ]
+        },
+        {
+          "id": "REL-ORG-046",
+          "source_slot": "OROLE-023:ent",
+          "target_slot": "OROLE-023"
+        },
+        {
+          "id": "REL-ORG-047",
+          "source_slot": "OROLE-023",
+          "target_slot": "ORG-016"
+        },
+        {
+          "id": "REL-ORG-066",
+          "source_slot": "OROLE-023:ent",
+          "target_slot": "ORG-016",
+          "route": [
+            [
+              215,
+              645
+            ],
+            [
+              1995,
+              645
+            ]
+          ]
+        },
+        {
+          "id": "REL-ORG-048",
+          "source_slot": "OROLE-024:ent",
+          "target_slot": "OROLE-024"
+        },
+        {
+          "id": "REL-ORG-049",
+          "source_slot": "OROLE-024",
+          "target_slot": "ORG-022"
+        },
+        {
+          "id": "REL-ORG-071",
+          "source_slot": "OROLE-024:ent",
+          "target_slot": "ORG-022",
+          "route": [
+            [
+              215,
+              1035
+            ],
+            [
+              1995,
+              1035
+            ]
+          ]
+        }
+      ],
+      "warning": "Повторные карточки с одним ID — один объект. Функциональные и мотивационные связи I не являются RACI."
+    },
+    {
+      "id": "EA-04.5",
+      "title": "Кибербезопасность, ИИ и открытые технологии",
+      "width": 3000,
+      "footer": 1320,
+      "cards": [
+        {
+          "slot": "enterprise",
+          "key": "ENT-001",
+          "rect": [
+            40,
+            350,
+            650,
+            170
+          ]
+        },
+        {
+          "slot": "cyberteam",
+          "key": "ORG-018",
+          "rect": [
+            1150,
+            350,
+            700,
+            170
+          ]
+        },
+        {
+          "slot": "ORG-017",
+          "key": "ORG-017",
+          "rect": [
+            40,
+            850,
+            850,
+            190
+          ]
+        },
+        {
+          "slot": "ORG-019",
+          "key": "ORG-019",
+          "rect": [
+            1040,
+            850,
+            850,
+            190
+          ]
+        },
+        {
+          "slot": "ORG-020",
+          "key": "ORG-020",
+          "rect": [
+            2040,
+            850,
+            850,
+            190
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "slot": "context",
+          "text": "Пять объектов, одна заданная связь. Подчинённость OSPO, ИИ-хаба и лаборатории не установлена; ИИ-команда ORG-021 отложена.",
+          "rect": [
+            30,
+            145,
+            2900,
+            70
+          ],
+          "size": 13
+        },
+        {
+          "slot": "unlinked",
+          "text": "Ниже — самостоятельные опубликованные объекты; отсутствие линий намеренно соответствует точной спецификации вида.",
+          "rect": [
+            30,
+            700,
+            2900,
+            65
+          ],
+          "size": 13
+        }
+      ],
+      "links": [
+        {
+          "id": "REL-ORG-068",
+          "source_slot": "enterprise",
+          "target_slot": "cyberteam"
+        }
+      ],
+      "warning": "Повторные карточки с одним ID — один объект. Функциональные и мотивационные связи I не являются RACI."
+    },
+    {
+      "id": "EA-04.6",
+      "title": "Организация, функции и мотивация",
+      "width": 3000,
+      "footer": 7000,
+      "cards": [
+        {
+          "slot": "source:OROLE-001",
+          "key": "OROLE-001",
+          "rect": [
+            40,
+            280,
+            650,
+            190
+          ]
+        },
+        {
+          "slot": "REL-ORG-002:target",
+          "key": "ST-013",
+          "rect": [
+            2040,
+            280,
+            850,
+            190
+          ]
+        },
+        {
+          "slot": "source:OROLE-002",
+          "key": "OROLE-002",
+          "rect": [
+            40,
+            570,
+            650,
+            190
+          ]
+        },
+        {
+          "slot": "REL-ORG-004:target",
+          "key": "ST-014",
+          "rect": [
+            2040,
+            570,
+            850,
+            190
+          ]
+        },
+        {
+          "slot": "source:OROLE-003",
+          "key": "OROLE-003",
+          "rect": [
+            40,
+            860,
+            650,
+            190
+          ]
+        },
+        {
+          "slot": "REL-ORG-006:target",
+          "key": "ST-016",
+          "rect": [
+            2040,
+            860,
+            850,
+            190
+          ]
+        },
+        {
+          "slot": "source:OROLE-004",
+          "key": "OROLE-004",
+          "rect": [
+            40,
+            1150,
+            650,
+            190
+          ]
+        },
+        {
+          "slot": "REL-ORG-009:target",
+          "key": "ST-015",
+          "rect": [
+            2040,
+            1150,
+            850,
+            190
+          ]
+        },
+        {
+          "slot": "source:OROLE-005",
+          "key": "OROLE-005",
+          "rect": [
+            40,
+            1440,
+            650,
+            190
+          ]
+        },
+        {
+          "slot": "REL-ORG-011:target",
+          "key": "ST-017",
+          "rect": [
+            2040,
+            1440,
+            850,
+            190
+          ]
+        },
+        {
+          "slot": "source:OROLE-006",
+          "key": "OROLE-006",
+          "rect": [
+            40,
+            1730,
+            650,
+            190
+          ]
+        },
+        {
+          "slot": "REL-ORG-014:target",
+          "key": "ST-018",
+          "rect": [
+            2040,
+            1730,
+            850,
+            190
+          ]
+        },
+        {
+          "slot": "source:OROLE-007",
+          "key": "OROLE-007",
+          "rect": [
+            40,
+            2020,
+            650,
+            190
+          ]
+        },
+        {
+          "slot": "REL-ORG-016:target",
+          "key": "ST-019",
+          "rect": [
+            2040,
+            2020,
+            850,
+            190
+          ]
+        },
+        {
+          "slot": "source:OROLE-008",
+          "key": "OROLE-008",
+          "rect": [
+            40,
+            2310,
+            650,
+            190
+          ]
+        },
+        {
+          "slot": "REL-ORG-019:target",
+          "key": "ST-020",
+          "rect": [
+            2040,
+            2310,
+            850,
+            190
+          ]
+        },
+        {
+          "slot": "source:OROLE-009",
+          "key": "OROLE-009",
+          "rect": [
+            40,
+            2600,
+            650,
+            190
+          ]
+        },
+        {
+          "slot": "REL-ORG-021:target",
+          "key": "ST-022",
+          "rect": [
+            2040,
+            2600,
+            850,
+            190
+          ]
+        },
+        {
+          "slot": "source:OROLE-011",
+          "key": "OROLE-011",
+          "rect": [
+            40,
+            2890,
+            650,
+            190
+          ]
+        },
+        {
+          "slot": "REL-ORG-024:target",
+          "key": "ST-021",
+          "rect": [
+            2040,
+            2890,
+            850,
+            190
+          ]
+        },
+        {
+          "slot": "source:ORG-001",
+          "key": "ORG-001",
+          "rect": [
+            1020,
+            3180,
+            650,
+            190
+          ]
+        },
+        {
+          "slot": "REL-ORG-073:target",
+          "key": "BF-003",
+          "rect": [
+            2040,
+            3180,
+            850,
+            190
+          ]
+        },
+        {
+          "slot": "source:ORG-002",
+          "key": "ORG-002",
+          "rect": [
+            1020,
+            3470,
+            650,
+            410
+          ]
+        },
+        {
+          "slot": "REL-ORG-077:target",
+          "key": "BF-006",
+          "rect": [
+            2040,
+            3470,
+            850,
+            190
+          ]
+        },
+        {
+          "slot": "REL-ORG-092:target",
+          "key": "MOT-G-04",
+          "rect": [
+            2040,
+            3690,
+            850,
+            190
+          ]
+        },
+        {
+          "slot": "source:ORG-003",
+          "key": "ORG-003",
+          "rect": [
+            1020,
+            3980,
+            650,
+            190
+          ]
+        },
+        {
+          "slot": "REL-ORG-078:target",
+          "key": "BF-009",
+          "rect": [
+            2040,
+            3980,
+            850,
+            190
+          ]
+        },
+        {
+          "slot": "source:ORG-004",
+          "key": "ORG-004",
+          "rect": [
+            1020,
+            4270,
+            650,
+            410
+          ]
+        },
+        {
+          "slot": "REL-ORG-074:target",
+          "key": "BF-002",
+          "rect": [
+            2040,
+            4270,
+            850,
+            190
+          ]
+        },
+        {
+          "slot": "REL-ORG-098:target",
+          "key": "MOT-G-07",
+          "rect": [
+            2040,
+            4490,
+            850,
+            190
+          ]
+        },
+        {
+          "slot": "source:ORG-007",
+          "key": "ORG-007",
+          "rect": [
+            1020,
+            4780,
+            650,
+            410
+          ]
+        },
+        {
+          "slot": "REL-ORG-075:target",
+          "key": "BF-004",
+          "rect": [
+            2040,
+            4780,
+            850,
+            190
+          ]
+        },
+        {
+          "slot": "REL-ORG-076:target",
+          "key": "BF-005",
+          "rect": [
+            2040,
+            5000,
+            850,
+            190
+          ]
+        },
+        {
+          "slot": "source:ORG-013",
+          "key": "ORG-013",
+          "rect": [
+            1020,
+            5290,
+            650,
+            410
+          ]
+        },
+        {
+          "slot": "REL-ORG-079:target",
+          "key": "BS-001",
+          "rect": [
+            2040,
+            5290,
+            850,
+            190
+          ]
+        },
+        {
+          "slot": "REL-ORG-096:target",
+          "key": "MOT-G-03",
+          "rect": [
+            2040,
+            5510,
+            850,
+            190
+          ]
+        },
+        {
+          "slot": "source:ORG-014",
+          "key": "ORG-014",
+          "rect": [
+            1020,
+            5800,
+            650,
+            190
+          ]
+        },
+        {
+          "slot": "REL-ORG-097:target",
+          "key": "MOT-G-03",
+          "rect": [
+            2040,
+            5800,
+            850,
+            190
+          ]
+        },
+        {
+          "slot": "source:ORG-017",
+          "key": "ORG-017",
+          "rect": [
+            1020,
+            6090,
+            650,
+            190
+          ]
+        },
+        {
+          "slot": "REL-ORG-093:target",
+          "key": "MOT-G-05",
+          "rect": [
+            2040,
+            6090,
+            850,
+            190
+          ]
+        },
+        {
+          "slot": "source:ORG-019",
+          "key": "ORG-019",
+          "rect": [
+            1020,
+            6380,
+            650,
+            190
+          ]
+        },
+        {
+          "slot": "REL-ORG-095:target",
+          "key": "MOT-G-07",
+          "rect": [
+            2040,
+            6380,
+            850,
+            190
+          ]
+        },
+        {
+          "slot": "source:ORG-020",
+          "key": "ORG-020",
+          "rect": [
+            1020,
+            6670,
+            650,
+            190
+          ]
+        },
+        {
+          "slot": "REL-ORG-094:target",
+          "key": "MOT-G-06",
+          "rect": [
+            2040,
+            6670,
+            850,
+            190
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "slot": "lane:roles",
+          "text": "Должности (Business Role)",
+          "rect": [
+            30,
+            145,
+            900,
+            60
+          ],
+          "size": 13
+        },
+        {
+          "slot": "lane:units",
+          "text": "Подразделения (Business Actor)",
+          "rect": [
+            1000,
+            145,
+            900,
+            60
+          ],
+          "size": 13
+        },
+        {
+          "slot": "lane:context",
+          "text": "Функции, сервисы, цели и стейкхолдеры",
+          "rect": [
+            2000,
+            145,
+            900,
+            60
+          ],
+          "size": 13
+        }
+      ],
+      "links": [
+        {
+          "id": "REL-ORG-002",
+          "source_slot": "source:OROLE-001",
+          "target_slot": "REL-ORG-002:target",
+          "route": [
+            [
+              1850,
+              375.0
+            ],
+            [
+              1850,
+              375
+            ]
+          ]
+        },
+        {
+          "id": "REL-ORG-004",
+          "source_slot": "source:OROLE-002",
+          "target_slot": "REL-ORG-004:target",
+          "route": [
+            [
+              1850,
+              665.0
+            ],
+            [
+              1850,
+              665
+            ]
+          ]
+        },
+        {
+          "id": "REL-ORG-006",
+          "source_slot": "source:OROLE-003",
+          "target_slot": "REL-ORG-006:target",
+          "route": [
+            [
+              1850,
+              955.0
+            ],
+            [
+              1850,
+              955
+            ]
+          ]
+        },
+        {
+          "id": "REL-ORG-009",
+          "source_slot": "source:OROLE-004",
+          "target_slot": "REL-ORG-009:target",
+          "route": [
+            [
+              1850,
+              1245.0
+            ],
+            [
+              1850,
+              1245
+            ]
+          ]
+        },
+        {
+          "id": "REL-ORG-011",
+          "source_slot": "source:OROLE-005",
+          "target_slot": "REL-ORG-011:target",
+          "route": [
+            [
+              1850,
+              1535.0
+            ],
+            [
+              1850,
+              1535
+            ]
+          ]
+        },
+        {
+          "id": "REL-ORG-014",
+          "source_slot": "source:OROLE-006",
+          "target_slot": "REL-ORG-014:target",
+          "route": [
+            [
+              1850,
+              1825.0
+            ],
+            [
+              1850,
+              1825
+            ]
+          ]
+        },
+        {
+          "id": "REL-ORG-016",
+          "source_slot": "source:OROLE-007",
+          "target_slot": "REL-ORG-016:target",
+          "route": [
+            [
+              1850,
+              2115.0
+            ],
+            [
+              1850,
+              2115
+            ]
+          ]
+        },
+        {
+          "id": "REL-ORG-019",
+          "source_slot": "source:OROLE-008",
+          "target_slot": "REL-ORG-019:target",
+          "route": [
+            [
+              1850,
+              2405.0
+            ],
+            [
+              1850,
+              2405
+            ]
+          ]
+        },
+        {
+          "id": "REL-ORG-021",
+          "source_slot": "source:OROLE-009",
+          "target_slot": "REL-ORG-021:target",
+          "route": [
+            [
+              1850,
+              2695.0
+            ],
+            [
+              1850,
+              2695
+            ]
+          ]
+        },
+        {
+          "id": "REL-ORG-024",
+          "source_slot": "source:OROLE-011",
+          "target_slot": "REL-ORG-024:target",
+          "route": [
+            [
+              1850,
+              2985.0
+            ],
+            [
+              1850,
+              2985
+            ]
+          ]
+        },
+        {
+          "id": "REL-ORG-073",
+          "source_slot": "source:ORG-001",
+          "target_slot": "REL-ORG-073:target",
+          "route": [
+            [
+              1850,
+              3275.0
+            ],
+            [
+              1850,
+              3275
+            ]
+          ]
+        },
+        {
+          "id": "REL-ORG-077",
+          "source_slot": "source:ORG-002",
+          "target_slot": "REL-ORG-077:target",
+          "route": [
+            [
+              1850,
+              3675.0
+            ],
+            [
+              1850,
+              3565
+            ]
+          ]
+        },
+        {
+          "id": "REL-ORG-092",
+          "source_slot": "source:ORG-002",
+          "target_slot": "REL-ORG-092:target",
+          "route": [
+            [
+              1850,
+              3675.0
+            ],
+            [
+              1850,
+              3785
+            ]
+          ]
+        },
+        {
+          "id": "REL-ORG-078",
+          "source_slot": "source:ORG-003",
+          "target_slot": "REL-ORG-078:target",
+          "route": [
+            [
+              1850,
+              4075.0
+            ],
+            [
+              1850,
+              4075
+            ]
+          ]
+        },
+        {
+          "id": "REL-ORG-074",
+          "source_slot": "source:ORG-004",
+          "target_slot": "REL-ORG-074:target",
+          "route": [
+            [
+              1850,
+              4475.0
+            ],
+            [
+              1850,
+              4365
+            ]
+          ]
+        },
+        {
+          "id": "REL-ORG-098",
+          "source_slot": "source:ORG-004",
+          "target_slot": "REL-ORG-098:target",
+          "route": [
+            [
+              1850,
+              4475.0
+            ],
+            [
+              1850,
+              4585
+            ]
+          ]
+        },
+        {
+          "id": "REL-ORG-075",
+          "source_slot": "source:ORG-007",
+          "target_slot": "REL-ORG-075:target",
+          "route": [
+            [
+              1850,
+              4985.0
+            ],
+            [
+              1850,
+              4875
+            ]
+          ]
+        },
+        {
+          "id": "REL-ORG-076",
+          "source_slot": "source:ORG-007",
+          "target_slot": "REL-ORG-076:target",
+          "route": [
+            [
+              1850,
+              4985.0
+            ],
+            [
+              1850,
+              5095
+            ]
+          ]
+        },
+        {
+          "id": "REL-ORG-079",
+          "source_slot": "source:ORG-013",
+          "target_slot": "REL-ORG-079:target",
+          "route": [
+            [
+              1850,
+              5495.0
+            ],
+            [
+              1850,
+              5385
+            ]
+          ]
+        },
+        {
+          "id": "REL-ORG-096",
+          "source_slot": "source:ORG-013",
+          "target_slot": "REL-ORG-096:target",
+          "route": [
+            [
+              1850,
+              5495.0
+            ],
+            [
+              1850,
+              5605
+            ]
+          ]
+        },
+        {
+          "id": "REL-ORG-097",
+          "source_slot": "source:ORG-014",
+          "target_slot": "REL-ORG-097:target",
+          "route": [
+            [
+              1850,
+              5895.0
+            ],
+            [
+              1850,
+              5895
+            ]
+          ]
+        },
+        {
+          "id": "REL-ORG-093",
+          "source_slot": "source:ORG-017",
+          "target_slot": "REL-ORG-093:target",
+          "route": [
+            [
+              1850,
+              6185.0
+            ],
+            [
+              1850,
+              6185
+            ]
+          ]
+        },
+        {
+          "id": "REL-ORG-095",
+          "source_slot": "source:ORG-019",
+          "target_slot": "REL-ORG-095:target",
+          "route": [
+            [
+              1850,
+              6475.0
+            ],
+            [
+              1850,
+              6475
+            ]
+          ]
+        },
+        {
+          "id": "REL-ORG-094",
+          "source_slot": "source:ORG-020",
+          "target_slot": "REL-ORG-094:target",
+          "route": [
+            [
+              1850,
+              6765.0
+            ],
+            [
+              1850,
+              6765
+            ]
+          ]
+        }
+      ],
+      "warning": "Связи с функциями и целями — I, не формальные RACI. Функции TASK-002 переиспользованы; новые функции не создаются."
+    },
+    {
+      "id": "EA-04.7",
+      "title": "Гипотезы организационной координации [H]",
+      "width": 3850,
+      "footer": 2260,
+      "cards": [
+        {
+          "slot": "REL-ORG-080:source",
+          "key": "OROLE-002",
+          "rect": [
+            40,
+            310,
+            620,
+            190
+          ]
+        },
+        {
+          "slot": "REL-ORG-080:target",
+          "key": "ORG-005",
+          "rect": [
+            1240,
+            310,
+            620,
+            190
+          ]
+        },
+        {
+          "slot": "REL-ORG-081:source",
+          "key": "OROLE-002",
+          "rect": [
+            40,
+            610,
+            620,
+            190
+          ]
+        },
+        {
+          "slot": "REL-ORG-081:target",
+          "key": "ORG-006",
+          "rect": [
+            1240,
+            610,
+            620,
+            190
+          ]
+        },
+        {
+          "slot": "REL-ORG-082:source",
+          "key": "OROLE-002",
+          "rect": [
+            40,
+            910,
+            620,
+            190
+          ]
+        },
+        {
+          "slot": "REL-ORG-082:target",
+          "key": "ORG-008",
+          "rect": [
+            1240,
+            910,
+            620,
+            190
+          ]
+        },
+        {
+          "slot": "REL-ORG-083:source",
+          "key": "OROLE-002",
+          "rect": [
+            40,
+            1210,
+            620,
+            190
+          ]
+        },
+        {
+          "slot": "REL-ORG-083:target",
+          "key": "ORG-009",
+          "rect": [
+            1240,
+            1210,
+            620,
+            190
+          ]
+        },
+        {
+          "slot": "REL-ORG-084:source",
+          "key": "OROLE-002",
+          "rect": [
+            40,
+            1510,
+            620,
+            190
+          ]
+        },
+        {
+          "slot": "REL-ORG-084:target",
+          "key": "ORG-010",
+          "rect": [
+            1240,
+            1510,
+            620,
+            190
+          ]
+        },
+        {
+          "slot": "REL-ORG-085:source",
+          "key": "OROLE-002",
+          "rect": [
+            40,
+            1810,
+            620,
+            190
+          ]
+        },
+        {
+          "slot": "REL-ORG-085:target",
+          "key": "ORG-011",
+          "rect": [
+            1240,
+            1810,
+            620,
+            190
+          ]
+        },
+        {
+          "slot": "REL-ORG-086:source",
+          "key": "OROLE-002",
+          "rect": [
+            1980,
+            310,
+            620,
+            190
+          ]
+        },
+        {
+          "slot": "REL-ORG-086:target",
+          "key": "ORG-012",
+          "rect": [
+            3180,
+            310,
+            620,
+            190
+          ]
+        },
+        {
+          "slot": "REL-ORG-087:source",
+          "key": "ORG-006",
+          "rect": [
+            1980,
+            610,
+            620,
+            190
+          ]
+        },
+        {
+          "slot": "REL-ORG-087:target",
+          "key": "ORG-015",
+          "rect": [
+            3180,
+            610,
+            620,
+            190
+          ]
+        },
+        {
+          "slot": "REL-ORG-088:source",
+          "key": "ORG-015",
+          "rect": [
+            1980,
+            910,
+            620,
+            190
+          ]
+        },
+        {
+          "slot": "REL-ORG-088:target",
+          "key": "ORG-016",
+          "rect": [
+            3180,
+            910,
+            620,
+            190
+          ]
+        },
+        {
+          "slot": "REL-ORG-089:source",
+          "key": "ORG-005",
+          "rect": [
+            1980,
+            1210,
+            620,
+            190
+          ]
+        },
+        {
+          "slot": "REL-ORG-089:target",
+          "key": "ORG-022",
+          "rect": [
+            3180,
+            1210,
+            620,
+            190
+          ]
+        },
+        {
+          "slot": "REL-ORG-090:source",
+          "key": "ORG-018",
+          "rect": [
+            1980,
+            1510,
+            620,
+            190
+          ]
+        },
+        {
+          "slot": "REL-ORG-090:target",
+          "key": "ORG-017",
+          "rect": [
+            3180,
+            1510,
+            620,
+            190
+          ]
+        },
+        {
+          "slot": "REL-ORG-091:source",
+          "key": "OROLE-002",
+          "rect": [
+            1980,
+            1810,
+            620,
+            190
+          ]
+        },
+        {
+          "slot": "REL-ORG-091:target",
+          "key": "ORG-020",
+          "rect": [
+            3180,
+            1810,
+            620,
+            190
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "slot": "hypotheses",
+          "text": "[H] НЕ ОФИЦИАЛЬНАЯ ИЕРАРХИЯ. Только проверяемые предположения; все связи Association без стрелок административного подчинения.",
+          "rect": [
+            30,
+            145,
+            3730,
+            75
+          ],
+          "size": 13
+        }
+      ],
+      "links": [
+        {
+          "id": "REL-ORG-080",
+          "source_slot": "REL-ORG-080:source",
+          "target_slot": "REL-ORG-080:target"
+        },
+        {
+          "id": "REL-ORG-081",
+          "source_slot": "REL-ORG-081:source",
+          "target_slot": "REL-ORG-081:target"
+        },
+        {
+          "id": "REL-ORG-082",
+          "source_slot": "REL-ORG-082:source",
+          "target_slot": "REL-ORG-082:target"
+        },
+        {
+          "id": "REL-ORG-083",
+          "source_slot": "REL-ORG-083:source",
+          "target_slot": "REL-ORG-083:target"
+        },
+        {
+          "id": "REL-ORG-084",
+          "source_slot": "REL-ORG-084:source",
+          "target_slot": "REL-ORG-084:target"
+        },
+        {
+          "id": "REL-ORG-085",
+          "source_slot": "REL-ORG-085:source",
+          "target_slot": "REL-ORG-085:target"
+        },
+        {
+          "id": "REL-ORG-086",
+          "source_slot": "REL-ORG-086:source",
+          "target_slot": "REL-ORG-086:target"
+        },
+        {
+          "id": "REL-ORG-087",
+          "source_slot": "REL-ORG-087:source",
+          "target_slot": "REL-ORG-087:target"
+        },
+        {
+          "id": "REL-ORG-088",
+          "source_slot": "REL-ORG-088:source",
+          "target_slot": "REL-ORG-088:target"
+        },
+        {
+          "id": "REL-ORG-089",
+          "source_slot": "REL-ORG-089:source",
+          "target_slot": "REL-ORG-089:target"
+        },
+        {
+          "id": "REL-ORG-090",
+          "source_slot": "REL-ORG-090:source",
+          "target_slot": "REL-ORG-090:target"
+        },
+        {
+          "id": "REL-ORG-091",
+          "source_slot": "REL-ORG-091:source",
+          "target_slot": "REL-ORG-091:target"
+        }
+      ],
+      "warning": "[H] Все 12 связей — гипотезы координации. Это НЕ официальная иерархия; не доказаны ни подчинение, ни полномочия. Проверка — по оргдокументам."
+    }
+  ],
+  "material_sha256": {
+    "claims.csv": "a7d62f46e59b9c6c6bcd08922a66d69c902eaee22a85f6ba25b4fc1b5af9284f",
+    "dependencies.csv": "9b115a14cc40169157cf6e2ee238e263b9f56fcf67ceaf29e298ca369be5fddf",
+    "elements.csv": "c1d92dd7fcf18d59ab8d5683f21e284300c4c9fa604414bcec7f76f2f660b1dd",
+    "leadership.csv": "4dcedd8688a3dc488d025186da91659d5896efc48a91ae8e5f4e165ca945c428",
+    "open-questions.csv": "a0e4f2ff0e9eea8d6821e2161a5ee719f1364782029abe6e94b6ff8b08851679",
+    "organization-units.csv": "1aa791b6569e840bb2fc152c0a5616a5603e92ff92960b15a982dd2d3be643c9",
+    "product-discovery.csv": "16a70201b274f5b11d6a8a40647d997145f9b675a00334e5f56a0e6c777db805",
+    "README.md": "872d29c2bb2d0f99226788dd1f1da1d8a609fbb54f9f9c415a26a842ce6ed24c",
+    "relationships.csv": "81ea9bf4e9afeb362456d7f8c4c44fc93a80683d726d62eae5ebd2e321914674",
+    "research.md": "16abeaadb9a71e3f3d43ccf79b39fb88db78dda1ec0bd3e13da4ccba3b015f71",
+    "sources.csv": "4bc7c04227b87b064a89d2fb8a5e342de92d44c8b7c5d0dead953044689807e3",
+    "TASK-005.md": "06f273999e35f62bd4c71f5a60ee3be1fcecb854052dc49da198afd65587279b",
+    "tribes.csv": "bd87fb1281cd6bf96a17d940b37f9ae99f80d252117c15aaf621e41d256b62f0",
+    "validation.txt": "d4d31123aec2452b8e97222c70678cbbddf397c98804af1104713063e779ce17",
+    "view-elements.csv": "0f6960bf5adf08590b3b5733b624503f7656098f52980d57b94111a3496c9c3c",
+    "view-relationships.csv": "7718010b61cab21466b88905515b538733939fada0e34cda718dde4b68fc7a30",
+    "views.md": "68f19064bb3a4c43e0ec464c707457ac2ad2514554bc4961f225be333eafa66d"
+  }
+}

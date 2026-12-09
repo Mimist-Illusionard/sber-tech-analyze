@@ -1,0 +1,26 @@
+﻿id,type,name,action
+BF-001,BusinessFunction,Разработка и развитие Platform V,reuse_required
+BF-002,BusinessFunction,Эксплуатация GitVerse,reuse_required
+BF-003,BusinessFunction,Дистрибуция решений группы Сбер,reuse_required
+BF-004,BusinessFunction,Внедрение программных продуктов,reuse_required
+BF-005,BusinessFunction,Техническое сопровождение,reuse_required
+BF-006,BusinessFunction,Архитектурный консалтинг,reuse_required
+ST-001,Stakeholder,ПАО «Сбербанк» — материнская организация,reuse_required
+ST-002,Stakeholder,Руководство СберТеха,reuse_required
+ST-003,Stakeholder,Инженерные и продуктовые команды,reuse_required
+ST-004,Stakeholder,Корпоративные заказчики,reuse_required
+ST-005,Stakeholder,Государственные заказчики,reuse_required
+ST-006,Stakeholder,Пользователи GitVerse,reuse_required
+ST-007,Stakeholder,Дистрибьюторы,reuse_required
+ST-008,Stakeholder,Интеграторы и авторизованные партнёры,reuse_required
+ST-009,Stakeholder,Технологические партнёры,reuse_required
+ST-010,Stakeholder,Органы регулирования и сертификации,reuse_required
+ST-011,Stakeholder,Вузы и обучающиеся,reuse_required
+ST-012,Stakeholder,Open Source разработчики,reuse_required
+ST-014,Stakeholder,Директор производства Platform V,reuse_required
+ST-015,Stakeholder,Директор по развитию Platform V,reuse_required
+ST-017,Stakeholder,Директор центра архитектуры платформы,reuse_required
+ST-018,Stakeholder,Директор по кибербезопасности,reuse_required
+ST-019,Stakeholder,Лидер направления GitVerse,reuse_required
+ST-020,Stakeholder,CTO,reuse_required
+ST-022,Stakeholder,Бизнес-партнёр по развитию команд,reuse_required

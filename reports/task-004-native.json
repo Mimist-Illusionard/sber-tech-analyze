@@ -1,0 +1,3674 @@
+{
+  "status": "PASS",
+  "mapping": [
+    {
+      "id": "MOT-G-00",
+      "xml_id": "id-4077f54368844327a29582c24f3bf7c9",
+      "type": "Goal",
+      "name": "Развитие российских технологий для клиентов и инноваций",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "MOT-D-01",
+      "xml_id": "id-62fe6094d4cd453d8ce7c36111f42206",
+      "type": "Driver",
+      "name": "Зависимость заказчиков от зарубежных технологий",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "MOT-A-01",
+      "xml_id": "id-206e16a027bd4ec181efb381c0ff5665",
+      "type": "Assessment",
+      "name": "Необходимость перехода части корпоративных систем на российский стек",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "MOT-G-01",
+      "xml_id": "id-3375273b1caa461a9a128f1385cfdb2e",
+      "type": "Goal",
+      "name": "Обеспечивать технологическую независимость клиентов",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "MOT-C-01",
+      "xml_id": "id-d4b7eee0927345a196fea018df38fa5a",
+      "type": "CourseOfAction",
+      "name": "Развивать российский технологический стек и поддержку миграции",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "MOT-O-01",
+      "xml_id": "id-6b5d9d36ea204b04b2e18d231b9c8d93",
+      "type": "Outcome",
+      "name": "Снижение зависимости в мигрировавших системах",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "MOT-D-02",
+      "xml_id": "id-b7fe90f6fa84457fa612f74370796d35",
+      "type": "Driver",
+      "name": "Запрос на снижение трудозатрат и времени вывода продуктов",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "MOT-A-02",
+      "xml_id": "id-86a249c38c5d423e81b48aa5b51e6f14",
+      "type": "Assessment",
+      "name": "Ручные операции и длительная настройка конвейеров ограничивают продуктивность",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "MOT-G-02",
+      "xml_id": "id-35c2f913db044c72b5dcd82b52bcefbe",
+      "type": "Goal",
+      "name": "Повышать эффективность бизнеса заказчиков",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "MOT-C-02",
+      "xml_id": "id-c728b52775da4b5aa7da4415c92ef1d3",
+      "type": "CourseOfAction",
+      "name": "Развивать автоматизацию разработки и внедрения",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "MOT-O-02",
+      "xml_id": "id-55216a9fcfa1494a860b9879f33ab13b",
+      "type": "Outcome",
+      "name": "Сокращение трудозатрат и длительности релизных циклов",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "MOT-D-03",
+      "xml_id": "id-581596721dbe46ed9659a1195d56c94d",
+      "type": "Driver",
+      "name": "Спрос внешнего рынка и развитие вендорской модели",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "MOT-A-03",
+      "xml_id": "id-8a38d534df794a37b861f732a9ba78fd",
+      "type": "Assessment",
+      "name": "Для внешнего рынка необходимы поставка, сопровождение и коммерческие предложения",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "MOT-G-03",
+      "xml_id": "id-be16a59ed02b4498b07e11d48ad5d21d",
+      "type": "Goal",
+      "name": "Развивать коммерциализацию Platform V и GitVerse",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "MOT-C-03",
+      "xml_id": "id-5000a0ddfb244c43947e91c07351e427",
+      "type": "CourseOfAction",
+      "name": "Расширять варианты поставки и сервисы для заказчиков",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "MOT-O-03",
+      "xml_id": "id-c5bd109c0089451c8463d8df34aca603",
+      "type": "Outcome",
+      "name": "Расширение внешней клиентской базы и устойчивого дохода",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "MOT-D-04",
+      "xml_id": "id-53dd153a63574a008f35eb875384ecd7",
+      "type": "Driver",
+      "name": "Потребность в непрерывности и масштабируемости критичных систем",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "MOT-A-04",
+      "xml_id": "id-18c99065b0d9405cb187a01137a3f8e6",
+      "type": "Assessment",
+      "name": "Крупные корпоративные нагрузки требуют высокой доступности и масштабирования",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "MOT-G-04",
+      "xml_id": "id-874d62b04ff04d68a9be688c99c851ef",
+      "type": "Goal",
+      "name": "Обеспечивать надёжность и производительность корпоративного ПО",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "MOT-C-04",
+      "xml_id": "id-36f476fd35424bbf935dc9c57beab016",
+      "type": "CourseOfAction",
+      "name": "Развивать промышленный стек хранения, обработки и интеграции",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "MOT-O-04",
+      "xml_id": "id-bf46712f5366439dae6c8b810442c009",
+      "type": "Outcome",
+      "name": "Поддержание согласованных показателей доступности и нагрузки",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "MOT-D-05",
+      "xml_id": "id-cdc33532cf7241e1879919222dcfc24f",
+      "type": "Driver",
+      "name": "Риски уязвимостей и цепочек поставок ПО",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "MOT-A-05",
+      "xml_id": "id-84b93195e70a41afa1b5fce2aeea61cc",
+      "type": "Assessment",
+      "name": "Открытые компоненты и ИИ-интеграции требуют контроля рисков",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "MOT-G-05",
+      "xml_id": "id-29314ff390fc4daaa538c1f1fa7168cb",
+      "type": "Goal",
+      "name": "Повышать защищённость продуктов и процессов",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "MOT-C-05",
+      "xml_id": "id-57080d927b374316b0a4c588222f4780",
+      "type": "CourseOfAction",
+      "name": "Развивать безопасную разработку, анализ ПО и контролируемые ИИ-интеграции",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "MOT-O-05",
+      "xml_id": "id-be54c62f85ce47a9a36053877b922638",
+      "type": "Outcome",
+      "name": "Снижение риска критичных дефектов и несанкционированных действий",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "MOT-D-06",
+      "xml_id": "id-a0a3dd5a8592473094cdbd4eae49f9e8",
+      "type": "Driver",
+      "name": "Развитие ИИ и спрос на интеллектуальную автоматизацию",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "MOT-A-06",
+      "xml_id": "id-3df04397339a4c0ebe12c018155286a4",
+      "type": "Assessment",
+      "name": "Рутинные операции и разрозненное внедрение ИИ ограничивают эффект",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "MOT-G-06",
+      "xml_id": "id-01598d8e031f4710a7efbcc6d5bb2423",
+      "type": "Goal",
+      "name": "Развивать инновации и продуктивность с использованием ИИ",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "MOT-C-06",
+      "xml_id": "id-ab1776d13b04459788c6a246bb59db7d",
+      "type": "CourseOfAction",
+      "name": "Развивать AI PDLC и внедрять ИИ в продукты и процессы",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "MOT-O-06",
+      "xml_id": "id-a771d354ff434a40970b91a7817a13d2",
+      "type": "Outcome",
+      "name": "Снижение ручной нагрузки при контролируемом использовании ИИ",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "MOT-D-07",
+      "xml_id": "id-3c61e322420e44e481f35a8a85626896",
+      "type": "Driver",
+      "name": "Зависимость разработчиков от внешних площадок и потребность в обмене знаниями",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "MOT-A-07",
+      "xml_id": "id-6d7a3738ac514f309ccd1f693ba9cb4f",
+      "type": "Assessment",
+      "name": "Риски ограничений доступа и сложность промышленной адаптации OSS",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "MOT-G-07",
+      "xml_id": "id-f1dad400787f4c448b8b0fc460d6af68",
+      "type": "Goal",
+      "name": "Объединять российских разработчиков и поддерживать открытые инновации",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "MOT-C-07",
+      "xml_id": "id-fd06e368a2de413282a45bb7c68f2302",
+      "type": "CourseOfAction",
+      "name": "Развивать GitVerse, OSPO и практики inner source",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "MOT-O-07",
+      "xml_id": "id-2f72aeb2b5034068bb56235a9de3b85e",
+      "type": "Outcome",
+      "name": "Доступная среда разработки и повторное использование открытых решений",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "MOT-D-08",
+      "xml_id": "id-b4d99f1d590a4fe99ae2cddc4e27eb49",
+      "type": "Driver",
+      "name": "Потребность заказчиков в комплексных решениях и экспертизе",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "MOT-A-08",
+      "xml_id": "id-9b0264c1867f40239db02f3c99bdd2a4",
+      "type": "Assessment",
+      "name": "Разнообразие отраслевых контуров требует совместимости и поддержки партнёров",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "MOT-G-08",
+      "xml_id": "id-7af21f856c0a40a8adf3f58c55f5c29a",
+      "type": "Goal",
+      "name": "Укреплять роль открытого вендора и центра экспертизы",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "MOT-C-08",
+      "xml_id": "id-06b769c38d4546b9b72a30a964382ec3",
+      "type": "CourseOfAction",
+      "name": "Развивать партнёрства, интеграции и совместные решения",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "MOT-O-08",
+      "xml_id": "id-16cc44f6a50e48ad955f17cb7db08715",
+      "type": "Outcome",
+      "name": "Расширение доступных интеграций и компетенций внедрения",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "MOT-D-09",
+      "xml_id": "id-d2b4455a56ef4252a78c4de20eacac4f",
+      "type": "Driver",
+      "name": "Потребность в инженерных компетенциях для сложных продуктов",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "MOT-A-09",
+      "xml_id": "id-6307fb9b30ab48e4b05361b27eabe1ef",
+      "type": "Assessment",
+      "name": "Промышленная адаптация и развитие технологий требуют специализированных знаний",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "MOT-G-09",
+      "xml_id": "id-7844066ee9f34c6a9990381c752f8a71",
+      "type": "Goal",
+      "name": "Поддерживать развитие инженерных компетенций",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "MOT-C-09",
+      "xml_id": "id-1782843d841e4858862f453a8cd67c86",
+      "type": "CourseOfAction",
+      "name": "Развивать образовательное взаимодействие и обмен инженерным опытом",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "MOT-O-09",
+      "xml_id": "id-b580ad11709f44beb6dc25e1d777baf2",
+      "type": "Outcome",
+      "name": "Доступность специалистов и знаний для разработки и внедрения",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "MOT-PR-01",
+      "xml_id": "id-53b90d7018f4429daf9b401d19642f11",
+      "type": "Principle",
+      "name": "Гибкость и универсальность поставки",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "MOT-PR-02",
+      "xml_id": "id-37da28b705244b9dac71b54396b28cac",
+      "type": "Principle",
+      "name": "Ориентация на потребности пользователей GitVerse",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "MOT-PR-03",
+      "xml_id": "id-55f657faa4fd4c09b20b80d709f8f871",
+      "type": "Principle",
+      "name": "Промышленная зрелость открытых компонентов",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "MOT-PR-04",
+      "xml_id": "id-e183f08139194fd9810bac5a539baa27",
+      "type": "Principle",
+      "name": "Безопасность при разработке и интеграции",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "MOT-PR-05",
+      "xml_id": "id-b722d677f939411195fe32de677d9131",
+      "type": "Principle",
+      "name": "Ориентация на полезность для клиента",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "MOT-RQ-01",
+      "xml_id": "id-1e1b1501d4364419967f7f29b3787fbe",
+      "type": "Requirement",
+      "name": "Поддерживать миграцию и совместимость с целевым стеком",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "MOT-RQ-02",
+      "xml_id": "id-42d26dd0966648c1a620b8ff56130518",
+      "type": "Requirement",
+      "name": "Предусматривать автоматизацию повторяемых операций разработки",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "MOT-RQ-03",
+      "xml_id": "id-9ac8c5d4675c4290acdabbe724962542",
+      "type": "Requirement",
+      "name": "Поддерживать согласуемые показатели доступности и масштабирования",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "MOT-RQ-04",
+      "xml_id": "id-af2ddcf08b8944b4b6ffe26ff371307f",
+      "type": "Requirement",
+      "name": "Предусматривать проверку безопасности и управляемый доступ",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "MOT-RQ-05",
+      "xml_id": "id-1012ae32b93a48b2aa37b13346cb8722",
+      "type": "Requirement",
+      "name": "Учитывать контролируемое применение ИИ в корпоративном контуре",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "MOT-RQ-06",
+      "xml_id": "id-22b4ae7cdd6b410892e028c1a63bc2e9",
+      "type": "Requirement",
+      "name": "Предусматривать доступ к инструментам совместной разработки",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "MOT-CT-01",
+      "xml_id": "id-5a33d5969da846c5a8dcfbc93e79df4c",
+      "type": "Constraint",
+      "name": "Ограничения закрытого контура и передачи данных",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "MOT-CT-02",
+      "xml_id": "id-4773b8feb33d440ebe8c8d8f5e65dfe8",
+      "type": "Constraint",
+      "name": "Применимые регуляторные и договорные условия",
+      "status": "I",
+      "created": false
+    },
+    {
+      "id": "MOT-OBS-01",
+      "xml_id": "id-d74fdbcbbc10495d9408e985c6e1a1e9",
+      "type": "Outcome",
+      "name": "Газпром ЦПС: заявлено ускорение вывода продуктов после внедрения Works",
+      "status": "F",
+      "created": false
+    },
+    {
+      "id": "MOT-OBS-02",
+      "xml_id": "id-9e28e875cd6a41a7ba8407548e7eb4ac",
+      "type": "Outcome",
+      "name": "GitVerse: объявлены локальная поставка и платные SaaS-тарифы",
+      "status": "F",
+      "created": false
+    },
+    {
+      "id": "MOT-OBS-03",
+      "xml_id": "id-c0264fc173bc4136a47d4cb42bc65838",
+      "type": "Outcome",
+      "name": "СберТех: объявлено направление анализа безопасности ПО",
+      "status": "F",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-001",
+      "xml_id": "id-4610134a8b3242349e5476fd3dcf8bf3",
+      "type": "InfluenceRelationship",
+      "name": "способствует миссии",
+      "status": "I",
+      "source": "MOT-G-01",
+      "target": "MOT-G-00",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-002",
+      "xml_id": "id-0b04e27e8c7d41bba93e6d0716c0cf2f",
+      "type": "AssociationRelationship",
+      "name": "заинтересован в факторе",
+      "status": "I",
+      "source": "ST-001",
+      "target": "MOT-D-01",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-003",
+      "xml_id": "id-897c3071440848fe86ddea35406b9bc3",
+      "type": "AssociationRelationship",
+      "name": "заинтересован в факторе",
+      "status": "I",
+      "source": "ST-004",
+      "target": "MOT-D-01",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-004",
+      "xml_id": "id-584a1d9a50524c9d9f0d6194bbf4e0bd",
+      "type": "AssociationRelationship",
+      "name": "заинтересован в факторе",
+      "status": "I",
+      "source": "ST-005",
+      "target": "MOT-D-01",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-005",
+      "xml_id": "id-6781f3b9a30243acb9806ba543c9d2f1",
+      "type": "AssociationRelationship",
+      "name": "контекст оценки",
+      "status": "I",
+      "source": "MOT-D-01",
+      "target": "MOT-A-01",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-006",
+      "xml_id": "id-c6e47b0fe1544bb89b80c0da0a0a3f20",
+      "type": "InfluenceRelationship",
+      "name": "мотивирует цель",
+      "status": "I",
+      "source": "MOT-D-01",
+      "target": "MOT-G-01",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-007",
+      "xml_id": "id-91d0d89436b24c4c94b1dc2b39733380",
+      "type": "InfluenceRelationship",
+      "name": "обосновывает цель",
+      "status": "I",
+      "source": "MOT-A-01",
+      "target": "MOT-G-01",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-008",
+      "xml_id": "id-b4ee25acbe1d46d197c54ba38a27e08c",
+      "type": "InfluenceRelationship",
+      "name": "способствует достижению",
+      "status": "I",
+      "source": "MOT-C-01",
+      "target": "MOT-G-01",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-009",
+      "xml_id": "id-c96e7faea91e4b168441ab3c2942c311",
+      "type": "RealizationRelationship",
+      "name": "ожидаемая реализация цели",
+      "status": "I",
+      "source": "MOT-O-01",
+      "target": "MOT-G-01",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-010",
+      "xml_id": "id-9f7de5fe919b4671aade89ddb9b8f7ff",
+      "type": "InfluenceRelationship",
+      "name": "вклад функции",
+      "status": "I",
+      "source": "BF-001",
+      "target": "MOT-G-01",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-011",
+      "xml_id": "id-ddaae7651cec4523bb64894a6d957376",
+      "type": "InfluenceRelationship",
+      "name": "вклад функции",
+      "status": "I",
+      "source": "BF-004",
+      "target": "MOT-G-01",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-012",
+      "xml_id": "id-d9a9d7e457c5407c9772217e76de0bc9",
+      "type": "InfluenceRelationship",
+      "name": "способствует миссии",
+      "status": "I",
+      "source": "MOT-G-02",
+      "target": "MOT-G-00",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-013",
+      "xml_id": "id-5a7f89aa36034ffeb9fadfd869258329",
+      "type": "AssociationRelationship",
+      "name": "заинтересован в факторе",
+      "status": "I",
+      "source": "ST-004",
+      "target": "MOT-D-02",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-014",
+      "xml_id": "id-527ff34c2dd544c2827ffd26e32dac78",
+      "type": "AssociationRelationship",
+      "name": "заинтересован в факторе",
+      "status": "I",
+      "source": "ST-014",
+      "target": "MOT-D-02",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-015",
+      "xml_id": "id-64b383d9e0d14be8a15e66aa05d53ff9",
+      "type": "AssociationRelationship",
+      "name": "заинтересован в факторе",
+      "status": "I",
+      "source": "ST-015",
+      "target": "MOT-D-02",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-016",
+      "xml_id": "id-fdd651d219f64227aabbf89de135def9",
+      "type": "AssociationRelationship",
+      "name": "контекст оценки",
+      "status": "I",
+      "source": "MOT-D-02",
+      "target": "MOT-A-02",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-017",
+      "xml_id": "id-7dac8ce06a734580ac5c2b7dc09e86f6",
+      "type": "InfluenceRelationship",
+      "name": "мотивирует цель",
+      "status": "I",
+      "source": "MOT-D-02",
+      "target": "MOT-G-02",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-018",
+      "xml_id": "id-127b7b5214634f6387c542e8e245e4e6",
+      "type": "InfluenceRelationship",
+      "name": "обосновывает цель",
+      "status": "I",
+      "source": "MOT-A-02",
+      "target": "MOT-G-02",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-019",
+      "xml_id": "id-f13d8ba2b37141c0b7a2216f48dc373f",
+      "type": "InfluenceRelationship",
+      "name": "способствует достижению",
+      "status": "I",
+      "source": "MOT-C-02",
+      "target": "MOT-G-02",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-020",
+      "xml_id": "id-3831559da0c34170ae2ea6a2f1f14d42",
+      "type": "RealizationRelationship",
+      "name": "ожидаемая реализация цели",
+      "status": "I",
+      "source": "MOT-O-02",
+      "target": "MOT-G-02",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-021",
+      "xml_id": "id-e937ce5d61dd4b91b17e6d058bb2f702",
+      "type": "InfluenceRelationship",
+      "name": "вклад функции",
+      "status": "I",
+      "source": "BF-001",
+      "target": "MOT-G-02",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-022",
+      "xml_id": "id-8eec48c54a464ca6bfd0738f9753fd5a",
+      "type": "InfluenceRelationship",
+      "name": "вклад функции",
+      "status": "I",
+      "source": "BF-004",
+      "target": "MOT-G-02",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-023",
+      "xml_id": "id-5f6abf023e6e4799a3dc55f6dbd9c6a1",
+      "type": "InfluenceRelationship",
+      "name": "способствует миссии",
+      "status": "I",
+      "source": "MOT-G-03",
+      "target": "MOT-G-00",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-024",
+      "xml_id": "id-b243ad1b66384ee9ad04f6d08526c95b",
+      "type": "AssociationRelationship",
+      "name": "заинтересован в факторе",
+      "status": "I",
+      "source": "ST-002",
+      "target": "MOT-D-03",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-025",
+      "xml_id": "id-75e5ad74b5134963b552de9e57730a96",
+      "type": "AssociationRelationship",
+      "name": "заинтересован в факторе",
+      "status": "I",
+      "source": "ST-015",
+      "target": "MOT-D-03",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-026",
+      "xml_id": "id-da2646a669b940debf382d9e5155b758",
+      "type": "AssociationRelationship",
+      "name": "заинтересован в факторе",
+      "status": "I",
+      "source": "ST-007",
+      "target": "MOT-D-03",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-027",
+      "xml_id": "id-c794208c9bc749548ca3c85c204bf90e",
+      "type": "AssociationRelationship",
+      "name": "заинтересован в факторе",
+      "status": "I",
+      "source": "ST-008",
+      "target": "MOT-D-03",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-028",
+      "xml_id": "id-f6b8d7c4c7424cbe96241326eabf6fc7",
+      "type": "AssociationRelationship",
+      "name": "контекст оценки",
+      "status": "I",
+      "source": "MOT-D-03",
+      "target": "MOT-A-03",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-029",
+      "xml_id": "id-f297f17f881c44bc974d2f72a03b8b9c",
+      "type": "InfluenceRelationship",
+      "name": "мотивирует цель",
+      "status": "I",
+      "source": "MOT-D-03",
+      "target": "MOT-G-03",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-030",
+      "xml_id": "id-c427f8e2959544a49b8b5cbbb4abd58d",
+      "type": "InfluenceRelationship",
+      "name": "обосновывает цель",
+      "status": "I",
+      "source": "MOT-A-03",
+      "target": "MOT-G-03",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-031",
+      "xml_id": "id-bdd58bcfac8246579e70cd5745e2e2f0",
+      "type": "InfluenceRelationship",
+      "name": "способствует достижению",
+      "status": "I",
+      "source": "MOT-C-03",
+      "target": "MOT-G-03",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-032",
+      "xml_id": "id-a2f75e7187c14c0fb73251693969d280",
+      "type": "RealizationRelationship",
+      "name": "ожидаемая реализация цели",
+      "status": "I",
+      "source": "MOT-O-03",
+      "target": "MOT-G-03",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-033",
+      "xml_id": "id-2a381b49754844d6986bbebb387d380e",
+      "type": "InfluenceRelationship",
+      "name": "вклад функции",
+      "status": "I",
+      "source": "BF-001",
+      "target": "MOT-G-03",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-034",
+      "xml_id": "id-1e48a572c82049dca8a28cc488c8ff5f",
+      "type": "InfluenceRelationship",
+      "name": "вклад функции",
+      "status": "I",
+      "source": "BF-003",
+      "target": "MOT-G-03",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-035",
+      "xml_id": "id-3f0653660ede4bd7a2636d10a5ed04b1",
+      "type": "InfluenceRelationship",
+      "name": "вклад функции",
+      "status": "I",
+      "source": "BF-005",
+      "target": "MOT-G-03",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-036",
+      "xml_id": "id-9acbb5e4473c49a2aef0e10480a21f1a",
+      "type": "InfluenceRelationship",
+      "name": "способствует миссии",
+      "status": "I",
+      "source": "MOT-G-04",
+      "target": "MOT-G-00",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-037",
+      "xml_id": "id-274ce798712c44749263f39c9ab0f09d",
+      "type": "AssociationRelationship",
+      "name": "заинтересован в факторе",
+      "status": "I",
+      "source": "ST-001",
+      "target": "MOT-D-04",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-038",
+      "xml_id": "id-90a79aa683104820adf8be7989ec3e3e",
+      "type": "AssociationRelationship",
+      "name": "заинтересован в факторе",
+      "status": "I",
+      "source": "ST-004",
+      "target": "MOT-D-04",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-039",
+      "xml_id": "id-6bcc9bd5b3f5452387dd3ceb5c29a34d",
+      "type": "AssociationRelationship",
+      "name": "заинтересован в факторе",
+      "status": "I",
+      "source": "ST-017",
+      "target": "MOT-D-04",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-040",
+      "xml_id": "id-56ef02de6edd4f4ebe5b172c2007d09d",
+      "type": "AssociationRelationship",
+      "name": "заинтересован в факторе",
+      "status": "I",
+      "source": "ST-020",
+      "target": "MOT-D-04",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-041",
+      "xml_id": "id-1e5fd77aa418404b8dddbb967d6cde5a",
+      "type": "AssociationRelationship",
+      "name": "контекст оценки",
+      "status": "I",
+      "source": "MOT-D-04",
+      "target": "MOT-A-04",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-042",
+      "xml_id": "id-08171c44b18b46a4985af9c535e4d001",
+      "type": "InfluenceRelationship",
+      "name": "мотивирует цель",
+      "status": "I",
+      "source": "MOT-D-04",
+      "target": "MOT-G-04",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-043",
+      "xml_id": "id-ef5f7f2bc7e3414aacfcc0f105b87f08",
+      "type": "InfluenceRelationship",
+      "name": "обосновывает цель",
+      "status": "I",
+      "source": "MOT-A-04",
+      "target": "MOT-G-04",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-044",
+      "xml_id": "id-103b33e30a474576a1fdba49aa09b01a",
+      "type": "InfluenceRelationship",
+      "name": "способствует достижению",
+      "status": "I",
+      "source": "MOT-C-04",
+      "target": "MOT-G-04",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-045",
+      "xml_id": "id-f4f73931d9054176b76f8ea5d92b7d46",
+      "type": "RealizationRelationship",
+      "name": "ожидаемая реализация цели",
+      "status": "I",
+      "source": "MOT-O-04",
+      "target": "MOT-G-04",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-046",
+      "xml_id": "id-62756fe875b347e7b152eb8fee5bc6f9",
+      "type": "InfluenceRelationship",
+      "name": "вклад функции",
+      "status": "I",
+      "source": "BF-001",
+      "target": "MOT-G-04",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-047",
+      "xml_id": "id-948c0ee6112d45eba5351a7522c0da4c",
+      "type": "InfluenceRelationship",
+      "name": "вклад функции",
+      "status": "I",
+      "source": "BF-005",
+      "target": "MOT-G-04",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-048",
+      "xml_id": "id-e5fdbb963e214e919a5c9cbe899107bb",
+      "type": "InfluenceRelationship",
+      "name": "способствует миссии",
+      "status": "I",
+      "source": "MOT-G-05",
+      "target": "MOT-G-00",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-049",
+      "xml_id": "id-c39a8ccfb5fd414490a43eb176856930",
+      "type": "AssociationRelationship",
+      "name": "заинтересован в факторе",
+      "status": "I",
+      "source": "ST-018",
+      "target": "MOT-D-05",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-050",
+      "xml_id": "id-20a6e8e27b484000a1af7a8edff45af1",
+      "type": "AssociationRelationship",
+      "name": "заинтересован в факторе",
+      "status": "I",
+      "source": "ST-004",
+      "target": "MOT-D-05",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-051",
+      "xml_id": "id-8992df48ad2b4f7cb2d2133362306ec7",
+      "type": "AssociationRelationship",
+      "name": "заинтересован в факторе",
+      "status": "I",
+      "source": "ST-010",
+      "target": "MOT-D-05",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-052",
+      "xml_id": "id-e7ae5baa7cee4396a3b393be937d794b",
+      "type": "AssociationRelationship",
+      "name": "контекст оценки",
+      "status": "I",
+      "source": "MOT-D-05",
+      "target": "MOT-A-05",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-053",
+      "xml_id": "id-89d07358f364401c8f294a6498f9f2b6",
+      "type": "InfluenceRelationship",
+      "name": "мотивирует цель",
+      "status": "I",
+      "source": "MOT-D-05",
+      "target": "MOT-G-05",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-054",
+      "xml_id": "id-0de03f209d8d4591bd3982ae9e0fd2b6",
+      "type": "InfluenceRelationship",
+      "name": "обосновывает цель",
+      "status": "I",
+      "source": "MOT-A-05",
+      "target": "MOT-G-05",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-055",
+      "xml_id": "id-f2214196beb244e79a5073ed5ada67bf",
+      "type": "InfluenceRelationship",
+      "name": "способствует достижению",
+      "status": "I",
+      "source": "MOT-C-05",
+      "target": "MOT-G-05",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-056",
+      "xml_id": "id-28da98f2b3b048de89d1173fc6004f1e",
+      "type": "RealizationRelationship",
+      "name": "ожидаемая реализация цели",
+      "status": "I",
+      "source": "MOT-O-05",
+      "target": "MOT-G-05",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-057",
+      "xml_id": "id-cbe057d6b50845c3a2cffe2c357a7f04",
+      "type": "InfluenceRelationship",
+      "name": "вклад функции",
+      "status": "I",
+      "source": "BF-001",
+      "target": "MOT-G-05",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-058",
+      "xml_id": "id-046c11d0ed5f498e84747fe4e87dede0",
+      "type": "InfluenceRelationship",
+      "name": "вклад функции",
+      "status": "I",
+      "source": "BF-005",
+      "target": "MOT-G-05",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-059",
+      "xml_id": "id-af0d0a92b6da4e4b844eb3df64d81973",
+      "type": "InfluenceRelationship",
+      "name": "способствует миссии",
+      "status": "I",
+      "source": "MOT-G-06",
+      "target": "MOT-G-00",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-060",
+      "xml_id": "id-2e4f3e417f3940c181bf537683f48524",
+      "type": "AssociationRelationship",
+      "name": "заинтересован в факторе",
+      "status": "I",
+      "source": "ST-003",
+      "target": "MOT-D-06",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-061",
+      "xml_id": "id-c24b3eaccfba41ed8ce239a96390fdf8",
+      "type": "AssociationRelationship",
+      "name": "заинтересован в факторе",
+      "status": "I",
+      "source": "ST-014",
+      "target": "MOT-D-06",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-062",
+      "xml_id": "id-9b1afed82258438d9b9840058207ef65",
+      "type": "AssociationRelationship",
+      "name": "заинтересован в факторе",
+      "status": "I",
+      "source": "ST-019",
+      "target": "MOT-D-06",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-063",
+      "xml_id": "id-34adcabbcd4d45cb8c698c4f96ac6700",
+      "type": "AssociationRelationship",
+      "name": "заинтересован в факторе",
+      "status": "I",
+      "source": "ST-004",
+      "target": "MOT-D-06",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-064",
+      "xml_id": "id-4d9a6eac4bd24601b6574b8a624c1a37",
+      "type": "AssociationRelationship",
+      "name": "контекст оценки",
+      "status": "I",
+      "source": "MOT-D-06",
+      "target": "MOT-A-06",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-065",
+      "xml_id": "id-0da00b8153d148bda7cd04678cacbf24",
+      "type": "InfluenceRelationship",
+      "name": "мотивирует цель",
+      "status": "I",
+      "source": "MOT-D-06",
+      "target": "MOT-G-06",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-066",
+      "xml_id": "id-0046c8512d3c40ff9b46206055488bc5",
+      "type": "InfluenceRelationship",
+      "name": "обосновывает цель",
+      "status": "I",
+      "source": "MOT-A-06",
+      "target": "MOT-G-06",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-067",
+      "xml_id": "id-546f82b304f64b6783b9a0fe7a526f44",
+      "type": "InfluenceRelationship",
+      "name": "способствует достижению",
+      "status": "I",
+      "source": "MOT-C-06",
+      "target": "MOT-G-06",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-068",
+      "xml_id": "id-47eb6c2d707244da984249742aee3e9c",
+      "type": "RealizationRelationship",
+      "name": "ожидаемая реализация цели",
+      "status": "I",
+      "source": "MOT-O-06",
+      "target": "MOT-G-06",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-069",
+      "xml_id": "id-b2c408d0f24748ca8fa1252fbec21899",
+      "type": "InfluenceRelationship",
+      "name": "вклад функции",
+      "status": "I",
+      "source": "BF-001",
+      "target": "MOT-G-06",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-070",
+      "xml_id": "id-06ae6e74766b457ebf8be57d0865b476",
+      "type": "InfluenceRelationship",
+      "name": "вклад функции",
+      "status": "I",
+      "source": "BF-002",
+      "target": "MOT-G-06",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-071",
+      "xml_id": "id-ba318ab3cab04ebebdc993865920bb2a",
+      "type": "InfluenceRelationship",
+      "name": "способствует миссии",
+      "status": "I",
+      "source": "MOT-G-07",
+      "target": "MOT-G-00",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-072",
+      "xml_id": "id-5712a2e997f841b3805daa0a9d58fbf2",
+      "type": "AssociationRelationship",
+      "name": "заинтересован в факторе",
+      "status": "I",
+      "source": "ST-006",
+      "target": "MOT-D-07",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-073",
+      "xml_id": "id-de35c8a72a7b4f67b3780eea831d44c1",
+      "type": "AssociationRelationship",
+      "name": "заинтересован в факторе",
+      "status": "I",
+      "source": "ST-012",
+      "target": "MOT-D-07",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-074",
+      "xml_id": "id-bf875953a08f440d84a955237ecc1c8c",
+      "type": "AssociationRelationship",
+      "name": "заинтересован в факторе",
+      "status": "I",
+      "source": "ST-003",
+      "target": "MOT-D-07",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-075",
+      "xml_id": "id-13c9cc6af3c3445da9fef5997312adac",
+      "type": "AssociationRelationship",
+      "name": "контекст оценки",
+      "status": "I",
+      "source": "MOT-D-07",
+      "target": "MOT-A-07",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-076",
+      "xml_id": "id-41c17cf1475b4f59ab10a739eb8c0db7",
+      "type": "InfluenceRelationship",
+      "name": "мотивирует цель",
+      "status": "I",
+      "source": "MOT-D-07",
+      "target": "MOT-G-07",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-077",
+      "xml_id": "id-079796583a644bfa8b088c8f499ef892",
+      "type": "InfluenceRelationship",
+      "name": "обосновывает цель",
+      "status": "I",
+      "source": "MOT-A-07",
+      "target": "MOT-G-07",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-078",
+      "xml_id": "id-9212e5f7f5cb452f8797d3bc3d231699",
+      "type": "InfluenceRelationship",
+      "name": "способствует достижению",
+      "status": "I",
+      "source": "MOT-C-07",
+      "target": "MOT-G-07",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-079",
+      "xml_id": "id-b7eb2eeb123f41cb80cf2dba0d62daa6",
+      "type": "RealizationRelationship",
+      "name": "ожидаемая реализация цели",
+      "status": "I",
+      "source": "MOT-O-07",
+      "target": "MOT-G-07",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-080",
+      "xml_id": "id-1c87efe014e34888bb221a1bb3f0c5fa",
+      "type": "InfluenceRelationship",
+      "name": "вклад функции",
+      "status": "I",
+      "source": "BF-002",
+      "target": "MOT-G-07",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-081",
+      "xml_id": "id-6d63b0bb5d0d473eadbb252d50245219",
+      "type": "InfluenceRelationship",
+      "name": "способствует миссии",
+      "status": "I",
+      "source": "MOT-G-08",
+      "target": "MOT-G-00",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-082",
+      "xml_id": "id-417acbde13ab494da6429b3c83735432",
+      "type": "AssociationRelationship",
+      "name": "заинтересован в факторе",
+      "status": "I",
+      "source": "ST-008",
+      "target": "MOT-D-08",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-083",
+      "xml_id": "id-a2a304e492dd49b29c2ed65dfbec5747",
+      "type": "AssociationRelationship",
+      "name": "заинтересован в факторе",
+      "status": "I",
+      "source": "ST-009",
+      "target": "MOT-D-08",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-084",
+      "xml_id": "id-bfd1e30bf50f47929576ce34200e3209",
+      "type": "AssociationRelationship",
+      "name": "заинтересован в факторе",
+      "status": "I",
+      "source": "ST-007",
+      "target": "MOT-D-08",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-085",
+      "xml_id": "id-1dbb9f9b49a44dc9a8003ec928c6c764",
+      "type": "AssociationRelationship",
+      "name": "заинтересован в факторе",
+      "status": "I",
+      "source": "ST-015",
+      "target": "MOT-D-08",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-086",
+      "xml_id": "id-07a51e327edb4548aff19d5e264d5639",
+      "type": "AssociationRelationship",
+      "name": "контекст оценки",
+      "status": "I",
+      "source": "MOT-D-08",
+      "target": "MOT-A-08",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-087",
+      "xml_id": "id-f72e50a0894b46b8b5fea3b31452fbbe",
+      "type": "InfluenceRelationship",
+      "name": "мотивирует цель",
+      "status": "I",
+      "source": "MOT-D-08",
+      "target": "MOT-G-08",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-088",
+      "xml_id": "id-e9cec91c800c438fa969b7b0696e35d9",
+      "type": "InfluenceRelationship",
+      "name": "обосновывает цель",
+      "status": "I",
+      "source": "MOT-A-08",
+      "target": "MOT-G-08",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-089",
+      "xml_id": "id-4a010ce3befa4e12aede55533818a6db",
+      "type": "InfluenceRelationship",
+      "name": "способствует достижению",
+      "status": "I",
+      "source": "MOT-C-08",
+      "target": "MOT-G-08",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-090",
+      "xml_id": "id-326f259d5b7141ddaffc2cdd9214cced",
+      "type": "RealizationRelationship",
+      "name": "ожидаемая реализация цели",
+      "status": "I",
+      "source": "MOT-O-08",
+      "target": "MOT-G-08",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-091",
+      "xml_id": "id-0c1f048fce70458fa67fa94ec8950b7a",
+      "type": "InfluenceRelationship",
+      "name": "вклад функции",
+      "status": "I",
+      "source": "BF-003",
+      "target": "MOT-G-08",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-092",
+      "xml_id": "id-03a70e3cce91403cb5614a6bd6fed18a",
+      "type": "InfluenceRelationship",
+      "name": "вклад функции",
+      "status": "I",
+      "source": "BF-004",
+      "target": "MOT-G-08",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-093",
+      "xml_id": "id-f80d884fe2564d9f9159d3258a554064",
+      "type": "InfluenceRelationship",
+      "name": "вклад функции",
+      "status": "I",
+      "source": "BF-006",
+      "target": "MOT-G-08",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-094",
+      "xml_id": "id-0ca0a6a1ba954d84adeccd084894c9e4",
+      "type": "InfluenceRelationship",
+      "name": "способствует миссии",
+      "status": "I",
+      "source": "MOT-G-09",
+      "target": "MOT-G-00",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-095",
+      "xml_id": "id-b1b87a04a6cd4203b834534301c01227",
+      "type": "AssociationRelationship",
+      "name": "заинтересован в факторе",
+      "status": "I",
+      "source": "ST-011",
+      "target": "MOT-D-09",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-096",
+      "xml_id": "id-ff2d296dbc7d42c191db76979c045a41",
+      "type": "AssociationRelationship",
+      "name": "заинтересован в факторе",
+      "status": "I",
+      "source": "ST-022",
+      "target": "MOT-D-09",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-097",
+      "xml_id": "id-808c4a1b29b045409ec85b1f0dd6396e",
+      "type": "AssociationRelationship",
+      "name": "заинтересован в факторе",
+      "status": "I",
+      "source": "ST-003",
+      "target": "MOT-D-09",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-098",
+      "xml_id": "id-014634ab92f34448b6d947db9ff324ef",
+      "type": "AssociationRelationship",
+      "name": "контекст оценки",
+      "status": "I",
+      "source": "MOT-D-09",
+      "target": "MOT-A-09",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-099",
+      "xml_id": "id-7a0b3da0e9664a3db51eb52382648c9a",
+      "type": "InfluenceRelationship",
+      "name": "мотивирует цель",
+      "status": "I",
+      "source": "MOT-D-09",
+      "target": "MOT-G-09",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-100",
+      "xml_id": "id-c081bf5da2ae4b8d8c92be1c9c8a558d",
+      "type": "InfluenceRelationship",
+      "name": "обосновывает цель",
+      "status": "I",
+      "source": "MOT-A-09",
+      "target": "MOT-G-09",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-101",
+      "xml_id": "id-5eb40c8ae1ca435ebc976e64c3bcacf6",
+      "type": "InfluenceRelationship",
+      "name": "способствует достижению",
+      "status": "I",
+      "source": "MOT-C-09",
+      "target": "MOT-G-09",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-102",
+      "xml_id": "id-9136acc78a084b8f95cd9f5649c6484b",
+      "type": "RealizationRelationship",
+      "name": "ожидаемая реализация цели",
+      "status": "I",
+      "source": "MOT-O-09",
+      "target": "MOT-G-09",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-103",
+      "xml_id": "id-648538e4350c493a8475021587b5ec97",
+      "type": "InfluenceRelationship",
+      "name": "поддерживает цель",
+      "status": "I",
+      "source": "MOT-PR-01",
+      "target": "MOT-G-03",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-104",
+      "xml_id": "id-21302f7a4520446cbc56051068c99254",
+      "type": "InfluenceRelationship",
+      "name": "поддерживает цель",
+      "status": "I",
+      "source": "MOT-PR-02",
+      "target": "MOT-G-07",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-105",
+      "xml_id": "id-f10aee80e83245cd9f0a6b1a5b0efad6",
+      "type": "InfluenceRelationship",
+      "name": "поддерживает цель",
+      "status": "I",
+      "source": "MOT-PR-03",
+      "target": "MOT-G-04",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-106",
+      "xml_id": "id-5a4db136eb6e44ae93f5409202174c98",
+      "type": "InfluenceRelationship",
+      "name": "поддерживает цель",
+      "status": "I",
+      "source": "MOT-PR-04",
+      "target": "MOT-G-05",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-107",
+      "xml_id": "id-638883877c4244c4b4fb2d56ce78bf81",
+      "type": "InfluenceRelationship",
+      "name": "поддерживает цель",
+      "status": "I",
+      "source": "MOT-PR-05",
+      "target": "MOT-G-02",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-108",
+      "xml_id": "id-47cd809ac72d45caaff75c52278f9e11",
+      "type": "InfluenceRelationship",
+      "name": "поддерживает достижение цели",
+      "status": "I",
+      "source": "MOT-RQ-01",
+      "target": "MOT-G-01",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-109",
+      "xml_id": "id-d0577ba96b9b45578f6e5f3fb6b726ea",
+      "type": "InfluenceRelationship",
+      "name": "поддерживает достижение цели",
+      "status": "I",
+      "source": "MOT-RQ-02",
+      "target": "MOT-G-02",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-110",
+      "xml_id": "id-8724e7749f4b4852adbe47d38d3fe3dc",
+      "type": "InfluenceRelationship",
+      "name": "поддерживает достижение цели",
+      "status": "I",
+      "source": "MOT-RQ-03",
+      "target": "MOT-G-04",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-111",
+      "xml_id": "id-d28c4ba41e2a455b8e4763b664f4b394",
+      "type": "InfluenceRelationship",
+      "name": "поддерживает достижение цели",
+      "status": "I",
+      "source": "MOT-RQ-04",
+      "target": "MOT-G-05",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-112",
+      "xml_id": "id-a856bc86bcbe4c5a80863143adce0e19",
+      "type": "InfluenceRelationship",
+      "name": "поддерживает достижение цели",
+      "status": "I",
+      "source": "MOT-RQ-05",
+      "target": "MOT-G-06",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-113",
+      "xml_id": "id-4a40353ab541465aa7f04e7d30f95fbf",
+      "type": "InfluenceRelationship",
+      "name": "поддерживает достижение цели",
+      "status": "I",
+      "source": "MOT-RQ-06",
+      "target": "MOT-G-07",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-114",
+      "xml_id": "id-ade3bdd968e64ebba7a04a39df0a28e3",
+      "type": "InfluenceRelationship",
+      "name": "ограничивает способ реализации",
+      "status": "I",
+      "source": "MOT-CT-01",
+      "target": "MOT-G-05",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-115",
+      "xml_id": "id-6ebe6306db4b42b7ad4c02643e7a0352",
+      "type": "InfluenceRelationship",
+      "name": "ограничивает способ реализации",
+      "status": "I",
+      "source": "MOT-CT-02",
+      "target": "MOT-G-05",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-116",
+      "xml_id": "id-dbad6c1b4eb24f5f85982fa7b48e8042",
+      "type": "InfluenceRelationship",
+      "name": "свидетельство продвижения",
+      "status": "I",
+      "source": "MOT-OBS-01",
+      "target": "MOT-G-02",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-117",
+      "xml_id": "id-46a47c3826bf416287dfc3a7718e3d6e",
+      "type": "InfluenceRelationship",
+      "name": "свидетельство продвижения",
+      "status": "I",
+      "source": "MOT-OBS-02",
+      "target": "MOT-G-03",
+      "created": false
+    },
+    {
+      "id": "REL-MOT-118",
+      "xml_id": "id-16df6174bcd24c9497a7b8228cebf3d4",
+      "type": "InfluenceRelationship",
+      "name": "свидетельство продвижения",
+      "status": "I",
+      "source": "MOT-OBS-03",
+      "target": "MOT-G-05",
+      "created": false
+    }
+  ],
+  "rejected": [],
+  "missing": [],
+  "views": [
+    {
+      "id": "EA-03",
+      "xml_id": "id-0f969aadea214922ac73668fd4336cbc",
+      "name": "EA-03. Миссия и стратегические цели"
+    },
+    {
+      "id": "EA-03.1",
+      "xml_id": "id-8745a100a5164e5ca9f86749bc69a407",
+      "name": "EA-03.1. Стейкхолдеры и драйверы"
+    },
+    {
+      "id": "EA-03.2a",
+      "xml_id": "id-d6945d0168654c16902b18d9f73a2c8f",
+      "name": "EA-03.2a. Мотивация: рынок, клиенты и надёжность"
+    },
+    {
+      "id": "EA-03.2b",
+      "xml_id": "id-12c0515587a2477fa59ab0b5f67cec31",
+      "name": "EA-03.2b. Мотивация: безопасность и ИИ"
+    },
+    {
+      "id": "EA-03.2c",
+      "xml_id": "id-03ff1eb201f14f73a1247e506f546d02",
+      "name": "EA-03.2c. Мотивация: сообщество, партнёрства и компетенции"
+    },
+    {
+      "id": "EA-03.3a",
+      "xml_id": "id-f4de899b395841f0aeedee87107230b7",
+      "name": "EA-03.3a. Стратегия: рынок, клиенты и надёжность"
+    },
+    {
+      "id": "EA-03.3b",
+      "xml_id": "id-d6bb48ba870b4f34be03092193bac389",
+      "name": "EA-03.3b. Стратегия: безопасность и ИИ"
+    },
+    {
+      "id": "EA-03.3c",
+      "xml_id": "id-6af3ae762dee4c7e94b2cc47a9a4fdc4",
+      "name": "EA-03.3c. Стратегия: сообщество, партнёрства и компетенции"
+    },
+    {
+      "id": "EA-03.4",
+      "xml_id": "id-a9fd9070d9694111a90db1ed630b190a",
+      "name": "EA-03.4. Принципы и цели"
+    },
+    {
+      "id": "EA-03.5",
+      "xml_id": "id-113696ac700c40e8be3e26c3ddd11538",
+      "name": "EA-03.5. Выведенные требования и ограничения"
+    },
+    {
+      "id": "EA-03.6",
+      "xml_id": "id-664f10d2ea644d928d29cc3fb6e75327",
+      "name": "EA-03.6. Цели и существующие бизнес-функции"
+    },
+    {
+      "id": "EA-03.7",
+      "xml_id": "id-0211bb5d5e0a42d295bca1b42c88e07a",
+      "name": "EA-03.7. Публично сообщённые результаты и цели"
+    }
+  ],
+  "relationships": [
+    {
+      "id": "",
+      "xml_id": "id-eee2c0a956275ae08131a52b34707a01",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-5d393eb684a455a5b250d8aee0dcd847",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-9d332db6d0775529b6f56d522791f6c9",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-aff73942a3c851c796b3ca044ec29ffd",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-39152ae497f95be4adcf81dae97b8026",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-fd105652b4005a10b623510a6f6b4ec0",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-093fc6062b615fb29fc2ec56e68143d6",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-aac810b9a4f7568a989175dbeec19afe",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-b1d94f419bfd5708bf447da9e9a1dbd4",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-db69175fd7485ef8942de3c4cddad728",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-5ba990e9e722540aa54364452bbc2614",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-1a8508c38db850e799d7ff94815efd3a",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-37fef8aa3b985487a1f273de859d75a3",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-cbb1fcc06ff358b7a5144be1213c3fe1",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-ea8d3e9709c95ef3837207d658ae2323",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-3982b1f61cc2505c9aa48ecbca49e027",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-0ec7c5d3ceb05aa2821f92c35e59ad4b",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-e77d8e1f23285337b4fb0d178d11f601",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-bab38469e4c75b05890a648ee6097778",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-63a2ef20d7af5b52bd68173ba1f2730e",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-55e51b78983d59318a1bdc6d9f725bb5",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-8f207ba63bfd5cdbad5011f96e4889c7",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-5a7e953b6db859bd87556902a45cf15d",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-ec418984ca025bc990253dfdb87eb9a9",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-be7a50c46a2d5337bf89df076320d31e",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-152a4b249d1f548cbe7f9a411d72de3a",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-5c623c4a0e0d5d3fa8c43aeec817daf7",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-813b16589f8f59ea897fb206832defff",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-fbb7f92890bf5a87991f1e8ca10c27fb",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-13d9db0ca3f5518187d3c40ffa786686",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-05c34721b1355ffd9f3d7ad14cc3b672",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-4e5e366d855154b6adcef33adcb347ea",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-b6d6d6db4a015c72a145841e4cea53ec",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-a81e001b74485fdbb58691d2f0fa3439",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-10907b6c159d5f788b890064b2c63064",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-fb3007fd838551a393f4bb4366370f3a",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-e4d32a6abcf9588baca7834011fec4d6",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-062a2350523a5c318dcbb5d404918ba3",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-57bd255b10bc5e6a9ac0306ce4ac077e",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-a23b1ab8185f5a3396e194670f10d46e",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-eae7200920b85bd6a94ad720e7be3c03",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-dee19eeb05205e7bb81429d2f85fd9f2",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-a858ef8def725215b781cbcd4ad65a37",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-1b7bec2095c15d0bb41346b2bfb7aa6f",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-9c6fca8129aa541a899c3168f5c71b3e",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-4c59bdd27f7958d09cda6d5629dfd413",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-947db01eda2e51fea84dc58ce4f248a6",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-3efb5e5ab9895ded9f4722134273211f",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-59d1f5678d2f56ee9f2351fa9cdae049",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-b0c5d7cbd3d15f59a293763d6b7740f0",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-f74af9a2f4c7546c930f567c98012333",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-9392d249f784556abef2e276c7a50e6b",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-a0d1f3634ba7571abb4ab30fc82fdec1",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-60d4d4ce4a865167b611b72b2bf7a69e",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-63d78987904a593a9111bebaffe8afa8",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-afcc3f61019858278b175157c0864f59",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-c6cfe7aa7bac5003b1d3912d889af3ee",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-f2501d7abc2b53a28b694cda9ac22610",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-3da0d542986f5011abe2008bbf873249",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-4940bc3a3c4f5fa5a9192afc200c0c7f",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-ce6e0ab659825311ba159c5b1f6ff166",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-0283673addb45ecc805bffa9758111cf",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-e85e7b2f7b395f3db7de054f59869aa3",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-4615bafae9a95669a3b9ba98b7228628",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-7dd6c579220956c2a86187ac20fce959",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-53c5de86ff225cb6b0ddb072060388f3",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-c7bfcaa827405210b8be76ef87bf37f7",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-f6ae8cd169af5a53b97aadf81cc149bf",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-63fb72627346552c99342a556d7f6d54",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-bbc317a82f725800b6a9e6c7f9b48b40",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-ac62a1016e4e55a08a799e0175fb15f8",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-7dcdb6cc8e8a572dafb2da66f24846a4",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-23a42298d630532db831726d3452691e",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-3253f6313087573992ee303cad385411",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-f1e2b791aa4b514784969e60a20dbb74",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-fc188b8f155c5b8c9bbdecd0500ffdfd",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-5e84614ff0d15a6e99b204e8d3c2b07d",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-8e529ccc288d53539db28304b112f4c9",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-8742dbc6158e57bba9fea44f3c0db274",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-bf2f0ab7f5be5c24a639fa70099b9569",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-dfac76a86c7657ae920b3c70885e0adf",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-4b3d8e6dcf485704a7e21d3c840ba8bd",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-af6256863ef95e269a448c9fbda2c3c2",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-40dbc9e265de5bb9828b2164560965b8",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-2213c819d1d35aeaa9a4a475cce07caf",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-23f89607e032538caf318cfd1876cc20",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-829060b69def5d98a3c2fe6672c2eada",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-ba8aaf524daa5d6394f286afb566821c",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-9f87f923e0b95d69b99c5dd1678c9d81",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-6aafdac6c4c2551083535140dea6380a",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-e74062af444854b792178b0d24a9d868",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-d0d8cc01190c5be3ab1755bcae33be31",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-6e65edac5fc150aeae93a0d1b84ed5e7",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-84b6fb6c774e59e090a34590864b1a54",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-a44dff5528415df8a5327110098c4d97",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-09f8e0d13a4b5665916ce93484612ec0",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-2682d877f8fa56e38abd8d022ff17e08",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-3d72a86c8b8f5ceab0d60b97a5bfe443",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-c6faa54f146b5e2a9801a9fff5507aa4",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-3aebde80fb4655c19d5a0ff8c4b8d76d",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-d64395b7563f5fd0a06adffe3c70067f",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-70031ddb39685fd69626d583a84610f2",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-10361adee4fd5ee4a0fc02057dffdcfd",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-fee3573f8796582aa5fac08dfba20b9f",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-0e641c07f2c65484bf491ec561ef0d1e",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-0a86ff28c67858a3be01d71e88dc37cb",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-513be8650937545ba546d81453fc3c3d",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-bbcb646b15fb51e8aff8506e6646e7eb",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-405394a0ddf45a94a773ea4469fab6f0",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-17f2ef7e7cc45d3eb36dc8b30ac76850",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-5674796d423557d59d4e9d424cba6b5f",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-fd7e90419ba8579f8991893e92d24cf8",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-e4a0788bfff15edaa2f1fa9624db94a1",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-72a03bb2536451c6b6935c9482b71fa9",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-cfc644fa80a858e9ad250e39afbea32a",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-6bc459ac83165275b48c00779235778c",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-b3904531e08a5f9c9d03f1545dc6a9e2",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-6b94a15798f9576ba9d8b7aec163bf57",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-74bd34ee8db750afb27fdd4c0b5df08a",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-c80a34acba245d64afc683a54bff91ef",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-4fcd285062635fbb9417f83f49a17659",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-0715051a49b15dfca3e1d96ebe6f5411",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-08cbfe52aecf54188ba5a84873545996",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-b206b54489c5526fa771e2f2e075852c",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-019391336e4a5859a1cd93bb0d93d5cc",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-732538aba8705c58bf029af27adccf65",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-dbeaea4aa9b754d48e7c0150d33879d3",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-2fa73f538f1a5c67acfadc7102e02183",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-88c419b3f8715e7ab7ab0f1fb2eb16a5",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-57e5371b900c5826863631c541de70c7",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-b9f09f39f48a562fad604e80cdf5ab11",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-6c05916dc4445c01aae3d6a89122b999",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-4f0aa321e5a05c8a865894b87522098f",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-fb6041349e825163bafa1469b04e8cb5",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-7e6eabd376bf5f179e2ec68d701dcb4b",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-f3507969a07d5b3d90dc89844020f5bd",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-699a52f932f55a8690c83057dfd3fe3a",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-863def77211f51f49307fa6a8cb0f46b",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-7091a4fb89bb5921ab885d37425aa000",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-3530847e209551948f8df93da8cbd3e1",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-aae51328d15a56e490191c506945f707",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-9d235fdc09d6569981944d1016e87bc9",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-ee3371a0d60156959e4e206ff066cae8",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-a7aece76cfa65f47be4e6878225b117a",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-a6cb924be12451e2b14afdc4f6f9ad3a",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-91d2cf2a02b75163b58aeab940b88aec",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-dd41b052355c5ec89840eaddb618b164",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-5230ba6148605bca8f573a86c27ec62c",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-47ce9fbf97a758ba94bd84e663050aa9",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-545b78fb69815c0a87499ddfd724f773",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-58ba0a23bef352339c7df3ca6a141a11",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-78ae85d3479c5bac96ec7591360e14a5",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-00393a7900a95ad38092eee7d8f739af",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-b553d31d1d095fd0b07b824d572b3367",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-f14c0780ead450119b9c631bffb0c478",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-fbb065ea6f275b3cb4f6e9c0835097de",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-d8b26bc491a65553ab3a1ef9cab440da",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-822b75770adf5441b56a9be4750531bf",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-c648e35444b95b63ba0c97438ea182f6",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-443fcaa66e035335bcfe975e0594598f",
+      "allowed": true
+    },
+    {
+      "id": "REL-EA-001",
+      "xml_id": "id-6d25d70f8fb040c49157ff3a06310336",
+      "allowed": true
+    },
+    {
+      "id": "REL-EA-002",
+      "xml_id": "id-11f790222d2245bea2306703cddf2ff4",
+      "allowed": true
+    },
+    {
+      "id": "REL-EA-003",
+      "xml_id": "id-eb1352f6c1674cf79c0e1b3721069026",
+      "allowed": true
+    },
+    {
+      "id": "REL-EA-004",
+      "xml_id": "id-88f9adec790149b388808a079c0359cd",
+      "allowed": true
+    },
+    {
+      "id": "REL-EA-005",
+      "xml_id": "id-1f87a1fa6fd04fdc8cbb9ee93ffd4a80",
+      "allowed": true
+    },
+    {
+      "id": "REL-EA-006",
+      "xml_id": "id-30e6423a5e514a4aa3c27a900f9883ac",
+      "allowed": true
+    },
+    {
+      "id": "REL-EA-007",
+      "xml_id": "id-aa1f8798c6d445afa7257eda1409b8e4",
+      "allowed": true
+    },
+    {
+      "id": "REL-EA-009",
+      "xml_id": "id-7f5e54a0f01944ec895d4ec34c98a82a",
+      "allowed": true
+    },
+    {
+      "id": "REL-EA-010",
+      "xml_id": "id-4ca85ed848604a768d10bcb4c49c6dcb",
+      "allowed": true
+    },
+    {
+      "id": "REL-CH-001",
+      "xml_id": "id-ef1b818e92d74468acbacd130704a317",
+      "allowed": true
+    },
+    {
+      "id": "REL-CH-002",
+      "xml_id": "id-acd0192154e244f29f842706375ec304",
+      "allowed": true
+    },
+    {
+      "id": "REL-CH-003",
+      "xml_id": "id-947630056c87404f86cae4d2e17d70e6",
+      "allowed": true
+    },
+    {
+      "id": "REL-CH-004",
+      "xml_id": "id-c70af291bf164ad5b5134bc3e449d657",
+      "allowed": true
+    },
+    {
+      "id": "REL-CH-005",
+      "xml_id": "id-c32944c85e6542a5aac06febf136f78b",
+      "allowed": true
+    },
+    {
+      "id": "REL-CH-006",
+      "xml_id": "id-d8d1e049abfa45ab899e01208adb881e",
+      "allowed": true
+    },
+    {
+      "id": "REL-CH-007",
+      "xml_id": "id-1131294700fb405ea25e939e4aff9719",
+      "allowed": true
+    },
+    {
+      "id": "REL-CH-008",
+      "xml_id": "id-4fe1c14b8a69406bacc4cddcb2bd8a30",
+      "allowed": true
+    },
+    {
+      "id": "REL-CH-009",
+      "xml_id": "id-325c707b10e0442891b26dd3f0def407",
+      "allowed": true
+    },
+    {
+      "id": "REL-CH-010",
+      "xml_id": "id-31358dad2f28415497ffae7c7dde83cf",
+      "allowed": true
+    },
+    {
+      "id": "REL-CH-011",
+      "xml_id": "id-9fc7a06f89f24be9b7e29263222419ce",
+      "allowed": true
+    },
+    {
+      "id": "REL-CH-012",
+      "xml_id": "id-c08f73dc279d4c43a53cb7e8720cae92",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-001",
+      "xml_id": "id-c978c60250a54bf5a8b705e8adcae2fa",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-002",
+      "xml_id": "id-d0a864ed31c74a5bac17923eb35f0982",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-003",
+      "xml_id": "id-784cfb73ee2441a8b9cb624546369d44",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-004",
+      "xml_id": "id-a3ffa0a5439f4b7aa5fb9492583dbd30",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-005",
+      "xml_id": "id-4d3a631d0a8b46899c5eda02c5da48b5",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-006",
+      "xml_id": "id-a87c75daf0b34d5899d7c7ad828cdecb",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-007",
+      "xml_id": "id-0761cd3437e34f9a83f75c0cf5861368",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-008",
+      "xml_id": "id-1882a36d53b34ec4950782da5c0e54bb",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-009",
+      "xml_id": "id-75b8dac5f8ad450e86b3e24627d6ba7b",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-010",
+      "xml_id": "id-1135049fed354eeb947b85acfb38b699",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-011",
+      "xml_id": "id-0c17a1b817fa4e39b43caffe7d5b9f1e",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-012",
+      "xml_id": "id-c456418c18af4b1ca09338d585b62ba9",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-013",
+      "xml_id": "id-85d12429890945cc8d21e24e6bc64135",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-014",
+      "xml_id": "id-1a3cf1458cf34deea69efdc89976bf5d",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-015",
+      "xml_id": "id-fe545253347a45218dc6fd4cde913c03",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-016",
+      "xml_id": "id-99de0d3b32cf4d3e9d4165b128fa329d",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-017",
+      "xml_id": "id-be2707f8c89f48e8a166ca9f95ab59c4",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-018",
+      "xml_id": "id-ddb352ad51f1495ca728cfe549b1f62c",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-019",
+      "xml_id": "id-38b4002c484f484b8502bc538f4990a4",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-020",
+      "xml_id": "id-dd22c502ec894aaabad62d40701e9d99",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-021",
+      "xml_id": "id-b2d37b56b5e04559b4c98f57139d6883",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-022",
+      "xml_id": "id-fa0b9c1a4cc148d9a0d7a488e1b07836",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-023",
+      "xml_id": "id-155ee5659cf04f6cb8591dee33ca83ab",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-024",
+      "xml_id": "id-d0f5ca738ad44e0cb356210f49e4683b",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-025",
+      "xml_id": "id-8b601485c7f144bc8e148d865a248edd",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-026",
+      "xml_id": "id-481f7e9066334ef2a1fd0019999968d9",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-027",
+      "xml_id": "id-3e7bda45320d40c588289039ed1500a4",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-028",
+      "xml_id": "id-d9e41a595bfe45a1bc93897535e82bcb",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-029",
+      "xml_id": "id-2a266c134198438095378f5b32eac0ba",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-030",
+      "xml_id": "id-ee3ccf52009f458490df848295cdf2f1",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-031",
+      "xml_id": "id-a1a01e5497fd4cb8a00f5864b1bf3bcb",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-032",
+      "xml_id": "id-28042cad705b4a7886f660ce173f74ab",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-033",
+      "xml_id": "id-b6a8edc88438445398cb1a9e29c91500",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-034",
+      "xml_id": "id-25ac658cd4184cb084a08b624aeb7888",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-035",
+      "xml_id": "id-06f489cd42b64b899c62510aa13b0296",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-036",
+      "xml_id": "id-553f1cfc3d8e41818a25f0996f098cff",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-037",
+      "xml_id": "id-195b77404e2e44fe8d8c0dd1f3e0d716",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-038",
+      "xml_id": "id-d1a025fbc2254bf1b629a6afe04e552a",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-039",
+      "xml_id": "id-196b2c27e8b1428e950e482eb993a984",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-040",
+      "xml_id": "id-4db25ba9eddc4775818a5fa389cd4e25",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-041",
+      "xml_id": "id-bf31874a353f48f786ad6eda5c080e63",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-042",
+      "xml_id": "id-627a7139fb9c43da8e4d77541e9ea38c",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-043",
+      "xml_id": "id-26256eb918c8444184447da5e1b1a5dd",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-044",
+      "xml_id": "id-7acf2c3ede6d43ab849bab5e8acacb79",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-045",
+      "xml_id": "id-7c450a71a3064ff1a04dae1dfc188a59",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-046",
+      "xml_id": "id-a6731009b46b4466a10eff015a5a9142",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-047",
+      "xml_id": "id-42383d41b6cf4bec893270886d1731fe",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-048",
+      "xml_id": "id-daf9b9e7e56947c696fb6cfff793a4f8",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-049",
+      "xml_id": "id-af583d85a84f4b7db6bab286c65c417a",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-050",
+      "xml_id": "id-a2f49770434544e789261974d013e2eb",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-051",
+      "xml_id": "id-53b5024355a44d65acbffc95b41dbb66",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-052",
+      "xml_id": "id-df027d040f0a40559bf34c062b2e53f3",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-053",
+      "xml_id": "id-dad36cfca270461db20f55acfd4e89df",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-054",
+      "xml_id": "id-8bc7bfeccafc4348a5b619750bc4fe32",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-055",
+      "xml_id": "id-dcac87659cb9422b8583557962ce2033",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-056",
+      "xml_id": "id-4fa0fce63a384b6f9350ce50b021e6e1",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-057",
+      "xml_id": "id-7d3616c1eb704695a3bd28d161ac9cf8",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-058",
+      "xml_id": "id-db5f59c10a7e4b67ab69cde18295cee0",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-059",
+      "xml_id": "id-d996e729ff354ee1bfb0a41c22054c43",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-060",
+      "xml_id": "id-6c2ebc1fa85748408a9fcd57eb97fdb4",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-061",
+      "xml_id": "id-bbb67f5286d94ecf84961c6b97921865",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-062",
+      "xml_id": "id-dacc74560afb4aaabff4f53a248a34ce",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-063",
+      "xml_id": "id-6a384ebee1934baeaa44961d6e00e1ea",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-064",
+      "xml_id": "id-b867c206d75f4697aec0e314ee7d60b8",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-065",
+      "xml_id": "id-48f499f1567c4678a1285b90cd6a08e2",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-066",
+      "xml_id": "id-1c1db3935396497886270c5acb6cb9cb",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-067",
+      "xml_id": "id-48fde7dead09415f8a6d055e81300213",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-068",
+      "xml_id": "id-7b472fe86416437c920f271a000da787",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-069",
+      "xml_id": "id-0e372b2667b9412aa25ac4ab350d0cc3",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-070",
+      "xml_id": "id-13eba701535943fc9df28190e04ce5bd",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-071",
+      "xml_id": "id-1518b0185bc44fdab7ae98f2a08b301b",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-072",
+      "xml_id": "id-828bc6a1002547c983ccd9f1c09ad4f7",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-073",
+      "xml_id": "id-ead9190952e449c29c99dd5689bcde8c",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-074",
+      "xml_id": "id-3c29c13183204d47bc583aee4f3a779c",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-075",
+      "xml_id": "id-a0cacc09ae0c414ebf317afbd69043bb",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-076",
+      "xml_id": "id-cb74e2262670454985a9f442da15daa2",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-077",
+      "xml_id": "id-25b05e6a156b4a2da7bf43a5b1d3028d",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-078",
+      "xml_id": "id-d359014a5e1140d5ae8be056d19fa961",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-079",
+      "xml_id": "id-7ba7547ea45c4edea038cccb041d2a34",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-080",
+      "xml_id": "id-eb504faac3ec44ee81c8a72d3ca98d5c",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-001",
+      "xml_id": "id-4610134a8b3242349e5476fd3dcf8bf3",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-002",
+      "xml_id": "id-0b04e27e8c7d41bba93e6d0716c0cf2f",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-003",
+      "xml_id": "id-897c3071440848fe86ddea35406b9bc3",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-004",
+      "xml_id": "id-584a1d9a50524c9d9f0d6194bbf4e0bd",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-005",
+      "xml_id": "id-6781f3b9a30243acb9806ba543c9d2f1",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-006",
+      "xml_id": "id-c6e47b0fe1544bb89b80c0da0a0a3f20",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-007",
+      "xml_id": "id-91d0d89436b24c4c94b1dc2b39733380",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-008",
+      "xml_id": "id-b4ee25acbe1d46d197c54ba38a27e08c",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-009",
+      "xml_id": "id-c96e7faea91e4b168441ab3c2942c311",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-010",
+      "xml_id": "id-9f7de5fe919b4671aade89ddb9b8f7ff",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-011",
+      "xml_id": "id-ddaae7651cec4523bb64894a6d957376",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-012",
+      "xml_id": "id-d9a9d7e457c5407c9772217e76de0bc9",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-013",
+      "xml_id": "id-5a7f89aa36034ffeb9fadfd869258329",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-014",
+      "xml_id": "id-527ff34c2dd544c2827ffd26e32dac78",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-015",
+      "xml_id": "id-64b383d9e0d14be8a15e66aa05d53ff9",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-016",
+      "xml_id": "id-fdd651d219f64227aabbf89de135def9",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-017",
+      "xml_id": "id-7dac8ce06a734580ac5c2b7dc09e86f6",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-018",
+      "xml_id": "id-127b7b5214634f6387c542e8e245e4e6",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-019",
+      "xml_id": "id-f13d8ba2b37141c0b7a2216f48dc373f",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-020",
+      "xml_id": "id-3831559da0c34170ae2ea6a2f1f14d42",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-021",
+      "xml_id": "id-e937ce5d61dd4b91b17e6d058bb2f702",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-022",
+      "xml_id": "id-8eec48c54a464ca6bfd0738f9753fd5a",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-023",
+      "xml_id": "id-5f6abf023e6e4799a3dc55f6dbd9c6a1",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-024",
+      "xml_id": "id-b243ad1b66384ee9ad04f6d08526c95b",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-025",
+      "xml_id": "id-75e5ad74b5134963b552de9e57730a96",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-026",
+      "xml_id": "id-da2646a669b940debf382d9e5155b758",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-027",
+      "xml_id": "id-c794208c9bc749548ca3c85c204bf90e",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-028",
+      "xml_id": "id-f6b8d7c4c7424cbe96241326eabf6fc7",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-029",
+      "xml_id": "id-f297f17f881c44bc974d2f72a03b8b9c",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-030",
+      "xml_id": "id-c427f8e2959544a49b8b5cbbb4abd58d",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-031",
+      "xml_id": "id-bdd58bcfac8246579e70cd5745e2e2f0",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-032",
+      "xml_id": "id-a2f75e7187c14c0fb73251693969d280",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-033",
+      "xml_id": "id-2a381b49754844d6986bbebb387d380e",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-034",
+      "xml_id": "id-1e48a572c82049dca8a28cc488c8ff5f",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-035",
+      "xml_id": "id-3f0653660ede4bd7a2636d10a5ed04b1",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-036",
+      "xml_id": "id-9acbb5e4473c49a2aef0e10480a21f1a",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-037",
+      "xml_id": "id-274ce798712c44749263f39c9ab0f09d",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-038",
+      "xml_id": "id-90a79aa683104820adf8be7989ec3e3e",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-039",
+      "xml_id": "id-6bcc9bd5b3f5452387dd3ceb5c29a34d",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-040",
+      "xml_id": "id-56ef02de6edd4f4ebe5b172c2007d09d",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-041",
+      "xml_id": "id-1e5fd77aa418404b8dddbb967d6cde5a",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-042",
+      "xml_id": "id-08171c44b18b46a4985af9c535e4d001",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-043",
+      "xml_id": "id-ef5f7f2bc7e3414aacfcc0f105b87f08",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-044",
+      "xml_id": "id-103b33e30a474576a1fdba49aa09b01a",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-045",
+      "xml_id": "id-f4f73931d9054176b76f8ea5d92b7d46",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-046",
+      "xml_id": "id-62756fe875b347e7b152eb8fee5bc6f9",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-047",
+      "xml_id": "id-948c0ee6112d45eba5351a7522c0da4c",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-048",
+      "xml_id": "id-e5fdbb963e214e919a5c9cbe899107bb",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-049",
+      "xml_id": "id-c39a8ccfb5fd414490a43eb176856930",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-050",
+      "xml_id": "id-20a6e8e27b484000a1af7a8edff45af1",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-051",
+      "xml_id": "id-8992df48ad2b4f7cb2d2133362306ec7",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-052",
+      "xml_id": "id-e7ae5baa7cee4396a3b393be937d794b",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-053",
+      "xml_id": "id-89d07358f364401c8f294a6498f9f2b6",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-054",
+      "xml_id": "id-0de03f209d8d4591bd3982ae9e0fd2b6",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-055",
+      "xml_id": "id-f2214196beb244e79a5073ed5ada67bf",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-056",
+      "xml_id": "id-28da98f2b3b048de89d1173fc6004f1e",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-057",
+      "xml_id": "id-cbe057d6b50845c3a2cffe2c357a7f04",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-058",
+      "xml_id": "id-046c11d0ed5f498e84747fe4e87dede0",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-059",
+      "xml_id": "id-af0d0a92b6da4e4b844eb3df64d81973",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-060",
+      "xml_id": "id-2e4f3e417f3940c181bf537683f48524",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-061",
+      "xml_id": "id-c24b3eaccfba41ed8ce239a96390fdf8",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-062",
+      "xml_id": "id-9b1afed82258438d9b9840058207ef65",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-063",
+      "xml_id": "id-34adcabbcd4d45cb8c698c4f96ac6700",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-064",
+      "xml_id": "id-4d9a6eac4bd24601b6574b8a624c1a37",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-065",
+      "xml_id": "id-0da00b8153d148bda7cd04678cacbf24",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-066",
+      "xml_id": "id-0046c8512d3c40ff9b46206055488bc5",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-067",
+      "xml_id": "id-546f82b304f64b6783b9a0fe7a526f44",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-068",
+      "xml_id": "id-47eb6c2d707244da984249742aee3e9c",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-069",
+      "xml_id": "id-b2c408d0f24748ca8fa1252fbec21899",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-070",
+      "xml_id": "id-06ae6e74766b457ebf8be57d0865b476",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-071",
+      "xml_id": "id-ba318ab3cab04ebebdc993865920bb2a",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-072",
+      "xml_id": "id-5712a2e997f841b3805daa0a9d58fbf2",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-073",
+      "xml_id": "id-de35c8a72a7b4f67b3780eea831d44c1",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-074",
+      "xml_id": "id-bf875953a08f440d84a955237ecc1c8c",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-075",
+      "xml_id": "id-13c9cc6af3c3445da9fef5997312adac",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-076",
+      "xml_id": "id-41c17cf1475b4f59ab10a739eb8c0db7",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-077",
+      "xml_id": "id-079796583a644bfa8b088c8f499ef892",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-078",
+      "xml_id": "id-9212e5f7f5cb452f8797d3bc3d231699",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-079",
+      "xml_id": "id-b7eb2eeb123f41cb80cf2dba0d62daa6",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-080",
+      "xml_id": "id-1c87efe014e34888bb221a1bb3f0c5fa",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-081",
+      "xml_id": "id-6d63b0bb5d0d473eadbb252d50245219",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-082",
+      "xml_id": "id-417acbde13ab494da6429b3c83735432",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-083",
+      "xml_id": "id-a2a304e492dd49b29c2ed65dfbec5747",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-084",
+      "xml_id": "id-bfd1e30bf50f47929576ce34200e3209",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-085",
+      "xml_id": "id-1dbb9f9b49a44dc9a8003ec928c6c764",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-086",
+      "xml_id": "id-07a51e327edb4548aff19d5e264d5639",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-087",
+      "xml_id": "id-f72e50a0894b46b8b5fea3b31452fbbe",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-088",
+      "xml_id": "id-e9cec91c800c438fa969b7b0696e35d9",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-089",
+      "xml_id": "id-4a010ce3befa4e12aede55533818a6db",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-090",
+      "xml_id": "id-326f259d5b7141ddaffc2cdd9214cced",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-091",
+      "xml_id": "id-0c1f048fce70458fa67fa94ec8950b7a",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-092",
+      "xml_id": "id-03a70e3cce91403cb5614a6bd6fed18a",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-093",
+      "xml_id": "id-f80d884fe2564d9f9159d3258a554064",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-094",
+      "xml_id": "id-0ca0a6a1ba954d84adeccd084894c9e4",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-095",
+      "xml_id": "id-b1b87a04a6cd4203b834534301c01227",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-096",
+      "xml_id": "id-ff2d296dbc7d42c191db76979c045a41",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-097",
+      "xml_id": "id-808c4a1b29b045409ec85b1f0dd6396e",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-098",
+      "xml_id": "id-014634ab92f34448b6d947db9ff324ef",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-099",
+      "xml_id": "id-7a0b3da0e9664a3db51eb52382648c9a",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-100",
+      "xml_id": "id-c081bf5da2ae4b8d8c92be1c9c8a558d",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-101",
+      "xml_id": "id-5eb40c8ae1ca435ebc976e64c3bcacf6",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-102",
+      "xml_id": "id-9136acc78a084b8f95cd9f5649c6484b",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-103",
+      "xml_id": "id-648538e4350c493a8475021587b5ec97",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-104",
+      "xml_id": "id-21302f7a4520446cbc56051068c99254",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-105",
+      "xml_id": "id-f10aee80e83245cd9f0a6b1a5b0efad6",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-106",
+      "xml_id": "id-5a4db136eb6e44ae93f5409202174c98",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-107",
+      "xml_id": "id-638883877c4244c4b4fb2d56ce78bf81",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-108",
+      "xml_id": "id-47cd809ac72d45caaff75c52278f9e11",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-109",
+      "xml_id": "id-d0577ba96b9b45578f6e5f3fb6b726ea",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-110",
+      "xml_id": "id-8724e7749f4b4852adbe47d38d3fe3dc",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-111",
+      "xml_id": "id-d28c4ba41e2a455b8e4763b664f4b394",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-112",
+      "xml_id": "id-a856bc86bcbe4c5a80863143adce0e19",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-113",
+      "xml_id": "id-4a40353ab541465aa7f04e7d30f95fbf",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-114",
+      "xml_id": "id-ade3bdd968e64ebba7a04a39df0a28e3",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-115",
+      "xml_id": "id-6ebe6306db4b42b7ad4c02643e7a0352",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-116",
+      "xml_id": "id-dbad6c1b4eb24f5f85982fa7b48e8042",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-117",
+      "xml_id": "id-46a47c3826bf416287dfc3a7718e3d6e",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-118",
+      "xml_id": "id-16df6174bcd24c9497a7b8228cebf3d4",
+      "allowed": true
+    }
+  ],
+  "exports": [
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\.runtime\\task004-f3f4a3e1200749e8a122871f051a9907\\EA-03.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\.runtime\\task004-f3f4a3e1200749e8a122871f051a9907\\EA-03.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\.runtime\\task004-f3f4a3e1200749e8a122871f051a9907\\EA-03.1.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\.runtime\\task004-f3f4a3e1200749e8a122871f051a9907\\EA-03.1.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\.runtime\\task004-f3f4a3e1200749e8a122871f051a9907\\EA-03.2a.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\.runtime\\task004-f3f4a3e1200749e8a122871f051a9907\\EA-03.2a.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\.runtime\\task004-f3f4a3e1200749e8a122871f051a9907\\EA-03.2b.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\.runtime\\task004-f3f4a3e1200749e8a122871f051a9907\\EA-03.2b.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\.runtime\\task004-f3f4a3e1200749e8a122871f051a9907\\EA-03.2c.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\.runtime\\task004-f3f4a3e1200749e8a122871f051a9907\\EA-03.2c.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\.runtime\\task004-f3f4a3e1200749e8a122871f051a9907\\EA-03.3a.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\.runtime\\task004-f3f4a3e1200749e8a122871f051a9907\\EA-03.3a.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\.runtime\\task004-f3f4a3e1200749e8a122871f051a9907\\EA-03.3b.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\.runtime\\task004-f3f4a3e1200749e8a122871f051a9907\\EA-03.3b.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\.runtime\\task004-f3f4a3e1200749e8a122871f051a9907\\EA-03.3c.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\.runtime\\task004-f3f4a3e1200749e8a122871f051a9907\\EA-03.3c.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\.runtime\\task004-f3f4a3e1200749e8a122871f051a9907\\EA-03.4.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\.runtime\\task004-f3f4a3e1200749e8a122871f051a9907\\EA-03.4.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\.runtime\\task004-f3f4a3e1200749e8a122871f051a9907\\EA-03.5.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\.runtime\\task004-f3f4a3e1200749e8a122871f051a9907\\EA-03.5.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\.runtime\\task004-f3f4a3e1200749e8a122871f051a9907\\EA-03.6.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\.runtime\\task004-f3f4a3e1200749e8a122871f051a9907\\EA-03.6.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\.runtime\\task004-f3f4a3e1200749e8a122871f051a9907\\EA-03.7.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\.runtime\\task004-f3f4a3e1200749e8a122871f051a9907\\EA-03.7.svg"
+  ],
+  "loaded": true,
+  "saved": true,
+  "reloaded": true,
+  "archiVersion": "5.10.0.202608252016",
+  "jArchiVersion": "1.12.0.local",
+  "model_sha256": "a62d42b0214b4f114a00dd4b37d6c7074901cd8a4c33d0461461c00d0af0eaee"
+}

@@ -1,0 +1,10 @@
+﻿theme_id,name,driver_id,assessment_id,goal_id,course_id,outcome_id,source_ids,premise_claim_ids
+01,Технологическая независимость,MOT-D-01,MOT-A-01,MOT-G-01,MOT-C-01,MOT-O-01,S-004;S-043;S-018,F-057;F-059;F-038
+02,Клиентская эффективность,MOT-D-02,MOT-A-02,MOT-G-02,MOT-C-02,MOT-O-02,S-043;S-044,F-059;F-073;F-074
+03,Коммерциализация,MOT-D-03,MOT-A-03,MOT-G-03,MOT-C-03,MOT-O-03,S-004;S-006;S-057,F-060;F-071;F-014
+04,Надёжность,MOT-D-04,MOT-A-04,MOT-G-04,MOT-C-04,MOT-O-04,S-043;S-057,F-063;F-082
+05,Безопасность,MOT-D-05,MOT-A-05,MOT-G-05,MOT-C-05,MOT-O-05,S-032;S-045;S-057,F-066;F-035;F-072
+06,Искусственный интеллект,MOT-D-06,MOT-A-06,MOT-G-06,MOT-C-06,MOT-O-06,S-043;S-044;S-057,F-068;F-070;F-059
+07,Open source и сообщество,MOT-D-07,MOT-A-07,MOT-G-07,MOT-C-07,MOT-O-07,S-043;S-045;S-025,F-058;F-067;F-066;F-030
+08,Партнёрская экосистема,MOT-D-08,MOT-A-08,MOT-G-08,MOT-C-08,MOT-O-08,S-044;S-057;S-006,F-061;F-062;F-014;F-056
+09,Компетенции,MOT-D-09,MOT-A-09,MOT-G-09,MOT-C-09,MOT-O-09,S-028;S-029;S-045,F-032;F-066

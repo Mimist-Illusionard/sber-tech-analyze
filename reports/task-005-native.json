@@ -1,0 +1,3800 @@
+{
+  "status": "PASS",
+  "mapping": [
+    {
+      "id": "ORG-001",
+      "xml_id": "id-6f428d6f0017403b9ff1e73f1b84d8ee",
+      "type": "BusinessActor",
+      "name": "Управление ТехноХаб",
+      "status": "F",
+      "created": false
+    },
+    {
+      "id": "ORG-002",
+      "xml_id": "id-99a3a51b5d08487bbcd1a33493a01651",
+      "type": "BusinessActor",
+      "name": "Центр архитектуры платформы",
+      "status": "F",
+      "created": false
+    },
+    {
+      "id": "ORG-003",
+      "xml_id": "id-75efff64a9a141879f743beed4d6b253",
+      "type": "BusinessActor",
+      "name": "Операционный департамент",
+      "status": "F",
+      "created": false
+    },
+    {
+      "id": "ORG-004",
+      "xml_id": "id-428eadeb418c4c1f8f527788f770c2de",
+      "type": "BusinessActor",
+      "name": "Направление GitVerse",
+      "status": "F",
+      "created": false
+    },
+    {
+      "id": "ORG-005",
+      "xml_id": "id-f9c77bbb20c2478bab74597c662b0430",
+      "type": "BusinessActor",
+      "name": "Дивизион интеграционных сервисов",
+      "status": "F",
+      "created": false
+    },
+    {
+      "id": "ORG-006",
+      "xml_id": "id-1fb38b626bfa4798b9db12d1dae011fa",
+      "type": "BusinessActor",
+      "name": "Дивизион базы данных платформы",
+      "status": "F",
+      "created": false
+    },
+    {
+      "id": "ORG-007",
+      "xml_id": "id-5c0e25950a544a3aaa5dc0792bdd6d19",
+      "type": "BusinessActor",
+      "name": "Управление внедрения и сопровождения",
+      "status": "F",
+      "created": false
+    },
+    {
+      "id": "ORG-008",
+      "xml_id": "id-53392d3fa91e4e1f857f919417fb829c",
+      "type": "BusinessActor",
+      "name": "Управление разработки системного ПО",
+      "status": "F",
+      "created": false
+    },
+    {
+      "id": "ORG-009",
+      "xml_id": "id-946cd69aae18461aa70628d9f2a12e2d",
+      "type": "BusinessActor",
+      "name": "Дивизион визуальных средств разработки",
+      "status": "F",
+      "created": false
+    },
+    {
+      "id": "ORG-010",
+      "xml_id": "id-2bec0376a8af491c8738aaf2d610add7",
+      "type": "BusinessActor",
+      "name": "Управление сервисов безопасности",
+      "status": "F",
+      "created": false
+    },
+    {
+      "id": "ORG-011",
+      "xml_id": "id-77bc15506f0e40598932d8eb97699ede",
+      "type": "BusinessActor",
+      "name": "Управление обеспечения надёжности платформы",
+      "status": "F",
+      "created": false
+    },
+    {
+      "id": "ORG-012",
+      "xml_id": "id-ce421b7653814395bdc3b7cc68db1fc7",
+      "type": "BusinessActor",
+      "name": "Дивизион инструментов телеметрии и управления платформы",
+      "status": "F",
+      "created": false
+    },
+    {
+      "id": "ORG-013",
+      "xml_id": "id-bb1c48bd9cc141e58efc830c9cc17d3d",
+      "type": "BusinessActor",
+      "name": "Коммерческое управление",
+      "status": "F",
+      "created": false
+    },
+    {
+      "id": "ORG-014",
+      "xml_id": "id-2e2242e960de46ab982a34018724b3f2",
+      "type": "BusinessActor",
+      "name": "Управление развития продукта",
+      "status": "F",
+      "created": false
+    },
+    {
+      "id": "ORG-015",
+      "xml_id": "id-f52b1929231d45be881e4f1411fd13f8",
+      "type": "BusinessActor",
+      "name": "Центр разработки и развития СУБД Pangolin",
+      "status": "F",
+      "created": false
+    },
+    {
+      "id": "ORG-016",
+      "xml_id": "id-e8feaa06e8cb452aa96fcf6901246a93",
+      "type": "BusinessActor",
+      "name": "Продуктовые команды Pangolin",
+      "status": "F",
+      "created": false
+    },
+    {
+      "id": "ORG-017",
+      "xml_id": "id-2bb97e6f4d99483c830d36c2aa2092e2",
+      "type": "BusinessActor",
+      "name": "Лаборатория проверки ПО",
+      "status": "F",
+      "created": false
+    },
+    {
+      "id": "ORG-018",
+      "xml_id": "id-16dcbf7bba5d4e6a869b29025d363121",
+      "type": "BusinessActor",
+      "name": "Команда кибербезопасности",
+      "status": "F",
+      "created": false
+    },
+    {
+      "id": "ORG-019",
+      "xml_id": "id-9093fff90b9d43328fd5e1c6457c3a70",
+      "type": "BusinessActor",
+      "name": "Open Source Program Office (OSPO)",
+      "status": "F",
+      "created": false
+    },
+    {
+      "id": "ORG-020",
+      "xml_id": "id-bd989f24f91d410eb669bb8b7569ae6a",
+      "type": "BusinessActor",
+      "name": "ИИ-хаб",
+      "status": "F",
+      "created": false
+    },
+    {
+      "id": "ORG-022",
+      "xml_id": "id-72a2c3a45ec040a9980662d170b32278",
+      "type": "BusinessActor",
+      "name": "Команда разработки в трайбе Synapse",
+      "status": "F",
+      "created": false
+    },
+    {
+      "id": "OROLE-001",
+      "xml_id": "id-29f29e006acb4976bfdefef3f1c5db9e",
+      "type": "BusinessRole",
+      "name": "Генеральный директор",
+      "status": "F",
+      "created": false
+    },
+    {
+      "id": "OROLE-002",
+      "xml_id": "id-6574a5899d5740b8a128f41f440ad243",
+      "type": "BusinessRole",
+      "name": "Заместитель генерального директора, директор производства Platform V",
+      "status": "F",
+      "created": false
+    },
+    {
+      "id": "OROLE-003",
+      "xml_id": "id-da12b9e036d844feba8ff539f4ea40a2",
+      "type": "BusinessRole",
+      "name": "Директор управления ТехноХаб",
+      "status": "F",
+      "created": false
+    },
+    {
+      "id": "OROLE-004",
+      "xml_id": "id-eeded687eca444a290b9f20444da8d02",
+      "type": "BusinessRole",
+      "name": "Директор по развитию Platform V",
+      "status": "F",
+      "created": false
+    },
+    {
+      "id": "OROLE-005",
+      "xml_id": "id-689b241922ac469e8713374bb4489e16",
+      "type": "BusinessRole",
+      "name": "Директор центра архитектуры платформы",
+      "status": "F",
+      "created": false
+    },
+    {
+      "id": "OROLE-006",
+      "xml_id": "id-43fb5ad44d394cfebc69c072e4cfe918",
+      "type": "BusinessRole",
+      "name": "Директор по кибербезопасности",
+      "status": "F",
+      "created": false
+    },
+    {
+      "id": "OROLE-007",
+      "xml_id": "id-18fb5cc6b36642e9b8f0d8743508d343",
+      "type": "BusinessRole",
+      "name": "Управляющий директор, лидер направления GitVerse",
+      "status": "F",
+      "created": false
+    },
+    {
+      "id": "OROLE-008",
+      "xml_id": "id-fb6debd83ce7434caa3764550efc3079",
+      "type": "BusinessRole",
+      "name": "Исполнительный директор, CTO",
+      "status": "F",
+      "created": false
+    },
+    {
+      "id": "OROLE-009",
+      "xml_id": "id-9d7dc1385d6d46abb8163ad01201d731",
+      "type": "BusinessRole",
+      "name": "Старший бизнес-партнёр по развитию команд",
+      "status": "F",
+      "created": false
+    },
+    {
+      "id": "OROLE-010",
+      "xml_id": "id-8e6e8464f5054e55bc5bf3c606facc09",
+      "type": "BusinessRole",
+      "name": "Управляющий директор (зона ответственности не раскрыта)",
+      "status": "F",
+      "created": false
+    },
+    {
+      "id": "OROLE-011",
+      "xml_id": "id-b8fa79ed288641a0aabcba615e1fe6f8",
+      "type": "BusinessRole",
+      "name": "Заместитель генерального директора, директор операционного департамента",
+      "status": "F",
+      "created": false
+    },
+    {
+      "id": "OROLE-012",
+      "xml_id": "id-3e5b79fafe6f47c08d718540c5839518",
+      "type": "BusinessRole",
+      "name": "Директор: Дивизион интеграционных сервисов",
+      "status": "F",
+      "created": false
+    },
+    {
+      "id": "OROLE-013",
+      "xml_id": "id-23230b8e10af43589d94b0df5166b5b3",
+      "type": "BusinessRole",
+      "name": "Директор: Дивизион базы данных платформы",
+      "status": "F",
+      "created": false
+    },
+    {
+      "id": "OROLE-014",
+      "xml_id": "id-1692e3803aa644539ba95b770d93592c",
+      "type": "BusinessRole",
+      "name": "Директор: Управление внедрения и сопровождения",
+      "status": "F",
+      "created": false
+    },
+    {
+      "id": "OROLE-015",
+      "xml_id": "id-dadce7944ef94dd7b933f21fc978992d",
+      "type": "BusinessRole",
+      "name": "Директор: Управление разработки системного ПО",
+      "status": "F",
+      "created": false
+    },
+    {
+      "id": "OROLE-016",
+      "xml_id": "id-fc6da47c2a9345898b976e4dc9f19ce8",
+      "type": "BusinessRole",
+      "name": "Директор: Дивизион визуальных средств разработки",
+      "status": "F",
+      "created": false
+    },
+    {
+      "id": "OROLE-017",
+      "xml_id": "id-428886a044134b9fb27b7dde5c4aa42c",
+      "type": "BusinessRole",
+      "name": "Директор: Управление сервисов безопасности",
+      "status": "F",
+      "created": false
+    },
+    {
+      "id": "OROLE-018",
+      "xml_id": "id-93023a52ce2f46509f09886f581dcf00",
+      "type": "BusinessRole",
+      "name": "Директор: Управление обеспечения надёжности платформы",
+      "status": "F",
+      "created": false
+    },
+    {
+      "id": "OROLE-019",
+      "xml_id": "id-26ce7e1c9e4c4caface3722736e513b3",
+      "type": "BusinessRole",
+      "name": "Директор: Дивизион инструментов телеметрии и управления платформы",
+      "status": "F",
+      "created": false
+    },
+    {
+      "id": "OROLE-020",
+      "xml_id": "id-22c5c1015d2249388b9cf539406a04b5",
+      "type": "BusinessRole",
+      "name": "Директор коммерческого управления",
+      "status": "F",
+      "created": false
+    },
+    {
+      "id": "OROLE-022",
+      "xml_id": "id-5a3a5e36e72a4f6a9b3535fea3f40108",
+      "type": "BusinessRole",
+      "name": "Лидер центра разработки и развития СУБД Pangolin",
+      "status": "F",
+      "created": false
+    },
+    {
+      "id": "OROLE-023",
+      "xml_id": "id-266e43a243ef47e5b915dff5c969e925",
+      "type": "BusinessRole",
+      "name": "QA lead продуктовой команды Pangolin",
+      "status": "F",
+      "created": false
+    },
+    {
+      "id": "OROLE-024",
+      "xml_id": "id-1aaf58356bfb4b42afa8f14dc654e29d",
+      "type": "BusinessRole",
+      "name": "Руководитель команды разработки в трайбе Synapse",
+      "status": "F",
+      "created": false
+    },
+    {
+      "id": "OROLE-025",
+      "xml_id": "id-d4fab3ce1a934b639c7a40c89c2af608",
+      "type": "BusinessRole",
+      "name": "Управляющий директор (развитие, свидетельство 2026)",
+      "status": "F",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-001",
+      "xml_id": "id-c42e2eeef2524d65b892fcc32731eebd",
+      "type": "AssignmentRelationship",
+      "name": "Организационная роль",
+      "status": "I",
+      "source": "ENT-001",
+      "target": "OROLE-001",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-002",
+      "xml_id": "id-cf6c0af8a88e45e8ac305c967751e101",
+      "type": "AssociationRelationship",
+      "name": "Мотивационный аспект",
+      "status": "I",
+      "source": "OROLE-001",
+      "target": "ST-013",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-003",
+      "xml_id": "id-bf5b8e472d84413bbd97a5c3e81124ac",
+      "type": "AssignmentRelationship",
+      "name": "Организационная роль",
+      "status": "I",
+      "source": "ENT-001",
+      "target": "OROLE-002",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-004",
+      "xml_id": "id-192380e4dd8c4621b749c9a37d78ad77",
+      "type": "AssociationRelationship",
+      "name": "Мотивационный аспект",
+      "status": "I",
+      "source": "OROLE-002",
+      "target": "ST-014",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-005",
+      "xml_id": "id-ca4b849c75224738bc1c8b51cd016a24",
+      "type": "AssignmentRelationship",
+      "name": "Организационная роль",
+      "status": "I",
+      "source": "ENT-001",
+      "target": "OROLE-003",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-006",
+      "xml_id": "id-81de79b9f2664bdab1c4d8c2ce8363cd",
+      "type": "AssociationRelationship",
+      "name": "Мотивационный аспект",
+      "status": "I",
+      "source": "OROLE-003",
+      "target": "ST-016",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-007",
+      "xml_id": "id-27eb57f94ea64708826db8b724bb3c62",
+      "type": "AssociationRelationship",
+      "name": "Роль в подразделении",
+      "status": "F",
+      "source": "OROLE-003",
+      "target": "ORG-001",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-008",
+      "xml_id": "id-7ec4eedb93114cbe8d972c7920f35e27",
+      "type": "AssignmentRelationship",
+      "name": "Организационная роль",
+      "status": "I",
+      "source": "ENT-001",
+      "target": "OROLE-004",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-009",
+      "xml_id": "id-f4c1889189c04c0e9a64643373926086",
+      "type": "AssociationRelationship",
+      "name": "Мотивационный аспект",
+      "status": "I",
+      "source": "OROLE-004",
+      "target": "ST-015",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-010",
+      "xml_id": "id-07de3cb4da5e44ff8ae0314e5a63aa18",
+      "type": "AssignmentRelationship",
+      "name": "Организационная роль",
+      "status": "I",
+      "source": "ENT-001",
+      "target": "OROLE-005",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-011",
+      "xml_id": "id-caad604b3ccd4fefaab04d264e0f44a6",
+      "type": "AssociationRelationship",
+      "name": "Мотивационный аспект",
+      "status": "I",
+      "source": "OROLE-005",
+      "target": "ST-017",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-012",
+      "xml_id": "id-41e6bf3f17dc42b8a49e65ba158bc211",
+      "type": "AssociationRelationship",
+      "name": "Роль в подразделении",
+      "status": "F",
+      "source": "OROLE-005",
+      "target": "ORG-002",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-013",
+      "xml_id": "id-186c5ea7c60042d08c94e9e8a4223c5a",
+      "type": "AssignmentRelationship",
+      "name": "Организационная роль",
+      "status": "I",
+      "source": "ENT-001",
+      "target": "OROLE-006",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-014",
+      "xml_id": "id-dce658f4c5f34b03be42b17cdcdc5bef",
+      "type": "AssociationRelationship",
+      "name": "Мотивационный аспект",
+      "status": "I",
+      "source": "OROLE-006",
+      "target": "ST-018",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-015",
+      "xml_id": "id-a98d7d850f4f4564a741a589beb8a7b7",
+      "type": "AssignmentRelationship",
+      "name": "Организационная роль",
+      "status": "I",
+      "source": "ENT-001",
+      "target": "OROLE-007",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-016",
+      "xml_id": "id-9060f2fe1d42497eaab49fc999dbece3",
+      "type": "AssociationRelationship",
+      "name": "Мотивационный аспект",
+      "status": "I",
+      "source": "OROLE-007",
+      "target": "ST-019",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-017",
+      "xml_id": "id-e6615ae5707945f2a11d1cf5741df422",
+      "type": "AssociationRelationship",
+      "name": "Роль в подразделении",
+      "status": "F",
+      "source": "OROLE-007",
+      "target": "ORG-004",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-018",
+      "xml_id": "id-a6fdc78d1c244f82a01a78e1329ffe1c",
+      "type": "AssignmentRelationship",
+      "name": "Организационная роль",
+      "status": "I",
+      "source": "ENT-001",
+      "target": "OROLE-008",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-019",
+      "xml_id": "id-976cce18c7b2468d91df1b73984defec",
+      "type": "AssociationRelationship",
+      "name": "Мотивационный аспект",
+      "status": "I",
+      "source": "OROLE-008",
+      "target": "ST-020",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-020",
+      "xml_id": "id-7db33bcdd0534e118ffae329dfa9939a",
+      "type": "AssignmentRelationship",
+      "name": "Организационная роль",
+      "status": "I",
+      "source": "ENT-001",
+      "target": "OROLE-009",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-021",
+      "xml_id": "id-c7d40d1e35ba443c8eb8aa52717d8858",
+      "type": "AssociationRelationship",
+      "name": "Мотивационный аспект",
+      "status": "I",
+      "source": "OROLE-009",
+      "target": "ST-022",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-022",
+      "xml_id": "id-e91f5e4495f8427695a17af27f32e7c5",
+      "type": "AssignmentRelationship",
+      "name": "Организационная роль",
+      "status": "I",
+      "source": "ENT-001",
+      "target": "OROLE-010",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-023",
+      "xml_id": "id-4c23af1972494e808f81a3bcbb314680",
+      "type": "AssignmentRelationship",
+      "name": "Организационная роль",
+      "status": "I",
+      "source": "ENT-001",
+      "target": "OROLE-011",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-024",
+      "xml_id": "id-af7d4ebb92c446519a8e4ddef749f8b2",
+      "type": "AssociationRelationship",
+      "name": "Мотивационный аспект",
+      "status": "I",
+      "source": "OROLE-011",
+      "target": "ST-021",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-025",
+      "xml_id": "id-88ec8aa82a2243b0afb53f9fa0d5b841",
+      "type": "AssociationRelationship",
+      "name": "Роль в подразделении",
+      "status": "F",
+      "source": "OROLE-011",
+      "target": "ORG-003",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-026",
+      "xml_id": "id-5ad8f25293364c898e46c89888711ce1",
+      "type": "AssignmentRelationship",
+      "name": "Организационная роль",
+      "status": "I",
+      "source": "ENT-001",
+      "target": "OROLE-012",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-027",
+      "xml_id": "id-b661b9297b1247c0ad6ed75854045ce4",
+      "type": "AssociationRelationship",
+      "name": "Роль в подразделении",
+      "status": "F",
+      "source": "OROLE-012",
+      "target": "ORG-005",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-028",
+      "xml_id": "id-1f729af2efd149e5a22dad7702f26854",
+      "type": "AssignmentRelationship",
+      "name": "Организационная роль",
+      "status": "I",
+      "source": "ENT-001",
+      "target": "OROLE-013",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-029",
+      "xml_id": "id-cf04ea7db5404bd0b0b7616f40dfedb9",
+      "type": "AssociationRelationship",
+      "name": "Роль в подразделении",
+      "status": "F",
+      "source": "OROLE-013",
+      "target": "ORG-006",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-030",
+      "xml_id": "id-114a90d824634613b90bee5da612b6c3",
+      "type": "AssignmentRelationship",
+      "name": "Организационная роль",
+      "status": "I",
+      "source": "ENT-001",
+      "target": "OROLE-014",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-031",
+      "xml_id": "id-8901821507254a7ab0d2baa3bc9fe295",
+      "type": "AssociationRelationship",
+      "name": "Роль в подразделении",
+      "status": "F",
+      "source": "OROLE-014",
+      "target": "ORG-007",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-032",
+      "xml_id": "id-bcec8f5f0b8945e09e1e5347f8f99213",
+      "type": "AssignmentRelationship",
+      "name": "Организационная роль",
+      "status": "I",
+      "source": "ENT-001",
+      "target": "OROLE-015",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-033",
+      "xml_id": "id-d97c89a8c39b401797b151a71d7c802c",
+      "type": "AssociationRelationship",
+      "name": "Роль в подразделении",
+      "status": "F",
+      "source": "OROLE-015",
+      "target": "ORG-008",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-034",
+      "xml_id": "id-8f645f5b0b4e4cb9a8f6600d38574cfa",
+      "type": "AssignmentRelationship",
+      "name": "Организационная роль",
+      "status": "I",
+      "source": "ENT-001",
+      "target": "OROLE-016",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-035",
+      "xml_id": "id-2ad0d3527e094637afbbf7f8811e1880",
+      "type": "AssociationRelationship",
+      "name": "Роль в подразделении",
+      "status": "F",
+      "source": "OROLE-016",
+      "target": "ORG-009",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-036",
+      "xml_id": "id-7d14cadc2d6e4aef8da38d596eab201f",
+      "type": "AssignmentRelationship",
+      "name": "Организационная роль",
+      "status": "I",
+      "source": "ENT-001",
+      "target": "OROLE-017",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-037",
+      "xml_id": "id-64099fb5d9fd4924a3c917cacf229653",
+      "type": "AssociationRelationship",
+      "name": "Роль в подразделении",
+      "status": "F",
+      "source": "OROLE-017",
+      "target": "ORG-010",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-038",
+      "xml_id": "id-20553c34351f489aa1a84ac9ba9734ac",
+      "type": "AssignmentRelationship",
+      "name": "Организационная роль",
+      "status": "I",
+      "source": "ENT-001",
+      "target": "OROLE-018",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-039",
+      "xml_id": "id-190ef364eff443478a516fd47a9c1964",
+      "type": "AssociationRelationship",
+      "name": "Роль в подразделении",
+      "status": "F",
+      "source": "OROLE-018",
+      "target": "ORG-011",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-040",
+      "xml_id": "id-c18e7312b3be4ceba56cc4c22aca41fd",
+      "type": "AssignmentRelationship",
+      "name": "Организационная роль",
+      "status": "I",
+      "source": "ENT-001",
+      "target": "OROLE-019",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-041",
+      "xml_id": "id-ffcb9e6ba83f43879e9a9b5b06d9cc39",
+      "type": "AssociationRelationship",
+      "name": "Роль в подразделении",
+      "status": "F",
+      "source": "OROLE-019",
+      "target": "ORG-012",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-042",
+      "xml_id": "id-4ac87257fc544d3f9ecc8d926ecf5cea",
+      "type": "AssignmentRelationship",
+      "name": "Организационная роль",
+      "status": "I",
+      "source": "ENT-001",
+      "target": "OROLE-020",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-043",
+      "xml_id": "id-9b0f22013f2d4d5e9a8ce55e595353f2",
+      "type": "AssociationRelationship",
+      "name": "Роль в подразделении",
+      "status": "F",
+      "source": "OROLE-020",
+      "target": "ORG-013",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-044",
+      "xml_id": "id-fc661c3ac847450ebb13f027225393a5",
+      "type": "AssignmentRelationship",
+      "name": "Организационная роль",
+      "status": "I",
+      "source": "ENT-001",
+      "target": "OROLE-022",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-045",
+      "xml_id": "id-4001728222394fcdb113cad5cd5162d0",
+      "type": "AssociationRelationship",
+      "name": "Роль в подразделении",
+      "status": "F",
+      "source": "OROLE-022",
+      "target": "ORG-015",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-046",
+      "xml_id": "id-f0534e163dbc4b7cb0332a72e428a2f5",
+      "type": "AssignmentRelationship",
+      "name": "Организационная роль",
+      "status": "I",
+      "source": "ENT-001",
+      "target": "OROLE-023",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-047",
+      "xml_id": "id-621b7beaf9fa4780b7f7d41fa626161c",
+      "type": "AssociationRelationship",
+      "name": "Роль в подразделении",
+      "status": "F",
+      "source": "OROLE-023",
+      "target": "ORG-016",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-048",
+      "xml_id": "id-4924c3c4d195447eb0b9ba2d715c4e2d",
+      "type": "AssignmentRelationship",
+      "name": "Организационная роль",
+      "status": "I",
+      "source": "ENT-001",
+      "target": "OROLE-024",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-049",
+      "xml_id": "id-c298afc0e5e34d33bad1438485329247",
+      "type": "AssociationRelationship",
+      "name": "Роль в подразделении",
+      "status": "F",
+      "source": "OROLE-024",
+      "target": "ORG-022",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-050",
+      "xml_id": "id-83c6c66577424435bbbd8e92aea15b97",
+      "type": "AssignmentRelationship",
+      "name": "Организационная роль",
+      "status": "I",
+      "source": "ENT-001",
+      "target": "OROLE-025",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-051",
+      "xml_id": "id-8c3abe729b3c4ab784830c5d5ae9a882",
+      "type": "AggregationRelationship",
+      "name": "В составе исследуемого предприятия",
+      "status": "I",
+      "source": "ENT-001",
+      "target": "ORG-001",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-052",
+      "xml_id": "id-b67fdd872e1542e39569763a2e23d711",
+      "type": "AggregationRelationship",
+      "name": "В составе исследуемого предприятия",
+      "status": "I",
+      "source": "ENT-001",
+      "target": "ORG-002",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-053",
+      "xml_id": "id-adc18e339fb04a5393740a8755868607",
+      "type": "AggregationRelationship",
+      "name": "В составе исследуемого предприятия",
+      "status": "I",
+      "source": "ENT-001",
+      "target": "ORG-003",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-054",
+      "xml_id": "id-b3722363e2f440e4a139ef212f3fbc72",
+      "type": "AggregationRelationship",
+      "name": "В составе исследуемого предприятия",
+      "status": "I",
+      "source": "ENT-001",
+      "target": "ORG-004",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-055",
+      "xml_id": "id-4031bcf6b62c4bc3baf0266c7caebd51",
+      "type": "AggregationRelationship",
+      "name": "В составе исследуемого предприятия",
+      "status": "I",
+      "source": "ENT-001",
+      "target": "ORG-005",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-056",
+      "xml_id": "id-e8144c4649f74fabb4c8e13ee676fbf0",
+      "type": "AggregationRelationship",
+      "name": "В составе исследуемого предприятия",
+      "status": "I",
+      "source": "ENT-001",
+      "target": "ORG-006",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-057",
+      "xml_id": "id-0a68965ccf614b7ab6d7dead5844ad66",
+      "type": "AggregationRelationship",
+      "name": "В составе исследуемого предприятия",
+      "status": "I",
+      "source": "ENT-001",
+      "target": "ORG-007",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-058",
+      "xml_id": "id-2a2902f101ac4115b82e3ac1121f00ec",
+      "type": "AggregationRelationship",
+      "name": "В составе исследуемого предприятия",
+      "status": "I",
+      "source": "ENT-001",
+      "target": "ORG-008",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-059",
+      "xml_id": "id-3cd08aa682fa45aebd672c80d0d0f19b",
+      "type": "AggregationRelationship",
+      "name": "В составе исследуемого предприятия",
+      "status": "I",
+      "source": "ENT-001",
+      "target": "ORG-009",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-060",
+      "xml_id": "id-54a826d4e0384b94a7ec5349a0b7a7a7",
+      "type": "AggregationRelationship",
+      "name": "В составе исследуемого предприятия",
+      "status": "I",
+      "source": "ENT-001",
+      "target": "ORG-010",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-061",
+      "xml_id": "id-6512e45c353b4117b294cdaea89e8125",
+      "type": "AggregationRelationship",
+      "name": "В составе исследуемого предприятия",
+      "status": "I",
+      "source": "ENT-001",
+      "target": "ORG-011",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-062",
+      "xml_id": "id-3a9da13257574279977b01b4f7ba85bd",
+      "type": "AggregationRelationship",
+      "name": "В составе исследуемого предприятия",
+      "status": "I",
+      "source": "ENT-001",
+      "target": "ORG-012",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-063",
+      "xml_id": "id-9a63f8da546f4f69be3e036395a5ff77",
+      "type": "AggregationRelationship",
+      "name": "В составе исследуемого предприятия",
+      "status": "I",
+      "source": "ENT-001",
+      "target": "ORG-013",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-064",
+      "xml_id": "id-e872934ed7db4afbbf39c3cd7facd82a",
+      "type": "AggregationRelationship",
+      "name": "В составе исследуемого предприятия",
+      "status": "I",
+      "source": "ENT-001",
+      "target": "ORG-014",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-065",
+      "xml_id": "id-f44915ec47904bd895154f23510466b7",
+      "type": "AggregationRelationship",
+      "name": "В составе исследуемого предприятия",
+      "status": "I",
+      "source": "ENT-001",
+      "target": "ORG-015",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-066",
+      "xml_id": "id-7a58b5b173e1444ab759fe6909322ce2",
+      "type": "AggregationRelationship",
+      "name": "В составе исследуемого предприятия",
+      "status": "I",
+      "source": "ENT-001",
+      "target": "ORG-016",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-067",
+      "xml_id": "id-dd5344a075074ba7b59a4634f43476c4",
+      "type": "AggregationRelationship",
+      "name": "В составе исследуемого предприятия",
+      "status": "I",
+      "source": "ENT-001",
+      "target": "ORG-017",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-068",
+      "xml_id": "id-43b7b79a993146d39d2d09f87d9db017",
+      "type": "AggregationRelationship",
+      "name": "В составе исследуемого предприятия",
+      "status": "I",
+      "source": "ENT-001",
+      "target": "ORG-018",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-069",
+      "xml_id": "id-3c060d7ef2c34e64a691d2ab6b12f419",
+      "type": "AggregationRelationship",
+      "name": "В составе исследуемого предприятия",
+      "status": "I",
+      "source": "ENT-001",
+      "target": "ORG-019",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-070",
+      "xml_id": "id-fbd0f393a11546269ee2ca6e19432421",
+      "type": "AggregationRelationship",
+      "name": "В составе исследуемого предприятия",
+      "status": "I",
+      "source": "ENT-001",
+      "target": "ORG-020",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-071",
+      "xml_id": "id-293cfd0e16724a8da330028f4ab23586",
+      "type": "AggregationRelationship",
+      "name": "В составе исследуемого предприятия",
+      "status": "I",
+      "source": "ENT-001",
+      "target": "ORG-022",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-072",
+      "xml_id": "id-a479996f11ef424ebc5f03870ef29057",
+      "type": "AssociationRelationship",
+      "name": "Вероятная зона ответственности",
+      "status": "I",
+      "source": "OROLE-004",
+      "target": "ORG-014",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-073",
+      "xml_id": "id-90368b80e2a94971b2e790c0533e2acd",
+      "type": "AssociationRelationship",
+      "name": "Предполагаемая функциональная связь",
+      "status": "I",
+      "source": "ORG-001",
+      "target": "BF-003",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-074",
+      "xml_id": "id-5b602770d9d94ef69f20fae65a9118d0",
+      "type": "AssociationRelationship",
+      "name": "Предполагаемая функциональная связь",
+      "status": "I",
+      "source": "ORG-004",
+      "target": "BF-002",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-075",
+      "xml_id": "id-153212ef4d0e4ebfb6b0bc72323dfe0a",
+      "type": "AssociationRelationship",
+      "name": "Предполагаемая функциональная связь",
+      "status": "I",
+      "source": "ORG-007",
+      "target": "BF-004",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-076",
+      "xml_id": "id-f172d79b670f481fb030c305d80e5937",
+      "type": "AssociationRelationship",
+      "name": "Предполагаемая функциональная связь",
+      "status": "I",
+      "source": "ORG-007",
+      "target": "BF-005",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-077",
+      "xml_id": "id-5c8b5f3f22b44957929e16d906b8c22d",
+      "type": "AssociationRelationship",
+      "name": "Предполагаемая функциональная связь",
+      "status": "I",
+      "source": "ORG-002",
+      "target": "BF-006",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-078",
+      "xml_id": "id-026fdc59edda41b5a15befe17dbfe84f",
+      "type": "AssociationRelationship",
+      "name": "Предполагаемая функциональная связь",
+      "status": "I",
+      "source": "ORG-003",
+      "target": "BF-009",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-079",
+      "xml_id": "id-7fa7226ffa76406296d2751cd7f83177",
+      "type": "AssociationRelationship",
+      "name": "Предполагаемая функциональная связь",
+      "status": "I",
+      "source": "ORG-013",
+      "target": "BS-001",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-080",
+      "xml_id": "id-d3b860756d2c4bdeb5fa1ca56c3fe87b",
+      "type": "AssociationRelationship",
+      "name": "Гипотеза координации [H]",
+      "status": "H",
+      "source": "OROLE-002",
+      "target": "ORG-005",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-081",
+      "xml_id": "id-f0ce6365831c4c51b1de4a83a21dbf73",
+      "type": "AssociationRelationship",
+      "name": "Гипотеза координации [H]",
+      "status": "H",
+      "source": "OROLE-002",
+      "target": "ORG-006",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-082",
+      "xml_id": "id-4a06e9a9b1a843eab040673ec3a14310",
+      "type": "AssociationRelationship",
+      "name": "Гипотеза координации [H]",
+      "status": "H",
+      "source": "OROLE-002",
+      "target": "ORG-008",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-083",
+      "xml_id": "id-d812362c79074e119749bffbf53f1f1a",
+      "type": "AssociationRelationship",
+      "name": "Гипотеза координации [H]",
+      "status": "H",
+      "source": "OROLE-002",
+      "target": "ORG-009",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-084",
+      "xml_id": "id-fa532a0854244f0a8ef40783f20a0c00",
+      "type": "AssociationRelationship",
+      "name": "Гипотеза координации [H]",
+      "status": "H",
+      "source": "OROLE-002",
+      "target": "ORG-010",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-085",
+      "xml_id": "id-00d5ff2c55294f0a891306381c7df8b0",
+      "type": "AssociationRelationship",
+      "name": "Гипотеза координации [H]",
+      "status": "H",
+      "source": "OROLE-002",
+      "target": "ORG-011",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-086",
+      "xml_id": "id-95b9a3ea326b4b3cb748469a21c29582",
+      "type": "AssociationRelationship",
+      "name": "Гипотеза координации [H]",
+      "status": "H",
+      "source": "OROLE-002",
+      "target": "ORG-012",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-087",
+      "xml_id": "id-8a499e9be2354e7fba7e013d67f37df6",
+      "type": "AssociationRelationship",
+      "name": "Гипотеза координации [H]",
+      "status": "H",
+      "source": "ORG-006",
+      "target": "ORG-015",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-088",
+      "xml_id": "id-d3d2ff4b9e0f4bcc84c9c2cca18bd4cf",
+      "type": "AssociationRelationship",
+      "name": "Гипотеза координации [H]",
+      "status": "H",
+      "source": "ORG-015",
+      "target": "ORG-016",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-089",
+      "xml_id": "id-3c66cf9d12d44eefa509c7222619b02b",
+      "type": "AssociationRelationship",
+      "name": "Гипотеза координации [H]",
+      "status": "H",
+      "source": "ORG-005",
+      "target": "ORG-022",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-090",
+      "xml_id": "id-cd6d92a8a4174961954a7b45ed53ae9f",
+      "type": "AssociationRelationship",
+      "name": "Гипотеза координации [H]",
+      "status": "H",
+      "source": "ORG-018",
+      "target": "ORG-017",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-091",
+      "xml_id": "id-aacde4ed13e443389e373c9a3443733d",
+      "type": "AssociationRelationship",
+      "name": "Гипотеза координации [H]",
+      "status": "H",
+      "source": "OROLE-002",
+      "target": "ORG-020",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-092",
+      "xml_id": "id-974b243d6740458ea32d903ecae16242",
+      "type": "AssociationRelationship",
+      "name": "Вклад (аналитическое сопоставление)",
+      "status": "I",
+      "source": "ORG-002",
+      "target": "MOT-G-04",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-093",
+      "xml_id": "id-62f63bf2d9fc41659334bdb1b46d521c",
+      "type": "AssociationRelationship",
+      "name": "Вклад (аналитическое сопоставление)",
+      "status": "I",
+      "source": "ORG-017",
+      "target": "MOT-G-05",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-094",
+      "xml_id": "id-19920499bc6c418385f78b4dd3e12b24",
+      "type": "AssociationRelationship",
+      "name": "Вклад (аналитическое сопоставление)",
+      "status": "I",
+      "source": "ORG-020",
+      "target": "MOT-G-06",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-095",
+      "xml_id": "id-b51b04a51ec743a285e71e58ed3300c4",
+      "type": "AssociationRelationship",
+      "name": "Вклад (аналитическое сопоставление)",
+      "status": "I",
+      "source": "ORG-019",
+      "target": "MOT-G-07",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-096",
+      "xml_id": "id-73fd3be4430e49a29cf754de978f7dcb",
+      "type": "AssociationRelationship",
+      "name": "Вклад (аналитическое сопоставление)",
+      "status": "I",
+      "source": "ORG-013",
+      "target": "MOT-G-03",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-097",
+      "xml_id": "id-44319ddf2fff4bda88a5f325b96090a6",
+      "type": "AssociationRelationship",
+      "name": "Вклад (аналитическое сопоставление)",
+      "status": "I",
+      "source": "ORG-014",
+      "target": "MOT-G-03",
+      "created": false
+    },
+    {
+      "id": "REL-ORG-098",
+      "xml_id": "id-fe5eeca4b9ef4720babe4b81b6316a8c",
+      "type": "AssociationRelationship",
+      "name": "Вклад (аналитическое сопоставление)",
+      "status": "I",
+      "source": "ORG-004",
+      "target": "MOT-G-07",
+      "created": false
+    }
+  ],
+  "rejected": [],
+  "missing": [],
+  "views": [
+    {
+      "id": "EA-04",
+      "xml_id": "id-77d553f21c9c41b2843a64255ac48f1b",
+      "name": "EA-04. Контур предприятия и опубликованные подразделения"
+    },
+    {
+      "id": "EA-04.1",
+      "xml_id": "id-d1ffa7a44fca4315abefd99d9cbf104c",
+      "name": "EA-04.1. Высшее руководство"
+    },
+    {
+      "id": "EA-04.2",
+      "xml_id": "id-f8370d6d457749228dc88f7536f4d8f9",
+      "name": "EA-04.2. Производственные дивизионы и управления"
+    },
+    {
+      "id": "EA-04.3",
+      "xml_id": "id-93aefacfe6624751a2872c6f29a374f6",
+      "name": "EA-04.3. Коммерческое и операционное управление"
+    },
+    {
+      "id": "EA-04.4",
+      "xml_id": "id-617c5bf7764e4036b92c06d2b11937bc",
+      "name": "EA-04.4. Продуктовые центры и команды"
+    },
+    {
+      "id": "EA-04.5",
+      "xml_id": "id-977a9b7dae9c4cd5bd3c1d6a9cf4eabe",
+      "name": "EA-04.5. Кибербезопасность, ИИ и открытые технологии"
+    },
+    {
+      "id": "EA-04.6",
+      "xml_id": "id-a49b208c7a614367bfa16f5a9a0a7504",
+      "name": "EA-04.6. Организация, функции и мотивация"
+    },
+    {
+      "id": "EA-04.7",
+      "xml_id": "id-ed65b13ee2104b52abb8e94455d1325c",
+      "name": "EA-04.7. Гипотезы организационной координации [H]"
+    }
+  ],
+  "relationships": [
+    {
+      "id": "",
+      "xml_id": "id-eee2c0a956275ae08131a52b34707a01",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-5d393eb684a455a5b250d8aee0dcd847",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-9d332db6d0775529b6f56d522791f6c9",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-aff73942a3c851c796b3ca044ec29ffd",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-39152ae497f95be4adcf81dae97b8026",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-fd105652b4005a10b623510a6f6b4ec0",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-093fc6062b615fb29fc2ec56e68143d6",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-aac810b9a4f7568a989175dbeec19afe",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-b1d94f419bfd5708bf447da9e9a1dbd4",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-db69175fd7485ef8942de3c4cddad728",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-5ba990e9e722540aa54364452bbc2614",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-1a8508c38db850e799d7ff94815efd3a",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-37fef8aa3b985487a1f273de859d75a3",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-cbb1fcc06ff358b7a5144be1213c3fe1",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-ea8d3e9709c95ef3837207d658ae2323",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-3982b1f61cc2505c9aa48ecbca49e027",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-0ec7c5d3ceb05aa2821f92c35e59ad4b",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-e77d8e1f23285337b4fb0d178d11f601",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-bab38469e4c75b05890a648ee6097778",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-63a2ef20d7af5b52bd68173ba1f2730e",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-55e51b78983d59318a1bdc6d9f725bb5",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-8f207ba63bfd5cdbad5011f96e4889c7",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-5a7e953b6db859bd87556902a45cf15d",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-ec418984ca025bc990253dfdb87eb9a9",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-be7a50c46a2d5337bf89df076320d31e",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-152a4b249d1f548cbe7f9a411d72de3a",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-5c623c4a0e0d5d3fa8c43aeec817daf7",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-813b16589f8f59ea897fb206832defff",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-fbb7f92890bf5a87991f1e8ca10c27fb",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-13d9db0ca3f5518187d3c40ffa786686",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-05c34721b1355ffd9f3d7ad14cc3b672",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-4e5e366d855154b6adcef33adcb347ea",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-b6d6d6db4a015c72a145841e4cea53ec",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-a81e001b74485fdbb58691d2f0fa3439",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-10907b6c159d5f788b890064b2c63064",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-fb3007fd838551a393f4bb4366370f3a",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-e4d32a6abcf9588baca7834011fec4d6",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-062a2350523a5c318dcbb5d404918ba3",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-57bd255b10bc5e6a9ac0306ce4ac077e",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-a23b1ab8185f5a3396e194670f10d46e",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-eae7200920b85bd6a94ad720e7be3c03",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-dee19eeb05205e7bb81429d2f85fd9f2",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-a858ef8def725215b781cbcd4ad65a37",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-1b7bec2095c15d0bb41346b2bfb7aa6f",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-9c6fca8129aa541a899c3168f5c71b3e",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-4c59bdd27f7958d09cda6d5629dfd413",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-947db01eda2e51fea84dc58ce4f248a6",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-3efb5e5ab9895ded9f4722134273211f",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-59d1f5678d2f56ee9f2351fa9cdae049",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-b0c5d7cbd3d15f59a293763d6b7740f0",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-f74af9a2f4c7546c930f567c98012333",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-9392d249f784556abef2e276c7a50e6b",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-a0d1f3634ba7571abb4ab30fc82fdec1",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-60d4d4ce4a865167b611b72b2bf7a69e",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-63d78987904a593a9111bebaffe8afa8",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-afcc3f61019858278b175157c0864f59",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-c6cfe7aa7bac5003b1d3912d889af3ee",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-f2501d7abc2b53a28b694cda9ac22610",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-3da0d542986f5011abe2008bbf873249",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-4940bc3a3c4f5fa5a9192afc200c0c7f",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-ce6e0ab659825311ba159c5b1f6ff166",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-0283673addb45ecc805bffa9758111cf",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-e85e7b2f7b395f3db7de054f59869aa3",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-4615bafae9a95669a3b9ba98b7228628",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-7dd6c579220956c2a86187ac20fce959",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-53c5de86ff225cb6b0ddb072060388f3",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-c7bfcaa827405210b8be76ef87bf37f7",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-f6ae8cd169af5a53b97aadf81cc149bf",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-63fb72627346552c99342a556d7f6d54",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-bbc317a82f725800b6a9e6c7f9b48b40",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-ac62a1016e4e55a08a799e0175fb15f8",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-7dcdb6cc8e8a572dafb2da66f24846a4",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-23a42298d630532db831726d3452691e",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-3253f6313087573992ee303cad385411",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-f1e2b791aa4b514784969e60a20dbb74",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-fc188b8f155c5b8c9bbdecd0500ffdfd",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-5e84614ff0d15a6e99b204e8d3c2b07d",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-8e529ccc288d53539db28304b112f4c9",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-8742dbc6158e57bba9fea44f3c0db274",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-bf2f0ab7f5be5c24a639fa70099b9569",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-dfac76a86c7657ae920b3c70885e0adf",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-4b3d8e6dcf485704a7e21d3c840ba8bd",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-af6256863ef95e269a448c9fbda2c3c2",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-40dbc9e265de5bb9828b2164560965b8",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-2213c819d1d35aeaa9a4a475cce07caf",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-23f89607e032538caf318cfd1876cc20",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-829060b69def5d98a3c2fe6672c2eada",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-ba8aaf524daa5d6394f286afb566821c",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-9f87f923e0b95d69b99c5dd1678c9d81",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-6aafdac6c4c2551083535140dea6380a",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-e74062af444854b792178b0d24a9d868",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-d0d8cc01190c5be3ab1755bcae33be31",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-6e65edac5fc150aeae93a0d1b84ed5e7",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-84b6fb6c774e59e090a34590864b1a54",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-a44dff5528415df8a5327110098c4d97",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-09f8e0d13a4b5665916ce93484612ec0",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-2682d877f8fa56e38abd8d022ff17e08",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-3d72a86c8b8f5ceab0d60b97a5bfe443",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-c6faa54f146b5e2a9801a9fff5507aa4",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-3aebde80fb4655c19d5a0ff8c4b8d76d",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-d64395b7563f5fd0a06adffe3c70067f",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-70031ddb39685fd69626d583a84610f2",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-10361adee4fd5ee4a0fc02057dffdcfd",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-fee3573f8796582aa5fac08dfba20b9f",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-0e641c07f2c65484bf491ec561ef0d1e",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-0a86ff28c67858a3be01d71e88dc37cb",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-513be8650937545ba546d81453fc3c3d",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-bbcb646b15fb51e8aff8506e6646e7eb",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-405394a0ddf45a94a773ea4469fab6f0",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-17f2ef7e7cc45d3eb36dc8b30ac76850",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-5674796d423557d59d4e9d424cba6b5f",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-fd7e90419ba8579f8991893e92d24cf8",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-e4a0788bfff15edaa2f1fa9624db94a1",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-72a03bb2536451c6b6935c9482b71fa9",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-cfc644fa80a858e9ad250e39afbea32a",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-6bc459ac83165275b48c00779235778c",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-b3904531e08a5f9c9d03f1545dc6a9e2",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-6b94a15798f9576ba9d8b7aec163bf57",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-74bd34ee8db750afb27fdd4c0b5df08a",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-c80a34acba245d64afc683a54bff91ef",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-4fcd285062635fbb9417f83f49a17659",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-0715051a49b15dfca3e1d96ebe6f5411",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-08cbfe52aecf54188ba5a84873545996",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-b206b54489c5526fa771e2f2e075852c",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-019391336e4a5859a1cd93bb0d93d5cc",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-732538aba8705c58bf029af27adccf65",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-dbeaea4aa9b754d48e7c0150d33879d3",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-2fa73f538f1a5c67acfadc7102e02183",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-88c419b3f8715e7ab7ab0f1fb2eb16a5",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-57e5371b900c5826863631c541de70c7",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-b9f09f39f48a562fad604e80cdf5ab11",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-6c05916dc4445c01aae3d6a89122b999",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-4f0aa321e5a05c8a865894b87522098f",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-fb6041349e825163bafa1469b04e8cb5",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-7e6eabd376bf5f179e2ec68d701dcb4b",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-f3507969a07d5b3d90dc89844020f5bd",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-699a52f932f55a8690c83057dfd3fe3a",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-863def77211f51f49307fa6a8cb0f46b",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-7091a4fb89bb5921ab885d37425aa000",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-3530847e209551948f8df93da8cbd3e1",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-aae51328d15a56e490191c506945f707",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-9d235fdc09d6569981944d1016e87bc9",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-ee3371a0d60156959e4e206ff066cae8",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-a7aece76cfa65f47be4e6878225b117a",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-a6cb924be12451e2b14afdc4f6f9ad3a",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-91d2cf2a02b75163b58aeab940b88aec",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-dd41b052355c5ec89840eaddb618b164",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-5230ba6148605bca8f573a86c27ec62c",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-47ce9fbf97a758ba94bd84e663050aa9",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-545b78fb69815c0a87499ddfd724f773",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-58ba0a23bef352339c7df3ca6a141a11",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-78ae85d3479c5bac96ec7591360e14a5",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-00393a7900a95ad38092eee7d8f739af",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-b553d31d1d095fd0b07b824d572b3367",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-f14c0780ead450119b9c631bffb0c478",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-fbb065ea6f275b3cb4f6e9c0835097de",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-d8b26bc491a65553ab3a1ef9cab440da",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-822b75770adf5441b56a9be4750531bf",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-c648e35444b95b63ba0c97438ea182f6",
+      "allowed": true
+    },
+    {
+      "id": "",
+      "xml_id": "id-443fcaa66e035335bcfe975e0594598f",
+      "allowed": true
+    },
+    {
+      "id": "REL-EA-001",
+      "xml_id": "id-6d25d70f8fb040c49157ff3a06310336",
+      "allowed": true
+    },
+    {
+      "id": "REL-EA-002",
+      "xml_id": "id-11f790222d2245bea2306703cddf2ff4",
+      "allowed": true
+    },
+    {
+      "id": "REL-EA-003",
+      "xml_id": "id-eb1352f6c1674cf79c0e1b3721069026",
+      "allowed": true
+    },
+    {
+      "id": "REL-EA-004",
+      "xml_id": "id-88f9adec790149b388808a079c0359cd",
+      "allowed": true
+    },
+    {
+      "id": "REL-EA-005",
+      "xml_id": "id-1f87a1fa6fd04fdc8cbb9ee93ffd4a80",
+      "allowed": true
+    },
+    {
+      "id": "REL-EA-006",
+      "xml_id": "id-30e6423a5e514a4aa3c27a900f9883ac",
+      "allowed": true
+    },
+    {
+      "id": "REL-EA-007",
+      "xml_id": "id-aa1f8798c6d445afa7257eda1409b8e4",
+      "allowed": true
+    },
+    {
+      "id": "REL-EA-009",
+      "xml_id": "id-7f5e54a0f01944ec895d4ec34c98a82a",
+      "allowed": true
+    },
+    {
+      "id": "REL-EA-010",
+      "xml_id": "id-4ca85ed848604a768d10bcb4c49c6dcb",
+      "allowed": true
+    },
+    {
+      "id": "REL-CH-001",
+      "xml_id": "id-ef1b818e92d74468acbacd130704a317",
+      "allowed": true
+    },
+    {
+      "id": "REL-CH-002",
+      "xml_id": "id-acd0192154e244f29f842706375ec304",
+      "allowed": true
+    },
+    {
+      "id": "REL-CH-003",
+      "xml_id": "id-947630056c87404f86cae4d2e17d70e6",
+      "allowed": true
+    },
+    {
+      "id": "REL-CH-004",
+      "xml_id": "id-c70af291bf164ad5b5134bc3e449d657",
+      "allowed": true
+    },
+    {
+      "id": "REL-CH-005",
+      "xml_id": "id-c32944c85e6542a5aac06febf136f78b",
+      "allowed": true
+    },
+    {
+      "id": "REL-CH-006",
+      "xml_id": "id-d8d1e049abfa45ab899e01208adb881e",
+      "allowed": true
+    },
+    {
+      "id": "REL-CH-007",
+      "xml_id": "id-1131294700fb405ea25e939e4aff9719",
+      "allowed": true
+    },
+    {
+      "id": "REL-CH-008",
+      "xml_id": "id-4fe1c14b8a69406bacc4cddcb2bd8a30",
+      "allowed": true
+    },
+    {
+      "id": "REL-CH-009",
+      "xml_id": "id-325c707b10e0442891b26dd3f0def407",
+      "allowed": true
+    },
+    {
+      "id": "REL-CH-010",
+      "xml_id": "id-31358dad2f28415497ffae7c7dde83cf",
+      "allowed": true
+    },
+    {
+      "id": "REL-CH-011",
+      "xml_id": "id-9fc7a06f89f24be9b7e29263222419ce",
+      "allowed": true
+    },
+    {
+      "id": "REL-CH-012",
+      "xml_id": "id-c08f73dc279d4c43a53cb7e8720cae92",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-001",
+      "xml_id": "id-c978c60250a54bf5a8b705e8adcae2fa",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-002",
+      "xml_id": "id-d0a864ed31c74a5bac17923eb35f0982",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-003",
+      "xml_id": "id-784cfb73ee2441a8b9cb624546369d44",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-004",
+      "xml_id": "id-a3ffa0a5439f4b7aa5fb9492583dbd30",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-005",
+      "xml_id": "id-4d3a631d0a8b46899c5eda02c5da48b5",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-006",
+      "xml_id": "id-a87c75daf0b34d5899d7c7ad828cdecb",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-007",
+      "xml_id": "id-0761cd3437e34f9a83f75c0cf5861368",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-008",
+      "xml_id": "id-1882a36d53b34ec4950782da5c0e54bb",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-009",
+      "xml_id": "id-75b8dac5f8ad450e86b3e24627d6ba7b",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-010",
+      "xml_id": "id-1135049fed354eeb947b85acfb38b699",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-011",
+      "xml_id": "id-0c17a1b817fa4e39b43caffe7d5b9f1e",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-012",
+      "xml_id": "id-c456418c18af4b1ca09338d585b62ba9",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-013",
+      "xml_id": "id-85d12429890945cc8d21e24e6bc64135",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-014",
+      "xml_id": "id-1a3cf1458cf34deea69efdc89976bf5d",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-015",
+      "xml_id": "id-fe545253347a45218dc6fd4cde913c03",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-016",
+      "xml_id": "id-99de0d3b32cf4d3e9d4165b128fa329d",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-017",
+      "xml_id": "id-be2707f8c89f48e8a166ca9f95ab59c4",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-018",
+      "xml_id": "id-ddb352ad51f1495ca728cfe549b1f62c",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-019",
+      "xml_id": "id-38b4002c484f484b8502bc538f4990a4",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-020",
+      "xml_id": "id-dd22c502ec894aaabad62d40701e9d99",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-021",
+      "xml_id": "id-b2d37b56b5e04559b4c98f57139d6883",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-022",
+      "xml_id": "id-fa0b9c1a4cc148d9a0d7a488e1b07836",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-023",
+      "xml_id": "id-155ee5659cf04f6cb8591dee33ca83ab",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-024",
+      "xml_id": "id-d0f5ca738ad44e0cb356210f49e4683b",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-025",
+      "xml_id": "id-8b601485c7f144bc8e148d865a248edd",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-026",
+      "xml_id": "id-481f7e9066334ef2a1fd0019999968d9",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-027",
+      "xml_id": "id-3e7bda45320d40c588289039ed1500a4",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-028",
+      "xml_id": "id-d9e41a595bfe45a1bc93897535e82bcb",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-029",
+      "xml_id": "id-2a266c134198438095378f5b32eac0ba",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-030",
+      "xml_id": "id-ee3ccf52009f458490df848295cdf2f1",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-031",
+      "xml_id": "id-a1a01e5497fd4cb8a00f5864b1bf3bcb",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-032",
+      "xml_id": "id-28042cad705b4a7886f660ce173f74ab",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-033",
+      "xml_id": "id-b6a8edc88438445398cb1a9e29c91500",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-034",
+      "xml_id": "id-25ac658cd4184cb084a08b624aeb7888",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-035",
+      "xml_id": "id-06f489cd42b64b899c62510aa13b0296",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-036",
+      "xml_id": "id-553f1cfc3d8e41818a25f0996f098cff",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-037",
+      "xml_id": "id-195b77404e2e44fe8d8c0dd1f3e0d716",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-038",
+      "xml_id": "id-d1a025fbc2254bf1b629a6afe04e552a",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-039",
+      "xml_id": "id-196b2c27e8b1428e950e482eb993a984",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-040",
+      "xml_id": "id-4db25ba9eddc4775818a5fa389cd4e25",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-041",
+      "xml_id": "id-bf31874a353f48f786ad6eda5c080e63",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-042",
+      "xml_id": "id-627a7139fb9c43da8e4d77541e9ea38c",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-043",
+      "xml_id": "id-26256eb918c8444184447da5e1b1a5dd",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-044",
+      "xml_id": "id-7acf2c3ede6d43ab849bab5e8acacb79",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-045",
+      "xml_id": "id-7c450a71a3064ff1a04dae1dfc188a59",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-046",
+      "xml_id": "id-a6731009b46b4466a10eff015a5a9142",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-047",
+      "xml_id": "id-42383d41b6cf4bec893270886d1731fe",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-048",
+      "xml_id": "id-daf9b9e7e56947c696fb6cfff793a4f8",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-049",
+      "xml_id": "id-af583d85a84f4b7db6bab286c65c417a",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-050",
+      "xml_id": "id-a2f49770434544e789261974d013e2eb",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-051",
+      "xml_id": "id-53b5024355a44d65acbffc95b41dbb66",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-052",
+      "xml_id": "id-df027d040f0a40559bf34c062b2e53f3",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-053",
+      "xml_id": "id-dad36cfca270461db20f55acfd4e89df",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-054",
+      "xml_id": "id-8bc7bfeccafc4348a5b619750bc4fe32",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-055",
+      "xml_id": "id-dcac87659cb9422b8583557962ce2033",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-056",
+      "xml_id": "id-4fa0fce63a384b6f9350ce50b021e6e1",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-057",
+      "xml_id": "id-7d3616c1eb704695a3bd28d161ac9cf8",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-058",
+      "xml_id": "id-db5f59c10a7e4b67ab69cde18295cee0",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-059",
+      "xml_id": "id-d996e729ff354ee1bfb0a41c22054c43",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-060",
+      "xml_id": "id-6c2ebc1fa85748408a9fcd57eb97fdb4",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-061",
+      "xml_id": "id-bbb67f5286d94ecf84961c6b97921865",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-062",
+      "xml_id": "id-dacc74560afb4aaabff4f53a248a34ce",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-063",
+      "xml_id": "id-6a384ebee1934baeaa44961d6e00e1ea",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-064",
+      "xml_id": "id-b867c206d75f4697aec0e314ee7d60b8",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-065",
+      "xml_id": "id-48f499f1567c4678a1285b90cd6a08e2",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-066",
+      "xml_id": "id-1c1db3935396497886270c5acb6cb9cb",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-067",
+      "xml_id": "id-48fde7dead09415f8a6d055e81300213",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-068",
+      "xml_id": "id-7b472fe86416437c920f271a000da787",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-069",
+      "xml_id": "id-0e372b2667b9412aa25ac4ab350d0cc3",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-070",
+      "xml_id": "id-13eba701535943fc9df28190e04ce5bd",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-071",
+      "xml_id": "id-1518b0185bc44fdab7ae98f2a08b301b",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-072",
+      "xml_id": "id-828bc6a1002547c983ccd9f1c09ad4f7",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-073",
+      "xml_id": "id-ead9190952e449c29c99dd5689bcde8c",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-074",
+      "xml_id": "id-3c29c13183204d47bc583aee4f3a779c",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-075",
+      "xml_id": "id-a0cacc09ae0c414ebf317afbd69043bb",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-076",
+      "xml_id": "id-cb74e2262670454985a9f442da15daa2",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-077",
+      "xml_id": "id-25b05e6a156b4a2da7bf43a5b1d3028d",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-078",
+      "xml_id": "id-d359014a5e1140d5ae8be056d19fa961",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-079",
+      "xml_id": "id-7ba7547ea45c4edea038cccb041d2a34",
+      "allowed": true
+    },
+    {
+      "id": "REL-ST-080",
+      "xml_id": "id-eb504faac3ec44ee81c8a72d3ca98d5c",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-001",
+      "xml_id": "id-4610134a8b3242349e5476fd3dcf8bf3",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-002",
+      "xml_id": "id-0b04e27e8c7d41bba93e6d0716c0cf2f",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-003",
+      "xml_id": "id-897c3071440848fe86ddea35406b9bc3",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-004",
+      "xml_id": "id-584a1d9a50524c9d9f0d6194bbf4e0bd",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-005",
+      "xml_id": "id-6781f3b9a30243acb9806ba543c9d2f1",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-006",
+      "xml_id": "id-c6e47b0fe1544bb89b80c0da0a0a3f20",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-007",
+      "xml_id": "id-91d0d89436b24c4c94b1dc2b39733380",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-008",
+      "xml_id": "id-b4ee25acbe1d46d197c54ba38a27e08c",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-009",
+      "xml_id": "id-c96e7faea91e4b168441ab3c2942c311",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-010",
+      "xml_id": "id-9f7de5fe919b4671aade89ddb9b8f7ff",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-011",
+      "xml_id": "id-ddaae7651cec4523bb64894a6d957376",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-012",
+      "xml_id": "id-d9a9d7e457c5407c9772217e76de0bc9",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-013",
+      "xml_id": "id-5a7f89aa36034ffeb9fadfd869258329",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-014",
+      "xml_id": "id-527ff34c2dd544c2827ffd26e32dac78",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-015",
+      "xml_id": "id-64b383d9e0d14be8a15e66aa05d53ff9",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-016",
+      "xml_id": "id-fdd651d219f64227aabbf89de135def9",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-017",
+      "xml_id": "id-7dac8ce06a734580ac5c2b7dc09e86f6",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-018",
+      "xml_id": "id-127b7b5214634f6387c542e8e245e4e6",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-019",
+      "xml_id": "id-f13d8ba2b37141c0b7a2216f48dc373f",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-020",
+      "xml_id": "id-3831559da0c34170ae2ea6a2f1f14d42",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-021",
+      "xml_id": "id-e937ce5d61dd4b91b17e6d058bb2f702",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-022",
+      "xml_id": "id-8eec48c54a464ca6bfd0738f9753fd5a",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-023",
+      "xml_id": "id-5f6abf023e6e4799a3dc55f6dbd9c6a1",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-024",
+      "xml_id": "id-b243ad1b66384ee9ad04f6d08526c95b",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-025",
+      "xml_id": "id-75e5ad74b5134963b552de9e57730a96",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-026",
+      "xml_id": "id-da2646a669b940debf382d9e5155b758",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-027",
+      "xml_id": "id-c794208c9bc749548ca3c85c204bf90e",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-028",
+      "xml_id": "id-f6b8d7c4c7424cbe96241326eabf6fc7",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-029",
+      "xml_id": "id-f297f17f881c44bc974d2f72a03b8b9c",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-030",
+      "xml_id": "id-c427f8e2959544a49b8b5cbbb4abd58d",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-031",
+      "xml_id": "id-bdd58bcfac8246579e70cd5745e2e2f0",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-032",
+      "xml_id": "id-a2f75e7187c14c0fb73251693969d280",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-033",
+      "xml_id": "id-2a381b49754844d6986bbebb387d380e",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-034",
+      "xml_id": "id-1e48a572c82049dca8a28cc488c8ff5f",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-035",
+      "xml_id": "id-3f0653660ede4bd7a2636d10a5ed04b1",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-036",
+      "xml_id": "id-9acbb5e4473c49a2aef0e10480a21f1a",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-037",
+      "xml_id": "id-274ce798712c44749263f39c9ab0f09d",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-038",
+      "xml_id": "id-90a79aa683104820adf8be7989ec3e3e",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-039",
+      "xml_id": "id-6bcc9bd5b3f5452387dd3ceb5c29a34d",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-040",
+      "xml_id": "id-56ef02de6edd4f4ebe5b172c2007d09d",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-041",
+      "xml_id": "id-1e5fd77aa418404b8dddbb967d6cde5a",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-042",
+      "xml_id": "id-08171c44b18b46a4985af9c535e4d001",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-043",
+      "xml_id": "id-ef5f7f2bc7e3414aacfcc0f105b87f08",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-044",
+      "xml_id": "id-103b33e30a474576a1fdba49aa09b01a",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-045",
+      "xml_id": "id-f4f73931d9054176b76f8ea5d92b7d46",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-046",
+      "xml_id": "id-62756fe875b347e7b152eb8fee5bc6f9",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-047",
+      "xml_id": "id-948c0ee6112d45eba5351a7522c0da4c",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-048",
+      "xml_id": "id-e5fdbb963e214e919a5c9cbe899107bb",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-049",
+      "xml_id": "id-c39a8ccfb5fd414490a43eb176856930",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-050",
+      "xml_id": "id-20a6e8e27b484000a1af7a8edff45af1",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-051",
+      "xml_id": "id-8992df48ad2b4f7cb2d2133362306ec7",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-052",
+      "xml_id": "id-e7ae5baa7cee4396a3b393be937d794b",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-053",
+      "xml_id": "id-89d07358f364401c8f294a6498f9f2b6",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-054",
+      "xml_id": "id-0de03f209d8d4591bd3982ae9e0fd2b6",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-055",
+      "xml_id": "id-f2214196beb244e79a5073ed5ada67bf",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-056",
+      "xml_id": "id-28da98f2b3b048de89d1173fc6004f1e",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-057",
+      "xml_id": "id-cbe057d6b50845c3a2cffe2c357a7f04",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-058",
+      "xml_id": "id-046c11d0ed5f498e84747fe4e87dede0",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-059",
+      "xml_id": "id-af0d0a92b6da4e4b844eb3df64d81973",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-060",
+      "xml_id": "id-2e4f3e417f3940c181bf537683f48524",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-061",
+      "xml_id": "id-c24b3eaccfba41ed8ce239a96390fdf8",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-062",
+      "xml_id": "id-9b1afed82258438d9b9840058207ef65",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-063",
+      "xml_id": "id-34adcabbcd4d45cb8c698c4f96ac6700",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-064",
+      "xml_id": "id-4d9a6eac4bd24601b6574b8a624c1a37",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-065",
+      "xml_id": "id-0da00b8153d148bda7cd04678cacbf24",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-066",
+      "xml_id": "id-0046c8512d3c40ff9b46206055488bc5",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-067",
+      "xml_id": "id-546f82b304f64b6783b9a0fe7a526f44",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-068",
+      "xml_id": "id-47eb6c2d707244da984249742aee3e9c",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-069",
+      "xml_id": "id-b2c408d0f24748ca8fa1252fbec21899",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-070",
+      "xml_id": "id-06ae6e74766b457ebf8be57d0865b476",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-071",
+      "xml_id": "id-ba318ab3cab04ebebdc993865920bb2a",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-072",
+      "xml_id": "id-5712a2e997f841b3805daa0a9d58fbf2",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-073",
+      "xml_id": "id-de35c8a72a7b4f67b3780eea831d44c1",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-074",
+      "xml_id": "id-bf875953a08f440d84a955237ecc1c8c",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-075",
+      "xml_id": "id-13c9cc6af3c3445da9fef5997312adac",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-076",
+      "xml_id": "id-41c17cf1475b4f59ab10a739eb8c0db7",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-077",
+      "xml_id": "id-079796583a644bfa8b088c8f499ef892",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-078",
+      "xml_id": "id-9212e5f7f5cb452f8797d3bc3d231699",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-079",
+      "xml_id": "id-b7eb2eeb123f41cb80cf2dba0d62daa6",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-080",
+      "xml_id": "id-1c87efe014e34888bb221a1bb3f0c5fa",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-081",
+      "xml_id": "id-6d63b0bb5d0d473eadbb252d50245219",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-082",
+      "xml_id": "id-417acbde13ab494da6429b3c83735432",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-083",
+      "xml_id": "id-a2a304e492dd49b29c2ed65dfbec5747",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-084",
+      "xml_id": "id-bfd1e30bf50f47929576ce34200e3209",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-085",
+      "xml_id": "id-1dbb9f9b49a44dc9a8003ec928c6c764",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-086",
+      "xml_id": "id-07a51e327edb4548aff19d5e264d5639",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-087",
+      "xml_id": "id-f72e50a0894b46b8b5fea3b31452fbbe",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-088",
+      "xml_id": "id-e9cec91c800c438fa969b7b0696e35d9",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-089",
+      "xml_id": "id-4a010ce3befa4e12aede55533818a6db",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-090",
+      "xml_id": "id-326f259d5b7141ddaffc2cdd9214cced",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-091",
+      "xml_id": "id-0c1f048fce70458fa67fa94ec8950b7a",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-092",
+      "xml_id": "id-03a70e3cce91403cb5614a6bd6fed18a",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-093",
+      "xml_id": "id-f80d884fe2564d9f9159d3258a554064",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-094",
+      "xml_id": "id-0ca0a6a1ba954d84adeccd084894c9e4",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-095",
+      "xml_id": "id-b1b87a04a6cd4203b834534301c01227",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-096",
+      "xml_id": "id-ff2d296dbc7d42c191db76979c045a41",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-097",
+      "xml_id": "id-808c4a1b29b045409ec85b1f0dd6396e",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-098",
+      "xml_id": "id-014634ab92f34448b6d947db9ff324ef",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-099",
+      "xml_id": "id-7a0b3da0e9664a3db51eb52382648c9a",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-100",
+      "xml_id": "id-c081bf5da2ae4b8d8c92be1c9c8a558d",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-101",
+      "xml_id": "id-5eb40c8ae1ca435ebc976e64c3bcacf6",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-102",
+      "xml_id": "id-9136acc78a084b8f95cd9f5649c6484b",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-103",
+      "xml_id": "id-648538e4350c493a8475021587b5ec97",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-104",
+      "xml_id": "id-21302f7a4520446cbc56051068c99254",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-105",
+      "xml_id": "id-f10aee80e83245cd9f0a6b1a5b0efad6",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-106",
+      "xml_id": "id-5a4db136eb6e44ae93f5409202174c98",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-107",
+      "xml_id": "id-638883877c4244c4b4fb2d56ce78bf81",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-108",
+      "xml_id": "id-47cd809ac72d45caaff75c52278f9e11",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-109",
+      "xml_id": "id-d0577ba96b9b45578f6e5f3fb6b726ea",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-110",
+      "xml_id": "id-8724e7749f4b4852adbe47d38d3fe3dc",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-111",
+      "xml_id": "id-d28c4ba41e2a455b8e4763b664f4b394",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-112",
+      "xml_id": "id-a856bc86bcbe4c5a80863143adce0e19",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-113",
+      "xml_id": "id-4a40353ab541465aa7f04e7d30f95fbf",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-114",
+      "xml_id": "id-ade3bdd968e64ebba7a04a39df0a28e3",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-115",
+      "xml_id": "id-6ebe6306db4b42b7ad4c02643e7a0352",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-116",
+      "xml_id": "id-dbad6c1b4eb24f5f85982fa7b48e8042",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-117",
+      "xml_id": "id-46a47c3826bf416287dfc3a7718e3d6e",
+      "allowed": true
+    },
+    {
+      "id": "REL-MOT-118",
+      "xml_id": "id-16df6174bcd24c9497a7b8228cebf3d4",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-001",
+      "xml_id": "id-c42e2eeef2524d65b892fcc32731eebd",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-002",
+      "xml_id": "id-cf6c0af8a88e45e8ac305c967751e101",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-003",
+      "xml_id": "id-bf5b8e472d84413bbd97a5c3e81124ac",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-004",
+      "xml_id": "id-192380e4dd8c4621b749c9a37d78ad77",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-005",
+      "xml_id": "id-ca4b849c75224738bc1c8b51cd016a24",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-006",
+      "xml_id": "id-81de79b9f2664bdab1c4d8c2ce8363cd",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-007",
+      "xml_id": "id-27eb57f94ea64708826db8b724bb3c62",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-008",
+      "xml_id": "id-7ec4eedb93114cbe8d972c7920f35e27",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-009",
+      "xml_id": "id-f4c1889189c04c0e9a64643373926086",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-010",
+      "xml_id": "id-07de3cb4da5e44ff8ae0314e5a63aa18",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-011",
+      "xml_id": "id-caad604b3ccd4fefaab04d264e0f44a6",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-012",
+      "xml_id": "id-41e6bf3f17dc42b8a49e65ba158bc211",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-013",
+      "xml_id": "id-186c5ea7c60042d08c94e9e8a4223c5a",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-014",
+      "xml_id": "id-dce658f4c5f34b03be42b17cdcdc5bef",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-015",
+      "xml_id": "id-a98d7d850f4f4564a741a589beb8a7b7",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-016",
+      "xml_id": "id-9060f2fe1d42497eaab49fc999dbece3",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-017",
+      "xml_id": "id-e6615ae5707945f2a11d1cf5741df422",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-018",
+      "xml_id": "id-a6fdc78d1c244f82a01a78e1329ffe1c",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-019",
+      "xml_id": "id-976cce18c7b2468d91df1b73984defec",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-020",
+      "xml_id": "id-7db33bcdd0534e118ffae329dfa9939a",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-021",
+      "xml_id": "id-c7d40d1e35ba443c8eb8aa52717d8858",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-022",
+      "xml_id": "id-e91f5e4495f8427695a17af27f32e7c5",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-023",
+      "xml_id": "id-4c23af1972494e808f81a3bcbb314680",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-024",
+      "xml_id": "id-af7d4ebb92c446519a8e4ddef749f8b2",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-025",
+      "xml_id": "id-88ec8aa82a2243b0afb53f9fa0d5b841",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-026",
+      "xml_id": "id-5ad8f25293364c898e46c89888711ce1",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-027",
+      "xml_id": "id-b661b9297b1247c0ad6ed75854045ce4",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-028",
+      "xml_id": "id-1f729af2efd149e5a22dad7702f26854",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-029",
+      "xml_id": "id-cf04ea7db5404bd0b0b7616f40dfedb9",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-030",
+      "xml_id": "id-114a90d824634613b90bee5da612b6c3",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-031",
+      "xml_id": "id-8901821507254a7ab0d2baa3bc9fe295",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-032",
+      "xml_id": "id-bcec8f5f0b8945e09e1e5347f8f99213",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-033",
+      "xml_id": "id-d97c89a8c39b401797b151a71d7c802c",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-034",
+      "xml_id": "id-8f645f5b0b4e4cb9a8f6600d38574cfa",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-035",
+      "xml_id": "id-2ad0d3527e094637afbbf7f8811e1880",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-036",
+      "xml_id": "id-7d14cadc2d6e4aef8da38d596eab201f",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-037",
+      "xml_id": "id-64099fb5d9fd4924a3c917cacf229653",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-038",
+      "xml_id": "id-20553c34351f489aa1a84ac9ba9734ac",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-039",
+      "xml_id": "id-190ef364eff443478a516fd47a9c1964",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-040",
+      "xml_id": "id-c18e7312b3be4ceba56cc4c22aca41fd",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-041",
+      "xml_id": "id-ffcb9e6ba83f43879e9a9b5b06d9cc39",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-042",
+      "xml_id": "id-4ac87257fc544d3f9ecc8d926ecf5cea",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-043",
+      "xml_id": "id-9b0f22013f2d4d5e9a8ce55e595353f2",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-044",
+      "xml_id": "id-fc661c3ac847450ebb13f027225393a5",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-045",
+      "xml_id": "id-4001728222394fcdb113cad5cd5162d0",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-046",
+      "xml_id": "id-f0534e163dbc4b7cb0332a72e428a2f5",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-047",
+      "xml_id": "id-621b7beaf9fa4780b7f7d41fa626161c",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-048",
+      "xml_id": "id-4924c3c4d195447eb0b9ba2d715c4e2d",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-049",
+      "xml_id": "id-c298afc0e5e34d33bad1438485329247",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-050",
+      "xml_id": "id-83c6c66577424435bbbd8e92aea15b97",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-051",
+      "xml_id": "id-8c3abe729b3c4ab784830c5d5ae9a882",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-052",
+      "xml_id": "id-b67fdd872e1542e39569763a2e23d711",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-053",
+      "xml_id": "id-adc18e339fb04a5393740a8755868607",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-054",
+      "xml_id": "id-b3722363e2f440e4a139ef212f3fbc72",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-055",
+      "xml_id": "id-4031bcf6b62c4bc3baf0266c7caebd51",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-056",
+      "xml_id": "id-e8144c4649f74fabb4c8e13ee676fbf0",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-057",
+      "xml_id": "id-0a68965ccf614b7ab6d7dead5844ad66",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-058",
+      "xml_id": "id-2a2902f101ac4115b82e3ac1121f00ec",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-059",
+      "xml_id": "id-3cd08aa682fa45aebd672c80d0d0f19b",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-060",
+      "xml_id": "id-54a826d4e0384b94a7ec5349a0b7a7a7",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-061",
+      "xml_id": "id-6512e45c353b4117b294cdaea89e8125",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-062",
+      "xml_id": "id-3a9da13257574279977b01b4f7ba85bd",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-063",
+      "xml_id": "id-9a63f8da546f4f69be3e036395a5ff77",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-064",
+      "xml_id": "id-e872934ed7db4afbbf39c3cd7facd82a",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-065",
+      "xml_id": "id-f44915ec47904bd895154f23510466b7",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-066",
+      "xml_id": "id-7a58b5b173e1444ab759fe6909322ce2",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-067",
+      "xml_id": "id-dd5344a075074ba7b59a4634f43476c4",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-068",
+      "xml_id": "id-43b7b79a993146d39d2d09f87d9db017",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-069",
+      "xml_id": "id-3c060d7ef2c34e64a691d2ab6b12f419",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-070",
+      "xml_id": "id-fbd0f393a11546269ee2ca6e19432421",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-071",
+      "xml_id": "id-293cfd0e16724a8da330028f4ab23586",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-072",
+      "xml_id": "id-a479996f11ef424ebc5f03870ef29057",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-073",
+      "xml_id": "id-90368b80e2a94971b2e790c0533e2acd",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-074",
+      "xml_id": "id-5b602770d9d94ef69f20fae65a9118d0",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-075",
+      "xml_id": "id-153212ef4d0e4ebfb6b0bc72323dfe0a",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-076",
+      "xml_id": "id-f172d79b670f481fb030c305d80e5937",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-077",
+      "xml_id": "id-5c8b5f3f22b44957929e16d906b8c22d",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-078",
+      "xml_id": "id-026fdc59edda41b5a15befe17dbfe84f",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-079",
+      "xml_id": "id-7fa7226ffa76406296d2751cd7f83177",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-080",
+      "xml_id": "id-d3b860756d2c4bdeb5fa1ca56c3fe87b",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-081",
+      "xml_id": "id-f0ce6365831c4c51b1de4a83a21dbf73",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-082",
+      "xml_id": "id-4a06e9a9b1a843eab040673ec3a14310",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-083",
+      "xml_id": "id-d812362c79074e119749bffbf53f1f1a",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-084",
+      "xml_id": "id-fa532a0854244f0a8ef40783f20a0c00",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-085",
+      "xml_id": "id-00d5ff2c55294f0a891306381c7df8b0",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-086",
+      "xml_id": "id-95b9a3ea326b4b3cb748469a21c29582",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-087",
+      "xml_id": "id-8a499e9be2354e7fba7e013d67f37df6",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-088",
+      "xml_id": "id-d3d2ff4b9e0f4bcc84c9c2cca18bd4cf",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-089",
+      "xml_id": "id-3c66cf9d12d44eefa509c7222619b02b",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-090",
+      "xml_id": "id-cd6d92a8a4174961954a7b45ed53ae9f",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-091",
+      "xml_id": "id-aacde4ed13e443389e373c9a3443733d",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-092",
+      "xml_id": "id-974b243d6740458ea32d903ecae16242",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-093",
+      "xml_id": "id-62f63bf2d9fc41659334bdb1b46d521c",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-094",
+      "xml_id": "id-19920499bc6c418385f78b4dd3e12b24",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-095",
+      "xml_id": "id-b51b04a51ec743a285e71e58ed3300c4",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-096",
+      "xml_id": "id-73fd3be4430e49a29cf754de978f7dcb",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-097",
+      "xml_id": "id-44319ddf2fff4bda88a5f325b96090a6",
+      "allowed": true
+    },
+    {
+      "id": "REL-ORG-098",
+      "xml_id": "id-fe5eeca4b9ef4720babe4b81b6316a8c",
+      "allowed": true
+    }
+  ],
+  "exports": [
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\.runtime\\task005-0d256939415545fe9da0796c67ab8c04\\EA-04.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\.runtime\\task005-0d256939415545fe9da0796c67ab8c04\\EA-04.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\.runtime\\task005-0d256939415545fe9da0796c67ab8c04\\EA-04.1.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\.runtime\\task005-0d256939415545fe9da0796c67ab8c04\\EA-04.1.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\.runtime\\task005-0d256939415545fe9da0796c67ab8c04\\EA-04.2.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\.runtime\\task005-0d256939415545fe9da0796c67ab8c04\\EA-04.2.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\.runtime\\task005-0d256939415545fe9da0796c67ab8c04\\EA-04.3.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\.runtime\\task005-0d256939415545fe9da0796c67ab8c04\\EA-04.3.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\.runtime\\task005-0d256939415545fe9da0796c67ab8c04\\EA-04.4.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\.runtime\\task005-0d256939415545fe9da0796c67ab8c04\\EA-04.4.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\.runtime\\task005-0d256939415545fe9da0796c67ab8c04\\EA-04.5.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\.runtime\\task005-0d256939415545fe9da0796c67ab8c04\\EA-04.5.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\.runtime\\task005-0d256939415545fe9da0796c67ab8c04\\EA-04.6.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\.runtime\\task005-0d256939415545fe9da0796c67ab8c04\\EA-04.6.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\.runtime\\task005-0d256939415545fe9da0796c67ab8c04\\EA-04.7.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\.runtime\\task005-0d256939415545fe9da0796c67ab8c04\\EA-04.7.svg"
+  ],
+  "loaded": true,
+  "saved": true,
+  "reloaded": true,
+  "archiVersion": "5.10.0.202608252016",
+  "jArchiVersion": "1.12.0.local",
+  "model_sha256": "e46740207db2273e986d5f5aa5f23d758198cbf9268e5663b00b8c04b83193c4"
+}

@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "baseline_sha256": "f062620653376db8c32ed75df88fd7850baa99d969773cfc5ca546037ca1e765",
+  "working_sha256": "0d934b5fa1da7d97f98897571e79221691973c901debef72c1ef5453593be1c7",
+  "input_backup": {
+    "source": "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\models\\sbertech.archimate",
+    "sha256": "0d934b5fa1da7d97f98897571e79221691973c901debef72c1ef5453593be1c7",
+    "bytes": 256414,
+    "backup": "backups\\0d934b5fa1da7d97f98897571e79221691973c901debef72c1ef5453593be1c7.archimate"
+  },
+  "counts": {
+    "elements": 157,
+    "relationships": 181,
+    "views": 12
+  },
+  "legacy_objects_preserved": 295,
+  "new_violations": [],
+  "overall_validation": "FAIL",
+  "historical_errors": 21,
+  "byte_identical_to_previous_run": true,
+  "new_objects_verified": 53,
+  "sources": 14,
+  "claims": 32,
+  "deferred": [
+    "BF-007",
+    "BS-006",
+    "REL-EA-008"
+  ],
+  "material_sha256": {
+    "claims.csv": "44000c6ba23dcfbd542fc91f827c529d13185776502ebe6610e6c1fe1006f4c4",
+    "elements.csv": "b74e6aded7659222cc4d3534d82bbefd59a301f31a228cddee1d4a52849de89c",
+    "README.md": "e70c197257c4579a6216b1a9f87fea790107e5f6ff6ac4d6915cac4922178bfd",
+    "relationships.csv": "ee4987caa2d50f4c0bb5d1cdb777e7071428d5f94014a293c4f5fffc093c7462",
+    "scope-and-profile.md": "851f08b3b03268443950f28fe6121e06dbe2a9b07e505b77be4d40456ebabfd0",
+    "sources.csv": "017c6d993be4b0fec58a908dee73b2afdcc42147687710cc0679ba4cbb9fa2f3",
+    "TASK-002-addendum.md": "f9f05161935d6c5874e50aff2aa764ee90bb4bcea3c5e55cd01f37b7bed1df5c",
+    "views.md": "8f1a04fcdd68457704472f26d722ec3e825b372dc68da5f632f43cf0eca27ccc"
+  }
+}

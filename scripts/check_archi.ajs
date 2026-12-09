@@ -1,0 +1,24 @@
+// Read-only check on the immutable project baseline. Never saves the source model.
+var File = Java.type('java.io.File');
+var root = new File(__DIR__, '..').getCanonicalFile();
+var input = new File(root, 'models/baseline/source.archimate');
+var auditModel = $.model.load(input.getAbsolutePath());
+var rows = [];
+auditModel.find('relationship').forEach(function(rel) {
+    rows.push({id:String(rel.id), type:String(rel.type), source:String(rel.source.id),
+        sourceType:String(rel.source.type), target:String(rel.target.id), targetType:String(rel.target.type),
+        allowed:$.model.isAllowedRelationship(rel.type, rel.source.type, rel.target.type)});
+});
+var invalid = rows.filter(function(row) { return !row.allowed; });
+var report = {status:invalid.length ? 'FAIL' : 'PASS',
+    archiVersion:String($.process.release.archiVersion), jArchiVersion:String($.process.release.jArchiVersion),
+    inputSha256:String(java.util.HexFormat.of().formatHex(java.security.MessageDigest.getInstance('SHA-256').digest(java.nio.file.Files.readAllBytes(input.toPath())))),
+    loaded:true, checked:rows.length, invalid:invalid, relationships:rows,
+    scope:'Installed Archi metamodel; not a verification of enterprise facts or visual layout'};
+$.fs.writeFile(new File(root, 'reports/archi-metamodel.json').getAbsolutePath(), JSON.stringify(report, null, 2));
+// Explicitly separated derivative to verify serialization/reloading without touching baseline.
+var roundtrip = new File(root, '.runtime/roundtrip.archimate');
+auditModel.save(roundtrip.getAbsolutePath());
+var reloaded = $.model.load(roundtrip.getAbsolutePath());
+if (String(reloaded.id) !== String(auditModel.id)) throw new Error('Roundtrip changed model ID');
+console.log('ARCHI_AUDIT: checked=' + rows.length + ', invalid=' + invalid.length + ', roundtrip loaded');

@@ -1,0 +1,34 @@
+test_baseline_removed_view (test_model_tools.ModelToolsTests.test_baseline_removed_view) ... ok
+test_dangling_reference (test_model_tools.ModelToolsTests.test_dangling_reference) ... ok
+test_diagram_endpoint_mismatch (test_model_tools.ModelToolsTests.test_diagram_endpoint_mismatch) ... ok
+test_duplicate_id (test_model_tools.ModelToolsTests.test_duplicate_id) ... ok
+test_inventory_is_repeatable (test_model_tools.ModelToolsTests.test_inventory_is_repeatable) ... ok
+test_inverse_reference (test_model_tools.ModelToolsTests.test_inverse_reference) ... ok
+test_rejects_entities (test_model_tools.ModelToolsTests.test_rejects_entities) ... ok
+test_zip_container (test_model_tools.ModelToolsTests.test_zip_container) ... ok
+test_baseline_and_legacy_content_unchanged (test_task002.Task002Tests.test_baseline_and_legacy_content_unchanged) ... ok
+test_deferred_hypothesis_is_not_materialized (test_task002.Task002Tests.test_deferred_hypothesis_is_not_materialized) ... ok
+test_external_actors_and_roles_are_outside_scope_group (test_task002.Task002Tests.test_external_actors_and_roles_are_outside_scope_group) ... ok
+test_partner_specialization_is_inference_and_not_extra_channel_hop (test_task002.Task002Tests.test_partner_specialization_is_inference_and_not_extra_channel_hop) ... ok
+test_accumulation_does_not_merge_versions_by_name (test_task003.Task003Tests.test_accumulation_does_not_merge_versions_by_name) ... ok
+test_claim_collision_rewrites_premises_idempotently (test_task003.Task003Tests.test_claim_collision_rewrites_premises_idempotently) ... ok
+test_dependencies_keep_task002_xml_ids (test_task003.Task003Tests.test_dependencies_keep_task002_xml_ids) ... ok
+test_exact_semantic_view_membership (test_task003.Task003Tests.test_exact_semantic_view_membership) ... ok
+test_no_new_products_drivers_functions_or_hierarchy (test_task003.Task003Tests.test_no_new_products_drivers_functions_or_hierarchy) ... ok
+test_previous_twelve_views_unchanged (test_task003.Task003Tests.test_previous_twelve_views_unchanged) ... ok
+test_registry_old_rows_unchanged (test_task003.Task003Tests.test_registry_old_rows_unchanged) ... ok
+test_source_collision_is_local_and_repeatable (test_task003.Task003Tests.test_source_collision_is_local_and_repeatable) ... ok
+test_all_previous_objects_and_nineteen_views_unchanged (test_task004.Task004Tests.test_all_previous_objects_and_nineteen_views_unchanged) ... ok
+test_conflicting_registry_data_not_overwritten (test_task004.Task004Tests.test_conflicting_registry_data_not_overwritten) ... ok
+test_dependencies_preserve_xml_ids (test_task004.Task004Tests.test_dependencies_preserve_xml_ids) ... ok
+test_exact_catalog_metadata_and_no_unrequested_concepts (test_task004.Task004Tests.test_exact_catalog_metadata_and_no_unrequested_concepts) ... ok
+test_exact_twelve_view_memberships (test_task004.Task004Tests.test_exact_twelve_view_memberships) ... ok
+test_expected_and_reported_outcomes_separate (test_task004.Task004Tests.test_expected_and_reported_outcomes_separate) ... ok
+test_final_receipts_and_idempotence (test_task004.Task004Tests.test_final_receipts_and_idempotence) ... ok
+test_metrics_remain_proposals_outside_model (test_task004.Task004Tests.test_metrics_remain_proposals_outside_model) ... ok
+test_registry_and_discovery_preservation (test_task004.Task004Tests.test_registry_and_discovery_preservation) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 0.373s
+
+OK

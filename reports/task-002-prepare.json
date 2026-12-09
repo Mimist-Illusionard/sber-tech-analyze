@@ -1,0 +1,16 @@
+{
+  "phase": "PREPARATION_ONLY_AWAITING_ANALYST_TABLES",
+  "baseline_sha256": "f062620653376db8c32ed75df88fd7850baa99d969773cfc5ca546037ca1e765",
+  "working_sha256": "37ff321a4fa5fa07ae470c3999876a5b1d8fddfa12dc1f8cc34257e640976fc7",
+  "input_backup": {
+    "source": "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\models\\sbertech.archimate",
+    "sha256": "37ff321a4fa5fa07ae470c3999876a5b1d8fddfa12dc1f8cc34257e640976fc7",
+    "bytes": 180707,
+    "backup": "backups\\37ff321a4fa5fa07ae470c3999876a5b1d8fddfa12dc1f8cc34257e640976fc7.archimate"
+  },
+  "legacy_objects_preserved": 295,
+  "new_semantic_objects": 0,
+  "new_validation_issues": 0,
+  "working": "models\\sbertech.archimate",
+  "byte_identical_to_previous_working": true
+}

@@ -1,0 +1,24 @@
+﻿id,type,name,action
+ENT-001,BusinessActor,АО «СберТех»,reuse_required
+ST-013,Stakeholder,Генеральный директор,reuse_required
+ST-014,Stakeholder,Директор производства Platform V,reuse_required
+ST-016,Stakeholder,Директор управления ТехноХаб,reuse_required
+ST-015,Stakeholder,Директор по развитию Platform V,reuse_required
+ST-017,Stakeholder,Директор центра архитектуры платформы,reuse_required
+ST-018,Stakeholder,Директор по кибербезопасности,reuse_required
+ST-019,Stakeholder,Лидер направления GitVerse,reuse_required
+ST-020,Stakeholder,CTO,reuse_required
+ST-022,Stakeholder,Бизнес-партнёр по развитию команд,reuse_required
+ST-021,Stakeholder,Директор операционного департамента,reuse_required
+BF-003,BusinessFunction,Дистрибуция решений группы Сбер,reuse_required
+BF-002,BusinessFunction,Эксплуатация GitVerse,reuse_required
+BF-004,BusinessFunction,Внедрение программных продуктов,reuse_required
+BF-005,BusinessFunction,Техническое сопровождение,reuse_required
+BF-006,BusinessFunction,Архитектурный консалтинг,reuse_required
+BF-009,BusinessFunction,Обеспечение деятельности предприятия,reuse_required
+BS-001,BusinessService,Предоставление прав использования ПО,reuse_required
+MOT-G-04,Goal,Обеспечивать надёжность и производительность корпоративного ПО,reuse_required
+MOT-G-05,Goal,Повышать защищённость продуктов и процессов,reuse_required
+MOT-G-06,Goal,Развивать инновации и продуктивность с использованием ИИ,reuse_required
+MOT-G-07,Goal,Объединять российских разработчиков и поддерживать открытые инновации,reuse_required
+MOT-G-03,Goal,Развивать коммерциализацию Platform V и GitVerse,reuse_required

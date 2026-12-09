@@ -1,0 +1,105 @@
+// TASK-003 catalog only. Repeated diagram cards reference the same semantic objects.
+var File=Java.type('java.io.File');
+var root=new File(__DIR__,'..').getCanonicalFile();
+function read(p){return String(java.nio.file.Files.readString(new File(p).toPath(),java.nio.charset.StandardCharsets.UTF_8));}
+var cfg=JSON.parse(read(new File(root,'.runtime/task003-build.json').getAbsolutePath()));
+var m=$.model.load(cfg.input),objects={},map=[],rejected=[],missing=[];
+function kebab(s){return s.replace(/([a-z0-9])([A-Z])/g,'$1-$2').toLowerCase();}
+function findKey(key){var a=[];m.find('*').forEach(function(o){if(String(o.prop('ID'))===key)a.push(o);});if(a.length>1)throw new Error('Duplicate key '+key);return a.length?a[0]:null;}
+function metadata(o,r,preserve){
+    var props={'ID':r.id,'Статус':r.status,'Источник':r.source_ids,'Дата проверки':r.as_of,
+      'Основание':r.rationale+'; claim_ids: '+r.claim_ids,'Состояние архитектуры':r.architecture_state,
+      'Охват':r.scope,'claim_ids':r.claim_ids,'Утверждения':r.claim_ids};
+    Object.keys(props).forEach(function(k){
+        var existing=o.prop(k);
+        if(preserve && existing && String(existing)!==props[k])o.prop(k+' TASK-003',props[k]);
+        else o.prop(k,props[k]);
+    });
+}
+cfg.dependencies.forEach(function(d){var o=d.xml_id?m.find('#'+d.xml_id).first():null;if(o)objects[d.id]=o;else missing.push(d.id);});
+cfg.elements.forEach(function(r){
+    if(r.action!=='create_or_reuse')return;
+    var o=findKey(r.id),created=false;
+    if(!o && r.reuse_xml)o=m.find('#'+r.reuse_xml).first();
+    if(o && String(o.type)!==kebab(r.type)){missing.push(r.id);return;}
+    if(!o){o=m.createElement(kebab(r.type),r.name);created=true;}
+    if(!r.reuse_xml && String(o.name)!==r.name){missing.push(r.id);return;}
+    metadata(o,r,!!r.reuse_xml);objects[r.id]=o;
+    map.push({id:r.id,xml_id:String(o.id),type:r.type,name:r.name,native_name:String(o.name),created:created,reused_legacy:!!r.reuse_xml});
+});
+cfg.relationships.forEach(function(r){
+    if(r.action!=='create_or_reuse')return;
+    var s=objects[r.source_id],t=objects[r.target_id],type=kebab(r.type);
+    if(!s||!t){missing.push(r.id);return;}
+    if(!$.model.isAllowedRelationship(type,s.type,t.type)){rejected.push({id:r.id,reason:'Installed metamodel rejects '+type});return;}
+    var o=findKey(r.id),created=!o;
+    if(o && (String(o.type)!==type||String(o.source.id)!==String(s.id)||String(o.target.id)!==String(t.id)))throw new Error('Relation ID collision '+r.id);
+    if(!o)o=m.createRelationship(type,r.name,s,t);
+    metadata(o,r,false);objects[r.id]=o;
+    map.push({id:r.id,xml_id:String(o.id),type:r.type,name:r.name,source:r.source_id,target:r.target_id,created:created});
+});
+var folder=null;m.find('folder').forEach(function(f){if(String(f.prop('ID'))==='TASK002-VIEWS-ENTERPRISE')folder=f;});
+if(!folder)throw new Error('Enterprise Views folder missing');
+function appearance(o,size){o.fontName='Segoe UI';o.fontSize=size||12;return o;}
+function savedLayout(v){return JSON.parse(v.prop('TASK003-layout')||'{}');}
+function saveLayout(v,state){v.prop('TASK003-layout',JSON.stringify(state));}
+function figure(v,slot,key,rect){
+    if(!objects[key]){missing.push(v.prop('ID')+':'+key);return null;}
+    var state=savedLayout(v),o=state[slot]?m.find('#'+state[slot]).first():null;
+    if(!o)o=v.add(objects[key],rect[0],rect[1],rect[2],rect[3]);
+    o.bounds={x:rect[0],y:rect[1],width:rect[2],height:rect[3]};appearance(o);
+    var record=cfg.labels[key],label=key+' ['+(record?record.status:String(objects[key].prop('Статус')))+']\n'+(record?record.name:String(objects[key].name));
+    if(record&&record.kind)label+='\n('+record.kind+')';
+    o.labelExpression=label;state[slot]=String(o.id);saveLayout(v,state);return o;
+}
+function note(v,slot,rect,text,size){
+    var state=savedLayout(v),o=state[slot]?m.find('#'+state[slot]).first():null;
+    if(!o)o=v.createObject('diagram-model-note',rect[0],rect[1],rect[2],rect[3]);
+    o.bounds={x:rect[0],y:rect[1],width:rect[2],height:rect[3]};appearance(o,size);o.text=text;
+    state[slot]=String(o.id);saveLayout(v,state);return o;
+}
+function connection(v,rid,s,t,route){
+    if(!objects[rid]||!s||!t)return;
+    var state=savedLayout(v),slot='rel:'+rid,o=state[slot]?m.find('#'+state[slot]).first():null;
+    if(!o)o=v.add(objects[rid],s,t);
+    appearance(o,10);o.labelExpression=rid+' [I]';state[slot]=String(o.id);saveLayout(v,state);
+    if(route){
+        o.deleteAllBendpoints();
+        var sb=s.bounds,tb=t.bounds,sx=Number(sb.x)+Number(sb.width)/2,sy=Number(sb.y)+Number(sb.height)/2,
+            tx=Number(tb.x)+Number(tb.width)/2,ty=Number(tb.y)+Number(tb.height)/2;
+        route.forEach(function(p,i){o.addRelativeBendpoint({startX:p[0]-sx,startY:p[1]-sy,endX:p[0]-tx,endY:p[1]-ty},i);});
+    }
+}
+var viewReceipts=[];
+cfg.views.forEach(function(p){
+    var v=findKey(p.id);
+    if(!v)v=m.createArchimateView(p.title,folder);
+    if(String(v.type)!=='archimate-diagram-model'||String(v.name)!==p.title)throw new Error('View collision '+p.id);
+    metadata(v,{id:p.id,status:'P',source_ids:'ADR-009',as_of:'2026-12-09',rationale:'Представление TASK-003: '+p.origin,claim_ids:cfg.method_claim,architecture_state:'AS-IS',scope:'Заинтересованные стороны'},false);
+    var wanted={'title':true,'legend':true},oldLayout=savedLayout(v);
+    p.notes.forEach(function(n){wanted[n.slot]=true;});p.cards.forEach(function(c){wanted[c.slot]=true;});p.links.forEach(function(c){wanted['rel:'+c.id]=true;});
+    Object.keys(oldLayout).forEach(function(slot){if(!wanted[slot]){var old=m.find('#'+oldLayout[slot]).first();if(old)old.delete();delete oldLayout[slot];}});
+    saveLayout(v,oldLayout);
+    v.connectionRouter=p.id==='EA-02'?0:1;
+    note(v,'title',[30,20,p.width,95],p.title+'\nAS-IS · 09.12.2026 · '+p.subtitle,18);
+    p.notes.forEach(function(n){note(v,n.slot,n.rect,n.text,n.size||12);});
+    var cards={};
+    p.cards.forEach(function(c){cards[c.slot]=figure(v,c.slot,c.key,c.rect);});
+    p.links.forEach(function(c){connection(v,c.id,cards[c.source_slot],cards[c.target_slot],c.route);});
+    note(v,'legend',[30,p.footer,p.width,125],
+      'F — факт указанного сообщения/роли; I — аналитическая интерпретация; P — решение моделирования.\n'+
+      'Association не означает административное подчинение или денежный/информационный поток.\n'+
+      'Повторные карточки с одним ID — графические вхождения одного объекта, а не дубликаты сущностей. '+p.warning,11);
+    viewReceipts.push({id:p.id,origin:p.origin,xml_id:String(v.id),name:p.title});
+});
+var checked=[];m.find('relationship').forEach(function(r){checked.push({xml_id:String(r.id),id:String(r.prop('ID')||''),allowed:$.model.isAllowedRelationship(r.type,r.source.type,r.target.type)});});
+if(checked.some(function(r){return !r.allowed;}))throw new Error('Existing model has forbidden relationship');
+m.save(cfg.output);var reload=$.model.load(cfg.output);if(String(reload.id)!==String(m.id))throw new Error('Reload model ID mismatch');
+var exported=[];
+cfg.views.forEach(function(p){var v=findKey(p.id),base=new File(cfg.export_dir,p.id).getAbsolutePath();
+    $.model.renderViewToFile(v,base+'.png','PNG',{scale:1,margin:30});
+    $.model.renderViewToSVG(v,base+'.svg',{setViewBox:true,textAsShapes:false});exported.push(base+'.png',base+'.svg');});
+$.fs.writeFile(cfg.receipt,JSON.stringify({status:'PASS',mapping:map,rejected:rejected,missing:missing,views:viewReceipts,
+    relationships:checked,exports:exported,loaded:true,saved:true,reloaded:true,
+    archiVersion:String($.process.release.archiVersion),jArchiVersion:String($.process.release.jArchiVersion)},null,2));
+console.log('TASK003_BUILD_OK: '+map.length+' objects handled; '+viewReceipts.length+' views');
