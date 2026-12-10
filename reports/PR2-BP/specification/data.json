@@ -601,7 +601,7 @@
     {
       "id": "BP-C01",
       "type": "ApplicationComponent",
-      "name": "Opportunity Model",
+      "name": "BidPortfolio::Opportunity Model",
       "action": "create_or_update",
       "status": "P",
       "source_ids": "PR2-BidPortfolio-v1.0",
@@ -614,7 +614,7 @@
     {
       "id": "BP-F01",
       "type": "ApplicationFunction",
-      "name": "Ведение коммерческих возможностей",
+      "name": "BidPortfolio::Ведение коммерческих возможностей",
       "action": "create_or_update",
       "status": "P",
       "source_ids": "PR2-BidPortfolio-v1.0",
@@ -627,7 +627,7 @@
     {
       "id": "BP-C02",
       "type": "ApplicationComponent",
-      "name": "Commitment Registry",
+      "name": "BidPortfolio::Commitment Registry",
       "action": "create_or_update",
       "status": "P",
       "source_ids": "PR2-BidPortfolio-v1.0",
@@ -640,7 +640,7 @@
     {
       "id": "BP-F02",
       "type": "ApplicationFunction",
-      "name": "Учёт обязательств и ресурсов",
+      "name": "BidPortfolio::Учёт обязательств и ресурсов",
       "action": "create_or_update",
       "status": "P",
       "source_ids": "PR2-BidPortfolio-v1.0",
@@ -653,7 +653,7 @@
     {
       "id": "BP-C03",
       "type": "ApplicationComponent",
-      "name": "Scenario Engine",
+      "name": "BidPortfolio::Scenario Engine",
       "action": "create_or_update",
       "status": "P",
       "source_ids": "PR2-BidPortfolio-v1.0",
@@ -666,7 +666,7 @@
     {
       "id": "BP-F03",
       "type": "ApplicationFunction",
-      "name": "Моделирование исходов",
+      "name": "BidPortfolio::Моделирование исходов",
       "action": "create_or_update",
       "status": "P",
       "source_ids": "PR2-BidPortfolio-v1.0",
@@ -679,7 +679,7 @@
     {
       "id": "BP-C04",
       "type": "ApplicationComponent",
-      "name": "Financial Engine",
+      "name": "BidPortfolio::Financial Engine",
       "action": "create_or_update",
       "status": "P",
       "source_ids": "PR2-BidPortfolio-v1.0",
@@ -692,7 +692,7 @@
     {
       "id": "BP-F04",
       "type": "ApplicationFunction",
-      "name": "Финансовая оценка",
+      "name": "BidPortfolio::Финансовая оценка",
       "action": "create_or_update",
       "status": "P",
       "source_ids": "PR2-BidPortfolio-v1.0",
@@ -705,7 +705,7 @@
     {
       "id": "BP-C05",
       "type": "ApplicationComponent",
-      "name": "Constraint Engine",
+      "name": "BidPortfolio::Constraint Engine",
       "action": "create_or_update",
       "status": "P",
       "source_ids": "PR2-BidPortfolio-v1.0",
@@ -718,7 +718,7 @@
     {
       "id": "BP-F05",
       "type": "ApplicationFunction",
-      "name": "Проверка допустимости",
+      "name": "BidPortfolio::Проверка допустимости",
       "action": "create_or_update",
       "status": "P",
       "source_ids": "PR2-BidPortfolio-v1.0",
@@ -731,7 +731,7 @@
     {
       "id": "BP-C06",
       "type": "ApplicationComponent",
-      "name": "Portfolio Optimizer",
+      "name": "BidPortfolio::Portfolio Optimizer",
       "action": "create_or_update",
       "status": "P",
       "source_ids": "PR2-BidPortfolio-v1.0",
@@ -744,7 +744,7 @@
     {
       "id": "BP-F06",
       "type": "ApplicationFunction",
-      "name": "Оптимизация портфеля",
+      "name": "BidPortfolio::Оптимизация портфеля",
       "action": "create_or_update",
       "status": "P",
       "source_ids": "PR2-BidPortfolio-v1.0",
@@ -757,7 +757,7 @@
     {
       "id": "BP-C07",
       "type": "ApplicationComponent",
-      "name": "Decision & Commitment Gate",
+      "name": "BidPortfolio::Decision & Commitment Gate",
       "action": "create_or_update",
       "status": "P",
       "source_ids": "PR2-BidPortfolio-v1.0",
@@ -770,7 +770,7 @@
     {
       "id": "BP-F07",
       "type": "ApplicationFunction",
-      "name": "Управление коммерческими решениями",
+      "name": "BidPortfolio::Управление коммерческими решениями",
       "action": "create_or_update",
       "status": "P",
       "source_ids": "PR2-BidPortfolio-v1.0",
@@ -783,7 +783,7 @@
     {
       "id": "BP-SVC01",
       "type": "ApplicationService",
-      "name": "Оценка коммерческих возможностей",
+      "name": "BidPortfolio::Оценка коммерческих возможностей",
       "action": "create_or_update",
       "status": "P",
       "source_ids": "PR2-BidPortfolio-v1.0",
@@ -796,7 +796,7 @@
     {
       "id": "BP-SVC02",
       "type": "ApplicationService",
-      "name": "Оптимизация портфеля",
+      "name": "BidPortfolio::Оптимизация портфеля",
       "action": "create_or_update",
       "status": "P",
       "source_ids": "PR2-BidPortfolio-v1.0",
@@ -809,7 +809,7 @@
     {
       "id": "BP-SVC03",
       "type": "ApplicationService",
-      "name": "Контроль принятия обязательств",
+      "name": "BidPortfolio::Контроль принятия обязательств",
       "action": "create_or_update",
       "status": "P",
       "source_ids": "PR2-BidPortfolio-v1.0",
@@ -4555,71 +4555,71 @@
       "status": "P"
     },
     "BP-C01": {
-      "name": "Opportunity Model",
+      "name": "BidPortfolio::Opportunity Model",
       "status": "P"
     },
     "BP-F01": {
-      "name": "Ведение коммерческих возможностей",
+      "name": "BidPortfolio::Ведение коммерческих возможностей",
       "status": "P"
     },
     "BP-C02": {
-      "name": "Commitment Registry",
+      "name": "BidPortfolio::Commitment Registry",
       "status": "P"
     },
     "BP-F02": {
-      "name": "Учёт обязательств и ресурсов",
+      "name": "BidPortfolio::Учёт обязательств и ресурсов",
       "status": "P"
     },
     "BP-C03": {
-      "name": "Scenario Engine",
+      "name": "BidPortfolio::Scenario Engine",
       "status": "P"
     },
     "BP-F03": {
-      "name": "Моделирование исходов",
+      "name": "BidPortfolio::Моделирование исходов",
       "status": "P"
     },
     "BP-C04": {
-      "name": "Financial Engine",
+      "name": "BidPortfolio::Financial Engine",
       "status": "P"
     },
     "BP-F04": {
-      "name": "Финансовая оценка",
+      "name": "BidPortfolio::Финансовая оценка",
       "status": "P"
     },
     "BP-C05": {
-      "name": "Constraint Engine",
+      "name": "BidPortfolio::Constraint Engine",
       "status": "P"
     },
     "BP-F05": {
-      "name": "Проверка допустимости",
+      "name": "BidPortfolio::Проверка допустимости",
       "status": "P"
     },
     "BP-C06": {
-      "name": "Portfolio Optimizer",
+      "name": "BidPortfolio::Portfolio Optimizer",
       "status": "P"
     },
     "BP-F06": {
-      "name": "Оптимизация портфеля",
+      "name": "BidPortfolio::Оптимизация портфеля",
       "status": "P"
     },
     "BP-C07": {
-      "name": "Decision & Commitment Gate",
+      "name": "BidPortfolio::Decision & Commitment Gate",
       "status": "P"
     },
     "BP-F07": {
-      "name": "Управление коммерческими решениями",
+      "name": "BidPortfolio::Управление коммерческими решениями",
       "status": "P"
     },
     "BP-SVC01": {
-      "name": "Оценка коммерческих возможностей",
+      "name": "BidPortfolio::Оценка коммерческих возможностей",
       "status": "P"
     },
     "BP-SVC02": {
-      "name": "Оптимизация портфеля",
+      "name": "BidPortfolio::Оптимизация портфеля",
       "status": "P"
     },
     "BP-SVC03": {
-      "name": "Контроль принятия обязательств",
+      "name": "BidPortfolio::Контроль принятия обязательств",
       "status": "P"
     },
     "BP-BP01": {
@@ -4784,9 +4784,9 @@
     "BP-F06": "Выбор заявок и резервов с учётом сценариев, оценка оптимальности",
     "BP-C07": "Объяснение, утверждение, атомарная регистрация намерения, повторная проверка, план-факт",
     "BP-F07": "Объяснение, утверждение, атомарная регистрация намерения, повторная проверка, план-факт",
-    "BP-SVC01": "Оценка коммерческих возможностей",
-    "BP-SVC02": "Оптимизация портфеля",
-    "BP-SVC03": "Контроль принятия обязательств",
+    "BP-SVC01": "BidPortfolio::Оценка коммерческих возможностей",
+    "BP-SVC02": "BidPortfolio::Оптимизация портфеля",
+    "BP-SVC03": "BidPortfolio::Контроль принятия обязательств",
     "BP-BP01": "Предполагаемый процесс заказчика; не регламент СберТеха. Подача внешняя; утверждённые обязательства нельзя удалить ради оптимума.",
     "BP-BP02": "Предполагаемый процесс заказчика; не регламент СберТеха. Подача внешняя; утверждённые обязательства нельзя удалить ради оптимума.",
     "BP-BP03": "Предполагаемый процесс заказчика; не регламент СберТеха. Подача внешняя; утверждённые обязательства нельзя удалить ради оптимума.",
@@ -5616,67 +5616,84 @@
     },
     "BP-C01": {
       "Механизмы": "BP-M01 Opportunity Scenario Engine",
+      "Согласованное название": "Opportunity Model",
       "Редакция": "1.0"
     },
     "BP-F01": {
       "Механизмы": "BP-M01 Opportunity Scenario Engine",
+      "Согласованное название": "Ведение коммерческих возможностей",
       "Редакция": "1.0"
     },
     "BP-C02": {
       "Механизмы": "BP-M02 Commitment Model;BP-M04 Commitment Gate",
+      "Согласованное название": "Commitment Registry",
       "Редакция": "1.0"
     },
     "BP-F02": {
       "Механизмы": "BP-M02 Commitment Model;BP-M04 Commitment Gate",
+      "Согласованное название": "Учёт обязательств и ресурсов",
       "Редакция": "1.0"
     },
     "BP-C03": {
       "Механизмы": "BP-M01 Opportunity Scenario Engine;BP-M03 Risk-adjusted Portfolio Optimizer",
+      "Согласованное название": "Scenario Engine",
       "Редакция": "1.0"
     },
     "BP-F03": {
       "Механизмы": "BP-M01 Opportunity Scenario Engine;BP-M03 Risk-adjusted Portfolio Optimizer",
+      "Согласованное название": "Моделирование исходов",
       "Редакция": "1.0"
     },
     "BP-C04": {
       "Механизмы": "BP-M02 Commitment Model;BP-M03 Risk-adjusted Portfolio Optimizer",
+      "Согласованное название": "Financial Engine",
       "Редакция": "1.0"
     },
     "BP-F04": {
       "Механизмы": "BP-M02 Commitment Model;BP-M03 Risk-adjusted Portfolio Optimizer",
+      "Согласованное название": "Финансовая оценка",
       "Редакция": "1.0"
     },
     "BP-C05": {
       "Механизмы": "BP-M02 Commitment Model;BP-M03 Risk-adjusted Portfolio Optimizer;BP-M04 Commitment Gate",
+      "Согласованное название": "Constraint Engine",
       "Редакция": "1.0"
     },
     "BP-F05": {
       "Механизмы": "BP-M02 Commitment Model;BP-M03 Risk-adjusted Portfolio Optimizer;BP-M04 Commitment Gate",
+      "Согласованное название": "Проверка допустимости",
       "Редакция": "1.0"
     },
     "BP-C06": {
       "Механизмы": "BP-M03 Risk-adjusted Portfolio Optimizer",
+      "Согласованное название": "Portfolio Optimizer",
       "Редакция": "1.0"
     },
     "BP-F06": {
       "Механизмы": "BP-M03 Risk-adjusted Portfolio Optimizer",
+      "Согласованное название": "Оптимизация портфеля",
       "Редакция": "1.0"
     },
     "BP-C07": {
       "Механизмы": "BP-M04 Commitment Gate",
+      "Согласованное название": "Decision & Commitment Gate",
       "Редакция": "1.0"
     },
     "BP-F07": {
       "Механизмы": "BP-M04 Commitment Gate",
+      "Согласованное название": "Управление коммерческими решениями",
       "Редакция": "1.0"
     },
     "BP-SVC01": {
+      "Согласованное название": "Оценка коммерческих возможностей",
       "Редакция": "1.0"
     },
     "BP-SVC02": {
+      "Согласованное название": "Оптимизация портфеля",
       "Редакция": "1.0"
     },
     "BP-SVC03": {
+      "Согласованное название": "Контроль принятия обязательств",
       "Редакция": "1.0"
     },
     "BP-BP01": {
@@ -6769,7 +6786,7 @@
     }
   ],
   "source_id": "PR2-BidPortfolio-v1.0",
-  "view_name": "TO-BE. PR2-BP. BidPortfolio — оптимизация коммерческого портфеля",
+  "view_name": "TO-BE. PR2-BP. BidPortfolio — оптимизация коммерческих обязательств",
   "contract": {
     "view_name": "TO-BE. PR2-BP. BidPortfolio — оптимизация коммерческих обязательств",
     "new_product_views_max": 1,

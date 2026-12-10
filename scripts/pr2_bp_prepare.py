@@ -9,7 +9,7 @@ from backup_model import backup
 
 PACK=ROOT/'tasks/PR2-BidPortfolio';OUT=ROOT/'reports/PR2-BP';MAT=OUT/'specification'
 STAGE=ROOT/'.runtime/pr2-bp';CHECKPOINT=ROOT/'models/checkpoints/pr2-bp-before.archimate'
-SOURCE_ID='PR2-BidPortfolio-v1.0';VIEW='TO-BE. PR2-BP. BidPortfolio — оптимизация коммерческого портфеля'
+SOURCE_ID='PR2-BidPortfolio-v1.0';VIEW='TO-BE. PR2-BP. BidPortfolio — оптимизация коммерческих обязательств'
 
 def main():
     for p in [PACK,OUT,MAT,STAGE]:p.mkdir(parents=True,exist_ok=True)
@@ -57,6 +57,11 @@ def main():
             'verification_needed':'Реализация и пилот; интеграции требуют проверки API и полномочий'})
         return cid
     def element(k,t,name,doc='',extra=None):
+        # A product-specific module is not PE/CT's equally named module.
+        # Keep the approved base label while qualifying native identity by product.
+        if t in {'ApplicationComponent','ApplicationFunction','ApplicationService'} and k!='BP-APP01':
+            extra={**(extra or {}),'Согласованное название':name}
+            name='BidPortfolio::'+name
         elements.append({'id':k,'type':t,'name':name,'action':'create_or_update','status':'P','source_ids':SOURCE_ID,
             'claim_ids':claim(k,name,'P'),'as_of':'2026-12-10','rationale':doc or 'Согласованная концепция BidPortfolio v1.0',
             'architecture_state':'TO-BE','scope':'Предполагаемая система поддержки решений, не AS-IS СберТеха'})

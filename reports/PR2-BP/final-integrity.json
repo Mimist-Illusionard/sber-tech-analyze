@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "model_sha256": "1d720e199bef2c6f683f5b1da1d5c0828229dc66d10afe8fc848777ca066a3ad",
+  "new_claims_complete": 306,
+  "original_prd_rows_preserved": 430,
+  "project_products": 3,
+  "source_count": 755,
+  "claim_count": 4474,
+  "validate_package_with_published_model": "PASS"
+}
