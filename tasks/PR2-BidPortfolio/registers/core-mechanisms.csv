@@ -1,0 +1,5 @@
+﻿mechanism_id,name,components,functions,requirements,output,acceptance
+BP-M01,Opportunity Scenario Engine,BP-C01;BP-C03,BP-F01;BP-F03,BP-FR01;BP-FR05;BP-FR06;BP-FR13;BP-FR15;BP-NFR04,"Совместные сценарии, границы риска",Одинаковая средняя загрузка при разном совместном риске.
+BP-M02,Commitment Model,BP-C02;BP-C04;BP-C05,BP-F02;BP-F04;BP-F05,BP-FR02;BP-FR03;BP-FR04;BP-FR07;BP-FR08;BP-NFR05,Версионированный реестр обязательств и денежные потоки,Действующие обязательства не исчезают; резерв не считается бесплатным.
+BP-M03,Risk-adjusted Portfolio Optimizer,BP-C03;BP-C04;BP-C05;BP-C06,BP-F03;BP-F04;BP-F05;BP-F06,BP-FR06;BP-FR07;BP-FR08;BP-FR09;BP-FR10;BP-FR14;BP-FR15;BP-NFR03,"Допустимый портфель, резерв, риск, статус оптимальности","Точное решение малого примера, недопустимые решения исключены."
+BP-M04,Commitment Gate,BP-C02;BP-C05;BP-C07,BP-F02;BP-F05;BP-F07,BP-FR02;BP-FR08;BP-FR11;BP-FR12;BP-NFR02;BP-NFR04;BP-NFR05,"Согласование, версия снимка, регистрация, сверка статуса",Конкурентные утверждения сериализованы; нет автоматической подачи заявки.

@@ -1,0 +1,19 @@
+{
+  "status": "PUBLISHED_CLI",
+  "model_sha256": "aa908ded029638148d8536c96442ee40673a4fbc19a0128db28d0e65920bfd02",
+  "backup": {
+    "source": "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\models\\sbertech.archimate",
+    "sha256": "231109d5eb6bacc9c55674547389f800910a8a934d6e3553be5cdd7ed5fb87e9",
+    "bytes": 3755442,
+    "backup": "backups\\231109d5eb6bacc9c55674547389f800910a8a934d6e3553be5cdd7ed5fb87e9.archimate"
+  },
+  "authority": "Пользователь явно поручил заменить рабочую модель через jArchi/ACLI без управления ПК",
+  "gui_double_click": "NOT RUN / user-excluded",
+  "counts": {
+    "elements": 841,
+    "relationships": 889,
+    "views": 150
+  },
+  "source_count": 693,
+  "claim_count": 3874
+}

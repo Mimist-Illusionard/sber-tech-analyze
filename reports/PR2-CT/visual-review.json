@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "reviewed_at": "2026-12-10",
+  "model_sha256": "aa908ded029638148d8536c96442ee40673a4fbc19a0128db28d0e65920bfd02",
+  "views": [
+    "EA-00",
+    "CT-VIEW"
+  ],
+  "method": "Local review of native PNG/SVG exports, overview and 100-percent fragments; no Computer Use",
+  "reviewed_files": [
+    "exports/PR2-CT/review/ct-1-1.png",
+    "exports/PR2-CT/review/ct-1-2.png",
+    "exports/PR2-CT/review/ct-1-3.png",
+    "exports/PR2-CT/review/ct-2-1.png",
+    "exports/PR2-CT/review/ct-2-2.png",
+    "exports/PR2-CT/review/ct-2-3.png",
+    "exports/PR2-CT/review/ct-3-1.png",
+    "exports/PR2-CT/review/ct-3-2.png",
+    "exports/PR2-CT/review/ct-3-3.png",
+    "exports/PR2-CT/review/EA-00-overview.png",
+    "exports/PR2-CT/review/ea-1.png",
+    "exports/PR2-CT/review/ea-2.png",
+    "exports/PR2-CT/review/PR2-CT-overview.png",
+    "exports/PR2-CT/review/risk-final.png"
+  ],
+  "findings": [
+    "Both view overviews and native-resolution fragments inspected",
+    "Labels readable, native ArchiMate shapes retained",
+    "CI routing above L0 card corrected and final risk-final.png inspected",
+    "No missing SVG card labels",
+    "Cropped fragment boundaries are not clipped full-export text"
+  ],
+  "gui_double_click": "NOT RUN / user-excluded"
+}

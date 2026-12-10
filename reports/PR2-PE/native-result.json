@@ -1,0 +1,1820 @@
+{
+  "status": "PASS",
+  "mapping": [
+    {
+      "id": "PE-ST01",
+      "xml_id": "id-08129492b7d64eb1a4e3525b7cadf671",
+      "type": "Stakeholder",
+      "created": false
+    },
+    {
+      "id": "PE-ST02",
+      "xml_id": "id-791548afd7ce469497bf6dc7b9f04ff5",
+      "type": "Stakeholder",
+      "created": false
+    },
+    {
+      "id": "PE-ST03",
+      "xml_id": "id-0dc96a5f6a4447a99be18d776e783d7c",
+      "type": "Stakeholder",
+      "created": false
+    },
+    {
+      "id": "PE-ST04",
+      "xml_id": "id-1be4f8d690444a8fae856d80059e35d7",
+      "type": "Stakeholder",
+      "created": false
+    },
+    {
+      "id": "PE-ST05",
+      "xml_id": "id-73d81e0e0bbc44b9a9d3d5fb4a6fd110",
+      "type": "Stakeholder",
+      "created": false
+    },
+    {
+      "id": "PE-ST06",
+      "xml_id": "id-2440e87515884a738d8f3561e8c1be4d",
+      "type": "Stakeholder",
+      "created": false
+    },
+    {
+      "id": "PE-ST07",
+      "xml_id": "id-98f91b929894480586d92424e38658eb",
+      "type": "Stakeholder",
+      "created": false
+    },
+    {
+      "id": "PE-DRV01",
+      "xml_id": "id-cd4daafc113b45e887bc4ea58907e409",
+      "type": "Driver",
+      "created": false
+    },
+    {
+      "id": "PE-AS01",
+      "xml_id": "id-77d4a2db671040fba067bf640692b3f8",
+      "type": "Assessment",
+      "created": false
+    },
+    {
+      "id": "PE-VAL01",
+      "xml_id": "id-7d523d55dcbd4c90b36875ec79a0fefc",
+      "type": "Value",
+      "created": false
+    },
+    {
+      "id": "PE-CAP01",
+      "xml_id": "id-2df0026b4f0c4b44aeaf82145262e3fa",
+      "type": "Capability",
+      "created": false
+    },
+    {
+      "id": "PE-BR01",
+      "xml_id": "id-17118b4089734d4f9df0e5e4dc41a237",
+      "type": "Goal",
+      "created": false
+    },
+    {
+      "id": "PE-BR02",
+      "xml_id": "id-885cc7fb95f64d17b01a0603a28a53d3",
+      "type": "Goal",
+      "created": false
+    },
+    {
+      "id": "PE-BR03",
+      "xml_id": "id-d87195e61053409ba57ebe2d94bbdf81",
+      "type": "Goal",
+      "created": false
+    },
+    {
+      "id": "PE-BR04",
+      "xml_id": "id-13a463ad6ae84bf9931daa43757e7583",
+      "type": "Goal",
+      "created": false
+    },
+    {
+      "id": "PE-BR05",
+      "xml_id": "id-b606335231fc43729ab2ff2ee0bb022f",
+      "type": "Goal",
+      "created": false
+    },
+    {
+      "id": "PE-BR06",
+      "xml_id": "id-083a0df5861c4be5a58010f7ab2b0590",
+      "type": "Goal",
+      "created": false
+    },
+    {
+      "id": "PE-FR01",
+      "xml_id": "id-94b656088a6b41c8b9212f506669b6e8",
+      "type": "Requirement",
+      "created": false
+    },
+    {
+      "id": "PE-FR02",
+      "xml_id": "id-922065c7b3ea42f8b999d5fed583556e",
+      "type": "Requirement",
+      "created": false
+    },
+    {
+      "id": "PE-FR03",
+      "xml_id": "id-a320d1bb91d24cacaa55e86d074361d8",
+      "type": "Requirement",
+      "created": false
+    },
+    {
+      "id": "PE-FR04",
+      "xml_id": "id-d0bb400b74da42ceb826c1f4cc4bc28e",
+      "type": "Requirement",
+      "created": false
+    },
+    {
+      "id": "PE-FR05",
+      "xml_id": "id-8e49b5c271624a2bbe55a0bcfb1b4157",
+      "type": "Requirement",
+      "created": false
+    },
+    {
+      "id": "PE-FR06",
+      "xml_id": "id-a840f85561e34bdfbf9478b5ff5ce1d2",
+      "type": "Requirement",
+      "created": false
+    },
+    {
+      "id": "PE-FR07",
+      "xml_id": "id-4630c7d0c0bb47daba1c38be23c1bace",
+      "type": "Requirement",
+      "created": false
+    },
+    {
+      "id": "PE-FR08",
+      "xml_id": "id-2a98abc6ae6946dc8ee71805c9813fac",
+      "type": "Requirement",
+      "created": false
+    },
+    {
+      "id": "PE-FR09",
+      "xml_id": "id-f5d94a3eec8747898e68fe33916d88c9",
+      "type": "Requirement",
+      "created": false
+    },
+    {
+      "id": "PE-FR10",
+      "xml_id": "id-072d46ef3214438ca450f66ad42a5d6c",
+      "type": "Requirement",
+      "created": false
+    },
+    {
+      "id": "PE-FR11",
+      "xml_id": "id-5fb0235209a8442fbd292cd19fbaf03a",
+      "type": "Requirement",
+      "created": false
+    },
+    {
+      "id": "PE-FR12",
+      "xml_id": "id-c5abeffdff0e4eeb9081997ce6a82853",
+      "type": "Requirement",
+      "created": false
+    },
+    {
+      "id": "PE-FR13",
+      "xml_id": "id-b84dc69954584135bc152eb34bb87338",
+      "type": "Requirement",
+      "created": false
+    },
+    {
+      "id": "PE-FR14",
+      "xml_id": "id-fad84cb6e7b8427cbb8f66a2a1f90fbf",
+      "type": "Requirement",
+      "created": false
+    },
+    {
+      "id": "PE-FR15",
+      "xml_id": "id-28b54ada6f2c484393307402df533fde",
+      "type": "Requirement",
+      "created": false
+    },
+    {
+      "id": "PE-FR16",
+      "xml_id": "id-e6e9b76754e844388d2a26e9d7055da4",
+      "type": "Requirement",
+      "created": false
+    },
+    {
+      "id": "PE-NFR01",
+      "xml_id": "id-bc1e782274ff4e5fa55ec68097066b29",
+      "type": "Requirement",
+      "created": false
+    },
+    {
+      "id": "PE-NFR02",
+      "xml_id": "id-3f5723c9f4264fafaa9bf963a0e4a894",
+      "type": "Requirement",
+      "created": false
+    },
+    {
+      "id": "PE-NFR03",
+      "xml_id": "id-755fc09e13b44daea352f92d07c4a76d",
+      "type": "Requirement",
+      "created": false
+    },
+    {
+      "id": "PE-NFR04",
+      "xml_id": "id-379e2b80e49e4c5983ecaa73859536e1",
+      "type": "Requirement",
+      "created": false
+    },
+    {
+      "id": "PE-NFR05",
+      "xml_id": "id-f29bce0e771742f38170c6557ac4ff97",
+      "type": "Requirement",
+      "created": false
+    },
+    {
+      "id": "PE-NFR06",
+      "xml_id": "id-aaaeafa023424a04b5669a7addeacd89",
+      "type": "Requirement",
+      "created": false
+    },
+    {
+      "id": "PE-NFR07",
+      "xml_id": "id-414915f1c3044fc4bb5d2a32e727f464",
+      "type": "Requirement",
+      "created": false
+    },
+    {
+      "id": "PE-NFR08",
+      "xml_id": "id-f652fbe6b8f542128e43d5f85b834f5d",
+      "type": "Requirement",
+      "created": false
+    },
+    {
+      "id": "PE-IR01",
+      "xml_id": "id-30e6a295ebf2420dbb04aee6ffc7152f",
+      "type": "Requirement",
+      "created": false
+    },
+    {
+      "id": "PE-IR02",
+      "xml_id": "id-6226375ecc404e77bc2acf597024256e",
+      "type": "Requirement",
+      "created": false
+    },
+    {
+      "id": "PE-PROD01",
+      "xml_id": "id-46e5e1f063374f9c8de9c10caf7da5a3",
+      "type": "Product",
+      "created": false
+    },
+    {
+      "id": "PE-APP01",
+      "xml_id": "id-40c48023aa2b4cf1b4e6611c01ed663b",
+      "type": "ApplicationComponent",
+      "created": false
+    },
+    {
+      "id": "PE-C01",
+      "xml_id": "id-f0712aced0814b49b5fe9c1f37aad0c4",
+      "type": "ApplicationComponent",
+      "created": false
+    },
+    {
+      "id": "PE-F01",
+      "xml_id": "id-f81e6e47fc3d4ae99f68910afdfcde03",
+      "type": "ApplicationFunction",
+      "created": false
+    },
+    {
+      "id": "PE-C02",
+      "xml_id": "id-124807037bd340caafb7ba0466704ea8",
+      "type": "ApplicationComponent",
+      "created": false
+    },
+    {
+      "id": "PE-F02",
+      "xml_id": "id-0e6798c8f0a24d509feca126141909c1",
+      "type": "ApplicationFunction",
+      "created": false
+    },
+    {
+      "id": "PE-C03",
+      "xml_id": "id-ed3fd27be07446f2bf0357fac3ccd51d",
+      "type": "ApplicationComponent",
+      "created": false
+    },
+    {
+      "id": "PE-F03",
+      "xml_id": "id-5c1c14789f924d3387fddd22bc037b26",
+      "type": "ApplicationFunction",
+      "created": false
+    },
+    {
+      "id": "PE-C04",
+      "xml_id": "id-92575fb9ef674e499317c46e32d2d073",
+      "type": "ApplicationComponent",
+      "created": false
+    },
+    {
+      "id": "PE-F04",
+      "xml_id": "id-633f97faae9b4d47b37da8dfa7ebbccf",
+      "type": "ApplicationFunction",
+      "created": false
+    },
+    {
+      "id": "PE-C05",
+      "xml_id": "id-e0f537593006486f999c5405d9523509",
+      "type": "ApplicationComponent",
+      "created": false
+    },
+    {
+      "id": "PE-F05",
+      "xml_id": "id-8594e92a76754edf986921e892d5aabc",
+      "type": "ApplicationFunction",
+      "created": false
+    },
+    {
+      "id": "PE-C06",
+      "xml_id": "id-b60db5bb80324b7f867fd9614217207e",
+      "type": "ApplicationComponent",
+      "created": false
+    },
+    {
+      "id": "PE-F06",
+      "xml_id": "id-0190a466193b40b496aacabcb6de4c7a",
+      "type": "ApplicationFunction",
+      "created": false
+    },
+    {
+      "id": "PE-C07",
+      "xml_id": "id-14b8af5977c54c4480dd227c476fcae0",
+      "type": "ApplicationComponent",
+      "created": false
+    },
+    {
+      "id": "PE-F07",
+      "xml_id": "id-ae86506d372b4b9581cbb14319b42035",
+      "type": "ApplicationFunction",
+      "created": false
+    },
+    {
+      "id": "PE-SVC01",
+      "xml_id": "id-9576443188f446e29aa3ebc9b3fd4c49",
+      "type": "ApplicationService",
+      "created": false
+    },
+    {
+      "id": "PE-SVC02",
+      "xml_id": "id-71b77b8c5f6448ea97d95adee840d372",
+      "type": "ApplicationService",
+      "created": false
+    },
+    {
+      "id": "PE-SVC03",
+      "xml_id": "id-9ba71a0e03b1492faf261687d08e9d5a",
+      "type": "ApplicationService",
+      "created": false
+    },
+    {
+      "id": "PE-BP01",
+      "xml_id": "id-a7430972ecf946e0b1246642f3551356",
+      "type": "BusinessProcess",
+      "created": false
+    },
+    {
+      "id": "PE-BP02",
+      "xml_id": "id-a81c7d2881074a808aa7f4668132a13c",
+      "type": "BusinessProcess",
+      "created": false
+    },
+    {
+      "id": "PE-BP03",
+      "xml_id": "id-15c24b81a5df4a54a080c7179321fe10",
+      "type": "BusinessProcess",
+      "created": false
+    },
+    {
+      "id": "PE-BP04",
+      "xml_id": "id-fadd93f703f24304b74585da78f70fe4",
+      "type": "BusinessProcess",
+      "created": false
+    },
+    {
+      "id": "PE-BP05",
+      "xml_id": "id-860cadf93581494cab213059505dbcfb",
+      "type": "BusinessProcess",
+      "created": false
+    },
+    {
+      "id": "PE-BP06",
+      "xml_id": "id-d35ae89f5a704a71aa36035a7d6dc3cb",
+      "type": "BusinessProcess",
+      "created": false
+    },
+    {
+      "id": "PE-BP07",
+      "xml_id": "id-c6ae2532869a479d9c5e48fc4d13d634",
+      "type": "BusinessProcess",
+      "created": false
+    },
+    {
+      "id": "PE-ROLE01",
+      "xml_id": "id-c7458af50e444f0abd72a367de0425eb",
+      "type": "BusinessRole",
+      "created": false
+    },
+    {
+      "id": "PE-ROLE02",
+      "xml_id": "id-2512eeb7aafd4e84bda4b8da352a1a68",
+      "type": "BusinessRole",
+      "created": false
+    },
+    {
+      "id": "PE-ROLE03",
+      "xml_id": "id-fad43ef7330f45ec92dc65d5fc9f1428",
+      "type": "BusinessRole",
+      "created": false
+    },
+    {
+      "id": "PE-D01",
+      "xml_id": "id-592b6ff8de824ff79457f2fb2fd15bc9",
+      "type": "DataObject",
+      "created": false
+    },
+    {
+      "id": "PE-D02",
+      "xml_id": "id-7d470796c419409daea6f08af3741480",
+      "type": "DataObject",
+      "created": false
+    },
+    {
+      "id": "PE-D03",
+      "xml_id": "id-d8d2291f0e5340f1a8ca7897b212e162",
+      "type": "DataObject",
+      "created": false
+    },
+    {
+      "id": "PE-D04",
+      "xml_id": "id-933ac3a143a6497d8650f1e1c7f55f62",
+      "type": "DataObject",
+      "created": false
+    },
+    {
+      "id": "PE-D05",
+      "xml_id": "id-3323ced2aef846dca39edceef5698342",
+      "type": "DataObject",
+      "created": false
+    },
+    {
+      "id": "PE-D06",
+      "xml_id": "id-6c351a39182344ed8bce130efaa12569",
+      "type": "DataObject",
+      "created": false
+    },
+    {
+      "id": "PE-D07",
+      "xml_id": "id-0102cd818a57436eab69a16e4b9af28e",
+      "type": "DataObject",
+      "created": false
+    },
+    {
+      "id": "PE-D08",
+      "xml_id": "id-68b9a43404dc413387e384ddd3162f18",
+      "type": "DataObject",
+      "created": false
+    },
+    {
+      "id": "PE-D09",
+      "xml_id": "id-fcbe7bc7fe954753803ea5767ac0b558",
+      "type": "DataObject",
+      "created": false
+    },
+    {
+      "id": "PE-D10",
+      "xml_id": "id-4cba08d23773467f847e3efe8ebc198e",
+      "type": "DataObject",
+      "created": false
+    },
+    {
+      "id": "PE-D11",
+      "xml_id": "id-c6fb97e5188e4e94b487bbebc42a4128",
+      "type": "DataObject",
+      "created": false
+    },
+    {
+      "id": "PE-D12",
+      "xml_id": "id-eaa28fba952e49b598402a24ef11327e",
+      "type": "DataObject",
+      "created": false
+    },
+    {
+      "id": "PE-CON01",
+      "xml_id": "id-77ba7ab6ac71450680405accb3c1dabf",
+      "type": "Constraint",
+      "created": false
+    },
+    {
+      "id": "PE-CON02",
+      "xml_id": "id-fa985b6d3b7544279029b358396555be",
+      "type": "Constraint",
+      "created": false
+    },
+    {
+      "id": "PE-CON03",
+      "xml_id": "id-0bb8552ed9c2424eb1b8caefe7917031",
+      "type": "Constraint",
+      "created": false
+    },
+    {
+      "id": "PE-R-REQGOAL-PE-FR01-PE-BR04",
+      "xml_id": "id-b1abbfaf94c04dcfabacfc353a38895c",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-REQGOAL-PE-FR01-PE-BR05",
+      "xml_id": "id-338e08f5cc884224a3f63644324b796c",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-TRACE-PE-F01-PE-FR01",
+      "xml_id": "id-9034b84c1b0f41a984fad43f0d88cd30",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-REQGOAL-PE-FR02-PE-BR01",
+      "xml_id": "id-dda92c9130bc4b789321e06be46650b6",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-REQGOAL-PE-FR02-PE-BR02",
+      "xml_id": "id-f0e73c659bb241639244e42aebc9d4db",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-REQGOAL-PE-FR02-PE-BR06",
+      "xml_id": "id-22d2e736a89f4d49b58fd17c462b348d",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-TRACE-PE-F02-PE-FR02",
+      "xml_id": "id-cfc20707bf424972a569162063dbce79",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-TRACE-PE-F04-PE-FR02",
+      "xml_id": "id-62cbb81297b4448a83eb947758bedc3f",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-REQGOAL-PE-FR03-PE-BR02",
+      "xml_id": "id-f628e505e6f444b1905433b2a39c769a",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-REQGOAL-PE-FR03-PE-BR05",
+      "xml_id": "id-05459d3169184232851d64c7923b15b4",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-TRACE-PE-F02-PE-FR03",
+      "xml_id": "id-8e8a1381a3e1404cbeb28a7d19d30dea",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-REQGOAL-PE-FR04-PE-BR03",
+      "xml_id": "id-d6935129e3d3416db1169cadbfdb3dfb",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-TRACE-PE-F03-PE-FR04",
+      "xml_id": "id-ab2d5c483468430ab37a56009ff9b424",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-TRACE-PE-F05-PE-FR04",
+      "xml_id": "id-5b404eda5b3a43d58ce7009e8360634b",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-REQGOAL-PE-FR05-PE-BR01",
+      "xml_id": "id-462d1e7f0c5b445890c808838b26c1fa",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-REQGOAL-PE-FR05-PE-BR03",
+      "xml_id": "id-2d68faa6bfb6487c90ea7cc8ee2c62e9",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-TRACE-PE-F03-PE-FR05",
+      "xml_id": "id-3a290963f76b43639fe274e9751321f6",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-TRACE-PE-F04-PE-FR05",
+      "xml_id": "id-ce79ca2db2e04478a166bdd768f91635",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-REQGOAL-PE-FR06-PE-BR01",
+      "xml_id": "id-cfc4b6b358384c20bcd9107ad287b4b5",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-REQGOAL-PE-FR06-PE-BR03",
+      "xml_id": "id-9b2e035f2ef34906b052c8e42075597d",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-TRACE-PE-F03-PE-FR06",
+      "xml_id": "id-a57b94b727cd4580b636ff072641282b",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-TRACE-PE-F04-PE-FR06",
+      "xml_id": "id-c53af9da46964717953379d13e40e2ef",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-REQGOAL-PE-FR07-PE-BR01",
+      "xml_id": "id-d910b334257d499a8812cfd859c04b4d",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-REQGOAL-PE-FR07-PE-BR02",
+      "xml_id": "id-b36d6701756c491094490c9d34059501",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-REQGOAL-PE-FR07-PE-BR04",
+      "xml_id": "id-830e3bcf2f59464ea8199c77b6f7e11e",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-TRACE-PE-F04-PE-FR07",
+      "xml_id": "id-323c49e1dd394047860c0905700a9c13",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-TRACE-PE-F05-PE-FR07",
+      "xml_id": "id-accc9a9e90d14823a75dcd5509aad7b9",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-TRACE-PE-F06-PE-FR07",
+      "xml_id": "id-92d3beecbc4c46f09495491c08ce10dc",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-REQGOAL-PE-FR08-PE-BR02",
+      "xml_id": "id-36b77fcf0a15429e9f1fd18762a6d4c9",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-REQGOAL-PE-FR08-PE-BR05",
+      "xml_id": "id-b3a756ae22d34e6dba74be16c782f0fb",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-TRACE-PE-F02-PE-FR08",
+      "xml_id": "id-6865685bbe9b44af8b9682f5dfbbeb7a",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-TRACE-PE-F05-PE-FR08",
+      "xml_id": "id-502d86e28f704dd9a4ce4d0e23495fb4",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-TRACE-PE-F06-PE-FR08",
+      "xml_id": "id-f0dcf1f6141b4264a7eece54d153740d",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-TRACE-PE-F07-PE-FR08",
+      "xml_id": "id-bb5491d071034dd7adc37bfb2ec4c476",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-REQGOAL-PE-FR09-PE-BR04",
+      "xml_id": "id-c2842f105a1e4a9586f831df19e04bf2",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-REQGOAL-PE-FR09-PE-BR06",
+      "xml_id": "id-4a6015c7783f4a2b81268ff12f3bfac7",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-TRACE-PE-F04-PE-FR09",
+      "xml_id": "id-b01b448b970749a0b4793efe0eb20787",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-TRACE-PE-F05-PE-FR09",
+      "xml_id": "id-3232bdea9fdb49f8aa6ccc404b47d8b8",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-TRACE-PE-F06-PE-FR09",
+      "xml_id": "id-c214ea7f10784203b619348715d53588",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-TRACE-PE-F07-PE-FR09",
+      "xml_id": "id-1301305f272b41c991ea3563a10209d4",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-REQGOAL-PE-FR10-PE-BR01",
+      "xml_id": "id-d9ebe77d4b774eb4997c571fe1708b50",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-REQGOAL-PE-FR10-PE-BR05",
+      "xml_id": "id-14c56b13ce2e4f228582d4815e1d3051",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-REQGOAL-PE-FR10-PE-BR06",
+      "xml_id": "id-2d859b68002b4d219cc961233e861db1",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-TRACE-PE-F03-PE-FR10",
+      "xml_id": "id-3affd2de86f741598ee5737229202604",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-TRACE-PE-F04-PE-FR10",
+      "xml_id": "id-a453992e9fd34a05aad468eff32b0b5e",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-TRACE-PE-F06-PE-FR10",
+      "xml_id": "id-9dfe75f9d4b946a6b5a51faba3cdf523",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-REQGOAL-PE-FR11-PE-BR03",
+      "xml_id": "id-b7520747b7ff49e193d83cdab4f7a11b",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-REQGOAL-PE-FR11-PE-BR05",
+      "xml_id": "id-37105893f8394c35900f6c9bfea80d6c",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-TRACE-PE-F05-PE-FR11",
+      "xml_id": "id-f4d0fd2de7a541298b9f101c1399a1ca",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-TRACE-PE-F07-PE-FR11",
+      "xml_id": "id-94ea27a507904b478951ea49e79ec7fa",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-REQGOAL-PE-FR12-PE-BR02",
+      "xml_id": "id-a3d156ecc02a4dfebb232f3376fb1e95",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-REQGOAL-PE-FR12-PE-BR06",
+      "xml_id": "id-9cfe0cb72b8942719a874e006cedaf40",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-TRACE-PE-F02-PE-FR12",
+      "xml_id": "id-cca099063ba548d58cfc588da12fe13e",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-TRACE-PE-F04-PE-FR12",
+      "xml_id": "id-66ffc2801d0240f59bfd9df1cc86ead4",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-TRACE-PE-F07-PE-FR12",
+      "xml_id": "id-152c22052bd94a3caf6145b2dd5534ef",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-REQGOAL-PE-FR13-PE-BR01",
+      "xml_id": "id-4ebfac0ec5444983b3aca159f7b2c9e3",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-REQGOAL-PE-FR13-PE-BR04",
+      "xml_id": "id-074d2b27662b4c319da01e1226519d7d",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-TRACE-PE-F02-PE-FR13",
+      "xml_id": "id-d7161a38e4d44bf78df1ae939576b77b",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-TRACE-PE-F04-PE-FR13",
+      "xml_id": "id-4ec3259149d241eea2a7047c6881c18e",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-TRACE-PE-F06-PE-FR13",
+      "xml_id": "id-bf1ba465466749efbb33cb3fa6af12d5",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-REQGOAL-PE-FR14-PE-BR01",
+      "xml_id": "id-a863098797684300ae8ad7c7365b7ba4",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-REQGOAL-PE-FR14-PE-BR03",
+      "xml_id": "id-3a505745cbfc4756aea6f3c621b299e6",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-TRACE-PE-F03-PE-FR14",
+      "xml_id": "id-860f5d5a96c84e729f130ac3970f5fd2",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-REQGOAL-PE-FR15-PE-BR01",
+      "xml_id": "id-c1e2105006504c37b5839dbc45b5ac1a",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-REQGOAL-PE-FR15-PE-BR06",
+      "xml_id": "id-0ba43c74498e4ba9b6578defb43e2650",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-TRACE-PE-F04-PE-FR15",
+      "xml_id": "id-7e8a217fa9664091a14065d6dbe02f34",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-TRACE-PE-F06-PE-FR15",
+      "xml_id": "id-027caa5d607544adbdf872228a581572",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-REQGOAL-PE-FR16-PE-BR04",
+      "xml_id": "id-376358b7c1334cf9a27485da94d6fcbd",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-TRACE-PE-F01-PE-FR16",
+      "xml_id": "id-4554aa7a8b2649ed85269b5448da9594",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-TRACE-PE-F02-PE-FR16",
+      "xml_id": "id-2e59e10da1a74102aea1a86093295bdb",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-TRACE-PE-F03-PE-FR16",
+      "xml_id": "id-9ed4d0257b5c4fd7980f347e76450b3a",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-TRACE-PE-F05-PE-FR16",
+      "xml_id": "id-443ab1b684314e74b223abbfef33e8c9",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-REQGOAL-PE-NFR01-PE-BR03",
+      "xml_id": "id-c9da8c1a30bc464696bd2c2cc31e1eb5",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-REQGOAL-PE-NFR01-PE-BR06",
+      "xml_id": "id-70ad4fa46518468c9a8cb8e699def805",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-TRACE-PE-F01-PE-NFR01",
+      "xml_id": "id-fe1075f864374267943970c1363e982c",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-TRACE-PE-F02-PE-NFR01",
+      "xml_id": "id-57def9898d1a4e00b915177caf86a4ee",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-TRACE-PE-F07-PE-NFR01",
+      "xml_id": "id-db6b8d7ecefd45679ff5abcd4fdbccc7",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-REQGOAL-PE-NFR02-PE-BR03",
+      "xml_id": "id-3d3f82afeed341f4aa779f5d81ee4f6f",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-REQGOAL-PE-NFR02-PE-BR05",
+      "xml_id": "id-85cf8862aeca44228899e9a9533111b7",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-REQGOAL-PE-NFR02-PE-BR06",
+      "xml_id": "id-1c95442c2c2041b6ba176074a85a126c",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-TRACE-PE-F01-PE-NFR02",
+      "xml_id": "id-7c5ea155d1b44a3e8a9b61a4abd8f0a2",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-TRACE-PE-F02-PE-NFR02",
+      "xml_id": "id-6c0950b9a0184abbbe520285f8d79fd7",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-TRACE-PE-F07-PE-NFR02",
+      "xml_id": "id-5a2178386a1f47f9bab9d22c11b01eca",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-REQGOAL-PE-NFR03-PE-BR01",
+      "xml_id": "id-9010d4a4ed6841778b37cdacbc03f3ef",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-REQGOAL-PE-NFR03-PE-BR06",
+      "xml_id": "id-0a7279f651bf4a0f896ab0f0d3e56de8",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-TRACE-PE-F03-PE-NFR03",
+      "xml_id": "id-64949d8cc5d94bcf88233f6f737f0823",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-TRACE-PE-F04-PE-NFR03",
+      "xml_id": "id-c28bb068bcf94c97a797ea451a5552eb",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-TRACE-PE-F06-PE-NFR03",
+      "xml_id": "id-488839260eb54d8b8dacdb8c8af15a67",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-REQGOAL-PE-NFR04-PE-BR02",
+      "xml_id": "id-61dfc6e275ad4dab94fe2a6846286af6",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-REQGOAL-PE-NFR04-PE-BR03",
+      "xml_id": "id-c8b21ca4a2be4a3ab222495ed6dc5fd6",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-REQGOAL-PE-NFR04-PE-BR06",
+      "xml_id": "id-3b0e82584733484e83d7a7437cc546eb",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-TRACE-PE-F01-PE-NFR04",
+      "xml_id": "id-7518490b774149fabb407357e37d4de8",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-TRACE-PE-F02-PE-NFR04",
+      "xml_id": "id-6153a580d7e842828f5a69f415019fd3",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-TRACE-PE-F05-PE-NFR04",
+      "xml_id": "id-7fec2c3910504cbf999efdfb6ec679ae",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-TRACE-PE-F06-PE-NFR04",
+      "xml_id": "id-d99838e719f84777a5de3c73e37b35ef",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-TRACE-PE-F07-PE-NFR04",
+      "xml_id": "id-03bd2ca774a74963b3555e5f4d6b6f2c",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-REQGOAL-PE-NFR05-PE-BR05",
+      "xml_id": "id-c77d998ef9ec4d40b352176cca42b309",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-REQGOAL-PE-NFR05-PE-BR06",
+      "xml_id": "id-341879694ece4fdaa78dc7ba535881c3",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-TRACE-PE-F02-PE-NFR05",
+      "xml_id": "id-ca392e64a0754376af4e954a97f73b0c",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-TRACE-PE-F07-PE-NFR05",
+      "xml_id": "id-6dcae69272fa4bc2acf534c3c2a9b8e0",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-REQGOAL-PE-NFR06-PE-BR04",
+      "xml_id": "id-5afc436dbcfb40679c0436f5dc5b5261",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-TRACE-PE-F04-PE-NFR06",
+      "xml_id": "id-664d3038924a43d68b1925468e671005",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-TRACE-PE-F06-PE-NFR06",
+      "xml_id": "id-c23a89e6185f4bd58c19a3b5269ee984",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-REQGOAL-PE-NFR07-PE-BR04",
+      "xml_id": "id-b6aaff6114b244a68558abc123ef1b1a",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-REQGOAL-PE-NFR07-PE-BR05",
+      "xml_id": "id-2d61e3a8699e414983c4758d57f675d6",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-TRACE-PE-F07-PE-NFR07",
+      "xml_id": "id-3b223c4459684ec09b0d799aaa53febf",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-REQGOAL-PE-NFR08-PE-BR04",
+      "xml_id": "id-2147e4a150844c0d9f35856a9b58252e",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-TRACE-PE-F01-PE-NFR08",
+      "xml_id": "id-7aba35d32bf14abe9416b01821ce2dca",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-TRACE-PE-F04-PE-NFR08",
+      "xml_id": "id-e0c0539a19f94da8b2b865d5a34cdcd2",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-TRACE-PE-F06-PE-NFR08",
+      "xml_id": "id-c66255420db242b4a6d5f083aabdeaa5",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-REQGOAL-PE-IR01-PE-BR04",
+      "xml_id": "id-3deb006b00c04da8bc80f742312786d8",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-REQGOAL-PE-IR01-PE-BR05",
+      "xml_id": "id-c03b78b8fb524d76a582012d1b8eab24",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-TRACE-PE-F01-PE-IR01",
+      "xml_id": "id-d0e87c2628e0477c8255568da6500b5f",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-TRACE-PE-F07-PE-IR01",
+      "xml_id": "id-40a7fbf458504925910e50f5e997695d",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-REQGOAL-PE-IR02-PE-BR04",
+      "xml_id": "id-6f2ccbc8358c45d2a305117561511401",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-REQGOAL-PE-IR02-PE-BR05",
+      "xml_id": "id-43e5de896b814d35a5e7d0ea02082818",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-TRACE-PE-F01-PE-IR02",
+      "xml_id": "id-77e5d7ad53924fd599425ccd7ef612a0",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-TRACE-PE-F03-PE-IR02",
+      "xml_id": "id-dc318b97d36b400c9fdfd8c47ad00334",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-TRACE-PE-F07-PE-IR02",
+      "xml_id": "id-558707dd4bb04506aa3dfeba7be8b233",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-PART-PE-C01",
+      "xml_id": "id-f7eb907fc948437a94a20a890ea7fa87",
+      "type": "CompositionRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-ASSIGN-PE-C01",
+      "xml_id": "id-d1cf75102a684f19bbb779f89b7f83ea",
+      "type": "AssignmentRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-PART-PE-C02",
+      "xml_id": "id-f5b62a9a96c94b51b454350ee2153167",
+      "type": "CompositionRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-ASSIGN-PE-C02",
+      "xml_id": "id-522a84661e224f8f959094efb6771c9d",
+      "type": "AssignmentRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-PART-PE-C03",
+      "xml_id": "id-4d0301dd9c44417789bd6bb37326927f",
+      "type": "CompositionRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-ASSIGN-PE-C03",
+      "xml_id": "id-d41d3557daf44ee0bb9d103c5cc7f610",
+      "type": "AssignmentRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-PART-PE-C04",
+      "xml_id": "id-fa2e9025d4154af794e0c23c150dbf85",
+      "type": "CompositionRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-ASSIGN-PE-C04",
+      "xml_id": "id-ab39d7f95f184c86ac84cab3da6c5abc",
+      "type": "AssignmentRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-PART-PE-C05",
+      "xml_id": "id-2e457f823883435b85ac8108e302f213",
+      "type": "CompositionRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-ASSIGN-PE-C05",
+      "xml_id": "id-7381e554ee1e4f0bb08712ff0e296a8a",
+      "type": "AssignmentRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-PART-PE-C06",
+      "xml_id": "id-c5231abafef34983864b31fd36544d16",
+      "type": "CompositionRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-ASSIGN-PE-C06",
+      "xml_id": "id-2ae622cca9904300a9c661478b2b98fb",
+      "type": "AssignmentRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-PART-PE-C07",
+      "xml_id": "id-36cffb4b5ce24cec9a726d912d85502f",
+      "type": "CompositionRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-ASSIGN-PE-C07",
+      "xml_id": "id-56d62456196d4d24911f2c5a316e0fc7",
+      "type": "AssignmentRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-OFFER-1",
+      "xml_id": "id-46bc09e877cf4ba78d8cdf994e5464cd",
+      "type": "AggregationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-OFFER-2",
+      "xml_id": "id-b41f86cb6e33426f8ca19245974796ea",
+      "type": "AggregationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-OFFER-3",
+      "xml_id": "id-df45c430260740ff99c117cfe8a63122",
+      "type": "AggregationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-SVC-1",
+      "xml_id": "id-63f6dbd3457241df81e0a675ccdb5ab4",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-SVC-2",
+      "xml_id": "id-b75cd13a4c4e47ba8e6a800a8f664016",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-SVC-3",
+      "xml_id": "id-5fdab0e2d22f43ab87694f147c397e39",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-SVC-4",
+      "xml_id": "id-3e7d4c93cca34345a24782995bb0c535",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-SVC-5",
+      "xml_id": "id-51fbccb25b2d47679be4d3a4e904aeda",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-SVC-6",
+      "xml_id": "id-f08112d724884a2a971d24865088a830",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-SVC-7",
+      "xml_id": "id-db2d495708404e08b843b069001bfbc0",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-CAP",
+      "xml_id": "id-209893fee6e94948b632e8a79a22baf7",
+      "type": "RealizationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-DRIVER-1",
+      "xml_id": "id-6d4c66f8e0a242f98bbcde20b61aeb97",
+      "type": "InfluenceRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-VALUE-1",
+      "xml_id": "id-8c84c64b124e4e45a8468d6fb72f6719",
+      "type": "AssociationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-DRIVER-2",
+      "xml_id": "id-6f17f444255f4492aaecc7bc066d8941",
+      "type": "InfluenceRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-VALUE-2",
+      "xml_id": "id-470883090540482a8a1d7d3c27425923",
+      "type": "AssociationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-DRIVER-3",
+      "xml_id": "id-a27617999dca4aa5a385461e7a9a1ecf",
+      "type": "InfluenceRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-VALUE-3",
+      "xml_id": "id-7d5c062e867845b8b402c3ab3181b55b",
+      "type": "AssociationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-DRIVER-4",
+      "xml_id": "id-ed156f4ef97f406180d7130ac6dbf0bf",
+      "type": "InfluenceRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-VALUE-4",
+      "xml_id": "id-8ae9e7be4b1643edbfac607651a222c1",
+      "type": "AssociationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-DRIVER-5",
+      "xml_id": "id-33354c3cc3474f0daf5a66990a687418",
+      "type": "InfluenceRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-VALUE-5",
+      "xml_id": "id-e494f1153daf46639dfd344bbcac5f06",
+      "type": "AssociationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-DRIVER-6",
+      "xml_id": "id-e1720daee77a49e98603d62a14e48876",
+      "type": "InfluenceRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-VALUE-6",
+      "xml_id": "id-ae6042b15e88464894450850ad5a0df3",
+      "type": "AssociationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-INTEREST-1",
+      "xml_id": "id-f98518ffd6a14bd4bf286394fd73d4ac",
+      "type": "AssociationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-INTEREST-2",
+      "xml_id": "id-32c9b31f46d54557a4e58240686f9178",
+      "type": "AssociationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-INTEREST-3",
+      "xml_id": "id-f46de542978f465cbdae61dd354ef37e",
+      "type": "AssociationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-INTEREST-4",
+      "xml_id": "id-4373cf9466004978bae5eea3ebc544ee",
+      "type": "AssociationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-INTEREST-5",
+      "xml_id": "id-2d7393617344473e8aa3777c46e6ff39",
+      "type": "AssociationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-INTEREST-6",
+      "xml_id": "id-39e7404b52c249679916adf8655d9b67",
+      "type": "AssociationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-INTEREST-7",
+      "xml_id": "id-cff0bbf13bbb4040bb0275d2a7575883",
+      "type": "AssociationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-ASSESS",
+      "xml_id": "id-1e03e593195f494480ebd5ac5b6e5fc6",
+      "type": "AssociationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-PROC-1",
+      "xml_id": "id-156c53e2a9104a1d939569161ff6233a",
+      "type": "TriggeringRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-PROC-2",
+      "xml_id": "id-abfc5aaa92fe42988972a42b7ff8b115",
+      "type": "TriggeringRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-PROC-3",
+      "xml_id": "id-dfdc4b4865db409e8ce04539c3020b1f",
+      "type": "TriggeringRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-PROC-4",
+      "xml_id": "id-a3baea3dcc6a40088191c4bab2751433",
+      "type": "TriggeringRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-PROC-5",
+      "xml_id": "id-a3a5827380ac455cb3c2268769381bb9",
+      "type": "TriggeringRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-PROC-6",
+      "xml_id": "id-533913dd1b124d168b298f7be0618d49",
+      "type": "TriggeringRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-ROLE-1",
+      "xml_id": "id-564a20c248fb440cb871be873aca64e6",
+      "type": "AssignmentRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-ROLE-2",
+      "xml_id": "id-63b2250a79b7437286ca8174242c1831",
+      "type": "AssignmentRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-ROLE-3",
+      "xml_id": "id-ba2853a6838c4f48a419edbc625bd95d",
+      "type": "AssignmentRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-SERVE-1",
+      "xml_id": "id-2ba9297faa60434f819298f45403d179",
+      "type": "ServingRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-SERVE-2",
+      "xml_id": "id-6b9baffa6e034ef2bba77af3d4e9f711",
+      "type": "ServingRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-SERVE-3",
+      "xml_id": "id-6be0b4f9af924731927157490ce5c5fd",
+      "type": "ServingRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-CHAIN-1",
+      "xml_id": "id-1e4ff8af6a6149f1a98b0a9b802029d6",
+      "type": "AssociationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-CHAIN-2",
+      "xml_id": "id-272d634bdd8a47fb9be0dc68c46c8d4a",
+      "type": "AssociationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-CHAIN-3",
+      "xml_id": "id-8657fc9144c849deafb089cb6db3bb80",
+      "type": "AssociationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-CHAIN-4",
+      "xml_id": "id-1801e6d432c342e786df61c7a58a473d",
+      "type": "AssociationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-CHAIN-5",
+      "xml_id": "id-b03c4e5c3d554e10a8ff2e6a30b899d1",
+      "type": "AssociationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-CHAIN-6",
+      "xml_id": "id-824f2cfda39c4ef9a973b6b4a581b755",
+      "type": "AssociationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-CHAIN-7",
+      "xml_id": "id-db6d22ac4eb546cab47c1c2d259ef621",
+      "type": "AssociationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-DATA-1-1",
+      "xml_id": "id-68221ce7ecc249a79b3aedee53c6802c",
+      "type": "AccessRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-DATA-1-2",
+      "xml_id": "id-d4de976e58a4428f820af0ad1257e57a",
+      "type": "AccessRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-DATA-2-3",
+      "xml_id": "id-482aa11dd2674f6e88043ad3614fbcde",
+      "type": "AccessRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-DATA-2-4",
+      "xml_id": "id-b32087414a454df695161b9759ab3b79",
+      "type": "AccessRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-DATA-2-5",
+      "xml_id": "id-8599db7b367c4214b651fba9a92e6fb0",
+      "type": "AccessRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-DATA-2-6",
+      "xml_id": "id-08ba48ee04e744df8a29a8209b9148d6",
+      "type": "AccessRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-DATA-4-7",
+      "xml_id": "id-661c27f8b2264be8b8ec2606ac537c91",
+      "type": "AccessRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-DATA-5-8",
+      "xml_id": "id-fe02b2f3ee074ef2b445f87b03c2068c",
+      "type": "AccessRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-DATA-6-9",
+      "xml_id": "id-30713988f4124d8082526dcb98f60115",
+      "type": "AccessRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-DATA-3-10",
+      "xml_id": "id-c873057b6e5541f49a5882c6af2afdfa",
+      "type": "AccessRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-DATA-7-11",
+      "xml_id": "id-c1252222c5f24004a7381dead7783c4e",
+      "type": "AccessRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-DATA-7-12",
+      "xml_id": "id-6e6cb8a6e3fb46b0bbf5e507161880f3",
+      "type": "AccessRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-CON-1",
+      "xml_id": "id-b282ddff7b004ce4aa60ea69437a7cb0",
+      "type": "AssociationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-CON-2",
+      "xml_id": "id-5e901c7c5fee42aa89c18bd99e8f1537",
+      "type": "AssociationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-CON-3",
+      "xml_id": "id-11499bba3f894470af2d73e4cea05822",
+      "type": "AssociationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-INT-PRD-091",
+      "xml_id": "id-3e17df2da9c049a9a0b5d735c99e3a9a",
+      "type": "AssociationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-INT-PRD-092",
+      "xml_id": "id-c2f9c80c6ebe4bc4965e38999392a712",
+      "type": "AssociationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-INT-PRD-059",
+      "xml_id": "id-f23fab2366934fe8bd56ab9c57a3a0d9",
+      "type": "AssociationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-INT-PRD-109",
+      "xml_id": "id-833ec8526d384402a41f2cbe6930a38c",
+      "type": "AssociationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-INT-PRD-089",
+      "xml_id": "id-0f931c0660c5433f89127f2dc055dfe9",
+      "type": "AssociationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-INT-PRD-090",
+      "xml_id": "id-6eb758d12892419c8d33f59aa494f3f2",
+      "type": "AssociationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-INT-PRD-031",
+      "xml_id": "id-a299a6595cff4b3a851856b8d7bdb1cb",
+      "type": "AssociationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-INT-PRD-021",
+      "xml_id": "id-237f42bf748947c6ad1c7899e41239a3",
+      "type": "AssociationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-R-INT-PRD-010",
+      "xml_id": "id-38260b2c3b6e4f518a0f0feda35ba109",
+      "type": "AssociationRelationship",
+      "created": false
+    },
+    {
+      "id": "PE-VIEW",
+      "xml_id": "id-15989b36b0bb407e8807b40de82d8cec",
+      "type": "ArchimateDiagramModel"
+    }
+  ],
+  "rejected": [],
+  "views": [
+    {
+      "id": "PE-VIEW",
+      "xml_id": "id-15989b36b0bb407e8807b40de82d8cec",
+      "name": "TO-BE. PR2-PE. ProductExit — оптимизация коммерческого портфеля"
+    },
+    {
+      "id": "EA-00",
+      "xml_id": "id-4fefff53ab0c4475b527787b33f243fc",
+      "name": "EA-00. Единая архитектурная карта СберТеха"
+    }
+  ],
+  "refs": [
+    {
+      "source_view": "id-15989b36b0bb407e8807b40de82d8cec",
+      "reference_id": "id-38d1309e013646aca8acc395fab8b5e9",
+      "target_view": "id-4fefff53ab0c4475b527787b33f243fc",
+      "native_type": "archimate-diagram-model"
+    },
+    {
+      "source_view": "id-4fefff53ab0c4475b527787b33f243fc",
+      "reference_id": "id-432450e6e9a44ea2a15bd9bb98409fd0",
+      "target_view": "id-15989b36b0bb407e8807b40de82d8cec",
+      "native_type": "archimate-diagram-model"
+    }
+  ],
+  "exports": [
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\PR2-PE\\PR2-PE.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\PR2-PE\\PR2-PE.svg",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\PR2-PE\\EA-00.png",
+    "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\exports\\PR2-PE\\EA-00.svg"
+  ],
+  "metamodel_checked": 1096,
+  "load_save_load": true,
+  "archiVersion": "5.10.0.202608252016",
+  "jArchiVersion": "1.12.0.local",
+  "model_sha256": "1fafe8d76649647b9eaee544fb5f7635299bc8029b2fc2ae88be408f3bf42fac",
+  "byte_identical_to_previous_run": true,
+  "input_sha256": "aa908ded029638148d8536c96442ee40673a4fbc19a0128db28d0e65920bfd02",
+  "export_sha256": {
+    "exports/PR2-PE/EA-00.png": "2f996df6f28044913ea235c57d8efed6210e30f4c34428446915bd2d594ab62c",
+    "exports/PR2-PE/EA-00.svg": "b7155ac5d0cc67ca536c0e188df47d0191079d387cd3f91a32858201004f585e",
+    "exports/PR2-PE/PR2-PE.png": "b2b6fb0d1d661f8dfde73bba3f449b8beafecfb9aa9880c78bf27f4342918c58",
+    "exports/PR2-PE/PR2-PE.svg": "d61c48deee34f2557ef4473dbaf45ada4d0b2d3f812ac0b50dee25c72437543d"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "reviewed_at": "2026-12-10",
+  "model_sha256": "1fafe8d76649647b9eaee544fb5f7635299bc8029b2fc2ae88be408f3bf42fac",
+  "views": [
+    "PE-VIEW",
+    "EA-00"
+  ],
+  "method": "Native PNG overview and 18 local fragments at 100%; EA-00 overview and appended project references; no Computer Use",
+  "reviewed_files": [
+    "exports/PR2-PE/review/EA-00-overview.png",
+    "exports/PR2-PE/review/ea00-project-links.png",
+    "exports/PR2-PE/review/pe-1-1.png",
+    "exports/PR2-PE/review/pe-1-2.png",
+    "exports/PR2-PE/review/pe-1-3.png",
+    "exports/PR2-PE/review/pe-2-1.png",
+    "exports/PR2-PE/review/pe-2-2.png",
+    "exports/PR2-PE/review/pe-2-3.png",
+    "exports/PR2-PE/review/pe-3-1.png",
+    "exports/PR2-PE/review/pe-3-2.png",
+    "exports/PR2-PE/review/pe-3-3.png",
+    "exports/PR2-PE/review/pe-4-1.png",
+    "exports/PR2-PE/review/pe-4-2.png",
+    "exports/PR2-PE/review/pe-4-3.png",
+    "exports/PR2-PE/review/pe-5-1.png",
+    "exports/PR2-PE/review/pe-5-2.png",
+    "exports/PR2-PE/review/pe-5-3.png",
+    "exports/PR2-PE/review/pe-6-1.png",
+    "exports/PR2-PE/review/pe-6-2.png",
+    "exports/PR2-PE/review/pe-6-3.png",
+    "exports/PR2-PE/review/PR2-PE-overview.png"
+  ],
+  "findings": [
+    "All PE zones and comparison notes inspected",
+    "All 7 C/F and four mechanism notes visible",
+    "Required requirements and MoSCoW readable",
+    "No block overlap or lines through text observed",
+    "Both project native refs appear adjacent on EA-00",
+    "Fragment boundaries are image crops, not clipped text in full exports"
+  ],
+  "gui_double_click": "NOT RUN / user-excluded"
+}

@@ -1,0 +1,14 @@
+{
+  "parallel": [
+    "APPROVED",
+    "STALE"
+  ],
+  "replay": "IDEMPOTENT",
+  "key_conflict": "KEY_CONFLICT",
+  "recheck": "INSUFFICIENT_CAPACITY",
+  "unknown_release": "RECONCILE_FIRST",
+  "confirmed_release": "RELEASED",
+  "repeated_release": "IDEMPOTENT",
+  "capacity_after": 1
+}
+

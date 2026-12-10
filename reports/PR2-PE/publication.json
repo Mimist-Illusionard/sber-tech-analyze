@@ -1,0 +1,21 @@
+{
+  "status": "PUBLISHED_CLI",
+  "model_sha256": "1fafe8d76649647b9eaee544fb5f7635299bc8029b2fc2ae88be408f3bf42fac",
+  "backup": {
+    "source": "C:\\Users\\Illusion\\Desktop\\files\\Archi\\sber-tech-analyze\\models\\sbertech.archimate",
+    "sha256": "aa908ded029638148d8536c96442ee40673a4fbc19a0128db28d0e65920bfd02",
+    "bytes": 4293429,
+    "backup": "backups\\aa908ded029638148d8536c96442ee40673a4fbc19a0128db28d0e65920bfd02.archimate"
+  },
+  "counts": {
+    "elements": 928,
+    "relationships": 1096,
+    "views": 151
+  },
+  "source_count": 729,
+  "claim_count": 4168,
+  "sources_added": 36,
+  "claims_added": 294,
+  "gui_double_click": "NOT RUN / user-excluded",
+  "authority": "TASK-PR2-PE; existing user authorization to publish through jArchi/ACLI"
+}

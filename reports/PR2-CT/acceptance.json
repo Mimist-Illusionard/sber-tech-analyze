@@ -1,0 +1,47 @@
+{
+  "status": "PASS",
+  "model_sha256": "aa908ded029638148d8536c96442ee40673a4fbc19a0128db28d0e65920bfd02",
+  "counts": {
+    "elements": 841,
+    "relationships": 889,
+    "views": 150
+  },
+  "old_entities_relationships_unchanged": true,
+  "old_view_geometry_unchanged": true,
+  "old_views_preserved": 148,
+  "new_views": 2,
+  "native_refs": 172,
+  "reachable_views": 150,
+  "unreachable": [],
+  "baseline_reachable": 148,
+  "max_depth": 2,
+  "product_count": 430,
+  "product_statuses": {
+    "aspect": 7,
+    "mapped": 398,
+    "unresolved": 14,
+    "alias": 3,
+    "catalog-only": 8
+  },
+  "mapped_prd": 408,
+  "old_objects_unplaced": [],
+  "requirements": 26,
+  "components": 7,
+  "functions": 7,
+  "priorities": {
+    "Must": 18,
+    "Should": 7,
+    "Could": 1
+  },
+  "missing_svg_labels": [],
+  "historical_errors": 21,
+  "historical_warnings": 284,
+  "new_validation_issues": [],
+  "structural_status": "PASS",
+  "metamodel": "PASS",
+  "metamodel_checked": 889,
+  "roundtrip": "PASS",
+  "idempotent": true,
+  "gui_double_click": "NOT RUN — пользователь остановил Computer Use и затем поручил публиковать через jArchi/ACLI",
+  "product_trials": "NOT RUN — создана концепция, не MVP"
+}

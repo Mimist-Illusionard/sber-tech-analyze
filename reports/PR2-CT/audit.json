@@ -1,0 +1,39 @@
+{
+  "input_matches_known_snapshot": true,
+  "existing_ct_objects": 0,
+  "existing_ea00": 0,
+  "migration": "No v0.2 or earlier EA-00 found; old→new migration not applicable",
+  "requirements": 26,
+  "priorities": {
+    "Must": 18,
+    "Should": 7,
+    "Could": 1
+  },
+  "weighted_scores": "PASS",
+  "reuse_verified": 19,
+  "groups_verified": 13,
+  "baseline_views": 148,
+  "registry_files_read": {
+    "catalog-to-model.csv": 430,
+    "components-functions.csv": 7,
+    "model-elements.csv": 759,
+    "model-views.csv": 148,
+    "navigation-plan.csv": 148,
+    "portfolio-groups.csv": 13,
+    "product-locator.csv": 430,
+    "requirements.csv": 26,
+    "reuse-existing.csv": 19,
+    "traceability.csv": 26
+  },
+  "documents_read": [
+    "tasks/PR2-ChangeTwin/README.md",
+    "tasks/PR2-ChangeTwin/TASK-PR2-CT.md",
+    "tasks/PR2-ChangeTwin/VALIDATION.md",
+    "tasks/PR2-ChangeTwin/examples/transition-scenario.yaml",
+    "tasks/PR2-ChangeTwin/spec/01-product-concept.md",
+    "tasks/PR2-ChangeTwin/spec/02-architecture-navigation.md",
+    "tasks/PR2-ChangeTwin/spec/03-changetwin-view.md",
+    "tasks/PR2-ChangeTwin/spec/04-requirements-and-validation.md",
+    "tasks/PR2-ChangeTwin/spec/05-comparison-sources.md"
+  ]
+}

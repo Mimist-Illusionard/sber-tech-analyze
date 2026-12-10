@@ -1,0 +1,60 @@
+{
+  "baseline_counts": {
+    "elements": 841,
+    "relationships": 889,
+    "views": 150
+  },
+  "existing_pe": [],
+  "ea00_uuid": "id-4fefff53ab0c4475b527787b33f243fc",
+  "ct_uuid": "id-e59a3363bef84ab286cf683f32474bee",
+  "reuse_verified": 14,
+  "documents_read": [
+    "tasks/PR2-ProductExit/CHANGELOG.md",
+    "tasks/PR2-ProductExit/README.md",
+    "tasks/PR2-ProductExit/TASK-PR2-PE.md",
+    "tasks/PR2-ProductExit/VALIDATION.md",
+    "tasks/PR2-ProductExit/spec/01-product-concept.md",
+    "tasks/PR2-ProductExit/spec/02-optimization-economics.md",
+    "tasks/PR2-ProductExit/spec/03-archimate-view.md",
+    "tasks/PR2-ProductExit/spec/04-requirements-quality.md",
+    "tasks/PR2-ProductExit/spec/05-comparison-sources.md"
+  ],
+  "tables_read": {
+    "business-requirements.csv": 6,
+    "comparison.csv": 17,
+    "components-functions.csv": 7,
+    "core-mechanisms.csv": 4,
+    "requirements.csv": 26,
+    "reuse-existing.csv": 14,
+    "sources.csv": 35,
+    "traceability.csv": 26
+  },
+  "input_sha256": {
+    "tasks/PR2-ProductExit/CHANGELOG.md": "d015eb7d68ac932ee951c62a599478d534acb95562fbac1c0f6beb202bb69289",
+    "tasks/PR2-ProductExit/README.md": "469acafd263a150ae6cf80439c955fd2a9daa5460cfc85027878ba2b6d36498f",
+    "tasks/PR2-ProductExit/TASK-PR2-PE.md": "a2b89d30e22bd171ec2d6b2e5ca967c6e3dc0b1528ceb6c3c7da0ce5f79dbac8",
+    "tasks/PR2-ProductExit/validate_package.py": "4608105e3590403af3f324219442e4eefceac6aa7c70ca8a4bc34a49ba301ff3",
+    "tasks/PR2-ProductExit/VALIDATION.md": "3aaa45a363ccf6b4a0990c913debd70b785f897c48a863c25a7acbac6fada32b",
+    "tasks/PR2-ProductExit/examples/calendar-expected-results.json": "c06b894c0c95a4f1919758c3d864aacd5d824e80e8478b44a7b9712e6aa05e97",
+    "tasks/PR2-ProductExit/examples/calendar_demo.py": "95e0e5681f6db27175299cb9c0d0a9eaab408b6ba812adce4d988e976d118ddb",
+    "tasks/PR2-ProductExit/examples/expected-results.json": "0b1df83d9698edfe5b36203b9b35264486264e95821adc9dcc97b87fa6a7a50a",
+    "tasks/PR2-ProductExit/examples/optimize_demo.py": "713470689ea8cfeab44fa74dbde7cd57eed81bae9c6f2378b18ed55a7e139afe",
+    "tasks/PR2-ProductExit/registers/baseline.json": "91b3e89f70969f98521efad106bf5c992e33c33ad92a283c2991824f5108f9a2",
+    "tasks/PR2-ProductExit/registers/business-requirements.csv": "10802505aa48e8ed1fc7b3a1d1ce7d97bc46530eb6077893c70f8cd2b4d3f9e6",
+    "tasks/PR2-ProductExit/registers/comparison.csv": "6cfb75f97452ad7b763dd9f8fd6d3913228f411e58842c96937d35bb1dfc5704",
+    "tasks/PR2-ProductExit/registers/components-functions.csv": "3d6115ba9e87ad568dfa9f939fa8fe434bfdb04bc972627942d0b06836ab213d",
+    "tasks/PR2-ProductExit/registers/core-mechanisms.csv": "244f6a83c7707aa0c3961829a635cff3c798dfc4fe3ceb67b12ab9079dfe4119",
+    "tasks/PR2-ProductExit/registers/requirements.csv": "fa929b28c971dd1de35c52a5c1e5d037738dc70fb40fdef344678f5b2ce9da5d",
+    "tasks/PR2-ProductExit/registers/reuse-existing.csv": "c55a4df2be35aacf6d74099c315fb4ea2378d10f666a47d7b80d5b4785b59f1d",
+    "tasks/PR2-ProductExit/registers/sources.csv": "d946cd83e919149c2a54935b19adfc4d5526926984a09cd7fe6c1c5f811f8c06",
+    "tasks/PR2-ProductExit/registers/traceability.csv": "e4eb266ea1c7dc0026c14e638c10951cda2f99d23336fdf4fd4ec9779cd2b13d",
+    "tasks/PR2-ProductExit/registers/view-contract.json": "93dadc9fba5eb009ea45e8d8b11a73ba9231927822174ac1b1da0eb9adf8c341",
+    "tasks/PR2-ProductExit/spec/01-product-concept.md": "000acfcd92c7ece273da18d6440e16022f803b8bb990436118b161c1f4c8d658",
+    "tasks/PR2-ProductExit/spec/02-optimization-economics.md": "bb2140f65a7fdc1b38eb4edec6c1990f1dcdf6639fc15773ff9308d6122a8e0b",
+    "tasks/PR2-ProductExit/spec/03-archimate-view.md": "ae334fb4d382fe143ad99c5e5952bf814e2ff8c4ca4e377abcc562eace02b40a",
+    "tasks/PR2-ProductExit/spec/04-requirements-quality.md": "74eb070f6a4f4f7cb12d2c67a4194aa0ab806bfe9e3cb4218d8bd99015becfec",
+    "tasks/PR2-ProductExit/spec/05-comparison-sources.md": "555fc5ee24212e59f5711ccc7cd45597a8a21948d70fb03a804599b856ddc656"
+  },
+  "package_baseline_matches_current": false,
+  "source_id_policy": "PE-S01..PE-S35 namespaced; incoming IDs retained in crosswalk; never overwrite existing S-*"
+}

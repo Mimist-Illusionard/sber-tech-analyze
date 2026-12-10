@@ -1,0 +1,79 @@
+{
+  "version": "1.1",
+  "view_name": "TO-BE. PR2-PE. ProductExit — оптимизация коммерческого портфеля",
+  "navigator": "EA-00",
+  "new_product_views_max": 1,
+  "reuse_existing_view_if_present": true,
+  "preserve_ChangeTwin": true,
+  "visible_required_requirements": [
+    "PE-FR02",
+    "PE-FR03",
+    "PE-FR04",
+    "PE-FR07",
+    "PE-FR08",
+    "PE-FR12",
+    "PE-NFR03",
+    "PE-NFR04"
+  ],
+  "components": [
+    "PE-C01",
+    "PE-C02",
+    "PE-C03",
+    "PE-C04",
+    "PE-C05",
+    "PE-C06",
+    "PE-C07"
+  ],
+  "functions": [
+    "PE-F01",
+    "PE-F02",
+    "PE-F03",
+    "PE-F04",
+    "PE-F05",
+    "PE-F06",
+    "PE-F07"
+  ],
+  "mechanisms": [
+    "PE-M01",
+    "PE-M02",
+    "PE-M03",
+    "PE-M04"
+  ],
+  "application_services": [
+    "Оценка портфеля",
+    "Оптимизация сценария",
+    "Контроль эффекта"
+  ],
+  "required_competitors": [
+    "Контур",
+    "Optimacros",
+    "Unitarius Dynamic Pricing",
+    "Dynamika",
+    "Диасофт Digital Q.ProductFactory / DataFactory",
+    "SILA/Сфера",
+    "Naumen ITAM"
+  ],
+  "zones": [
+    {
+      "name": "Motivation",
+      "contains": "CFO, CPO, CIO, юрист, клиент; ценность, драйвер, цели BR, ключевые требования"
+    },
+    {
+      "name": "Business",
+      "contains": "Анализ, оптимизация, комитет, внешний исполнитель, подтверждение, новый цикл; baseline"
+    },
+    {
+      "name": "Application",
+      "contains": "Product, Application Component, 7 C/F, 3 services; 4 mechanisms as labels/groupings"
+    },
+    {
+      "name": "Data and economics",
+      "contains": "Когорта, договор, предложение, процесс, ИС, ресурс, CostCommitment, календарь, план, evidence; 99% example and renewal cutoff"
+    },
+    {
+      "name": "AS-IS reuse and competition",
+      "contains": "Existing objects by UUID, H links; external competitors as notes, hypothesis and pilot economics"
+    }
+  ],
+  "notes": "Semantic contract, not Archi XML. Use valid ArchiMate relation types; do not generate invalid links to meet layout. Keep 26 requirements in model; visible subset in this view."
+}

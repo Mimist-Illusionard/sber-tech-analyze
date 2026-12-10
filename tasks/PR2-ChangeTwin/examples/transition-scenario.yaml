@@ -1,0 +1,36 @@
+# Иллюстрация предлагаемого формата. Не существующий API, не production-конфигурация.
+rule:
+  id: INV-PAYMENT-001
+  version: 1
+  owner: payment-team
+  approval: required
+  description: Суммарное подтверждённое списание не превышает согласованную сумму заказа
+  services: [order-service, payment-service, billing-service]
+  trigger_signals: [idempotency_change, event_schema_change, database_migration]
+  checker: tests/check_payment_total
+  observation_window: explicitly_configured
+  severity: critical
+scenario:
+  id: CT-EX-01
+  environment: isolated_synthetic
+  versions: {payment_start: v1, payment_candidate: v2}
+  steps:
+    - deploy_old_version
+    - create_synthetic_order
+    - publish_payment_event
+    - wait_payment_recorded
+    - suspend_acknowledgement
+    - deploy_candidate_version
+    - redeliver_same_event
+    - await_processing_completion
+    - check_registered_invariant
+  constraints:
+    production_credentials: prohibited
+    external_real_payments: prohibited
+    required_checks: [INV-PAYMENT-001]
+    max_wall_time_minutes: 30
+    max_parallel_environments: 2
+  evidence_key: [artifact_digest, dependency_versions, rule_version, test_version, schema_version, environment_digest, initial_state_digest, policy_version]
+  result_statuses: [SKIP_ADDITIONAL, PASS_WITHIN_SCOPE, FAIL, INCONCLUSIVE, STALE]
+  on_budget_exceeded: INCONCLUSIVE
+  on_missing_evidence: INCONCLUSIVE

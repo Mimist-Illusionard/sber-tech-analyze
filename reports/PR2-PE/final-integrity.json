@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "model_sha256": "1fafe8d76649647b9eaee544fb5f7635299bc8029b2fc2ae88be408f3bf42fac",
+  "new_claims_complete": 294,
+  "original_prd_rows_preserved": 430,
+  "source_count": 729,
+  "claim_count": 4168,
+  "artifact_count": 51
+}

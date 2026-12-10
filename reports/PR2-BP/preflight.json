@@ -1,0 +1,59 @@
+{
+  "baseline_counts": {
+    "elements": 928,
+    "relationships": 1096,
+    "views": 151
+  },
+  "existing_bp": [],
+  "ea00_uuid": "id-4fefff53ab0c4475b527787b33f243fc",
+  "ct_uuid": "id-e59a3363bef84ab286cf683f32474bee",
+  "pe_uuid": "id-15989b36b0bb407e8807b40de82d8cec",
+  "reuse_verified": 12,
+  "documents_read": [
+    "tasks/PR2-BidPortfolio/README.md",
+    "tasks/PR2-BidPortfolio/TASK-PR2-BP.md",
+    "tasks/PR2-BidPortfolio/VALIDATION.md",
+    "tasks/PR2-BidPortfolio/spec/01-product-concept.md",
+    "tasks/PR2-BidPortfolio/spec/02-optimization-economics.md",
+    "tasks/PR2-BidPortfolio/spec/03-archimate-view.md",
+    "tasks/PR2-BidPortfolio/spec/04-requirements-quality.md",
+    "tasks/PR2-BidPortfolio/spec/05-comparison-sources.md"
+  ],
+  "tables_read": {
+    "business-requirements.csv": 6,
+    "comparison.csv": 15,
+    "components-functions.csv": 7,
+    "core-mechanisms.csv": 4,
+    "requirements.csv": 26,
+    "reuse-existing.csv": 12,
+    "sources.csv": 25,
+    "traceability.csv": 26
+  },
+  "input_sha256": {
+    "tasks/PR2-BidPortfolio/README.md": "fff3343222c28a5e4fdc570c8eab970e2fb29e3b1be620698ca767ae786c8fcc",
+    "tasks/PR2-BidPortfolio/TASK-PR2-BP.md": "4911e2ad8ff0bddcf4aad43898b4a78a07e9100d9a6a2e513d60e2a5f3c5c8fa",
+    "tasks/PR2-BidPortfolio/validate_package.py": "2803337d029c42d321e2ed453878a22d8d11310bc22b4bda117d5ee1b5352c72",
+    "tasks/PR2-BidPortfolio/VALIDATION.md": "c108b1a7b3d7ab9c6c62f4d6046b56e750b6d13f346280def5586fa4b90057ef",
+    "tasks/PR2-BidPortfolio/examples/commitment_gate_demo.py": "7cb75f4fb5c2940d96d0637bc62287404c6fdebd17d6d4b75142d406486e299b",
+    "tasks/PR2-BidPortfolio/examples/expected-results.json": "9fcd7872af8b97c3dfb2a61b4dcf8f731e34985869fa4b85f3c24f7dd2a9e0fc",
+    "tasks/PR2-BidPortfolio/examples/gate-expected-results.json": "14510d01046f5e510e8d078f612b0851b9328521c3a97889ec26569edd7c9e2b",
+    "tasks/PR2-BidPortfolio/examples/optimize_demo.py": "7570dd8069028dbe5e725ffda198e289158847261c765e29302c70fd6aa3cae1",
+    "tasks/PR2-BidPortfolio/registers/baseline.json": "43d4dae9dcce94cd75da05873ecbf5d03595189d372be347e68e0dee4a588560",
+    "tasks/PR2-BidPortfolio/registers/business-requirements.csv": "4466119f6574fd3f281b5d2b197448a943f17e0e41930cbbc3359e2fdd363437",
+    "tasks/PR2-BidPortfolio/registers/comparison.csv": "74c49cfaaac41163c6160ebb572049b3f26f0d0971cecba4e90de389f875eb04",
+    "tasks/PR2-BidPortfolio/registers/components-functions.csv": "5d7bedc6ea2c4da788d3abb9e8cd80d8f9456ca8b05de1aa0c113352057c4348",
+    "tasks/PR2-BidPortfolio/registers/core-mechanisms.csv": "c5887eb54207661a8b90eac35fcffeb3969c09f0112b07b7879f7af20a470129",
+    "tasks/PR2-BidPortfolio/registers/requirements.csv": "529d20a543ad206c562afb2e50baba103ba55c2c999bcc82b45c7cdd0c7ba10b",
+    "tasks/PR2-BidPortfolio/registers/reuse-existing.csv": "85a1e333877e51c1bfc6ce9793a3517f6751b490aa26373adb45b4fb63e516f6",
+    "tasks/PR2-BidPortfolio/registers/sources.csv": "9d4e7bebfd44ad1216d68884ddc48139ff7be155c6035dca3e6079c3ca63d552",
+    "tasks/PR2-BidPortfolio/registers/traceability.csv": "c7b3a3b9e9193926e0f5709e9fe0e5133358535104c0ee94a3d3de095accea55",
+    "tasks/PR2-BidPortfolio/registers/view-contract.json": "5e4c68ac6013606f02a4ef7e90900366dccc5b0415dec25c5f4d26ef37799ff2",
+    "tasks/PR2-BidPortfolio/spec/01-product-concept.md": "9acb7b8f649253c8c727338266f85dfa5ccb53e8e9c3bab4d14a42bd31309419",
+    "tasks/PR2-BidPortfolio/spec/02-optimization-economics.md": "e55905f1852f3fefa0f3475cf215dfef45f1fd43185eb740ede19499e7550c4e",
+    "tasks/PR2-BidPortfolio/spec/03-archimate-view.md": "d1914813e2ea8be215143b2003003a816d857216cf4179bb7f76a5803988c016",
+    "tasks/PR2-BidPortfolio/spec/04-requirements-quality.md": "72a850e90d2f82f36581d4f9e0b88e7f8fc8960fa6da54b8d2ab83723f292330",
+    "tasks/PR2-BidPortfolio/spec/05-comparison-sources.md": "ac2fd2bdc002224237fff73f74be895d6f29ae6cdff6954d1be30fd75707c9e9"
+  },
+  "package_baseline_matches_current": false,
+  "source_id_policy": "Keep supplied BP-S01..BP-S25 unchanged; collision-check existing database; explicit identity crosswalk"
+}

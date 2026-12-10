@@ -1,0 +1,51 @@
+{
+  "status": "PASS",
+  "model_sha256": "1fafe8d76649647b9eaee544fb5f7635299bc8029b2fc2ae88be408f3bf42fac",
+  "counts": {
+    "elements": 928,
+    "relationships": 1096,
+    "views": 151
+  },
+  "added_elements": 87,
+  "added_relationships": 207,
+  "new_views": 1,
+  "previous_views_preserved": 150,
+  "changetwin_unchanged": true,
+  "previous_objects_unchanged": true,
+  "ea00_old_children_unchanged": true,
+  "ea00_new_refs": 1,
+  "native_refs": 174,
+  "reachable_views": 151,
+  "baseline_reachable": 150,
+  "max_depth": 2,
+  "requirements": 26,
+  "business_goals": 6,
+  "components": 7,
+  "functions": 7,
+  "mechanisms_as_notes": 4,
+  "priorities": {
+    "Must": 18,
+    "Should": 7,
+    "Could": 1
+  },
+  "view_contract": "PASS",
+  "competitors_visible": {
+    "Контур": true,
+    "Optimacros": true,
+    "Unitarius Dynamic Pricing": true,
+    "Dynamika": true,
+    "Диасофт Digital Q.ProductFactory / DataFactory": true,
+    "SILA/Сфера": true,
+    "Naumen ITAM": true
+  },
+  "missing_svg_labels": [],
+  "historical_errors": 21,
+  "historical_warnings": 284,
+  "new_validation_issues": [],
+  "structural_status": "PASS",
+  "metamodel_checked": 1096,
+  "roundtrip": "PASS",
+  "idempotent": true,
+  "gui_double_click": "NOT RUN — persistent user instruction: jArchi/ACLI, no Computer Use",
+  "product_trials": "NOT RUN — concept and small synthetic demos only"
+}

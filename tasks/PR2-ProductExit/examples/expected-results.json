@@ -1,0 +1,183 @@
+{
+  "normal": [
+    {
+      "options": [
+        "migrate",
+        "migrate",
+        "preserve_terms"
+      ],
+      "retire": true,
+      "upfront": 5,
+      "annual": 5.0,
+      "npv": 6.416126
+    },
+    {
+      "options": [
+        "keep",
+        "keep",
+        "keep"
+      ],
+      "retire": false,
+      "upfront": 0,
+      "annual": 0,
+      "npv": 0.0
+    },
+    {
+      "options": [
+        "keep",
+        "migrate",
+        "keep"
+      ],
+      "retire": false,
+      "upfront": 1,
+      "annual": -4.8,
+      "npv": -11.959481
+    },
+    {
+      "options": [
+        "keep",
+        "keep",
+        "preserve_terms"
+      ],
+      "retire": false,
+      "upfront": 2,
+      "annual": -5,
+      "npv": -13.416126
+    },
+    {
+      "options": [
+        "migrate",
+        "keep",
+        "keep"
+      ],
+      "retire": false,
+      "upfront": 2,
+      "annual": -5.2,
+      "npv": -13.872771
+    },
+    {
+      "options": [
+        "keep",
+        "migrate",
+        "preserve_terms"
+      ],
+      "retire": false,
+      "upfront": 3,
+      "annual": -5.8,
+      "npv": -16.242706
+    },
+    {
+      "options": [
+        "migrate",
+        "migrate",
+        "keep"
+      ],
+      "retire": false,
+      "upfront": 3,
+      "annual": -6.0,
+      "npv": -16.699351
+    },
+    {
+      "options": [
+        "migrate",
+        "keep",
+        "preserve_terms"
+      ],
+      "retire": false,
+      "upfront": 4,
+      "annual": -6.2,
+      "npv": -18.155996
+    }
+  ],
+  "unknown_dependency": [
+    {
+      "options": [
+        "keep",
+        "keep",
+        "keep"
+      ],
+      "retire": false,
+      "upfront": 0,
+      "annual": 0,
+      "npv": 0.0
+    },
+    {
+      "options": [
+        "keep",
+        "migrate",
+        "keep"
+      ],
+      "retire": false,
+      "upfront": 1,
+      "annual": -4.8,
+      "npv": -11.959481
+    },
+    {
+      "options": [
+        "keep",
+        "keep",
+        "preserve_terms"
+      ],
+      "retire": false,
+      "upfront": 2,
+      "annual": -5,
+      "npv": -13.416126
+    },
+    {
+      "options": [
+        "migrate",
+        "keep",
+        "keep"
+      ],
+      "retire": false,
+      "upfront": 2,
+      "annual": -5.2,
+      "npv": -13.872771
+    },
+    {
+      "options": [
+        "keep",
+        "migrate",
+        "preserve_terms"
+      ],
+      "retire": false,
+      "upfront": 3,
+      "annual": -5.8,
+      "npv": -16.242706
+    },
+    {
+      "options": [
+        "migrate",
+        "migrate",
+        "keep"
+      ],
+      "retire": false,
+      "upfront": 3,
+      "annual": -6.0,
+      "npv": -16.699351
+    },
+    {
+      "options": [
+        "migrate",
+        "keep",
+        "preserve_terms"
+      ],
+      "retire": false,
+      "upfront": 4,
+      "annual": -6.2,
+      "npv": -18.155996
+    },
+    {
+      "options": [
+        "migrate",
+        "migrate",
+        "preserve_terms"
+      ],
+      "retire": false,
+      "upfront": 5,
+      "annual": -7.0,
+      "npv": -20.982576
+    }
+  ],
+  "notes": "Synthetic; baseline without PE license represents no project. No illegal transitions allowed. No consent automation."
+}

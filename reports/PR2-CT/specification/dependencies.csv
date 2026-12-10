@@ -1,0 +1,35 @@
+﻿id,xml_id,type,name
+CT-REUSE-01,id-7c0805a703845a069db4caf7292633fe,ApplicationComponent,GitVerse
+CT-REUSE-02,id-b07809d1c73a46e5925db18b0477e3a5,ApplicationComponent,Works::CodeScanner
+CT-REUSE-03,id-c3efc61e1e36436bbcb6787d6c38efd5,ApplicationComponent,Works::Architect
+CT-REUSE-04,id-ab7eabdccd7c4b1c83e79873c244f05d,ApplicationComponent,Works::Architect Hub
+CT-REUSE-05,id-e2400e638ecb41bb8d96e51b3bd00dc9,ApplicationComponent,Test Data Management
+CT-REUSE-06,id-069677d082ae41c495038de619bd03b4,ApplicationComponent,Overload
+CT-REUSE-07,id-e481709c191e48058473fa3d9e7fb238,ApplicationComponent,Works::TestCulture
+CT-REUSE-08,id-692bb5a8ab4c47dea38c2c7e370fe6fa,ApplicationComponent,Works::TestAPI
+CT-REUSE-09,id-18be33cf4cd64d4cbf99069e5d0b486b,ApplicationComponent,DevOps Pipeline Management
+CT-REUSE-10,id-0b3e926bf8004a498bd10967f4fd70f2,ApplicationComponent,GigaCode
+CT-REUSE-11,id-408b2820893a4edf8b2e992eee84492f,ApplicationComponent,Flow
+CT-REUSE-12,id-63bf42d53ad0402fbfaad23b1e360d38,ApplicationComponent,Monitor
+CT-REUSE-13,id-200e5c5c0ff1429883a4fc27c571d766,ApplicationComponent,Works::Autotest
+CT-REUSE-14,id-ade35a9bf5b04a978368db413d099d92,SystemSoftware,Pangolin DB
+CT-REUSE-15,id-e1ca46e2f5dc49f1b77ca22bbfb50ced,SystemSoftware,Synapse Service Mesh
+CT-REUSE-16,id-c8c7bfee5a4f4f80925e875d1e10768c,SystemSoftware,Synapse Event Mesh
+CT-REUSE-17,id-6ea8263dbad94985adf2084b41f43031,SystemSoftware,SynAI
+CT-REUSE-18,id-40299730038c4bd29c37bd2104cecb14,SystemSoftware,SyTester (SYTE)
+CT-REUSE-19,id-7aa762c145b3454691935d699ab119fe,SystemSoftware,Workload Digital Twin (WLDT)
+NAV-GROUP-00,id-9a4b2dc201664ad488b74e39f4927c2a,Grouping,Продуктовый портфель: исследовательский охват
+NAV-GROUP-01,id-8ee0e3a61f704fdb8bb320d33d4c9fe0,Grouping,Platform V Works и GitVerse
+NAV-GROUP-02,id-d5c24cb12cd34f63a6e6bd56bebfbe5e,Grouping,AI/ML
+NAV-GROUP-03,id-1da532373d004ec2a1333037216665e7,Grouping,Управление данными
+NAV-GROUP-04,id-5bea2fde49284476a01ea48502867c21,Grouping,Synapse и интеграция
+NAV-GROUP-05,id-b968f277a9524eb4b0b6fd84dc24a49c,Grouping,Информационная безопасность
+NAV-GROUP-06,id-e998fd62457e46be8a4546b594f4cf70,Grouping,Инфраструктура
+NAV-GROUP-07,id-5a493dc5e78841a4a0503d9ddcd4e5ef,Grouping,Эксплуатация и мониторинг
+NAV-GROUP-08,id-ba62d1ff4be549a8b94b25b21ebaae6b,Grouping,Low-code и прикладные решения
+NAV-GROUP-09,id-bae5edd498e14afcb01e0c9a9465e6e1,Grouping,OSS и инженерные артефакты
+NAV-GROUP-10,id-5ee8561b9de84a4d8f3ffc8c525d4c64,Grouping,Решения группы и партнёров
+NAV-GROUP-11,id-6f325cc071134929a2543fad20a02b64,Grouping,Внутренние ИС: датированные публичные кейсы
+NAV-GROUP-12,id-a8bbba34f22a47f494a15fbc9ca165c3,Grouping,Исторические свидетельства
+NAV-ENTERPRISE,id-8510789f661b4d83b6c85dc535bda322,BusinessActor,АО «СберТех»
+NAV-CONSULTING,id-683fc2a906e0400a9cc9aa78e25b94e3,BusinessService,Архитектурный консалтинг и ИТ-аудит

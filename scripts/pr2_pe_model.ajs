@@ -1,0 +1,67 @@
+// Native jArchi implementation. View References are genuine DiagramModelReference objects.
+var File=Java.type('java.io.File'),root=new File(__DIR__,'..').getCanonicalFile();
+var cfg=JSON.parse(String(java.nio.file.Files.readString(new File(root,'.runtime/pr2-pe-build.json').toPath(),java.nio.charset.StandardCharsets.UTF_8)));
+var m=$.model.load(cfg.input),objects={},mapping=[],rejected=[],referenceRows=[];
+function kebab(s){return s.replace(/([a-z0-9])([A-Z])/g,'$1-$2').toLowerCase();}
+function keyed(k){var all=[];m.find('*').forEach(function(o){if(String(o.prop('ID'))===k)all.push(o);});if(all.length>1)throw new Error('Duplicate key '+k);return all.length?all[0]:null;}
+function meta(o,r){var p={'ID':r.id,'Статус':r.status,'Источник':r.source_ids,'Дата проверки':r.as_of,
+ 'Основание':r.rationale,'Состояние архитектуры':r.architecture_state,'Охват':r.scope,'claim_ids':r.claim_ids};
+ Object.keys(p).forEach(function(k){var old=o.prop(k);o.prop(k,p[k]);});}
+cfg.dependencies.forEach(function(d){var o=m.find('#'+d.xml_id).first();if(!o||String(o.type)!==kebab(d.type)||String(o.name)!==d.name)throw new Error('Reuse mismatch '+d.id);objects[d.id]=o;});
+cfg.elements.forEach(function(r){var o=keyed(r.id),created=!o;if(o&&String(o.type)!==kebab(r.type))throw new Error('Entity type collision '+r.id);
+ if(!o)o=m.createElement(kebab(r.type),r.name);o.name=r.name;meta(o,r);o.documentation=cfg.documentation[r.id];
+ Object.keys(cfg.extra_properties[r.id]||{}).forEach(function(k){o.prop(k,String(cfg.extra_properties[r.id][k]));});objects[r.id]=o;
+ mapping.push({id:r.id,xml_id:String(o.id),type:r.type,created:created});});
+cfg.relationships.forEach(function(r){var s=objects[r.source_id],t=objects[r.target_id],type=kebab(r.type);
+ if(!s||!t)throw new Error('Missing relationship endpoint '+r.id);
+ if(!$.model.isAllowedRelationship(type,s.type,t.type)){rejected.push({id:r.id,type:r.type,source:r.source_id,target:r.target_id,reason:'Installed metamodel rejected; no replacement'});return;}
+ var o=keyed(r.id),created=!o;if(o&&(String(o.type)!==type||String(o.source.id)!==String(s.id)||String(o.target.id)!==String(t.id)))throw new Error('Relationship collision '+r.id);
+ if(!o)o=m.createRelationship(type,r.name,s,t);meta(o,r);Object.keys(r.extra||{}).forEach(function(k){o[k]=r.extra[k];});objects[r.id]=o;
+ mapping.push({id:r.id,xml_id:String(o.id),type:r.type,created:created});});
+var enterprise=keyed('TASK002-VIEWS-ENTERPRISE');if(!enterprise)throw new Error('Enterprise views folder missing');
+var pefolder=keyed('PR2-PE-FOLDER');if(!pefolder){pefolder=enterprise.createFolder('ПР №2 — ProductExit');pefolder.prop('ID','PR2-PE-FOLDER');}
+cfg.views.forEach(function(p){var v=keyed(p.id);
+ if(p.id==='EA-00'){if(!v)throw new Error('EA-00 missing');objects[p.id]=v;return;}
+ if(!v)v=m.createArchimateView(p.name,pefolder);v.name=p.name;
+ meta(v,{id:p.id,status:'P',source_ids:cfg.source_id,as_of:'2026-12-10',rationale:'Согласованное единственное представление ProductExit v1.1',architecture_state:'TO-BE',scope:'Проект ProductExit',claim_ids:'PE-CL-PE-APP01'});
+ objects[p.id]=v;mapping.push({id:p.id,xml_id:String(v.id),type:'ArchimateDiagramModel'});});
+function style(o,size){o.fontName='Segoe UI';o.fontSize=size||14;}
+function slots(v,namespace){return JSON.parse(v.prop(namespace)||'{}');}
+function get(v,namespace,slot){var value=slots(v,namespace)[slot];return value?m.find('#'+value).first():null;}
+function remember(v,namespace,slot,o){var values=slots(v,namespace);values[slot]=String(o.id);v.prop(namespace,JSON.stringify(values));}
+function target(key){return objects[key]||m.find('#'+key).first();}
+function rect(o,r){o.bounds={x:r[0],y:r[1],width:r[2],height:r[3]};}
+function render(v,p,namespace){
+ p.notes.forEach(function(n){var slot='note:'+n.slot,o=get(v,namespace,slot);if(!o)o=v.createObject('diagram-model-note',n.rect[0],n.rect[1],n.rect[2],n.rect[3]);rect(o,n.rect);style(o,n.size);o.text=n.text;remember(v,namespace,slot,o);});
+ var figs={};p.cards.forEach(function(c){var semantic=objects[c.key];if(!semantic)throw new Error('Missing card '+c.key);
+  var slot='card:'+c.slot,o=get(v,namespace,slot);if(!o)o=v.add(semantic,c.rect[0],c.rect[1],c.rect[2],c.rect[3]);rect(o,c.rect);style(o,14);
+  var label=cfg.labels[c.key],status=label.status||'U';
+  var sourceState=String(semantic.prop('Состояние архитектуры')||'');
+  var isReuse=c.key.indexOf('PE-REUSE-')===0;
+  o.labelExpression=c.label||((isReuse?'AS-IS · ':'')+c.key+' ['+status+']\n'+label.name);
+  if(c.key.indexOf('NAV-')===0)o.labelExpression=label.name+'\n'+String(semantic.type)+' ['+status+']';
+  remember(v,namespace,slot,o);figs[c.slot]=o;});
+ p.links.forEach(function(c){if(!objects[c.id])return;var s=figs[c.source_slot],t=figs[c.target_slot];if(!s||!t)throw new Error('Missing figure endpoint');
+  var slot='rel:'+c.id,o=get(v,namespace,slot);if(!o)o=v.add(objects[c.id],s,t);style(o,12);o.labelExpression=c.label||' ';o.deleteAllBendpoints();
+  if(c.route){var sb=s.bounds,tb=t.bounds,sx=Number(sb.x)+Number(sb.width)/2,sy=Number(sb.y)+Number(sb.height)/2,tx=Number(tb.x)+Number(tb.width)/2,ty=Number(tb.y)+Number(tb.height)/2;
+   c.route.forEach(function(pt,i){o.addRelativeBendpoint({startX:pt[0]-sx,startY:pt[1]-sy,endX:pt[0]-tx,endY:pt[1]-ty},i);});}
+  remember(v,namespace,slot,o);});
+ p.refs.forEach(function(r){var goal=target(r.target);if(!goal)throw new Error('Missing reference target '+r.target);
+  var slot='ref:'+r.slot,o=get(v,namespace,slot);if(o&&String(o.refView.id)!==String(goal.id))throw new Error('Reference collision');
+  if(!o)o=v.createViewReference(goal,r.rect[0],r.rect[1],r.rect[2],r.rect[3]);rect(o,r.rect);style(o,15);
+  o.labelExpression='↗ '+String(goal.name);remember(v,namespace,slot,o);
+  referenceRows.push({source_view:String(v.id),reference_id:String(o.id),target_view:String(o.refView.id),native_type:String(o.type)});});
+}
+cfg.views.forEach(function(p){render(objects[p.id],p,'PR2PE-layout');});
+cfg.navigation_docks.forEach(function(p){var v=m.find('#'+p.xml_id).first();render(v,p,'PR2PE-nav-layout');});
+var checked=[];m.find('relationship').forEach(function(r){checked.push({id:String(r.id),allowed:$.model.isAllowedRelationship(r.type,r.source.type,r.target.type)});});
+if(checked.some(function(r){return !r.allowed;}))throw new Error('Forbidden relation in completed candidate');
+m.save(cfg.output);var reloaded=$.model.load(cfg.output);if(String(reloaded.id)!==String(m.id))throw new Error('Roundtrip model ID changed');
+var exported=[];cfg.views.forEach(function(p){var stem=p.id==='EA-00'?'EA-00':'PR2-PE';var v=objects[p.id],base=new File(cfg.export_dir,stem).getAbsolutePath();
+ $.model.renderViewToFile(v,base+'.png','PNG',{scale:1,margin:30});$.model.renderViewToSVG(v,base+'.svg',{setViewBox:true,textAsShapes:false});exported.push(base+'.png',base+'.svg');});
+cfg.navigation_docks.forEach(function(p){var v=m.find('#'+p.xml_id).first(),base=new File(cfg.dock_export_dir,p.xml_id+'.svg').getAbsolutePath();
+ $.model.renderViewToSVG(v,base,{setViewBox:true,textAsShapes:false});exported.push(base);});
+$.fs.writeFile(cfg.receipt,JSON.stringify({status:'PASS',mapping:mapping,rejected:rejected,views:cfg.views.map(function(p){return {id:p.id,xml_id:String(objects[p.id].id),name:p.name};}),
+ refs:referenceRows,exports:exported,metamodel_checked:checked.length,load_save_load:true,
+ archiVersion:String($.process.release.archiVersion),jArchiVersion:String($.process.release.jArchiVersion)},null,2));
+console.log('PR2_PE_NATIVE_OK elements='+cfg.elements.length+' relations='+cfg.relationships.length+' rejected='+rejected.length+' refs='+referenceRows.length);

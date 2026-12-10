@@ -1,0 +1,56 @@
+{
+  "expected_both_no_reserve": "1.76",
+  "best": {
+    "a": 1,
+    "b": 1,
+    "reserve": 1,
+    "expected": "2.10",
+    "risk": "0.00"
+  },
+  "best_risk_limit_10pct": {
+    "a": 1,
+    "b": 1,
+    "reserve": 1,
+    "expected": "2.10",
+    "risk": "0.00"
+  },
+  "best_no_reserve_budget": {
+    "a": 1,
+    "b": 0,
+    "reserve": 0,
+    "expected": "1.20",
+    "risk": "0.00"
+  },
+  "best_b_forbidden": {
+    "a": 1,
+    "b": 0,
+    "reserve": 0,
+    "expected": "1.20",
+    "risk": "0.00"
+  },
+  "best_existing_capacity_full": {
+    "a": 0,
+    "b": 0,
+    "reserve": 0,
+    "expected": "0.00",
+    "risk": "0.00"
+  },
+  "same_expected_load": "0.80",
+  "joint_risks": [
+    "0.00",
+    "0.16",
+    "0.40"
+  ],
+  "reserve_threshold": "0.075",
+  "cash_end_months": [
+    0,
+    -1,
+    -5,
+    -9,
+    -13,
+    -17,
+    6
+  ],
+  "max_end_month_cash_deficit": 17,
+  "contract_profit": 6
+}

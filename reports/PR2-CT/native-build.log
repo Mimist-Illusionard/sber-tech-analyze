@@ -1,0 +1,6 @@
+PR2_CT_NATIVE_OK elements=82 relations=167 rejected=0 refs=172
+
+WARNING: Using incubator modules: jdk.incubator.vector
+SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.

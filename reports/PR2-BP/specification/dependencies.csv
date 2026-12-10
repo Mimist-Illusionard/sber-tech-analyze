@@ -1,0 +1,14 @@
+﻿id,xml_id,type,name
+BP-REUSE-PRD-064,id-fb1c9af2e2da4870905582448efba164,ApplicationComponent,Works::Projects
+BP-REUSE-PRD-091,id-fa355dbeb9a143b790c4dbacc57229b3,ApplicationComponent,Product360
+BP-REUSE-PRD-092,id-589a0454a50b4afb9d9b3131172d4440,ApplicationComponent,Product Pricing
+BP-REUSE-PRD-089,id-408b2820893a4edf8b2e992eee84492f,ApplicationComponent,Flow
+BP-REUSE-PRD-090,id-7d4ea23600c749e4871463bfdf248745,ApplicationComponent,DataSpace
+BP-REUSE-PRD-029,id-31baa06a78564488bdd64951003d1a90,Grouping,Synapse
+BP-REUSE-PRD-031,id-e0f6b9ff8ba04d29ad06632c4da5765a,SystemSoftware,Synapse API Mesh
+BP-REUSE-PRD-100,id-744b6b9bcb764386b87851e530b5d485,ApplicationComponent,Dictionaries
+BP-REUSE-PRD-045,id-637e8802e11f45ba81e421370b75aca8,SystemSoftware,IAM SE
+BP-REUSE-PRD-049,id-622da1630be248d58a917b5dfb825dee,SystemSoftware,Audit SE
+BP-REUSE-PRD-010,id-ade35a9bf5b04a978368db413d099d92,SystemSoftware,Pangolin DB
+BP-REUSE-PRD-097,id-c346c9082af84893be1aaf8ac39eac6f,ApplicationComponent,One Report
+EA-00,id-4fefff53ab0c4475b527787b33f243fc,ArchimateDiagramModel,EA-00. Единая архитектурная карта СберТеха

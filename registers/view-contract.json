@@ -1,0 +1,74 @@
+{
+  "view_name": "TO-BE. PR2-BP. BidPortfolio — оптимизация коммерческих обязательств",
+  "new_product_views_max": 1,
+  "navigator": "EA-00",
+  "preserve": [
+    "ChangeTwin",
+    "ProductExit",
+    "AS-IS"
+  ],
+  "visible_required_requirements": [
+    "BP-FR02",
+    "BP-FR05",
+    "BP-FR06",
+    "BP-FR07",
+    "BP-FR08",
+    "BP-FR09",
+    "BP-FR11",
+    "BP-NFR04"
+  ],
+  "mechanisms": [
+    "BP-M01",
+    "BP-M02",
+    "BP-M03",
+    "BP-M04"
+  ],
+  "components": [
+    "BP-C01",
+    "BP-C02",
+    "BP-C03",
+    "BP-C04",
+    "BP-C05",
+    "BP-C06",
+    "BP-C07"
+  ],
+  "functions": [
+    "BP-F01",
+    "BP-F02",
+    "BP-F03",
+    "BP-F04",
+    "BP-F05",
+    "BP-F06",
+    "BP-F07"
+  ],
+  "required_competitors": [
+    "Works::Projects",
+    "Product Pricing / Product360",
+    "Timetta PPM/PSA",
+    "1С:ERP+PM / PM КОРП",
+    "Optimacros",
+    "Контур.Закупки",
+    "Seldon",
+    "Certinia",
+    "Kantata",
+    "Deltek",
+    "DecisionLedger AI",
+    "Zephior",
+    "BidderOps",
+    "Shaik et al.",
+    "Индивидуальная разработка"
+  ],
+  "required_concepts": [
+    "прибыль и ликвидность",
+    "совместные исходы",
+    "действующие и условные обязательства",
+    "резерв до исхода",
+    "gate перед подачей",
+    "человек утверждает",
+    "внешнее исполнение",
+    "ограничения и статус расчёта",
+    "план-факт",
+    "гипотеза C"
+  ],
+  "requirements_total": 26
+}

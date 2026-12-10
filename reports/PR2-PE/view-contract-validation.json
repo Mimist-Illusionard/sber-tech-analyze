@@ -1,0 +1,46 @@
+{
+  "status": "PASS",
+  "visible_required_ids": [
+    "PE-FR02",
+    "PE-FR03",
+    "PE-FR04",
+    "PE-FR07",
+    "PE-FR08",
+    "PE-FR12",
+    "PE-NFR03",
+    "PE-NFR04",
+    "PE-C01",
+    "PE-C02",
+    "PE-C03",
+    "PE-C04",
+    "PE-C05",
+    "PE-C06",
+    "PE-C07",
+    "PE-F01",
+    "PE-F02",
+    "PE-F03",
+    "PE-F04",
+    "PE-F05",
+    "PE-F06",
+    "PE-F07",
+    "PE-SVC01",
+    "PE-SVC02",
+    "PE-SVC03"
+  ],
+  "mechanisms": [
+    "PE-M01",
+    "PE-M02",
+    "PE-M03",
+    "PE-M04"
+  ],
+  "competitors": {
+    "Контур": true,
+    "Optimacros": true,
+    "Unitarius Dynamic Pricing": true,
+    "Dynamika": true,
+    "Диасофт Digital Q.ProductFactory / DataFactory": true,
+    "SILA/Сфера": true,
+    "Naumen ITAM": true
+  },
+  "one_product_view": true
+}

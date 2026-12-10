@@ -1,0 +1,72 @@
+{
+  "scenarios": [
+    {
+      "cutover_month": null,
+      "eligible": true,
+      "avoided_renewals": [],
+      "npv": 0.0
+    },
+    {
+      "cutover_month": 1,
+      "eligible": true,
+      "avoided_renewals": [
+        13,
+        25
+      ],
+      "npv": 6.756215
+    },
+    {
+      "cutover_month": 10,
+      "eligible": true,
+      "avoided_renewals": [
+        13,
+        25
+      ],
+      "npv": 9.347112
+    },
+    {
+      "cutover_month": 11,
+      "eligible": true,
+      "avoided_renewals": [
+        25
+      ],
+      "npv": -6.033593
+    },
+    {
+      "cutover_month": 22,
+      "eligible": true,
+      "avoided_renewals": [
+        25
+      ],
+      "npv": -3.247095
+    }
+  ],
+  "best_of_listed": {
+    "cutover_month": 10,
+    "eligible": true,
+    "avoided_renewals": [
+      13,
+      25
+    ],
+    "npv": 9.347112
+  },
+  "unknown_dependency": {
+    "cutover_month": 10,
+    "eligible": false,
+    "avoided_renewals": [],
+    "npv": null
+  },
+  "contract_forbids": {
+    "cutover_month": 10,
+    "eligible": false,
+    "avoided_renewals": [],
+    "npv": null
+  },
+  "budget_exceeded": {
+    "cutover_month": 10,
+    "eligible": false,
+    "avoided_renewals": [],
+    "npv": null
+  },
+  "assumptions": "All clients transferred, only after verification can notice be given. Old licence fully prepaid for first year, no refund. No automatic changes. Only listed alternatives compared."
+}

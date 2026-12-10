@@ -1,0 +1,16 @@
+﻿id,xml_id,type,name
+PE-REUSE-PRD-091,id-fa355dbeb9a143b790c4dbacc57229b3,ApplicationComponent,Product360
+PE-REUSE-PRD-092,id-589a0454a50b4afb9d9b3131172d4440,ApplicationComponent,Product Pricing
+PE-REUSE-PRD-058,id-c3efc61e1e36436bbcb6787d6c38efd5,ApplicationComponent,Works::Architect
+PE-REUSE-PRD-059,id-ab7eabdccd7c4b1c83e79873c244f05d,ApplicationComponent,Works::Architect Hub
+PE-REUSE-PRD-089,id-408b2820893a4edf8b2e992eee84492f,ApplicationComponent,Flow
+PE-REUSE-PRD-090,id-7d4ea23600c749e4871463bfdf248745,ApplicationComponent,DataSpace
+PE-REUSE-PRD-031,id-e0f6b9ff8ba04d29ad06632c4da5765a,SystemSoftware,Synapse API Mesh
+PE-REUSE-PRD-042,id-eedbc759f2d24b8db9a7d7285d7ba31b,SystemSoftware,Corax
+PE-REUSE-PRD-021,id-490203d92d804833a0b715ba5461a714,SystemSoftware,DataMarts
+PE-REUSE-PRD-010,id-ade35a9bf5b04a978368db413d099d92,SystemSoftware,Pangolin DB
+PE-REUSE-PRD-100,id-744b6b9bcb764386b87851e530b5d485,ApplicationComponent,Dictionaries
+PE-REUSE-PRD-049,id-622da1630be248d58a917b5dfb825dee,SystemSoftware,Audit SE
+PE-REUSE-PRD-350,id-c32d0e7ed41949a0865a2d5a6daeb095,ApplicationComponent,Cost Calculator (SZUX)
+PE-REUSE-PRD-109,id-8d1a361e1dfb4e3285626fca656cf76b,ApplicationComponent,Cost Calculator
+EA-00,id-4fefff53ab0c4475b527787b33f243fc,ArchimateDiagramModel,EA-00. Единая архитектурная карта СберТеха

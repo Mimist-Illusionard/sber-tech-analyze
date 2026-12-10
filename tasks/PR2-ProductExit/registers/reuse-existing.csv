@@ -1,0 +1,15 @@
+﻿prd,archi_id,type,name,model_property_ID,existing_status,role,components,proposed_use,integration_status
+PRD-091,id-fa355dbeb9a143b790c4dbacc57229b3,ApplicationComponent,Product360,PA-PRD-091,I,input,PE-C01;PE-C02,Каталог предложений; не менять статусы напрямую.,H / TO-BE; проверить актуальный UUID и интерфейс
+PRD-092,id-589a0454a50b4afb9d9b3131172d4440,ApplicationComponent,Product Pricing,PA-PRD-092,I,optional,PE-C03;PE-C04,"Контрольные тарифные расчёты; Dynamic Decisions PRD-367 — alias, не дублировать.",H / TO-BE; проверить актуальный UUID и интерфейс
+PRD-058,id-c3efc61e1e36436bbcb6787d6c38efd5,ApplicationComponent,Works::Architect,PA-PRD-058,I,input,PE-C01;PE-C02,Импорт моделей; не создавать новый архитектурный репозиторий.,H / TO-BE; проверить актуальный UUID и интерфейс
+PRD-059,id-ab7eabdccd7c4b1c83e79873c244f05d,ApplicationComponent,Works::Architect Hub,PA-PRD-059,I,input,PE-C01;PE-C02,Архитектурный репозиторий; формат и интерфейс проверить.,H / TO-BE; проверить актуальный UUID и интерфейс
+PRD-089,id-408b2820893a4edf8b2e992eee84492f,ApplicationComponent,Flow,PA-PRD-089,I,optional,PE-C07,Внешнее согласование и исполнение плана после утверждения.,H / TO-BE; проверить актуальный UUID и интерфейс
+PRD-090,id-7d4ea23600c749e4871463bfdf248745,ApplicationComponent,DataSpace,PA-PRD-090,I,optional,PE-C01;PE-C02,Предметные модели; опциональная реализация.,H / TO-BE; проверить актуальный UUID и интерфейс
+PRD-031,id-e0f6b9ff8ba04d29ad06632c4da5765a,SystemSoftware,Synapse API Mesh,PA-PRD-031,I,optional,PE-C01;PE-C07,"Интеграция API, не обязательная зависимость.",H / TO-BE; проверить актуальный UUID и интерфейс
+PRD-042,id-eedbc759f2d24b8db9a7d7285d7ba31b,SystemSoftware,Corax,PA-PRD-042,I,optional,PE-C01,"Потоковые обновления, вне обязательного MVP.",H / TO-BE; проверить актуальный UUID и интерфейс
+PRD-021,id-490203d92d804833a0b715ba5461a714,SystemSoftware,DataMarts,PA-PRD-021,I,optional,PE-C01;PE-C04,Аналитические витрины; PRD-220 отдельный компонент.,H / TO-BE; проверить актуальный UUID и интерфейс
+PRD-010,id-ade35a9bf5b04a978368db413d099d92,SystemSoftware,Pangolin DB,PA-PRD-010,I,optional,PE-C02;PE-C07,Хранение модели и решений.,H / TO-BE; проверить актуальный UUID и интерфейс
+PRD-100,id-744b6b9bcb764386b87851e530b5d485,ApplicationComponent,Dictionaries,PA-PRD-100,I,optional,PE-C01;PE-C02,Справочники и идентификаторы.,H / TO-BE; проверить актуальный UUID и интерфейс
+PRD-049,id-622da1630be248d58a917b5dfb825dee,SystemSoftware,Audit SE,PA-PRD-049,I,optional,PE-C07,Внешний аудит.,H / TO-BE; проверить актуальный UUID и интерфейс
+PRD-350,id-c32d0e7ed41949a0865a2d5a6daeb095,ApplicationComponent,Cost Calculator (SZUX),PA-PRD-350,I,optional,PE-C04,"Расчёт объёма технических средств, не TCO; аспект SZUX, проверить отношение к PRD-109.",H / TO-BE; проверить актуальный UUID и интерфейс
+PRD-109,id-8d1a361e1dfb4e3285626fca656cf76b,ApplicationComponent,Cost Calculator,PA-PRD-109,I,optional,PE-C04,"Основной объект Cost Calculator; выбрать подтверждённый аспект, не рисовать оба как разные продукты.",H / TO-BE; проверить актуальный UUID и интерфейс
